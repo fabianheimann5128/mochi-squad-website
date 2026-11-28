@@ -59,3 +59,6 @@ You can also switch the model, the access level and **Operate computer** right i
 ## Remove an agent
 
 In **Edit agent**, click the trash icon and confirm **Remove agent**. Its routines are removed with it. Its chat histories stay under **More chats**. The coordinator cannot be removed.
+
+> [!TIP]
+> The next version adds a right-click menu on agents with groups and an archive, so you can put an agent aside without removing it. See [In development](in-development.md).

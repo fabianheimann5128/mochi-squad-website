@@ -39,6 +39,9 @@ The notes are plain Markdown files in `~/Mochi Memory`: one called *About me* an
 - Click **Change folder …** to move them, for example into your Obsidian vault. If you pick the vault itself, Mochi Squad uses a folder *Mochi Squad* inside it. Only Mochi notes move; your other notes stay where they are.
 - **Open in Obsidian** appears when Obsidian is installed. It opens the note if the folder is inside a vault, otherwise the folder in Finder.
 
+> [!NOTE]
+> In the next version this becomes **Connect to Obsidian**: the app finds your vault by itself and uses a folder *Mochi Memory* inside it, and a switch decides whether agents may read your other notes there (read only). See [In development](in-development.md).
+
 Each line in a note looks like `- text · author · 2026-11-27`.
 
 ## What agents receive

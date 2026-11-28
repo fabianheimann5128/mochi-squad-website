@@ -36,6 +36,7 @@ files
 
 # Help
 faq
+in-development
 troubleshooting
 subscriptions
 security

@@ -22,6 +22,9 @@ Mochi Squad itself is free. It uses no API keys.
 
 The disk image is signed with the maintainer's Developer ID and notarized by Apple, so macOS opens it without warnings about an unknown developer.
 
+> [!NOTE]
+> The download is version **0.2.0**. These docs describe **0.2.1**, which you get today by building from source (below); it comes as the next download. Features still in development are listed under [In development](in-development.md).
+
 Next: [First launch](first-launch.md).
 
 ## Build it from source instead

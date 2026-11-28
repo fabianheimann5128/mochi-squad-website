@@ -7,3 +7,6 @@ app: 0.2.1
 Mochi Squad gives you a team of AI agents on your Mac. Each agent is Claude Code or Codex, running on the subscription you already have. You talk to them in a chat, they work in your project folders, and a coordinator keeps an eye on all of them.
 
 These pages describe version 0.2.1.
+
+> [!NOTE]
+> The signed download is still **0.2.0**. Version 0.2.1 comes from the source code on `main` and will be the next download. What is being built after that (the iPhone app, groups, archive, Obsidian, full access without questions) is on its own page: [In development](in-development.md).

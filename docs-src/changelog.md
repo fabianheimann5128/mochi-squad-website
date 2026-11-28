@@ -4,7 +4,21 @@ summary: What changed in each version of Mochi Squad. The app shows the same lis
 app: 0.2.1
 ---
 
+## In development
+
+Not in a download yet; on the branch `iphone-app`. Details: [In development](in-development.md).
+
+- **Mochi on your iPhone.** Pair with a QR code, talk to your coordinator, answer your agents' questions, save a task as a routine and see your squad in a widget and a Live Activity.
+- **Right-click an agent.** New chat, edit, schedule as routine, group, pass its knowledge to a colleague, stop, or archive.
+- **Groups inside a squad.** Members know what the others worked on last; `@group` in the squad chat reaches all of them.
+- **Archive.** Archived agents and their routines rest until you bring them back.
+- **Mochi Memory in Obsidian.** Connect finds your vault; a switch lets agents read your other notes, read only.
+- **Full access means no questions**, except before anything that costs money. The coordinator can ask for it; you confirm.
+- **Codex models right after sign-in**, several Claude plans, Mochi looking after your squads, agents created from the chat, and the word *squad* everywhere.
+
 ## 0.2.1
+
+Not a download yet: build it from source on `main`. The current download is 0.2.0.
 
 - **Tidy up long chats.** "Summarise and start fresh" in the context tab writes a short summary and continues in a fresh chat; suggested once the context fills up.
 - **Start routines from your phone or a link.** Send a keyword such as #report on Telegram or WhatsApp, or open a routine's start link from Shortcuts, Raycast or a script; text you add goes along as the task.

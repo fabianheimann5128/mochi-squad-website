@@ -1,7 +1,7 @@
 ---
 title: Settings
 summary: Every setting in one list, in the order the Settings window shows them.
-app: 0.3.0
+app: 0.3.1
 ---
 
 Open Settings with the round button with your initial at the bottom of the icon bar. **Done** saves and closes.
@@ -11,6 +11,7 @@ Open Settings with the round button with your initial at the bottom of the icon 
 | **Your name** | Your first name. Agents use it when they talk about you. |
 | **Coordinator** | The name of your coordinators, in all squads. Default: Mochi. |
 | **Language** | **English** or **Deutsch** for the interface. Until you choose, the app follows your Mac: German for any German, English for everything else. Agents answer in whatever language you write to them. |
+| **Dictation** | The language you speak into the microphone: **Like the interface**, **Deutsch** or **English**. See [Dictation](dictation-and-attachments.md#recognition). |
 | **Tour** | **Show the tour again**. |
 | **Agent programs** | Claude Code and Codex: installed or not, signed in or not, with **Sign in** or **Guide**. See [Signing in](sign-in.md). |
 | **More Claude plans**, **More ChatGPT plans** | Extra plans, chosen per agent. See [Several plans](chatgpt-plans.md). |

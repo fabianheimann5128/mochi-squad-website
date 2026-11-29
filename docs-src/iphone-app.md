@@ -1,7 +1,7 @@
 ---
 title: iPhone app
 summary: Write or talk to your coordinator from your iPhone, answer your agents' questions and see your squad at a glance. The app is not in the App Store; you build it yourself with Xcode.
-app: 0.3.0
+app: 0.3.1
 ---
 
 > [!NOTE]
@@ -11,7 +11,7 @@ app: 0.3.0
 
 Pair the iPhone app with your Mac through a QR code. Then write or talk to your coordinator, answer your agents' questions, save a task as a routine, say yes to Mochi's [suggestions](coordinator.md#mochi-looks-after-your-squads) and see your squad in a widget and a Live Activity.
 
-**Hold to talk** like a voice message: let go to send, slide left to cancel, slide up to keep talking hands-free. Dictation is recognised on the iPhone itself.
+**Hold to talk** like a voice message: let go to send, slide left to cancel, slide up to keep talking hands-free. Dictation is recognised on the iPhone itself and knows the names of your squad's agents; its language follows your iPhone.
 
 ## Build it
 

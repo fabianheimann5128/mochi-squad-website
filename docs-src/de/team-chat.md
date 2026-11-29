@@ -1,7 +1,7 @@
 ---
 title: Squad-Chat und @-Erwähnungen
 summary: Schreib deinem ganzen Squad an einem Ort. Eine Erwähnung entscheidet, wer antwortet.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Den Squad-Chat öffnen {#open-the-team-chat}

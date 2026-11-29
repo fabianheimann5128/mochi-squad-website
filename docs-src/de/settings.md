@@ -1,7 +1,7 @@
 ---
 title: Einstellungen
 summary: Alle Einstellungen in einer Liste, in der Reihenfolge, in der das Einstellungsfenster sie zeigt.
-app: 0.3.0
+app: 0.3.1
 ---
 
 Die Einstellungen öffnest du mit dem runden Knopf mit deinem Anfangsbuchstaben unten in der Symbolleiste. **Fertig** speichert und schließt das Fenster.
@@ -11,6 +11,7 @@ Die Einstellungen öffnest du mit dem runden Knopf mit deinem Anfangsbuchstaben 
 | **Dein Name** | Dein Vorname. Die Agenten verwenden ihn, wenn sie über dich sprechen. |
 | **Koordinator** | Der Name deiner Koordinatoren, in allen Squads. Voreingestellt ist Mochi. |
 | **Sprache** | **English** oder **Deutsch** für die Oberfläche. Solange du nichts wählst, richtet sich die App nach deinem Mac: Deutsch bei jedem Deutsch, sonst Englisch. Die Agenten antworten in der Sprache, in der du ihnen schreibst. |
+| **Diktat** | Die Sprache, in der du ins Mikrofon sprichst: **Wie die Oberfläche**, **Deutsch** oder **English**. Siehe [Diktieren](dictation-and-attachments.md#recognition). |
 | **Tour** | **Tour noch einmal zeigen**. |
 | **Agent-Programme** | Claude Code und Codex: ob sie installiert sind und ob du angemeldet bist, mit **Anmelden** oder **Anleitung**. Mehr dazu unter [Anmelden](sign-in.md). |
 | **Weitere Claude-Abos**, **Weitere ChatGPT-Abos** | Zusätzliche Abos, pro Agent wählbar. Mehr dazu unter [Mehrere Abos](chatgpt-plans.md). |

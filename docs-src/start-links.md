@@ -1,7 +1,7 @@
 ---
 title: Start links
 summary: The exact format of a routine's start link, and how to open it from Shortcuts, Raycast or a script.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Format

@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and OpenBot
 summary: A factual comparison with OpenBot by Synthetify Labs, another app for running several CLI agents. Where each is different, and where OpenBot is ahead. As of 29 November 2026.
-app: 0.3.0
+app: 0.3.1
 ---
 
 OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/openbot)) also runs Codex and Claude Code as a group of persistent agents with your existing plans. If you are choosing between the two, these are the differences. All statements about OpenBot come from its own README, [license file](https://github.com/nightly-labs/openbot/blob/main/LICENSE) and [pricing page](https://openbot.run/pricing) as of **29 November 2026**; it changes often, so check there.

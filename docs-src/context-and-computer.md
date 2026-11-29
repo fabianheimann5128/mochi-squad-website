@@ -1,12 +1,12 @@
 ---
 title: The Context and Computer tabs
 summary: The right column shows what an agent is doing right now, what fills its context, and how your Mac is coping.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Open the right column
 
-On a wide window it sits next to the chat, with three tabs: **Computer**, **Routines** and **Context**. On a narrow window, open it from the chat header. The **×** hides it.
+The right column starts closed. Open it with the screen button at the top right of the chat (**The agent's computer**); it has three tabs: **Computer**, **Routines** and **Context**. On a wide window it sits next to the chat, on a narrow one it opens over it. The **×** or the same button hides it again. It stays open while the app runs and starts closed again after a restart.
 
 ## Computer
 

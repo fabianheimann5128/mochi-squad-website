@@ -1,7 +1,7 @@
 ---
 title: Routinen
 summary: Lass einen Agenten eine Aufgabe selbstständig erledigen: zu einer Uhrzeit, alle paar Stunden, wenn sich ein Ordner ändert, auf ein Stichwort vom Handy oder über einen Start-Link.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Eine Routine anlegen {#create-a-routine}

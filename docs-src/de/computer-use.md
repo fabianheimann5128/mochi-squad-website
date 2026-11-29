@@ -1,7 +1,7 @@
 ---
 title: Den Computer bedienen
 summary: Lass einen Agenten Bildschirm, Maus und Tastatur übernehmen oder deinen Browser steuern. Das ist anfangs aus, und du schaltest es für jeden Agenten einzeln ein.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## So schaltest du es ein {#switch-it-on}
@@ -15,7 +15,7 @@ Schalte in **Agent bearbeiten** den Schalter **Darf den Computer bedienen (Bilds
 
 ## Das erste Mal mit Claude {#the-first-time-with-claude}
 
-- Claude Code lässt seine Desktop-Steuerung aus, bis sie einmal pro Projekt eingeschaltet wurde. Das übernimmt Mochi Squad für dich vor der ersten solchen Sitzung, und zwar in einer kurzen eigenen Sitzung, die nichts an das Modell schickt. In der Konsole steht dann *Switching on desktop control for this project*.
+- Claude Code lässt seine Desktop-Steuerung aus, bis sie einmal pro Projekt eingeschaltet wurde. Das übernimmt Mochi Squad für dich vor der ersten solchen Sitzung, und zwar in einer kurzen eigenen Sitzung, die nichts an das Modell schickt. Ist die [Konsole](chat.md#the-console) eingeschaltet, steht dort *Switching on desktop control for this project*.
 - macOS fragt einmal, ob du Mochi Squad in den Systemeinstellungen unter Datenschutz & Sicherheit › **Bedienungshilfen** und **Bildschirmaufnahme** erlaubst.
 - Wenn Chrome installiert ist, wird es für dich geöffnet. Verbindet sich die Erweiterung beim ersten Mal nicht, beende Chrome einmal und öffne es neu.
 

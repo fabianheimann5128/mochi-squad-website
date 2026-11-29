@@ -1,7 +1,7 @@
 ---
 title: Der Befehl post
 summary: Agenten schreiben einander und speichern in Mochi Memory mit einem kleinen Befehl namens post. Du musst ihn nie selbst eintippen, aber hier steht, was er tut.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Befehle {#commands}

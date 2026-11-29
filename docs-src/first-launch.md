@@ -1,7 +1,7 @@
 ---
 title: First launch
 summary: The first time you open Mochi Squad, it sets itself up in three short steps. Here is what each one asks.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Apple's command line tools
@@ -55,6 +55,6 @@ The main window opens with your coordinator selected. From left to right:
 - **The icon bar**: new agent, processes, connectors, skills, Mochi Memory, and at the bottom your plan usage, what's new, feedback and your initial for Settings.
 - **The chat list**: the squad menu and the archive symbol at the top, the squad chat, your agents and **More chats**.
 - **The chat** with the selected agent.
-- **The right column** with the tabs **Computer**, **Routines** and **Context**. It appears on wide windows; on narrow ones you open it on demand.
+- **The right column** with the tabs **Computer**, **Routines** and **Context**. It starts closed; the screen button at the top right of the chat opens it.
 
 Next: [Meet your coordinator](meet-the-coordinator.md) or [create your first agent](first-agent.md).

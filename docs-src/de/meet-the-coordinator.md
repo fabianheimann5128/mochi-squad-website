@@ -1,7 +1,7 @@
 ---
 title: Dein Koordinator
 summary: Jedes Projekt hat einen Koordinator. Er weiß, woran deine Agenten gerade arbeiten, und verteilt Aufgaben für dich.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Wofür er da ist {#what-it-is-for}

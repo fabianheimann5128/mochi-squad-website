@@ -1,7 +1,7 @@
 ---
 title: Diktieren und Anhänge
 summary: Sprich eine Nachricht ein, statt sie zu tippen, und schick Bilder oder Dateien mit.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Diktieren {#dictate}
@@ -14,7 +14,14 @@ Beim ersten Mal fragt macOS, ob Mochi Squad das Mikrofon und die Spracherkennung
 
 Die Aufnahme endet, wenn du die Nachricht abschickst, wenn du auf Stopp klickst und sobald die App in den Hintergrund geht. Diktieren funktioniert in den Chats der Agenten und im Squad-Chat.
 
-Wo macOS die Spracherkennung direkt auf dem Gerät anbietet, bleibt der Ton auf deinem Mac. Sonst verarbeitet ihn Apple.
+Was du sagst, erscheint schon beim Sprechen im Feld und wird genau einmal übernommen. Du kannst während des Diktats tippen; dein Getipptes bleibt stehen.
+
+## Erkennung und Sprache {#recognition}
+
+- **Ab macOS 26:** Mochi Squad nutzt Apples SpeechAnalyzer, der direkt auf dem Mac erkennt; der Ton bleibt auf deinem Mac. Beim ersten Diktat in einer Sprache lädt macOS das Sprachmodell einmalig; eine Zeile neben dem Mikrofon sagt dir das (*Das Sprachmodell für … wird einmalig geladen …*). Bietet der SpeechAnalyzer deine Sprache nicht an, übernimmt die ältere Erkennung.
+- **macOS 14 und 15:** Die App nutzt die Spracherkennung des Systems. Ob Apple den Ton dabei auf seinen Servern verarbeitet, entscheidet macOS im Rahmen deiner Systemeinstellungen.
+- **Squad-Vokabular:** Die Erkennung bekommt die Namen der Agenten deines Squads, deines Koordinators und deiner Squads sowie ein paar feste Begriffe wie Mochi, Claude, Codex und Obsidian, sonst nichts. Wie stark das hilft, dokumentiert Apple nicht eindeutig.
+- **Diktiersprache:** In den [Einstellungen](settings.md) steht **Diktat** direkt unter **Sprache**: **Wie die Oberfläche**, **Deutsch** oder **English**. So kannst du zum Beispiel bei englischer Oberfläche deutsch diktieren.
 
 ## Bilder und Dateien anhängen {#attach-images-and-files}
 

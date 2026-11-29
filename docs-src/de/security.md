@@ -1,7 +1,7 @@
 ---
 title: Sicherheitsmodell
 summary: Wovor Mochi Squad dich schützt, wovor nicht, und wie du eine Sicherheitslücke meldest. Den vollständigen Text findest du in SECURITY.md.
-app: 0.3.0
+app: 0.3.1
 ---
 
 Diese Seite fasst das Wichtigste zusammen. Die vollständige und verbindliche Beschreibung steht in [SECURITY.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/SECURITY.md) im Repository.

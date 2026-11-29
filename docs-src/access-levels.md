@@ -1,7 +1,7 @@
 ---
 title: Access levels and the sandbox
 summary: Decide per agent what it may touch. Two levels run in a sandbox; full access is something you switch on deliberately.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## The three levels

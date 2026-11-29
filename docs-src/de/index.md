@@ -1,16 +1,16 @@
 ---
 title: Mochi Squad Doku
 summary: Hier findest du alles, was du mit Mochi Squad machen kannst, jede Aufgabe auf einer eigenen Seite. Wenn du neu bist, fängst du am besten mit dem ersten Teil an; suchst du etwas Bestimmtes, drück die Taste /.
-app: 0.3.0
+app: 0.3.1
 ---
 
 Mit Mochi Squad hast du einen ganzen Squad aus KI-Agenten auf deinem Mac. Jeder Agent ist Claude Code oder Codex und nutzt das Abo, das du ohnehin schon hast. Du schreibst mit ihnen in einem Chat, sie arbeiten in deinen Projektordnern, und ein Koordinator behält den Überblick über alle.
 
-Diese Seiten beschreiben Version 0.3.0.
+Diese Seiten beschreiben Version 0.3.1.
 
 | Was | Wo du es bekommst |
 |---|---|
-| Mac-App 0.3.0 | Der signierte [Download](install.md), der sich selbst aktualisiert, oder selbst gebaut aus dem Quellcode auf `main` |
+| Mac-App 0.3.1 | Der signierte [Download](install.md), der sich selbst aktualisiert, oder selbst gebaut aus dem Quellcode auf `main` |
 | iPhone-App | Nicht im App Store: Du baust sie selbst mit Xcode aus `Mobile/` auf `main`. Mehr dazu unter [iPhone-App](iphone-app.md) |
 
-Was in dieser Version neu ist: [Neu in 0.3.0](in-development.md).
+Was in dieser Version neu ist: [Neu in 0.3.1](in-development.md).

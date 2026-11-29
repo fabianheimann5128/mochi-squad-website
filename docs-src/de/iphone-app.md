@@ -1,7 +1,7 @@
 ---
 title: iPhone-App
 summary: Schreib oder sprich vom iPhone aus mit deinem Koordinator, beantworte die Fragen deiner Agenten und sieh deinen Squad auf einen Blick. Die App gibt es nicht im App Store; du baust sie selbst mit Xcode.
-app: 0.3.0
+app: 0.3.1
 ---
 
 > [!NOTE]
@@ -11,7 +11,7 @@ app: 0.3.0
 
 Du koppelst die iPhone-App über einen QR-Code mit deinem Mac. Danach kannst du deinem Koordinator schreiben oder mit ihm sprechen, die Fragen deiner Agenten beantworten, eine Aufgabe als Routine speichern, zu Mochis [Vorschlägen](coordinator.md#mochi-looks-after-your-squads) Ja sagen und deinen Squad in einem Widget und einer Live-Aktivität sehen.
 
-**Zum Sprechen gedrückt halten**, wie bei einer Sprachnachricht: Loslassen schickt sie ab, nach links wischen bricht ab, nach oben wischen lässt dich freihändig weitersprechen. Die Spracheingabe wird auf dem iPhone selbst erkannt.
+**Zum Sprechen gedrückt halten**, wie bei einer Sprachnachricht: Loslassen schickt sie ab, nach links wischen bricht ab, nach oben wischen lässt dich freihändig weitersprechen. Die Spracheingabe wird auf dem iPhone selbst erkannt, kennt die Namen der Agenten deines Squads, und ihre Sprache richtet sich nach deinem iPhone.
 
 ## Selbst bauen {#build-it}
 

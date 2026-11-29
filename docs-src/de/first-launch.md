@@ -1,7 +1,7 @@
 ---
 title: Der erste Start
 summary: Wenn du Mochi Squad zum ersten Mal öffnest, richtet sich die App in drei kurzen Schritten ein. Hier erfährst du, was dich bei jedem Schritt erwartet.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Apples Befehlszeilenwerkzeuge {#apples-command-line-tools}
@@ -55,6 +55,6 @@ Jetzt öffnet sich das Hauptfenster, und dein Koordinator ist schon ausgewählt.
 - **Die Symbolleiste** mit diesen Knöpfen: neuer Agent, Prozesse, Konnektoren, Skills und Mochi Memory. Weiter unten folgen dein Abo-Verbrauch, Was ist neu, Feedback und ein Knopf mit deinem Anfangsbuchstaben, der die Einstellungen öffnet.
 - **Die Chatliste**: ganz oben das Squad-Menü und das Archiv-Symbol, darunter der Squad-Chat, deine Agenten und **Weitere Chats**.
 - **Den Chat** mit dem Agenten, den du gerade ausgewählt hast.
-- **Die rechte Spalte** mit den Tabs **Computer**, **Routinen** und **Kontext**. In einem breiten Fenster ist sie immer zu sehen, in einem schmalen blendest du sie bei Bedarf ein.
+- **Die rechte Spalte** mit den Tabs **Computer**, **Routinen** und **Kontext**. Sie ist beim Start zu; der Bildschirm-Knopf oben rechts im Chat öffnet sie.
 
 Als Nächstes kannst du [deinen Koordinator kennenlernen](meet-the-coordinator.md) oder [deinen ersten Agenten anlegen](first-agent.md).

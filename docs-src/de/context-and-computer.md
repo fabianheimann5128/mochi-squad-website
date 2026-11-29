@@ -1,12 +1,12 @@
 ---
 title: Die Tabs Kontext und Computer
 summary: In der rechten Spalte siehst du, was ein Agent gerade tut, was seinen Kontext füllt und wie es deinem Mac dabei geht.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Die rechte Spalte öffnen {#open-the-right-column}
 
-In einem breiten Fenster steht sie neben dem Chat und hat drei Tabs: **Computer**, **Routinen** und **Kontext**. In einem schmalen Fenster öffnest du sie über die Kopfzeile des Chats. Mit dem **×** blendest du sie wieder aus.
+Die rechte Spalte ist beim Start zu. Du öffnest sie mit dem Bildschirm-Knopf oben rechts im Chat (**Computer des Agenten**); sie hat drei Tabs: **Computer**, **Routinen** und **Kontext**. In einem breiten Fenster steht sie neben dem Chat, in einem schmalen öffnet sie sich darüber. Mit dem **×** oder demselben Knopf blendest du sie wieder aus. Sie bleibt offen, solange die App läuft, und ist nach einem Neustart wieder zu.
 
 ## Computer {#computer}
 

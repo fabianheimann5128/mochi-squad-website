@@ -1,7 +1,7 @@
 ---
 title: Squad chat and @mentions
 summary: Write to your whole squad in one place. A mention decides who answers.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Open the squad chat {#open-the-team-chat}

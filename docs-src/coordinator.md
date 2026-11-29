@@ -1,7 +1,7 @@
 ---
 title: The coordinator and its tools
 summary: What the coordinator can see and do through its built-in tools, and where its limits are.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Its tools

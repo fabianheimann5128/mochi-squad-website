@@ -1,7 +1,7 @@
 ---
 title: Signing in
 summary: Connect Claude Code or Codex to your own Claude or ChatGPT plan. Mochi Squad never sees your password or tokens.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## How it works
@@ -19,7 +19,7 @@ The window closes by itself once the sign-in worked. **Close** cancels it.
 
 ## Signing in later
 
-You can skip a program during setup and sign in later. If an agent starts with a program that is not signed in yet, its chat shows a card: *… is waiting for you to sign in*. Click **Open console** and sign in there with your subscription.
+You can skip a program during setup and sign in later. If an agent starts with a program that is not signed in yet, Mochi Squad opens the program in a window of its own and your browser opens. Sign in there with your subscription; if the program asks something in the window, answer it there. Click **Done** when you are finished. If you closed the window too early, the chat shows a card *… is waiting for your sign-in*; **Show sign-in** opens the window again.
 
 ## Which plan do I need?
 

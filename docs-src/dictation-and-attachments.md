@@ -1,7 +1,7 @@
 ---
 title: Dictation and attachments
 summary: Speak a message instead of typing it, and send images or files along.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Dictate
@@ -14,7 +14,14 @@ The first time, macOS asks to allow Mochi Squad the microphone and speech recogn
 
 Recording ends when you send, when you press stop, and as soon as the app goes to the background. Dictation works in agent chats and in the squad chat.
 
-Where macOS offers on-device recognition, the audio stays on your Mac. Otherwise Apple processes it.
+Words you said appear in the field while you speak and are kept exactly once. You can type while dictating; your typing stays.
+
+## Recognition and language {#recognition}
+
+- **macOS 26 and newer:** Mochi Squad uses Apple's SpeechAnalyzer, which recognises speech on the Mac itself; the audio stays on your Mac. The first time you dictate in a language, macOS downloads its speech model once; a line next to the microphone says so (*Loading the speech model for … once …*). If SpeechAnalyzer does not offer your language, the older recogniser takes over.
+- **macOS 14 and 15:** the app uses the system's speech recognition. Within your system settings, macOS decides whether Apple processes the audio on its servers.
+- **Squad vocabulary:** the recogniser is given the names of your squad's agents, your coordinator and your squads, plus a few fixed terms such as Mochi, Claude, Codex and Obsidian, and nothing else. Apple does not clearly document how much this helps.
+- **Dictation language:** in [Settings](settings.md), **Dictation** sits right below **Language**: **Like the interface**, **Deutsch** or **English**. So you can dictate German with an English interface, for example.
 
 ## Attach images and files
 

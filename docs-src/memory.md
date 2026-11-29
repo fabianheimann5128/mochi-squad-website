@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Your agents remember lasting facts about you and your projects. You see every line, and you can correct or forget it.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## How it works

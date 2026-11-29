@@ -1,7 +1,7 @@
 ---
 title: Agenten
 summary: Ändere, wer ein Agent ist, was er tut und mit welchem Modell er denkt. Oder entferne ihn.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Einen Agenten bearbeiten {#edit-an-agent}

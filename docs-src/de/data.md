@@ -1,13 +1,13 @@
 ---
 title: Wo deine Daten liegen
 summary: Mochi Squad speichert alles auf deinem Mac und betreibt keinen eigenen Server. Hier steht, was wo liegt, was deinen Mac verlässt und wie du alles zurücksetzt.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Was deinen Mac verlässt {#what-leaves-your-mac}
 
 - **Deine Aufträge und die Dateien, die deine Agenten lesen**, gehen über Claude Code oder Codex an Anthropic oder OpenAI, genauso wie wenn du diese Programme direkt nutzt.
-- **Diktate** bleiben auf dem Mac, wo macOS die Spracherkennung direkt auf dem Gerät anbietet. Sonst verarbeitet Apple den Ton.
+- **Diktate** werden ab macOS 26 auf dem Mac selbst erkannt (Apples SpeechAnalyzer); der Ton bleibt auf dem Mac. Unter macOS 14 und 15 entscheidet die Spracherkennung des Systems im Rahmen deiner Systemeinstellungen, ob Apple den Ton auf seinen Servern verarbeitet. Die Erkennung bekommt die Namen deiner Agenten und Squads und ein paar feste Begriffe, sonst nichts. Siehe [Diktieren](dictation-and-attachments.md#recognition).
 - **Messenger**, falls du sie verbindest: Was du dort schreibst und was dein Squad dort antwortet, läuft über Telegram oder WhatsApp.
 
 - **Die iPhone-App**, falls du sie koppelst: Im selben WLAN spricht das iPhone direkt mit deinem Mac, Ende-zu-Ende-verschlüsselt und ohne Server von Mochi Squad dazwischen. Eine selbst gebaute Kopie hat keine iCloud-Verbindung und funktioniert deshalb nur im selben Netz. Das iPhone speichert das letzte Gespräch, den Überblick über den Squad und die Belege zu deinen Antworten auf dem Gerät. Mehr dazu unter [iPhone-App](iphone-app.md).

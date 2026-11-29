@@ -1,7 +1,7 @@
 ---
 title: Anmelden
 summary: Verbinde Claude Code oder Codex mit deinem eigenen Claude- oder ChatGPT-Abo. Dein Passwort und deine Tokens bekommt Mochi Squad dabei nie zu sehen.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## So funktioniert es {#how-it-works}
@@ -19,7 +19,7 @@ Sobald die Anmeldung geklappt hat, schließt sich das Fenster von allein. Mit **
 
 ## Später anmelden {#signing-in-later}
 
-Bei der Einrichtung kannst du ein Programm auch überspringen und dich später anmelden. Startet ein Agent mit einem Programm, bei dem du noch nicht angemeldet bist, erscheint in seinem Chat eine Karte: *… wartet auf deine Anmeldung*. Klick dann auf **Konsole öffnen** und melde dich dort mit deinem Abo an.
+Bei der Einrichtung kannst du ein Programm auch überspringen und dich später anmelden. Startet ein Agent mit einem Programm, bei dem du noch nicht angemeldet bist, öffnet Mochi Squad das Programm in einem eigenen Fenster, und dein Browser startet. Melde dich dort mit deinem Abo an; fragt das Programm im Fenster etwas, antworte dort. Bist du fertig, klick auf **Fertig**. Hast du das Fenster zu früh geschlossen, zeigt der Chat eine Karte *… wartet auf deine Anmeldung*; mit **Anmeldung zeigen** öffnest du das Fenster wieder.
 
 ## Welches Abo brauche ich? {#which-plan-do-i-need}
 

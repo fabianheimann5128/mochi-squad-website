@@ -1,7 +1,7 @@
 ---
 title: Hilfe bei Problemen
 summary: Was du tun kannst, wenn etwas nicht klappt. Am schnellsten findest du dein Problem über die Meldung, die du siehst.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Anmelden {#signing-in}
@@ -16,9 +16,9 @@ Das Fenster **Bei … anmelden** schließt sich erst von selbst, wenn das Progra
 
 ### „… wartet auf deine Anmeldung“ {#is-waiting-for-you-to-sign-in}
 
-Das Programm des Agenten ist noch nicht angemeldet. Klick auf **Konsole öffnen** und melde dich dort mit deinem Abo an. Steht dort *Anmeldung nicht bestätigt*, beende die Sitzung mit **×** und schick deine Nachricht noch einmal.
+Das Programm des Agenten ist noch nicht angemeldet. Klick auf **Anmeldung zeigen**, melde dich im Fenster mit deinem Abo an und klick dann auf **Fertig**. Steht dort *Anmeldung nicht bestätigt*, beende die Sitzung mit **×** und schick deine Nachricht noch einmal.
 
-### „Not logged in“ in der Konsole {#not-logged-in-in-the-console}
+### „Not logged in“ im Anmeldefenster {#not-logged-in-in-the-console}
 
 Das Programm hat seine Anmeldung verloren, zum Beispiel weil sie abgelaufen ist oder du dich woanders abgemeldet hast. Öffne die [Einstellungen](settings.md): Unter **Agent-Programme** steht in der Zeile jetzt *installiert · mit deinem …-Abo anmelden*. Klick auf **Anmelden**.
 
@@ -32,7 +32,7 @@ Installiere das Programm und starte die Sitzung neu. In den Einstellungen öffne
 
 ### „… konnte nicht starten“ {#could-not-start}
 
-Die Sitzung wurde beendet, bevor sie arbeiten konnte. Die Karte zeigt die letzten Zeilen des Programms, und mit **Konsole öffnen** liest du mehr. Häufige Ursachen: Das Programm braucht ein Update, oder es ist nicht angemeldet.
+Die Sitzung wurde beendet, bevor sie arbeiten konnte. Mit **Nochmal versuchen** startest du sie neu, **Details** zeigt die letzten Zeilen des Programms. Häufige Ursachen: Das Programm braucht ein Update, oder es ist nicht angemeldet.
 
 ### „Es laufen bereits 8 Sitzungen“ {#8-sessions-are-already-running}
 
@@ -142,6 +142,8 @@ Die Computersteuerung von Codex kommt mit der ChatGPT-App für den Mac. Mochi Sq
 ## Diktieren und Anhänge {#dictation-and-attachments}
 
 - *Erlaube Mochi Squad … das Mikrofon und die Spracherkennung*: Schalte beides in den Systemeinstellungen unter Datenschutz & Sicherheit ein.
+- *Das Sprachmodell für … wird einmalig geladen …*: Ab macOS 26 wird das Sprachmodell beim ersten Mal heruntergeladen. Warte, bis die Zeile verschwindet, und diktiere dann.
+- Das Diktat erkennt die falsche Sprache: Stell in den [Einstellungen](settings.md) **Diktat** auf die Sprache, die du sprichst.
 - *… schreibgeschützt, deshalb lassen sich keine Dateien anhängen*: Die Stufe des Agenten erlaubt kein Schreiben im Projekt. Deinen Text kannst du trotzdem senden.
 - *… ist größer als 100 MB und wurde nicht angehängt*: Schick eine kleinere Datei oder leg sie selbst ins Projekt.
 

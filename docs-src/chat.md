@@ -1,14 +1,28 @@
 ---
 title: Chat and console
 summary: Talk to an agent, answer its questions with a click, and look at the real program behind the chat when you want to.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Write to an agent
 
 Click an agent in the chat list, type in **Message …** and press <kbd>⌘↩</kbd> or the send button. If no session is open, your message starts one; the agent continues its last chat.
 
-While an agent works, the chat list shows *typing …* under its name and a dot on its Mochi. If it is still starting or waits for an answer, your text stays in the field until it can take it.
+Your message appears in the chat at once. Below it you see how far it got:
+
+- *Waiting until … is free*: the agent's program cannot take input right now, for example while it starts. Mochi Squad tries again every second and keeps the order of your messages.
+- *Delivered*: the message is in the session.
+- *Not delivered: the session ended*, with **Send again** and **Remove** next to it.
+
+On a new task the agent first confirms in one sentence what it will do, and on longer work it gives short updates. Routines stay quiet.
+
+## Watch the agent work {#live-steps}
+
+While an agent works, a block *… is working …* stands in the chat instead of the three dots. It shows its last three steps in plain words, such as *reads BRIEFING.md*, *searches the web: …* or *runs a command: …*. **All steps (N)** opens the full list. Keys, tokens and passwords in a step are shown as •••.
+
+When the answer is there, a folded *N steps* summary stays below it; click it to see what the agent did. New answers appear about a tenth of a second after the program writes them.
+
+The chat list shows *typing …* under the agent's name and a dot on its Mochi while it works.
 
 ## Answering questions {#answering-questions}
 
@@ -18,13 +32,15 @@ Claude Code and Codex sometimes ask before they act. Mochi Squad shows the quest
 - ***… has a question***: choose one of the answers.
 - ***…'s program shows a notice***: click **Continue**.
 
-**View in the console** shows the question in the real program. Before an answer is sent, Mochi Squad checks that the program still shows the same question; if it changed, nothing is sent.
+With the [console](#the-console) switched on, **Console** shows the question in the real program. Before an answer is sent, Mochi Squad checks that the program still shows the same question; if it changed, nothing is sent.
 
 In the chat list, an agent that waits for you shows *✋ needs your answer*.
 
 ## The console
 
-Every session runs in the real Claude Code or Codex program. Switch between **Chat** and **Console** in the chat header to see it. You can type in the console too, for example to sign in.
+Every session runs in the real Claude Code or Codex program. You do not need to see it to work: sign-in, questions and errors all show up in the chat. If you want to look anyway, choose **View › Show console** in the menu bar. Then the chat header gets a switch between **Chat** and **Console**, and question cards get a **Console** link. You can type in the console too. The setting is off until you turn it on.
+
+When a program waits for you to sign in, Mochi Squad opens it in a window of its own; see [Sign in](sign-in.md).
 
 ## End a session
 

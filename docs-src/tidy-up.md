@@ -1,7 +1,7 @@
 ---
 title: Tidying up long chats
 summary: Long chats get slower and use more of your plan. One click summarises the conversation and continues in a fresh chat.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Summarise and start fresh

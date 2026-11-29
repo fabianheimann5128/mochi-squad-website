@@ -39,7 +39,7 @@ Der Satz „Die Daten verlassen nie den Mac“ wäre also falsch. Richtig ist: E
 
 ## Was liegt lokal auf dem Mac?
 
-Für dein Verzeichnis und für Löschanfragen hilft es zu wissen, was wo liegt. Laut [Dateien, die die App anlegt](/docs/de/files/) gilt in Version 0.3.0:
+Für dein Verzeichnis und für Löschanfragen hilft es zu wissen, was wo liegt. Laut [Dateien, die die App anlegt](/docs/de/files/) gilt in Version 0.3.1:
 
 | Was | Wo |
 |---|---|

@@ -1,7 +1,7 @@
 ---
 title: FAQ
 summary: Short answers to the questions people ask most.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Does Mochi Squad cost anything?
@@ -44,7 +44,7 @@ Routines at a time, every few hours or on a folder change do. Keyword routines n
 
 | Version | Where you get it |
 |---|---|
-| 0.3.0 | The signed [download](install.md), and the source code on `main` |
+| 0.3.1 | The signed [download](install.md), and the source code on `main` |
 
 The iPhone app is not part of the download. See the next question.
 
@@ -66,7 +66,7 @@ No. The agents' models run at Anthropic or OpenAI.
 
 ## Can I see what an agent does?
 
-Yes. Watch the [Computer tab](context-and-computer.md), or switch the chat to **Console** to see the real program.
+Yes. While it works, the chat shows its steps live in plain words, and each answer keeps an *N steps* summary ([Watch the agent work](chat.md#live-steps)). The [Computer tab](context-and-computer.md) shows the same. To see the real program, turn on **View › Show console** ([The console](chat.md#the-console)).
 
 ## How do I update?
 

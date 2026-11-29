@@ -1,7 +1,7 @@
 ---
 title: Security model
 summary: What Mochi Squad protects, what it does not, and how to report a vulnerability. The full text is in SECURITY.md.
-app: 0.3.0
+app: 0.3.1
 ---
 
 This page is a summary. The complete, binding description is [SECURITY.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/SECURITY.md) in the repository.

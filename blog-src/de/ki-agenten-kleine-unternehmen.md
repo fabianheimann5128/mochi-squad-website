@@ -14,7 +14,7 @@ mascot: FF781C,cat,oval,blush
 
 **Kurzantwort:** Ein KI-Agent ist eine KI, die nicht nur antwortet, sondern in deinen Dateien selbst arbeitet: Sie liest Unterlagen, schreibt Entwürfe, sortiert Ordner und recherchiert im Netz. Für kleine Unternehmen lohnt es sich, mit wenigen, klar umrissenen Aufgaben anzufangen, etwa Wochenberichten, Angebotsentwürfen oder Protokollen, und jedes Ergebnis von einem Menschen prüfen zu lassen, bevor es das Haus verlässt.
 
-*Wir entwickeln Mochi Squad. Die Beispiele beziehen sich auf Mochi Squad 0.3.0, gelten im Kern aber für jeden Agenten auf Basis von Claude Code oder Codex.*
+*Wir entwickeln Mochi Squad. Die Beispiele beziehen sich auf Mochi Squad 0.3.1, gelten im Kern aber für jeden Agenten auf Basis von Claude Code oder Codex.*
 
 ## Was unterscheidet Chatbot, KI-Agent und „KI-Mitarbeiter“?
 

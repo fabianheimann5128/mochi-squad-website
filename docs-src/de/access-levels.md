@@ -1,7 +1,7 @@
 ---
 title: Zugriffsstufen und Sandbox
 summary: Für jeden Agenten legst du fest, was er anfassen darf. Zwei der Stufen laufen in einer Sandbox, Vollzugriff schaltest du nur bewusst ein.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Die drei Stufen {#the-three-levels}

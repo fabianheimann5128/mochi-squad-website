@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting
 summary: What to do when something does not work. Find your problem by the message you see.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Signing in
@@ -14,11 +14,11 @@ The window **Sign in to …** closes by itself only after the program confirmed 
 2. Click **Sign in** again.
 3. If the program shows a code, paste it into the window.
 
-### "… is waiting for you to sign in"
+### "… is waiting for your sign-in" {#is-waiting-for-you-to-sign-in}
 
-The agent's program is not signed in yet. Click **Open console** and sign in there with your subscription. If it says *Sign-in not confirmed*, close the session with **×** and send your message again.
+The agent's program is not signed in yet. Click **Show sign-in** and sign in in the window with your subscription, then click **Done**. If it says *Sign-in not confirmed*, close the session with **×** and send your message again.
 
-### "Not logged in" in the console
+### "Not logged in" in the sign-in window {#not-logged-in-in-the-console}
 
 The program lost its sign-in, for example because it expired or you signed out elsewhere. Open [Settings](settings.md): under **Agent programs** the row now says *installed · sign in with your … plan*. Click **Sign in**.
 
@@ -32,7 +32,7 @@ Install the program and start the session again. In Settings, **Guide** opens it
 
 ### "… could not start"
 
-The session ended before it could work. The card shows the program's last lines. Click **Open console** to read more. Common causes: the program needs an update, or it is not signed in.
+The session ended before it could work. **Try again** starts it once more; **Details** shows the program's last lines. Common causes: the program needs an update, or it is not signed in.
 
 ### "8 sessions are already running"
 
@@ -142,6 +142,8 @@ Codex's computer control comes with the ChatGPT app for Mac. Mochi Squad keeps i
 ## Dictation and attachments
 
 - *Allow Mochi Squad to use the microphone and speech recognition*: switch both on in System Settings › Privacy & Security.
+- *Loading the speech model for … once …*: on macOS 26 and newer the speech model is downloaded the first time. Wait until the line disappears, then dictate.
+- Dictation recognises the wrong language: set **Dictation** in [Settings](settings.md) to the language you speak.
 - *This project is read-only, so files cannot be attached*: the agent's level allows no writing in the project. Your text can still be sent.
 - *… is larger than 100 MB and was not attached*: send a smaller file, or put it into the project yourself.
 

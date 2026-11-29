@@ -1,12 +1,22 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.3.0
+app: 0.3.1
 ---
+
+## 0.3.1
+
+The current download, and the source code on `main`. Overview with links: [What's new in 0.3.1](in-development.md).
+
+- **You see what your agents do.** A message you send appears at once, with "Waiting until … is free" and then "Delivered"; if it cannot be delivered, "Send again" is right there. While an agent works, its steps show live in plain words ("reads …", "searches the web for …"), and each answer keeps a short "N steps" summary.
+- **Agents report back.** On a new task an agent first confirms in one sentence what it will do and gives short updates on longer work. Quiet routines stay quiet.
+- **Much faster chat.** The app reacts to new answers within a fraction of a second instead of checking every two seconds.
+- **Better dictation.** On macOS 26 and newer the app uses Apple's newer speech recognition, knows the names of your agents and squads, and has its own dictation language. Words no longer appear twice.
+- **Calmer start.** The panel on the right starts closed. The console is no longer in the chat; you find it under View › Show console, and a sign-in opens in its own window when needed.
 
 ## 0.3.0
 
-The current download, and the source code on `main`. Overview with links: [What's new in 0.3.0](in-development.md).
+Overview with links: [What's new in 0.3.0](in-development.md#new-in-030).
 
 - Includes everything listed under [0.2.1](#021), which never came as a download.
 - **Mochi on your iPhone.** Pair with a QR code, talk to your coordinator, answer your agents' questions, save a task as a routine and see your squad in a widget and a Live Activity. Hold the microphone to talk like a voice message. The app is not in the App Store; you build it yourself with Xcode (see [iPhone app](iphone-app.md)).

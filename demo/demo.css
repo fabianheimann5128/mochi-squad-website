@@ -114,9 +114,6 @@
 .dstat { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--d-dim); white-space: nowrap; }
 .dstat i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .dstat.busy { color: var(--d-success); } .dstat.wait { color: var(--d-warning); }
-.picker { display: flex; gap: 2px; padding: 3px; border-radius: 99px; background: var(--d-card); box-shadow: inset 0 0 0 1px var(--d-edge); }
-.picker button { height: 26px; padding: 0 11px; border-radius: 99px; font-size: 12.5px; color: var(--d-dim); }
-.picker button[aria-pressed="true"] { background: var(--d-pill); color: var(--d-text); font-weight: 600; }
 .icon-28 { width: 28px; height: 28px; display: grid; place-items: center; color: var(--d-dim); font-size: 14px; border-radius: 8px; }
 .glass-btn { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-size: 16px; color: var(--d-dim); background: var(--d-glass); box-shadow: inset 0 0 0 1px var(--d-glass-stroke); }
 .glass-btn.on { color: var(--d-text); }
@@ -157,13 +154,24 @@
 .card-q .ch { display: flex; justify-content: flex-end; gap: 8px; }
 .card-q .ch button { padding: 9px 16px; border-radius: 12px; font-size: 13.5px; font-weight: 600; background: rgba(62,62,62,.7); }
 .card-q .ch button.primary { background: var(--d-accent); color: #fff; }
-.card-q .foot-q { display: flex; gap: 14px; font-size: 12px; color: var(--d-faint); }
-.card-q .foot-q button { display: flex; align-items: center; gap: 5px; }
 .answered { font-size: 12.5px; color: var(--d-faint); display: flex; align-items: center; gap: 6px; }
 
-/* console */
-.console { flex: 1; margin: 0 12px 12px; border-radius: 12px; background: #000; padding: 14px 16px; overflow-y: auto; font: 12.5px/1.6 var(--mono); color: #d6d6d6; white-space: pre-wrap; box-shadow: inset 0 0 0 1px var(--d-edge); }
-.console .c-dim { color: #7c7c7c; } .console .c-acc { color: #d77757; } .console .c-ok { color: #4ec98a; }
+/* "… is working …" and the "N steps" summary (UI/WorkSteps.swift) */
+.dwork { display: inline-flex; flex-direction: column; gap: 8px; min-width: 260px; max-width: min(520px, calc(100% - 120px)); padding: 11px 16px 12px; border-radius: 16px; background: var(--d-card); }
+.dwork .wh { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--d-dim); }
+.dwork .wpulse { width: 7px; height: 7px; border-radius: 50%; background: var(--d-success); animation: wpulse 1.4s ease-in-out infinite; flex: none; }
+@keyframes wpulse { 50% { opacity: .35; transform: scale(.8); } }
+.dwork .wmore { margin-left: auto; font-size: 12px; color: var(--d-faint); }
+.dwork ul, .dsteps ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.dwork li, .dsteps li { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--d-dim); min-width: 0; }
+.dwork li span, .dsteps li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dwork li svg.i, .dsteps li svg.i { font-size: 12px; color: var(--d-faint); }
+.dwork li:last-child { color: var(--d-text); animation: wstep .25s ease-out; }
+@keyframes wstep { from { opacity: 0; transform: translateY(3px); } }
+.dsteps { display: flex; flex-direction: column; gap: 6px; padding-left: 4px; }
+.dsteps > button { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: var(--d-faint); align-self: flex-start; }
+.dsteps > button svg.i { font-size: 10px; stroke-width: 2.4; }
+@media (prefers-reduced-motion: reduce) { .dwork .wpulse, .dwork li:last-child { animation: none; } }
 
 /* composer */
 .compose { max-width: 960px; width: 100%; margin: 0 auto; padding: 6px 24px 24px; flex: none; }
@@ -355,7 +363,7 @@
 .stacked .win.in-chat .chat { display: flex; }
 .stacked .chead { padding: 8px 10px 10px; height: 60px; }
 .stacked .back-btn { display: grid; }
-.stacked .chead .picker, .stacked .chead .x-session { display: none; }
+.stacked .chead .x-session { display: none; }
 .stacked .pill-title { max-width: calc(100% - 110px); top: 8px; }
 .stacked .pill-title .dstat { display: none; }
 .stacked .tx { padding: 14px 12px; }

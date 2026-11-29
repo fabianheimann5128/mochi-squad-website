@@ -32,6 +32,8 @@
     thermo: "M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 17.5V11", arrowUL: "M17 17L7 7M7 15V7h8", hash: "M5 9h14M5 15h14M10 4l-2 16M16 4l-2 16",
     link: "M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1",
   };
+  P.globe = "M12 3.5a8.5 8.5 0 1 1 0 17 8.5 8.5 0 0 1 0-17zM3.5 12h17M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5s1.1-6.1 3.4-8.5z";
+  P.pencil = "M15.5 4.5l4 4L9 19H5v-4zM13.5 6.5l4 4";
   const ic = (name) => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[name]}"/></svg>`;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
@@ -74,7 +76,10 @@
         { k: "day", t: TODAY + " " + time("09:05") },
         { k: "u", t: tr("Can you compare our prices with the five agencies in `Research/competitors.md`? Packages, hourly rates and what's included.", "Kannst du unsere Preise mit den fünf Agenturen aus `Recherche/konkurrenz.md` vergleichen? Pakete, Stundensätze und was jeweils drin ist.") },
         { k: "a", t: tr("On it. I'll check their websites and the price lists in the folder.", "Mach ich. Ich sehe mir ihre Websites und die Preislisten im Ordner an.") },
-        { k: "a", files: [tr("price-comparison-2026-11.xlsx", "preisvergleich-2026-11.xlsx")], t: tr("Done. The table is in `Research/price-comparison-2026-11.xlsx`.\n\nWhat stands out:\n1. Our hourly rate (€95) sits in the middle; the range is €80 to €120.\n2. Two agencies now include a monthly report in their base package.\n3. Nobody else offers a fixed-price newsletter package.",
+        { k: "a", id: "mira-1", steps: [{ i: "doc", t: tr("reads Research/competitors.md", "liest Recherche/konkurrenz.md") }, { i: "globe", t: tr("searches the web: agency newsletter package price", "sucht im Web: Agentur Newsletter Paket Preis") },
+            { i: "globe", t: tr("opens a web page: agency-a.example", "öffnet Webseite: agentur-a.example") }, { i: "globe", t: tr("opens a web page: agency-b.example", "öffnet Webseite: agentur-b.example") },
+            { i: "pencil", t: tr("writes Research/price-comparison-2026-11.xlsx", "schreibt Recherche/preisvergleich-2026-11.xlsx") }],
+          files: [tr("price-comparison-2026-11.xlsx", "preisvergleich-2026-11.xlsx")], t: tr("Done. The table is in `Research/price-comparison-2026-11.xlsx`.\n\nWhat stands out:\n1. Our hourly rate (€95) sits in the middle; the range is €80 to €120.\n2. Two agencies now include a monthly report in their base package.\n3. Nobody else offers a fixed-price newsletter package.",
           "Fertig. Die Tabelle liegt in `Recherche/preisvergleich-2026-11.xlsx`.\n\nWas auffällt:\n1. Unser Stundensatz (95 €) liegt in der Mitte; die Spanne reicht von 80 bis 120 €.\n2. Zwei Agenturen haben jetzt einen Monatsbericht im Grundpaket.\n3. Ein Newsletter-Paket zum Festpreis bietet sonst niemand an.") },
         { k: "u", t: tr("Great. Can you add a column for the minimum contract length?", "Super. Kannst du eine Spalte für die Mindestlaufzeit ergänzen?") },
         { k: "a", t: tr("Added. Three of the five require at least six months; agencies B and D work month to month.", "Ist drin. Drei der fünf verlangen mindestens sechs Monate; die Agenturen B und D arbeiten monatlich kündbar.") },
@@ -93,6 +98,9 @@
       ctx: { parts: [8400, 26900, 1500], cache: 74, skills: 3, tools: 18, five: 12, week: 9 },
       activity: [tr("Read Clients/mueller-gmbh/orders.csv", "Kunden/mueller-gmbh/auftraege.csv gelesen"), tr("Read Research/mueller-market.md", "Recherche/mueller-markt.md gelesen"),
         tr("Read the squad chat: Mira's market notes", "Squad-Chat gelesen: Miras Marktnotizen"), tr("Writing Sales/call-mueller.md …", "Schreibt Vertrieb/gespraech-mueller.md …")],
+      steps: [{ i: "doc", t: tr("reads Clients/mueller-gmbh/orders.csv", "liest Kunden/mueller-gmbh/auftraege.csv") }, { i: "doc", t: tr("reads Research/mueller-market.md", "liest Recherche/mueller-markt.md") },
+        { i: "search", t: tr("searches the files: Müller", "sucht in den Dateien: Müller") }, { i: "pencil", t: tr("writes Sales/call-mueller.md", "schreibt Vertrieb/gespraech-mueller.md") }],
+      liveSteps: [{ i: "pencil", t: tr("edits Sales/call-mueller.md", "bearbeitet Vertrieb/gespraech-mueller.md") }, { i: "doc", t: tr("reads Research/price-comparison-2026-11.xlsx", "liest Recherche/preisvergleich-2026-11.xlsx") }, { i: "pencil", t: tr("edits Sales/call-mueller.md", "bearbeitet Vertrieb/gespraech-mueller.md") }],
       live: [tr("Added: three questions for the call", "Ergänzt: drei Fragen fürs Gespräch"), tr("Added: offer ideas with prices from Mira's table", "Ergänzt: Angebotsideen mit Preisen aus Miras Tabelle"), tr("Checking the length: one page", "Prüft die Länge: eine Seite")],
       files: [tr("call-mueller.md", "gespraech-mueller.md"), tr("orders.csv", "auftraege.csv")],
       msgs: [
@@ -171,11 +179,20 @@
       `But this is an interactive demo with sample data, so I can't really start on “${snip}” here.\n\nIn Mochi Squad on your Mac I would, on your own Claude or ChatGPT plan. [Download it for free](${DMG}): it is set up in two minutes.`,
       `Aber das hier ist eine interaktive Demo mit Beispieldaten, darum kann ich mit „${snip}“ nicht wirklich loslegen.\n\nIn Mochi Squad auf deinem Mac schon, mit deinem eigenen Claude- oder ChatGPT-Abo. [Lade es kostenlos herunter](${DMG}), das dauert zwei Minuten.`);
   };
+  // What an agent seems to do before a demo reply, in the app's plain words (Sessions/History.swift).
+  const FIRST = { mochi: tr("reads the squad chat", "liest den Squad-Chat"), mira: tr("reads Research/competitors.md", "liest Recherche/konkurrenz.md"), otto: tr("reads Clients/mueller-gmbh/orders.csv", "liest Kunden/mueller-gmbh/auftraege.csv"),
+    juna: tr("reads Texts/notes-december.md", "liest Texte/notizen-dezember.md"), theo: tr("reads Texts/case-study-bakery.md", "liest Texte/fallstudie-baeckerei.md"), kiko: tr("reads Social/linkedin-december.md", "liest Social/linkedin-dezember.md") };
+  const stepsFor = (id, text) => {
+    const q = text.replace(/[`@]/g, "").trim(), snip = q.length > 32 ? q.slice(0, 30).trim() + "…" : q;
+    const web = id === "mira" || id === "kiko";
+    return [{ i: "doc", t: FIRST[id] }, web ? { i: "globe", t: tr("searches the web: ", "sucht im Web: ") + snip } : { i: "search", t: tr("searches the files: ", "sucht in den Dateien: ") + snip },
+      { i: "list", t: tr("plans the next steps", "plant die nächsten Schritte") }];
+  };
   const SUGGEST = [tr("What can you do for me?", "Was kannst du für mich tun?"), tr("Summarise this week in three points.", "Fass diese Woche in drei Punkten zusammen."), tr("Turn this into a routine every Monday.", "Mach daraus eine Routine für jeden Montag.")];
 
   // ---------- state ----------
-  const S = { sel: "mira", panel: !matchMedia("(max-width: 899px)").matches, tab: "computer", folded: {}, archive: false, searching: false, query: "",
-    listHidden: false, console: false, inChat: false, drafts: {}, routineSel: {}, routineDraft: {}, restartNote: {}, settings: { name: "Alex", coord: "Mochi", awake: true, wake: true, pulse: true, lang: DE ? "de" : "en" } };
+  const S = { sel: "mira", panel: false, tab: "computer", folded: {}, archive: false, searching: false, query: "",
+    listHidden: false, inChat: false, allSteps: false, openSteps: {}, drafts: {}, routineSel: {}, routineDraft: {}, restartNote: {}, settings: { name: "Alex", coord: "Mochi", awake: true, wake: true, pulse: true, lang: DE ? "de" : "en" } };
   const started = Date.now();
 
   // ---------- small helpers ----------
@@ -232,7 +249,6 @@
     <section class="chat" aria-label="Chat">
       <header class="chead"></header>
       <div class="scroll" tabindex="-1"><div class="tx" aria-live="polite"></div></div>
-      <div class="console" hidden></div>
       <form class="compose" autocomplete="off">
         <div class="dchips"></div>
         <div class="capsule">
@@ -251,7 +267,7 @@
     <div class="notif" hidden role="button" tabindex="0"></div>
     <div class="toast" role="status" hidden></div>`;
   const $ = (s) => root.querySelector(s);
-  const rail = $(".rail-d"), strip = $(".strip"), side = $(".side-d"), chead = $(".chead"), tx = $(".tx"), scroller = $(".scroll"), consoleEl = $(".console");
+  const rail = $(".rail-d"), strip = $(".strip"), side = $(".side-d"), chead = $(".chead"), tx = $(".tx"), scroller = $(".scroll");
   const form = $(".compose"), chips = $(".dchips"), area = $("textarea"), sendBtn = $(".send"), panel = $(".panel");
   const usagePop = $(".usage-pop"), squadMenu = $(".squad-menu"), archMenu = $(".arch-menu"), sheetWrap = $(".sheet-wrap"), sheet = $(".sheet"), notif = $(".notif"), toastEl = $(".toast");
   const scrim = document.createElement("div"); scrim.className = "scrim"; scrim.hidden = true; root.appendChild(scrim);
@@ -363,8 +379,7 @@
     const session = a.state !== "asleep";
     chead.innerHTML = `<div class="left">${back}${showList}</div>
       <button type="button" class="pill-title press" data-act="edit" title="${tr("Edit agent", "Agent bearbeiten")}">${avatar(a.look, 30, { round: true })}<b>${esc(a.name)}</b>${statusOf(a)}</button>
-      <div class="right">${session ? `<div class="picker" role="group" aria-label="${tr("View", "Ansicht")}"><button type="button" data-act="view-chat" aria-pressed="${!S.console}">Chat</button><button type="button" data-act="view-console" aria-pressed="${S.console}">${tr("Console", "Konsole")}</button></div>
-        <button type="button" class="icon-28 x-session press" data-act="end" aria-label="${tr("End session", "Sitzung beenden")}" title="${tr("End session", "Sitzung beenden")}">${ic("x")}</button>` : ""}
+      <div class="right">${session ? `<button type="button" class="icon-28 x-session press" data-act="end" aria-label="${tr("End session", "Sitzung beenden")}" title="${tr("End session", "Sitzung beenden")}">${ic("x")}</button>` : ""}
         <button type="button" class="glass-btn press${S.panel ? " on" : ""}" data-act="panel" aria-label="${tr("The agent's computer", "Computer des Agenten")}" title="${tr("The agent's computer", "Computer des Agenten")}" aria-expanded="${S.panel}">${ic("display")}</button></div>`;
   }
   function promptCard(a) {
@@ -373,7 +388,7 @@
       <p>${tr(`This is what ${a.name} wants to do. Allow it if it looks right to you.`, `Das möchte ${a.name} als Nächstes tun. Erlaube es, wenn es für dich passt.`)}</p></div></div>
       <pre>${tr("Edit file  Texts/newsletter-december.md\n\nDo you want to make this edit to newsletter-december.md?", "Edit file  Texte/newsletter-dezember.md\n\nDo you want to make this edit to newsletter-dezember.md?")}</pre>
       <div class="ch"><button type="button" class="press" data-answer="deny">${tr("Deny", "Ablehnen")}</button><button type="button" class="primary press" data-answer="allow">${tr("Allow", "Erlauben")}</button></div>
-      <div class="foot-q"><button type="button" data-act="view-console">${ic("term")}${tr("Console", "Konsole")}</button></div></div>`;
+      </div>`;
   }
   function drawTranscript(keepScroll) {
     const a = current();
@@ -394,29 +409,30 @@
       }
       const files = (m.files || []).map((f) => `<span class="file">${ic("doc")}<span>${esc(f)}</span></span>`).join("");
       const body = m.t ? `<div class="bubble">${me && !a ? md(m.t, true) : me ? md(m.t, false) : md(m.t, !a)}</div>` : "";
-      html += `<div class="dmsg${me ? " me" : ""}" style="margin-top:${!a && from ? 14 : gap}px">${from}${files}${body}</div>`;
+      const done = m.steps ? stepsDone(m) : "";
+      html += `<div class="dmsg${me ? " me" : ""}" style="margin-top:${!a && from ? 14 : gap}px">${from}${files}${body}${done}</div>`;
       prevSide = sideKey;
     }
-    const typingName = a ? ((a.state === "working" || a.typing) && a.state !== "waiting" ? a.name : null) : squad.typing[0];
-    if (typingName) html += `<div style="margin-top:12px"><span class="dtyping" role="img" aria-label="${esc(typingName + tr(" is typing", " schreibt"))}"><i></i><i></i><i></i></span></div>`;
+    if (a) { if ((a.state === "working" || a.typing) && a.state !== "waiting") html += `<div style="margin-top:12px">${workBlock(a)}</div>`; }
+    else if (squad.typing[0]) html += `<div style="margin-top:12px"><span class="dtyping" role="img" aria-label="${esc(squad.typing[0] + tr(" is typing", " schreibt"))}"><i></i><i></i><i></i></span></div>`;
     tx.innerHTML = html;
     if (!keepScroll) requestAnimationFrame(() => (scroller.scrollTop = scroller.scrollHeight));
   }
-  function drawConsole() {
-    const a = current();
-    consoleEl.hidden = !(a && S.console && a.state !== "asleep");
-    scroller.hidden = !consoleEl.hidden;
-    if (consoleEl.hidden) return;
-    const lastU = [...a.msgs].reverse().find((m) => m.k === "u");
-    const head = a.provider === "claude" ? `<span class="c-acc">✻</span> Claude Code\n<span class="c-dim">  ~/${esc(SQUAD)} · ${esc(modelLabel(a))}</span>\n\n` : `<span class="c-dim">>_</span> Codex <span class="c-dim">(${esc(modelLabel(a))})</span>\n<span class="c-dim">  ~/${esc(SQUAD)}</span>\n\n`;
-    const steps = (a.activity || []).map((s) => `<span class="c-ok">⏺</span> ${esc(s)}`).join("\n");
-    consoleEl.innerHTML = head + `<span class="c-dim">&gt;</span> ${esc((lastU ? lastU.t : "").replace(/`/g, ""))}\n\n${steps}\n\n<span class="c-dim">${tr("(Sample output. In the app this is the program's real terminal.)", "(Beispielausgabe. In der App ist das das echte Terminal des Programms.)")}</span>`;
+  // "… is working …" with the last three steps, as in the app (UI/WorkSteps.swift).
+  function workBlock(a) {
+    const steps = a.steps || [], shown = S.allSteps ? steps : steps.slice(-3);
+    const more = steps.length > 3 ? `<button type="button" class="wmore press" data-act="steps-all" aria-expanded="${S.allSteps}">${S.allSteps ? tr("Fewer", "Weniger") : tr(`All steps (${steps.length})`, `Alle Schritte (${steps.length})`)}</button>` : "";
+    return `<div class="dwork" role="status" aria-label="${esc(tr(a.name + " is working", a.name + " arbeitet"))}"><div class="wh"><span class="wpulse" aria-hidden="true"></span><span>${esc(tr(`${a.name} is working …`, `${a.name} arbeitet …`))}</span>${more}</div>${shown.length ? `<ul>${shown.map((x) => `<li>${ic(x.i)}<span>${esc(x.t)}</span></li>`).join("")}</ul>` : ""}</div>`;
+  }
+  // The folded "N steps" under a finished answer.
+  function stepsDone(m) {
+    const open = !!S.openSteps[m.id], n = m.steps.length;
+    return `<div class="dsteps"><button type="button" class="press" data-steps="${m.id}" aria-expanded="${open}">${ic(open ? "down" : "right")}${n === 1 ? tr("1 step", "1 Schritt") : tr(`${n} steps`, `${n} Schritte`)}</button>${open ? `<ul>${m.steps.map((x) => `<li>${ic(x.i)}<span>${esc(x.t)}</span></li>`).join("")}</ul>` : ""}</div>`;
   }
   function drawCompose() {
     const a = current();
     area.placeholder = a ? tr(`Message ${a.name}`, `Nachricht an ${a.name}`) : phone() ? tr("Message the squad", "Nachricht an den Squad") : tr("Message the squad, @name brings in an agent", "Nachricht an den Squad, @Name holt einen Agenten dazu");
     area.value = S.drafts[S.sel] || "";
-    form.hidden = !!(a && S.console && a.state !== "asleep");
     const att = form.querySelector('[data-act="attach"]');
     att.innerHTML = ic(a ? "clip" : "at");
     if (a) {
@@ -669,23 +685,27 @@
   function select(id) {
     if (S.sel === id && !(phone() && !S.inChat)) return;
     S.drafts[S.sel] = area.value;
-    S.sel = id; S.console = false; S.routineEdit = null;
+    S.sel = id; S.allSteps = false; S.routineEdit = null;
     S.inChat = true;
     root.classList.toggle("in-chat", true);
     if (phone()) S.panel = false;
     drawAll();
     if (!phone()) area.focus({ preventScroll: true });
   }
-  function drawAll() { drawRail(); drawSide(); drawHead(); drawTranscript(); drawConsole(); drawCompose(); drawPanel(); }
+  function drawAll() { drawRail(); drawSide(); drawHead(); drawTranscript(); drawCompose(); drawPanel(); }
   function refreshAgent(a) { drawSide(); if (current() === a) { drawHead(); drawTranscript(); drawPanel(true); } }
 
   const wait = (ms) => new Promise((r) => setTimeout(r, still ? Math.min(ms, 300) : ms));
-  async function respond(a, text) {
+  let msgSeq = 0;
+  async function respond(a, text, plan) {
+    const before = a.steps; a.steps = [];
     a.typing = true; refreshAgent(a);
-    await wait(1400 + Math.random() * 600);
+    for (const x of plan) { await wait(650 + Math.random() * 300); a.steps.push(x); if (current() === a) drawTranscript(); }
+    await wait(600 + Math.random() * 300);
     a.typing = false;
+    a.steps = before;
     if (a.state === "working") a.state = "online";
-    a.msgs.push({ k: "a", t: text });
+    a.msgs.push({ k: "a", t: text, steps: plan, id: "s" + ++msgSeq });
     a.time = nowHM();
     refreshAgent(a);
   }
@@ -705,7 +725,7 @@
       a.activity = (a.activity || []).concat(tr("New message: ", "Neue Nachricht: ") + text.slice(0, 60));
       a.fresh = true;
       drawSide(); drawHead(); drawTranscript(); drawPanel(true);
-      await respond(a, reply(a.id, text));
+      await respond(a, reply(a.id, text), stepsFor(a.id, text));
     } else {
       squad.lines.push({ k: "u", t: text });
       const named = agents.find((x) => new RegExp("@" + x.name + "\\b", "i").test(text)) || byId("mochi");
@@ -749,6 +769,8 @@
     if (t.dataset.answer) return answer(t.dataset.answer === "allow");
     if (t.dataset.suggest) return send(t.dataset.suggest);
     if (t.dataset.mention) { const m = "@" + t.dataset.mention; if (!new RegExp(m + "\\b", "i").test(area.value)) area.value = m + " " + area.value; sizeArea(); area.focus(); return; }
+    if (t.dataset.steps) { const id = t.dataset.steps; S.openSteps[id] = !S.openSteps[id]; drawTranscript(true); tx.querySelector(`[data-steps="${id}"]`)?.focus(); return; }
+    if (t.dataset.act === "steps-all") { S.allSteps = !S.allSteps; drawTranscript(true); tx.querySelector('[data-act="steps-all"]')?.focus(); return; }
     if (t.dataset.tab) { S.tab = t.dataset.tab; drawPanel(); panel.querySelector(`[data-tab="${S.tab}"]`).focus(); return; }
     if (t.dataset.routine) { S.routineSel[S.sel] = t.dataset.routine; S.routineEdit = null; drawPanel(true); return; }
     if (t.dataset.day) {
@@ -775,8 +797,6 @@
       case "show": S.listHidden = false; drawSide(); drawHead(); side.querySelector('[data-act="hide"]')?.focus(); return;
       case "back": S.inChat = false; S.panel = false; root.classList.remove("in-chat"); drawPanel(); side.querySelector(".row.on")?.focus(); return;
       case "panel": S.panel = !S.panel; drawHead(); drawPanel(); if (S.panel) panel.querySelector('[role="tab"][aria-selected="true"]').focus(); else chead.querySelector('[data-act="panel"]')?.focus(); return;
-      case "view-chat": S.console = false; drawHead(); drawConsole(); drawCompose(); return;
-      case "view-console": S.console = true; drawHead(); drawConsole(); drawCompose(); return;
       case "end": { const a = current(); if (a.state === "waiting") return toast(tr(`${a.name} is waiting for your answer first.`, `${a.name} wartet zuerst auf deine Antwort.`)); a.state = "asleep"; a.typing = false; S.console = false; if (a.id === "otto") squad.typing = []; drawAll(); return; }
       case "restart": S.restartNote[S.sel] = false; drawPanel(true); toast(tr("Session restarted with the new settings.", "Sitzung mit den neuen Einstellungen neu gestartet.")); return;
       case "sheet-done": closeAll(true); return;
@@ -897,7 +917,8 @@
     if (otto.state !== "working" || step >= otto.live.length) return clearInterval(ottoTimer);
     otto.activity.push(otto.live[step++]); otto.fresh = true;
     if (current() === otto && S.tab === "computer") drawPanel(true);
-    if (current() === otto && S.console) drawConsole();
+    if (otto.liveSteps[step - 1]) otto.steps.push(otto.liveSteps[step - 1]);
+    if (current() === otto) drawTranscript(true);
   }, still ? 20000 : 9000);
   setTimeout(showNotification, still ? 2500 : 5000);
   // The window keeps the app's native 1480 × 936 points and is scaled to the page as a whole.

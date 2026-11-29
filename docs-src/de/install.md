@@ -1,7 +1,7 @@
 ---
 title: Herunterladen und installieren
 summary: So kommt Mochi Squad auf deinen Mac. Das dauert eine Minute, und du brauchst dafür kein Terminal.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Was du brauchst {#what-you-need}
@@ -23,7 +23,7 @@ Mochi Squad selbst ist kostenlos, und API-Schlüssel brauchst du keine.
 Das Disk-Image ist mit der Developer ID des Maintainers signiert und von Apple notarisiert. Deshalb öffnet macOS die App, ohne vor einem unbekannten Entwickler zu warnen.
 
 > [!NOTE]
-> Der Download enthält Version **0.3.0**, die Version, die diese Doku beschreibt. Er enthält nur die Mac-App. Die iPhone-App gibt es nicht im App Store; du baust sie selbst mit Xcode, siehe [iPhone-App](iphone-app.md).
+> Der Download enthält Version **0.3.1**, die Version, die diese Doku beschreibt. Er enthält nur die Mac-App. Die iPhone-App gibt es nicht im App Store; du baust sie selbst mit Xcode, siehe [iPhone-App](iphone-app.md).
 
 ## Den Download prüfen {#check-the-download}
 
@@ -47,7 +47,7 @@ cd mochi-squad
 ./setup.sh
 ```
 
-Der Quellcode auf `main` ist Version 0.3.0. `setup.sh` prüft, ob alles da ist, baut die Mac-App, legt sie unter `~/Applications/Mochi Squad.app` ab und startet sie. Beim ersten Mal dauert das ein paar Minuten. Für ein Update beendest du die App, holst dir mit `git pull` den neuen Stand und startest `./setup.sh` noch einmal.
+Der Quellcode auf `main` ist Version 0.3.1. `setup.sh` prüft, ob alles da ist, baut die Mac-App, legt sie unter `~/Applications/Mochi Squad.app` ab und startet sie. Beim ersten Mal dauert das ein paar Minuten. Für ein Update beendest du die App, holst dir mit `git pull` den neuen Stand und startest `./setup.sh` noch einmal.
 
 > [!NOTE]
 > Eine selbst gebaute App sucht nicht von allein nach Updates. Das kann nur der signierte Download.

@@ -1,7 +1,7 @@
 ---
 title: Häufige Fragen
 summary: Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Kostet Mochi Squad etwas? {#does-mochi-squad-cost-anything}
@@ -44,7 +44,7 @@ Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änd
 
 | Version | Wo du sie bekommst |
 |---|---|
-| 0.3.0 | Der signierte [Download](install.md) und der Quellcode auf `main` |
+| 0.3.1 | Der signierte [Download](install.md) und der Quellcode auf `main` |
 
 Die iPhone-App steckt nicht im Download. Siehe die nächste Frage.
 
@@ -66,7 +66,7 @@ Nein, denn die Modelle der Agenten laufen bei Anthropic oder OpenAI.
 
 ## Kann ich sehen, was ein Agent gerade tut? {#can-i-see-what-an-agent-does}
 
-Ja. Du kannst ihm im [Tab „Computer“](context-and-computer.md) zuschauen oder den Chat auf **Konsole** umstellen, dann siehst du das echte Programm.
+Ja. Während er arbeitet, zeigt der Chat seine Schritte live in Klartext, und unter jeder Antwort bleibt eine Zusammenfassung *N Schritte* ([Dem Agenten bei der Arbeit zusehen](chat.md#live-steps)). Dasselbe siehst du im [Tab „Computer“](context-and-computer.md). Das echte Programm siehst du, wenn du **Darstellung › Konsole zeigen** einschaltest ([Die Konsole](chat.md#the-console)).
 
 ## Wie bekomme ich Updates? {#how-do-i-update}
 

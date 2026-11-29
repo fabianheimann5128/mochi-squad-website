@@ -1,7 +1,7 @@
 ---
 title: Keyboard shortcuts
 summary: The few shortcuts Mochi Squad has.
-app: 0.3.0
+app: 0.3.1
 ---
 
 | Shortcut | What it does |

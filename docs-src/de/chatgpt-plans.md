@@ -1,7 +1,7 @@
 ---
 title: Mehrere Abos
 summary: Füg ein zweites oder drittes Claude- oder ChatGPT-Abo hinzu, wähl pro Agent, mit welchem er arbeitet, und leg fest, was passiert, wenn ein Abo aufgebraucht ist.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Ein Abo hinzufügen {#add-a-plan}

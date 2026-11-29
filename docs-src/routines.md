@@ -1,7 +1,7 @@
 ---
 title: Routines
 summary: Let an agent do a task on its own: at a time, every few hours, when a folder changes, on a keyword from your phone or from a start link.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Create a routine

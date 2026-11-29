@@ -1,10 +1,23 @@
 ---
-title: What's new in 0.3.0
-summary: The new features of Mochi Squad 0.3.0 at a glance, each with the page that explains it. Nothing in development is documented in these docs.
-app: 0.3.0
+title: What's new in 0.3.1
+summary: The new features of Mochi Squad 0.3.1 and 0.3.0 at a glance, each with the page that explains it. Nothing in development is documented in these docs.
+app: 0.3.1
 ---
 
-Version 0.3.0 is the signed [download](install.md) and the source code on `main`. It includes everything listed under 0.2.1 in the [changelog](changelog.md), which never came as a download. Nothing in development is documented in these docs.
+Version 0.3.1 is the signed [download](install.md) and the source code on `main`. Nothing in development is documented in these docs.
+
+## New in 0.3.1 {#new-in-031}
+
+- **Messages show at once**, with *Waiting until … is free*, *Delivered* or **Send again**: [Write to an agent](chat.md#write-to-an-agent).
+- **Live steps** (*… is working …*) and an *N steps* summary under each answer: [Watch the agent work](chat.md#live-steps).
+- **Agents confirm a new task** in one sentence and give short updates on longer work: [Write to an agent](chat.md#write-to-an-agent).
+- **Much faster chat**: new answers appear within a fraction of a second.
+- **Better dictation**: Apple's SpeechAnalyzer on macOS 26 and newer, the names of your agents and squads, and its own dictation language: [Recognition and language](dictation-and-attachments.md#recognition).
+- **Calmer start**: the right column starts closed ([Open the right column](context-and-computer.md#open-the-right-column)); the console is only under **View › Show console**, and a sign-in opens in its own window ([The console](chat.md#the-console)).
+
+## New in 0.3.0 {#new-in-030}
+
+0.3.0 includes everything listed under 0.2.1 in the [changelog](changelog.md), which never came as a download.
 
 - **iPhone app**, not in the App Store; you build it yourself with Xcode: [iPhone app](iphone-app.md).
 - **Right-click an agent**, **groups** and the **archive**: [Agents](agents.md#right-click-an-agent).

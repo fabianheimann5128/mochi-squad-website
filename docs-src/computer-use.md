@@ -1,7 +1,7 @@
 ---
 title: Operating the computer
 summary: Let an agent take over screen, mouse and keyboard, or your browser. Off by default, on for one agent at a time.
-app: 0.3.0
+app: 0.3.1
 ---
 
 ## Switch it on
@@ -15,7 +15,7 @@ In **Edit agent**, turn on **May operate the computer (screen, apps and browser)
 
 ## The first time with Claude
 
-- Claude Code keeps its desktop control off until it is enabled once per project. Mochi Squad does that for you before the first such session, in a short session of its own that sends nothing to the model. The console says *Switching on desktop control for this project*.
+- Claude Code keeps its desktop control off until it is enabled once per project. Mochi Squad does that for you before the first such session, in a short session of its own that sends nothing to the model. With the [console](chat.md#the-console) switched on, it says *Switching on desktop control for this project*.
 - macOS asks once to allow Mochi Squad under **Accessibility** and **Screen Recording** in System Settings › Privacy & Security.
 - Chrome is opened for you if it is installed. If the extension does not connect the first time, quit and reopen Chrome once.
 

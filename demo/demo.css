@@ -24,7 +24,7 @@
 /* The window keeps the app's native size (the default window of 1480 × 936 pt, as in docs/screenshot.png) and is scaled
    as a whole to the page, like an interactive screenshot: every size inside is the app's own. */
 .win-stage { position: relative; width: 100%; height: calc(936px * var(--s, 1)); }
-.win { position: absolute; left: 0; top: 0; display: flex; width: 1480px; height: 936px; transform: scale(var(--s, 1)); transform-origin: 0 0; border-radius: 12px; overflow: hidden; isolation: isolate;
+.win { position: absolute; left: calc((100% - 1480px * var(--s, 1)) / 2); top: 0; display: flex; width: 1480px; height: 936px; transform: scale(var(--s, 1)); transform-origin: 0 0; border-radius: 12px; overflow: hidden; isolation: isolate;
   background: var(--d-canvas); color: var(--d-text); font: 400 13px/1.35 var(--body); -webkit-font-smoothing: antialiased; text-align: left;
   border: 1px solid rgba(255,255,255,.13); box-shadow: 0 0 0 .5px #000, 0 40px 120px -30px rgba(0,0,0,.9), 0 20px 60px -30px rgba(47,107,255,.25); }
 /* resets without weight, so every component's own padding and background win */
@@ -340,38 +340,52 @@
 
 /* panel as an overlay on narrower windows */
 /* phones: the list first, then the chat; the panel is a sheet */
-@media (max-width: 899px) {
-  .demo-main { padding-top: 14px; }
-  .win-stage { height: auto; }
-  .win { position: relative; width: auto; transform: none; height: calc(100svh - 150px); min-height: 540px; max-height: 760px; border-radius: 22px; isolation: auto; }
-  .lights, .rail-d, .strip { display: none !important; }
-  .side-d { width: 100%; border-right: 0; }
-  .side-d[hidden] { display: flex; }
-  .tool[data-act="hide"] { display: none; }
-  .tool.phone-only { display: grid; }
-  .tool.gauge-t svg { width: 24px; height: 24px; }
-  .chat { display: none; }
-  .win.in-chat .side-d { display: none; }
-  .win.in-chat .chat { display: flex; }
-  .chead { padding: 8px 10px 10px; height: 60px; }
-  .back-btn { display: grid; }
-  .chead .picker, .chead .x-session { display: none; }
-  .pill-title { max-width: calc(100% - 110px); top: 8px; }
-  .pill-title .dstat { display: none; }
-  .tx { padding: 14px 12px; }
-  .bubble { max-width: calc(100% - 40px); font-size: 14.5px; }
-  .compose { padding: 6px 10px 12px; }
-  .capsule textarea { font-size: 16px; }
-  .panel { position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 70; width: auto; height: 82svh; border: 0; border-radius: 20px 20px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.1); }
-  .sheet-grip { display: block; width: 36px; height: 5px; border-radius: 99px; background: rgba(255,255,255,.25); margin: 8px auto 0; flex: none; }
-  .ptabs { height: 50px; }
-  .pop { position: fixed; left: 16px !important; right: 16px; top: auto !important; bottom: 16px !important; width: auto; z-index: 70; }
-  .sheet-wrap { position: fixed; z-index: 70; padding-top: 40px; }
-  .notif { left: 10px; right: 10px; width: auto; }
-  .toast { bottom: 84px; }
-  .menu { left: 12px !important; }
-}
+/* Stacked layout: phones, and screens too small for the scaled window (the script sets .stacked on <html>). */
+.stacked .demo-main { padding-top: 14px; }
+.stacked .win-stage { height: auto; }
+.stacked .win { position: relative; left: 0; width: auto; transform: none; height: calc(100svh - 150px); min-height: 540px; max-height: 760px; border-radius: 22px; isolation: auto; }
+.stacked .lights, .stacked .rail-d, .stacked .strip { display: none !important; }
+.stacked .side-d { width: 100%; border-right: 0; }
+.stacked .side-d[hidden] { display: flex; }
+.stacked .tool[data-act="hide"] { display: none; }
+.stacked .tool.phone-only { display: grid; }
+.stacked .tool.gauge-t svg { width: 24px; height: 24px; }
+.stacked .chat { display: none; }
+.stacked .win.in-chat .side-d { display: none; }
+.stacked .win.in-chat .chat { display: flex; }
+.stacked .chead { padding: 8px 10px 10px; height: 60px; }
+.stacked .back-btn { display: grid; }
+.stacked .chead .picker, .stacked .chead .x-session { display: none; }
+.stacked .pill-title { max-width: calc(100% - 110px); top: 8px; }
+.stacked .pill-title .dstat { display: none; }
+.stacked .tx { padding: 14px 12px; }
+.stacked .bubble { max-width: calc(100% - 40px); font-size: 14.5px; }
+.stacked .compose { padding: 6px 10px 12px; }
+.stacked .capsule textarea { font-size: 16px; }
+.stacked .panel { position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 70; width: auto; height: 82svh; border: 0; border-radius: 20px 20px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.1); }
+.stacked .sheet-grip { display: block; width: 36px; height: 5px; border-radius: 99px; background: rgba(255,255,255,.25); margin: 8px auto 0; flex: none; }
+.stacked .ptabs { height: 50px; }
+.stacked .pop { position: fixed; left: 16px !important; right: 16px; top: auto !important; bottom: 16px !important; width: auto; z-index: 70; }
+.stacked .sheet-wrap { position: fixed; z-index: 70; padding-top: 40px; }
+.stacked .notif { left: 10px; right: 10px; width: auto; }
+.stacked .toast { bottom: 84px; }
+.stacked .menu { left: 12px !important; }
+.stacked .win { margin: 0 auto; max-width: 640px; }
+.stacked .win-stage { display: flex; justify-content: center; }
+.stacked .win-stage .win { flex: 1; }
+
 @media (prefers-reduced-motion: reduce) {
   .win *, .win *::before, .win *::after { animation: none !important; transition: none !important; }
   .dtyping i:nth-child(2) { background: rgba(217,217,217,1); }
 }
+
+/* the label above the window, which briefly turns into the "not in this demo" notice */
+.demo-label { display: grid; justify-items: center; align-items: center; min-height: 26px; margin: 0 0 12px; }
+.demo-label > span { grid-area: 1 / 1; display: inline-flex; align-items: center; gap: 8px; transition: opacity .35s, transform .35s cubic-bezier(.16,1,.3,1); }
+.demo-label .lbl-b { opacity: 0; transform: translateY(4px); pointer-events: none; text-transform: none; letter-spacing: 0; font: 500 13px var(--body); color: #f3b35c;
+  padding: 4px 12px 4px 9px; border-radius: 99px; background: rgba(226,134,0,.13); box-shadow: inset 0 0 0 1px rgba(226,134,0,.35); }
+.demo-label .lbl-b svg { width: 14px; height: 14px; flex: none; }
+.demo-label .lbl-b a { color: #ffd08a; text-decoration: underline; text-underline-offset: 2px; }
+.demo-label.warn .lbl-a { opacity: 0; transform: translateY(-4px); }
+.demo-label.warn .lbl-b { opacity: 1; transform: none; pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) { .demo-label > span { transition: none; } }

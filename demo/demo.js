@@ -8,7 +8,7 @@
   const DMG = "https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg";
   const FIRST = DE ? "/docs/de/first-agent/" : "/docs/first-agent/";
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const phone = () => matchMedia("(max-width: 899px)").matches;
+  const phone = () => document.documentElement.classList.contains("stacked");
 
   // ---------- icons (drawn after the SF Symbols the app uses) ----------
   const P = {
@@ -569,7 +569,21 @@
     toastEl.innerHTML = html; toastEl.hidden = false;
     clearTimeout(toastTimer); toastTimer = setTimeout(() => (toastEl.hidden = true), ms);
   }
-  const notInDemo = (what) => toast(tr(`“${esc(what)}” is not part of this demo. <a href="${DMG}">Download Mochi Squad</a> to try it.`, `„${esc(what)}“ gibt es in dieser Demo nicht. <a href="${DMG}">Lade Mochi Squad herunter</a>, um es auszuprobieren.`));
+  // "Not in this demo" takes the place of the label above the window for a few seconds; another click starts over.
+  const label = document.querySelector(".demo-label");
+  let noteTimer = 0;
+  if (label) {
+    label.innerHTML = `<span class="lbl-a">${label.innerHTML}</span><span class="lbl-b" role="status" aria-live="polite"></span>`;
+  }
+  const notInDemo = () => {
+    if (!label) return;
+    const note = label.querySelector(".lbl-b");
+    note.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5M12 17.6v.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>` +
+      tr(`Not in this demo. <a href="${DMG}">Download Mochi Squad</a> to try it.`, `Gibt's in dieser Demo nicht. <a href="${DMG}">Lade Mochi Squad herunter</a>, um es auszuprobieren.`) + "</span>";
+    label.classList.add("warn");
+    clearTimeout(noteTimer);
+    noteTimer = setTimeout(() => { label.classList.remove("warn"); setTimeout(() => { if (!label.classList.contains("warn")) note.textContent = ""; }, 400); }, 4000);
+  };
   let opener = null;
   function closeAll(refocus) {
     const wasOpen = !usagePop.hidden || !squadMenu.hidden || !archMenu.hidden || !sheetWrap.hidden;
@@ -889,12 +903,25 @@
   setTimeout(showNotification, still ? 2500 : 5000);
   // The window keeps the app's native 1480 × 936 points and is scaled to the page as a whole.
   const stage = root.parentElement;
-  function scale() { return phone() ? 1 : Math.min(1, stage.clientWidth / 1480); }
-  function fit() { stage.style.setProperty("--s", scale().toFixed(4)); }
-  fit();
+  // It fits the width and the height of the screen, so the whole window is visible without scrolling. Where that would
+  // make it smaller than 0.55 (or the screen is narrower than 900 px), the stacked phone layout takes over.
+  const MIN = 0.55;
+  let fitted = 1;
+  function scale() { return phone() ? 1 : fitted; }
+  function fit() {
+    const html = document.documentElement, was = phone();
+    const top = stage.getBoundingClientRect().top + scrollY;
+    const byWidth = stage.clientWidth / 1480, byHeight = (innerHeight - top - 16) / 936;
+    fitted = Math.min(1, byWidth, byHeight);
+    const stacked = innerWidth < 900 || fitted < MIN;
+    html.classList.toggle("stacked", stacked);
+    stage.style.setProperty("--s", scale().toFixed(4));
+    if (was !== stacked) { S.panel = !stacked; drawAll(); }
+  }
   chips.addEventListener("scroll", () => chips.classList.toggle("at-end", chips.scrollLeft + chips.clientWidth >= chips.scrollWidth - 4), { passive: true });
   addEventListener("resize", () => {
     fit(); if (!phone()) { root.classList.remove("in-chat"); scrim.hidden = true; } else root.classList.toggle("in-chat", S.inChat); });
 
   drawAll();
+  fit();
 })();

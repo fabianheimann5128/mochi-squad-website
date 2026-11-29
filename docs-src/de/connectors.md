@@ -1,7 +1,7 @@
 ---
 title: Konnektoren
 summary: Konnektoren sind Dienste (MCP-Server), die deine Agenten nutzen dürfen. Du siehst und ergänzt sie in Mochi Squad, eingerichtet sind sie aber in Claude Code oder Codex.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Die Liste öffnen {#open-the-list}

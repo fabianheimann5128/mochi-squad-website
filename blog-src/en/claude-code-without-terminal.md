@@ -89,7 +89,7 @@ What makes it different is the structure. Instead of separate sessions, you crea
 4. **Create an agent.** Click **+** and answer six short questions: name, job, task, behaviour, provider and model, and permissions.
 5. **Give it a first task.** Open the agent's chat and write, for example: "Introduce yourself and tell me what you can help with."
 
-The full walkthrough is in [create your first agent](/docs/first-agent/). When you're ready, you can [download Mochi Squad for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). The signed download is version 0.2.0; the docs already describe 0.2.1.
+The full walkthrough is in [create your first agent](/docs/first-agent/). When you're ready, you can [download Mochi Squad for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). The signed download is version 0.3.0, the version the docs describe.
 
 ## Security: what can an agent do on your Mac?
 
@@ -98,7 +98,7 @@ Without terminal experience, the biggest worry is usually: will the agent delete
 | Level | What the agent may do |
 |---|---|
 | **Read only** | Reads in the project and asks you in the chat when it needs more. A blank new agent starts here. |
-| **Edit in project** | Works in a sandbox and can write only inside the project folder. The next version calls this "Edit in folder". |
+| **Edit in the folder** | Works in a sandbox and can write only inside the project folder. |
 | **Full access** | No sandbox and no prompts. Only if you switch it on deliberately. |
 
 A sandbox is a sealed-off area a program can't break out of. Mochi uses the sandbox built into Claude Code and Codex and locks away, among other things, your credentials such as SSH keys and the keychain. Templates like "Developer" start with edit rights, "Reviewer" with read only. Full access and computer use are both opt-in. The details are in [access levels and the sandbox](/docs/access-levels/).
@@ -125,7 +125,7 @@ In Mochi Squad, yes: each agent is either Claude Code or Codex, and both work in
 
 ### Will the agent change my files without asking?
 
-That depends on the level you choose. A blank new agent in Mochi Squad can only read. With "Edit in project" it writes without asking, but only inside the project folder. Claude Code Desktop also has permission modes, from asking before every edit to working without prompts.
+That depends on the level you choose. A blank new agent in Mochi Squad can only read. With "Edit in the folder" it writes without asking, but only inside the project folder. Claude Code Desktop also has permission modes, from asking before every edit to working without prompts.
 
 ### Is Mochi Squad available for Windows or Linux?
 

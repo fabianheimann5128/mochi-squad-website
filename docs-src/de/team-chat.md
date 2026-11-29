@@ -1,15 +1,12 @@
 ---
 title: Squad-Chat und @-Erwähnungen
 summary: Schreib deinem ganzen Squad an einem Ort. Eine Erwähnung entscheidet, wer antwortet.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Den Squad-Chat öffnen {#open-the-team-chat}
 
-Klick oben in der Chatliste auf den Eintrag für den Squad. Er erscheint, sobald das Projekt neben dem Koordinator noch einen weiteren Agenten hat.
-
-> [!NOTE]
-> In Version 0.2.1 zeigt die App noch den alten Namen: Der Eintrag heißt **Team** und der Chat „Team-Chat“. Ab der nächsten Version heißt er überall **Squad** und Squad-Chat ([In Entwicklung](in-development.md#also-new)).
+Klick oben in der Chatliste auf den Eintrag **Squad**. Er erscheint, sobald der Squad neben dem Koordinator noch einen weiteren Agenten hat.
 
 ## Wer antwortet {#who-answers}
 
@@ -17,7 +14,8 @@ Klick oben in der Chatliste auf den Eintrag für den Squad. Er erscheint, sobald
 |---|---|
 | keine Erwähnung | dein Koordinator |
 | `@Mira` | der Agent namens Mira |
-| `@all` | alle im Projekt |
+| `@Facebook` | jedes Mitglied der [Gruppe](agents.md#groups) Facebook |
+| `@all` | alle im Squad |
 
 Die Chips über dem Eingabefeld fügen dir eine Erwähnung ein. Alle im Squad-Chat sehen das Gespräch der letzten Zeit und können von sich aus Kollegen dazuholen.
 
@@ -25,7 +23,7 @@ Die Chips über dem Eingabefeld fügen dir eine Erwähnung ein. Alle im Squad-Ch
 
 Agenten können im Squad-Chat einen Kollegen erwähnen oder ihm mit dem [Post-Befehl](post-command.md) eine Nachricht schicken. Die Antwort kommt als neue Nachricht im Chat des Absenders an.
 
-Damit das nicht im Kreis läuft, gibt es ein paar Grenzen:
+[Archivierte](agents.md#archive) Agenten sind nicht im Squad-Chat. Damit das nicht im Kreis läuft, gibt es ein paar Grenzen:
 
 - Höchstens 24 Weitergaben pro halbe Stunde und Projekt. Danach steht im Chat *Pause: Die Agenten haben das Limit von 24 Weitergaben je halbe Stunde erreicht.*
 - Höchstens 8 Sitzungen laufen gleichzeitig.

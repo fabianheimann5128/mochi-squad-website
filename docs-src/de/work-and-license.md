@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad bei der Arbeit
 summary: Mochi Squad ist für alle kostenlos, auch für Unternehmen und bezahlte Arbeit, denn es steht unter der Apache License 2.0. Hier erfährst du, was das bedeutet und warum die Lizenz so bleibt.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Ja, auch für die Arbeit {#yes-at-work-too}
@@ -32,7 +32,7 @@ Für Mochi Squad gibt es kein kostenpflichtiges Abo, keine Gebühr pro Person un
 
 - **Für immer erteilt.** Jede Version, die unter Apache-2.0 erschienen ist, darfst du unter dieser Lizenz für immer nutzen, ändern und weitergeben. Das gewährt die Lizenz selbst, und für bereits veröffentlichten Code lässt sie sich nicht zurücknehmen.
 - **Unser Versprechen für die Zukunft:** Mochi Squad bleibt unter Apache-2.0. Wir werden nicht zu einer Lizenz wechseln, die für die berufliche Nutzung Geld verlangt oder sie verbietet. Das ist eine Zusage des Projekts, nicht Teil des Lizenztexts.
-- **Du gibst kein Urheberrecht ab.** Wer etwas beiträgt, behält das Urheberrecht an der eigenen Arbeit. Mit einer `Signed-off-by`-Zeile ([Developer Certificate of Origin](https://developercertificate.org)) bestätigst du, dass du den Beitrag einbringen darfst, und er wird dann unter Apache-2.0 Teil des Projekts. Die Regel steht in der [CONTRIBUTING.md im Entwicklungszweig](https://github.com/fabianheimann5128/mochi-squad/blob/iphone-app/CONTRIBUTING.md) und kommt mit der nächsten Version auch nach `main`.
+- **Du gibst kein Urheberrecht ab.** Wer etwas beiträgt, behält das Urheberrecht an der eigenen Arbeit. Mit einer `Signed-off-by`-Zeile ([Developer Certificate of Origin](https://developercertificate.org)) bestätigst du, dass du den Beitrag einbringen darfst, und er wird dann unter Apache-2.0 Teil des Projekts. Die Regel steht in der [CONTRIBUTING.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/CONTRIBUTING.md).
 
 ## Was du trotzdem prüfen solltest {#what-you-should-still-check}
 

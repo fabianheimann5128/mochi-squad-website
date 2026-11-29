@@ -89,7 +89,7 @@ Der Unterschied liegt im Aufbau: Statt einzelner Sitzungen legst du **Agenten** 
 4. **Agent anlegen.** Klick auf **+** und beantworte sechs kurze Fragen: Name, Job, Aufgabe, Verhalten, Anbieter mit Modell und Rechte.
 5. **Erste Aufgabe geben.** Öffne den Chat des Agenten und schreib ihm, zum Beispiel: „Stell dich kurz vor und sag mir, wobei du helfen kannst.“
 
-Die ausführliche Anleitung findest du unter [ersten Agenten anlegen](/docs/de/first-agent/). Die aktuelle Version kannst du hier [für den Mac herunterladen](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). Der signierte Download enthält Version 0.2.0, die Doku beschreibt schon 0.2.1.
+Die ausführliche Anleitung findest du unter [ersten Agenten anlegen](/docs/de/first-agent/). Die aktuelle Version kannst du hier [für den Mac herunterladen](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). Der signierte Download enthält Version 0.3.0, die Version, die die Doku beschreibt.
 
 ## Sicherheit: Was darf ein Agent auf deinem Mac?
 
@@ -98,10 +98,10 @@ Die größte Sorge ohne Terminal-Erfahrung ist meist: Löscht der Agent aus Vers
 | Stufe | Was der Agent darf |
 |---|---|
 | **Nur lesen** | Er liest im Projekt und fragt dich im Chat, wenn er mehr braucht. Damit startet ein leerer neuer Agent. |
-| **Im Projekt ändern** | Er arbeitet in einer Sandbox und schreibt nur innerhalb des Projektordners. In der nächsten Version heißt die Stufe „Im Ordner ändern“. |
+| **Im Ordner ändern** | Er arbeitet in einer Sandbox und schreibt nur innerhalb des Projektordners. |
 | **Vollzugriff** | Ohne Sandbox und ohne Rückfragen. Nur, wenn du es bewusst einschaltest. |
 
-Eine Sandbox ist ein abgeschlossener Bereich, aus dem ein Programm nicht heraus kann. Mochi nutzt dafür die eingebaute Sandbox von Claude Code und Codex und sperrt unter anderem deine Zugangsdaten, etwa SSH-Schlüssel und den Schlüsselbund. Vorlagen wie „Entwickler“ starten mit **Im Projekt ändern**, „Reviewer“ mit **Nur lesen**. Auch Vollzugriff und die Bedienung des Computers schaltest du nur bewusst ein. Die Einzelheiten stehen unter [Zugriffsstufen und Sandbox](/docs/de/access-levels/).
+Eine Sandbox ist ein abgeschlossener Bereich, aus dem ein Programm nicht heraus kann. Mochi nutzt dafür die eingebaute Sandbox von Claude Code und Codex und sperrt unter anderem deine Zugangsdaten, etwa SSH-Schlüssel und den Schlüsselbund. Vorlagen wie „Entwickler“ starten mit **Im Ordner ändern**, „Reviewer“ mit **Nur lesen**. Auch Vollzugriff und die Bedienung des Computers schaltest du nur bewusst ein. Die Einzelheiten stehen unter [Zugriffsstufen und Sandbox](/docs/de/access-levels/).
 
 Wichtig für Firmen: Was ein Agent liest, geht über die offiziellen Programme an Anthropic oder OpenAI. Nutzt du Telegram oder WhatsApp, bekommen auch Telegram oder Meta die Nachrichten. Was das für den Datenschutz bedeutet, erklärt unser Artikel [KI-Agenten und DSGVO](/de/blog/ki-agenten-dsgvo/). Ideen für die ersten Aufgaben im Betrieb findest du unter [KI-Agenten im kleinen Unternehmen](/de/blog/ki-agenten-kleine-unternehmen/).
 
@@ -125,7 +125,7 @@ In Mochi Squad ja: Jeder Agent ist entweder Claude Code oder Codex, und beide ar
 
 ### Ändert der Agent ungefragt Dateien?
 
-Das hängt von der Stufe ab, die du wählst. Ein leerer neuer Agent in Mochi Squad darf nur lesen. Mit „Im Projekt ändern“ schreibt er ohne Rückfrage, aber nur im Projektordner. Auch Claude Code Desktop bietet verschiedene Rechte-Modi, vom Nachfragen vor jeder Änderung bis zum Arbeiten ohne Rückfragen.
+Das hängt von der Stufe ab, die du wählst. Ein leerer neuer Agent in Mochi Squad darf nur lesen. Mit „Im Ordner ändern“ schreibt er ohne Rückfrage, aber nur im Projektordner. Auch Claude Code Desktop bietet verschiedene Rechte-Modi, vom Nachfragen vor jeder Änderung bis zum Arbeiten ohne Rückfragen.
 
 ### Gibt es Mochi Squad für Windows oder Linux?
 

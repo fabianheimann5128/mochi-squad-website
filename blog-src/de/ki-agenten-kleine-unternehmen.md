@@ -13,7 +13,7 @@ keywords: ki-agenten unternehmen, ki-agenten kmu, ki mitarbeiter, ki agenten mar
 
 **Kurzantwort:** Ein KI-Agent ist eine KI, die nicht nur antwortet, sondern in deinen Dateien selbst arbeitet: Sie liest Unterlagen, schreibt Entwürfe, sortiert Ordner und recherchiert im Netz. Für kleine Unternehmen lohnt es sich, mit wenigen, klar umrissenen Aufgaben anzufangen, etwa Wochenberichten, Angebotsentwürfen oder Protokollen, und jedes Ergebnis von einem Menschen prüfen zu lassen, bevor es das Haus verlässt.
 
-*Wir entwickeln Mochi Squad. Die Beispiele beziehen sich auf Mochi Squad 0.2.1, gelten im Kern aber für jeden Agenten auf Basis von Claude Code oder Codex.*
+*Wir entwickeln Mochi Squad. Die Beispiele beziehen sich auf Mochi Squad 0.3.0, gelten im Kern aber für jeden Agenten auf Basis von Claude Code oder Codex.*
 
 ## Was unterscheidet Chatbot, KI-Agent und „KI-Mitarbeiter“?
 
@@ -30,10 +30,10 @@ Bei jeder Aufgabe unten steht eine von drei Zugriffsstufen:
 | Stufe | Was der Agent darf | Passt für |
 |---|---|---|
 | **Nur lesen** | liest im Projektordner, schreibt nichts | Prüfen, Zusammenfassen, Antworten im Chat |
-| **Im Projekt ändern** | schreibt in einer Sandbox nur im Projektordner | Entwürfe, Berichte, Ordner aufräumen |
+| **Im Ordner ändern** | schreibt in einer Sandbox nur im Projektordner | Entwürfe, Berichte, Ordner aufräumen |
 | **Vollzugriff** | ohne Sandbox und Rückfragen, auf dem ganzen Mac | nur in Ausnahmefällen |
 
-Eine **Sandbox** ist ein abgeschotteter Bereich: Der Agent kommt dort nicht an Passwörter, den Schlüsselbund oder Ordner außerhalb des Projekts. Ein leerer neuer Agent startet mit **Nur lesen**, Vollzugriff schaltest du nur bewusst ein. Mehr dazu unter [Zugriffsstufen und Sandbox](/docs/de/access-levels/). In der nächsten Version heißt die mittlere Stufe „Im Ordner ändern“.
+Eine **Sandbox** ist ein abgeschotteter Bereich: Der Agent kommt dort nicht an Passwörter, den Schlüsselbund oder Ordner außerhalb des Projekts. Ein leerer neuer Agent startet mit **Nur lesen**, Vollzugriff schaltest du nur bewusst ein. Mehr dazu unter [Zugriffsstufen und Sandbox](/docs/de/access-levels/).
 
 ## 10 Aufgaben mit fertigem Startauftrag
 
@@ -44,19 +44,19 @@ Die Aufträge sind Beispiele; pass Ordner und Formate an.
 #### 1. Wochenbericht aus Exporten
 
 - **Beispiel-Auftrag:** „Lies alle CSV-Dateien in `exporte/kw48`. Schreib einen Wochenbericht nach `berichte/kw48.md`: drei Kennzahlen im Vergleich zur Vorwoche, Auffälligkeiten, offene Fragen. Erfinde keine Werte.“
-- **Rechte:** Im Projekt ändern.
+- **Rechte:** Im Ordner ändern.
 - **Mensch prüft:** zwei, drei Zahlen stichprobenartig gegen die Quelle. Als Routine „Zur Uhrzeit“ läuft der Bericht jeden Freitag von selbst.
 
 #### 2. Entwürfe für Blog, Newsletter und Social Media
 
 - **Beispiel-Auftrag:** „Mach aus `notizen/messe.md` einen Newsletter-Entwurf mit etwa 300 Wörtern und drei kurze LinkedIn-Varianten. Halte dich an `stil/tonalitaet.md`. Markiere jede Aussage, die nicht in den Notizen steht.“
-- **Rechte:** Im Projekt ändern.
+- **Rechte:** Im Ordner ändern.
 - **Mensch prüft:** Ton, Fakten und alles Markierte. Die Stilvorgabe lässt sich als [Skill](/docs/de/skills/) hinterlegen, eine Anleitungsdatei, die der Agent von selbst nutzt.
 
 #### 3. Wettbewerbs-Check
 
 - **Beispiel-Auftrag:** „Sieh dir die Preis- und Neuigkeitenseiten der drei Anbieter in `wettbewerb/liste.md` an. Notiere in `wettbewerb/stand.md`, was sich seit dem letzten Stand geändert hat, mit Link und Datum.“
-- **Rechte:** Im Projekt ändern, plus Internet. Ein Claude-Agent fragt im Chat, bevor er sucht; eine Routine braucht die Option „Darf im Internet suchen und Seiten lesen“. Codex-Agenten suchen nur mit Vollzugriff im Netz, nimm hier also Claude.
+- **Rechte:** Im Ordner ändern, plus Internet. Ein Claude-Agent fragt im Chat, bevor er sucht; eine Routine braucht die Option „Darf im Internet suchen und Seiten lesen“. Codex-Agenten suchen nur mit Vollzugriff im Netz, nimm hier also Claude.
 - **Mensch prüft:** die Links. Mit „Nur melden, wenn es etwas Neues gibt“ bleibt eine Montagsroutine still, wenn sich nichts getan hat.
 
 ### Vertrieb
@@ -64,13 +64,13 @@ Die Aufträge sind Beispiele; pass Ordner und Formate an.
 #### 4. Angebotsentwurf
 
 - **Beispiel-Auftrag:** „Erstelle aus `anfragen/mueller.txt`, der Vorlage `vorlagen/angebot.md` und `preise.csv` einen Angebotsentwurf. Nutze nur Positionen aus der Preisliste und liste am Ende alles auf, was in der Anfrage unklar ist.“
-- **Rechte:** Im Projekt ändern.
+- **Rechte:** Im Ordner ändern.
 - **Mensch prüft:** jede Position, jeden Preis, Fristen und Zusagen. Ein Angebot geht nie ungeprüft raus.
 
 #### 5. Lead-Recherche
 
 - **Beispiel-Auftrag:** „Recherchiere zu den Firmen in `leads/liste.csv` öffentlich auffindbare Angaben: Branche, ungefähre Größe, Website, ein aktuelles Thema. Schreib eine Tabelle nach `leads/recherche.md`, mit Quelle je Zeile. Was du nicht findest, bleibt leer.“
-- **Rechte:** Im Projekt ändern, plus Internet (Claude-Agent).
+- **Rechte:** Im Ordner ändern, plus Internet (Claude-Agent).
 - **Mensch prüft:** Quellen und Aktualität. Bleib bei Firmenangaben statt Profilen von Privatpersonen; mehr in [KI-Agenten und DSGVO](/de/blog/ki-agenten-dsgvo/).
 
 ### Büro
@@ -78,19 +78,19 @@ Die Aufträge sind Beispiele; pass Ordner und Formate an.
 #### 6. Ordner sortieren und benennen
 
 - **Beispiel-Auftrag:** „Sortiere die Dateien in `eingang/` nach Kunde und Jahr in Unterordner und benenne sie nach dem Muster `JJJJ-MM-TT_Kunde_Inhalt`. Lösche nichts. Schreib alle Umbenennungen nach `eingang/protokoll.md`.“
-- **Rechte:** Im Projekt ändern; der Ordner muss im Projekt liegen.
+- **Rechte:** Im Ordner ändern; der Ordner muss im Projekt liegen.
 - **Mensch prüft:** das Protokoll. Leg vorher eine Sicherung an. Eine Routine „Wenn sich ein Ordner ändert“ sortiert danach Neues von selbst ein.
 
 #### 7. Protokoll aus Notizen
 
 - **Beispiel-Auftrag:** „Mach aus `notizen/besprechung-28-11.md` ein Protokoll: Teilnehmende, Beschlüsse, Aufgaben mit Verantwortlichen und Termin. Was nicht eindeutig ist, kommt unter ‚Offen‘.“
-- **Rechte:** Im Projekt ändern.
+- **Rechte:** Im Ordner ändern.
 - **Mensch prüft:** Beschlüsse und Zuständigkeiten, bevor das Protokoll verteilt wird.
 
 #### 8. Rechnungsliste aufbereiten
 
 - **Beispiel-Auftrag:** „Lies `buchhaltung/offene-posten.csv`. Sortiere nach Fälligkeit, markiere alles, was mehr als 14 Tage überfällig ist, und schreib je Kunde einen freundlichen Erinnerungsentwurf nach `entwuerfe/erinnerungen.md`.“
-- **Rechte:** Im Projekt ändern; für eine reine Auswertung im Chat reicht **Nur lesen**.
+- **Rechte:** Im Ordner ändern; für eine reine Auswertung im Chat reicht **Nur lesen**.
 - **Mensch prüft:** ob die Zahlung nicht schon eingegangen ist. Die Erinnerung verschickst du selbst, Zahlungen und Buchungen löst kein Agent aus.
 
 ### Entwicklung und Daten
@@ -98,20 +98,20 @@ Die Aufträge sind Beispiele; pass Ordner und Formate an.
 #### 9. Kleine Website-Korrekturen
 
 - **Beispiel-Auftrag:** „In `website/` sind auf der Kontaktseite die Öffnungszeiten veraltet. Trag die Zeiten aus `infos/oeffnungszeiten.md` ein, prüf alle Seiten auf kaputte interne Links und zeig mir jede geänderte Datei.“
-- **Rechte:** Im Projekt ändern. In der Sandbox startet der Agent keinen lokalen Testserver; den öffnest du selbst.
+- **Rechte:** Im Ordner ändern. In der Sandbox startet der Agent keinen lokalen Testserver; den öffnest du selbst.
 - **Mensch prüft:** die Änderungen in der Vorschau. Veröffentlichen bleibt bei dir.
 
 #### 10. Datenexport bereinigen
 
 - **Beispiel-Auftrag:** „Bereinige `export/kunden.csv`: doppelte Zeilen entfernen, Datum als TT.MM.JJJJ, Postleitzahlen als Text. Schreib das Ergebnis in eine neue Datei, lass das Original unverändert und notiere, wie viele Zeilen du geändert hast.“
-- **Rechte:** Im Projekt ändern.
+- **Rechte:** Im Ordner ändern.
 - **Mensch prüft:** Zeilenzahl vorher und nachher, ein paar Stichproben.
 
 ## Warum ein Squad statt eines einzelnen Bots?
 
 Statt eines Agenten für alles helfen mehrere Agenten mit je einer Rolle, zum Beispiel Mira als Researcherin mit Internetzugriff, Otto als Autor für Entwürfe und Protokolle und Rita als Reviewerin, die nur liest und die Entwürfe der anderen auf Fehler prüft.
 
-Jedes Projekt hat einen **Koordinator**. Ihm schreibst du, wenn du nicht weißt, wer zuständig ist; er sieht, woran alle arbeiten, und verteilt Aufträge. Im [Squad-Chat](/docs/de/team-chat/) sprichst du mit `@Mira` eine Agentin direkt an, mit `@all` alle. Agenten holen sich auch gegenseitig dazu, etwa Otto die Reviewerin Rita. In Version 0.2.1 heißt der Eintrag in der App noch „Team“.
+Jedes Projekt hat einen **Koordinator**. Ihm schreibst du, wenn du nicht weißt, wer zuständig ist; er sieht, woran alle arbeiten, und verteilt Aufträge. Im [Squad-Chat](/docs/de/team-chat/) sprichst du mit `@Mira` eine Agentin direkt an, mit `@all` alle. Agenten holen sich auch gegenseitig dazu, etwa Otto die Reviewerin Rita.
 
 Unterwegs erreichst du den Koordinator per Telegram oder WhatsApp (inoffiziell); der Mac muss dafür wach sein.
 
@@ -130,7 +130,7 @@ Realistisch rechnen heißt:
 
 ## Welche Regeln sollte ein kleines Unternehmen festlegen?
 
-- **So wenig Rechte wie möglich.** Erst „Nur lesen“, dann „Im Projekt ändern“. Vollzugriff nie für Agenten, die fremde Webseiten oder Dateien lesen. Routinen laufen in Mochi Squad ohnehin nie mit Vollzugriff.
+- **So wenig Rechte wie möglich.** Erst „Nur lesen“, dann „Im Ordner ändern“. Vollzugriff nie für Agenten, die fremde Webseiten oder Dateien lesen. Routinen laufen in Mochi Squad ohnehin nie mit Vollzugriff.
 - **Entwürfe statt Versand.** Was an Kunden, Behörden oder die Öffentlichkeit geht, schickt ein Mensch.
 - **Nie automatisch:** Zahlungen, Kundenzusagen, Verträge, Löschen, Veröffentlichen.
 - **Sicherung vor dem ersten Aufräumen.**
@@ -146,7 +146,7 @@ Realistisch rechnen heißt:
 ## So startest du einen 30-Tage-Pilot
 
 1. **Woche 1:** Einen Agenten mit „Nur lesen“ anlegen und einen Ordner mit Unterlagen zusammenfassen lassen.
-2. **Woche 2:** Auf „Im Projekt ändern“ wechseln, eine Aufgabe aus der Liste übernehmen und dafür eine [Routine](/docs/de/routines/) einrichten.
+2. **Woche 2:** Auf „Im Ordner ändern“ wechseln, eine Aufgabe aus der Liste übernehmen und dafür eine [Routine](/docs/de/routines/) einrichten.
 3. **Woche 3:** Einen Reviewer dazunehmen und beide im Squad-Chat zusammenarbeiten lassen.
 4. **Woche 4:** Bilanz ziehen. Notier dir über den ganzen Pilot, welche Ergebnisse du übernommen und welche du korrigiert hast. Nur so weißt du, ob es sich für dich lohnt.
 

@@ -1,14 +1,14 @@
 ---
 title: Plan usage
 summary: See how much of your Claude and ChatGPT plans your agents used, and get a warning before a limit surprises you.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## The gauge
 
 The round gauge near the bottom of the icon bar shows the highest usage across all your plans. It changes colour from 80 % and again from 95 %.
 
-Click it for **Plan usage**. For each plan (Claude, ChatGPT, and every extra ChatGPT plan) you see two bars, each with the time it starts over:
+Click it for **Plan usage**. For each plan (Claude, ChatGPT, and every extra Claude or ChatGPT plan, also one used only by routines) you see two bars, each with the time it starts over:
 
 - **5 hours**: the five-hour limit,
 - **Week**: the weekly limit.
@@ -30,4 +30,4 @@ The [Context tab](context-and-computer.md) of each agent also shows the 5-hour a
 
 - Choose a lighter model (Sonnet or Haiku) for simple agents. See [Agents](agents.md#models).
 - [Tidy up long chats](tidy-up.md).
-- Spread Codex agents over [several ChatGPT plans](chatgpt-plans.md).
+- Spread agents over [several plans](chatgpt-plans.md), and choose what happens [when a plan is used up](chatgpt-plans.md#go-on-when-a-plan-is-used-up).

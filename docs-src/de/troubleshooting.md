@@ -1,7 +1,7 @@
 ---
 title: Hilfe bei Problemen
 summary: Was du tun kannst, wenn etwas nicht klappt. Am schnellsten findest du dein Problem über die Meldung, die du siehst.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Anmelden {#signing-in}
@@ -54,7 +54,7 @@ Warte ein paar Sekunden und schick die Nachricht noch einmal.
 
 Ein Agent in der Sandbox soll manche Dinge gar nicht können. Sagt dir ein Agent, dass er etwas nicht darf:
 
-- **Er kann keine Datei im Projekt ändern.** Seine Stufe ist **Nur lesen**. Stell ihn auf **Im Projekt ändern** um. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+- **Er kann keine Datei im Projekt ändern.** Seine Stufe ist **Nur lesen**. Stell ihn auf **Im Ordner ändern** um. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 - **`git init`, `git remote add` oder eine Änderung an `.git/config` scheitert.** Die Sandbox sperrt Git-Einstellungen und Hooks mit Absicht. Führ den Befehl selbst aus.
 - **Er kann keinen Entwicklungsserver starten und keine Tests ausführen, die einen Port öffnen.** Lokale Ports sind gesperrt. Starte den Server selbst oder gib dem Agenten dafür Vollzugriff.
 - **Er kann keine Datei außerhalb des Projekts lesen** oder in `~/.ssh`, `~/Library/Application Support` und ähnlichen Orten. So schützt die Sandbox deine Zugangsdaten.

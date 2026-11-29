@@ -435,6 +435,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/install/"/>
   </url>
   <url>
+    <loc>https://mochi-squad.com/docs/iphone-app/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/iphone-app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/iphone-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/iphone-app/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/de/iphone-app/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/iphone-app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/iphone-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/iphone-app/"/>
+  </url>
+  <url>
     <loc>https://mochi-squad.com/docs/keep-awake/</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/keep-awake/"/>

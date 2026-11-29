@@ -1,7 +1,7 @@
 ---
 title: Your first agent
 summary: Create an agent in six short questions. Each one gets a name, a job and a Mochi of its own.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Create the agent
@@ -15,7 +15,7 @@ The wizard asks one question per page. **Return** moves on once the page is answ
 3. **What is …'s task?** What this agent should do. Recurring tasks are set up later as [routines](routines.md).
 4. **How should … behave?** A few keywords on tone and way of working, for example "thorough and sceptical, dry humour".
 5. **Which provider and model should … use?** Choose **Anthropic · Claude Code** or **OpenAI · Codex**, then a model. The reasoning depth can stay on automatic. See [Agents](agents.md#models).
-6. **What may … do?** Choose **Read only**, **Edit in project** or **Full access**, and whether it may operate the computer. See [Access levels](access-levels.md).
+6. **What may … do?** Choose **Read only**, **Edit in the folder** or **Full access**, and whether it may operate the computer. See [Access levels](access-levels.md).
 
 Click **Create Mochi**. The new agent appears in the chat list.
 

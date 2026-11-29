@@ -1,7 +1,7 @@
 ---
 title: Einstellungen
 summary: Alle Einstellungen in einer Liste, in der Reihenfolge, in der das Einstellungsfenster sie zeigt.
-app: 0.2.1
+app: 0.3.0
 ---
 
 Die Einstellungen öffnest du mit dem runden Knopf mit deinem Anfangsbuchstaben unten in der Symbolleiste. **Fertig** speichert und schließt das Fenster.
@@ -9,12 +9,14 @@ Die Einstellungen öffnest du mit dem runden Knopf mit deinem Anfangsbuchstaben 
 | Einstellung | Was sie bewirkt |
 |---|---|
 | **Dein Name** | Dein Vorname. Die Agenten verwenden ihn, wenn sie über dich sprechen. |
-| **Koordinator** | Der Name deiner Koordinatoren, in allen Projekten. Voreingestellt ist Mochi. |
-| **Sprache** | **English** oder **Deutsch** für die Oberfläche. Die Agenten antworten in der Sprache, in der du ihnen schreibst. |
+| **Koordinator** | Der Name deiner Koordinatoren, in allen Squads. Voreingestellt ist Mochi. |
+| **Sprache** | **English** oder **Deutsch** für die Oberfläche. Solange du nichts wählst, richtet sich die App nach deinem Mac: Deutsch bei jedem Deutsch, sonst Englisch. Die Agenten antworten in der Sprache, in der du ihnen schreibst. |
+| **Tour** | **Tour noch einmal zeigen**. |
 | **Agent-Programme** | Claude Code und Codex: ob sie installiert sind und ob du angemeldet bist, mit **Anmelden** oder **Anleitung**. Mehr dazu unter [Anmelden](sign-in.md). |
-| **Weitere ChatGPT-Abos** | Zusätzliche ChatGPT-Abos für Codex-Agenten. Mehr dazu unter [Mehrere ChatGPT-Abos](chatgpt-plans.md). |
-| **Messenger** | Telegram und WhatsApp, mit **Einrichten** oder **Verwalten** und bei mehr als einem Projekt mit **Squad-Chat von**. Mehr dazu unter [Telegram und WhatsApp](messengers.md). |
-| **Dieser Mac** | **Diesen Mac wach halten, solange Mochi Squad offen ist**. Mehr dazu unter [Den Mac wach halten](keep-awake.md). |
+| **Weitere Claude-Abos**, **Weitere ChatGPT-Abos** | Zusätzliche Abos, pro Agent wählbar. Mehr dazu unter [Mehrere Abos](chatgpt-plans.md). |
+| **Wenn ein Abo am Limit ist** | **Fragen**, **Selbst wechseln** oder **Warten**. Mehr dazu unter [Wenn ein Abo aufgebraucht ist](chatgpt-plans.md#go-on-when-a-plan-is-used-up). |
+| **Dein Handy** | Die **Mochi-App fürs iPhone**, Telegram und WhatsApp, jeweils mit **Einrichten** oder **Verwalten**, und bei mehr als einem Squad **Squad-Chat von**. Mehr dazu unter [iPhone-App](iphone-app.md) und [Telegram und WhatsApp](messengers.md). |
+| **Dieser Mac** | **Diesen Mac wach halten, solange Mochi Squad offen ist** und **Diesen Mac für Routinen aufwecken** (siehe [Den Mac wach halten](keep-awake.md)) sowie **Mochi schaut von selbst nach dem Squad** (siehe [Der Koordinator](coordinator.md#mochi-looks-after-your-squads)). |
 | **Im Dock behalten** | Legt Mochi Squad in dein Dock. Ist es schon dort, ist die Option ausgegraut. |
 | **Daten im Finder zeigen** | Öffnet den Datenordner der App. Mehr dazu unter [Wo deine Daten liegen](data.md). |
 
@@ -22,7 +24,7 @@ Die Einstellungen öffnest du mit dem runden Knopf mit deinem Anfangsbuchstaben 
 
 Manches stellst du dort ein, wo du es benutzt, und nicht in diesem Fenster:
 
-- **Projekte**: im Projektmenü oben in der Chatliste. Mehr dazu unter [Projekte](first-project.md).
+- **Squads**: im Squad-Menü oben in der Chatliste. Mehr dazu unter [Squads](first-project.md).
 - **Agenten**: in **Agent bearbeiten**. Mehr dazu unter [Agenten](agents.md).
 - **Ordner für Mochi Memory**: **Ordner ändern …** im Memory-Fenster. Mehr dazu unter [Mochi Memory](memory.md#notes-on-your-mac-and-obsidian).
 - **Skills**: im Skills-Fenster. Mehr dazu unter [Skills](skills.md).

@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and Muse
 summary: A factual comparison with Muse, Meta's personal AI agent. As of 29 November 2026.
-app: 0.2.1
+app: 0.3.0
 ---
 
 Muse is Meta's personal AI agent for everyday tasks, such as emails and purchases. It works on its own virtual computer in the cloud, so it keeps going after you close the app. Statements about Muse come from [Meta's announcement](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) and its launches in [Australia](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/) and the [UK](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/), as of **29 November 2026**.
@@ -17,7 +17,7 @@ Muse is Meta's personal AI agent for everyday tasks, such as emails and purchase
 | Asking before acting | Sandbox by default; full access only if you switch it on | Asks before sensitive actions such as sending an email or buying something; a separate check approves what goes to the internet |
 | Your data | Stored on your Mac. Tasks and the files agents read go to Anthropic or OpenAI through their own programs; messengers and dictation only if you use them ([details](data.md)) | Processed by Meta's service in the cloud |
 | Open source | Yes, Apache-2.0 | No |
-| Where available | Mac, worldwide; iPhone app in development | iPhone, Android, the web and a Mac app. Started in the US in September 2026; since November also in Australia and the UK. Meta's newsroom has the current list |
+| Where available | Mac, worldwide; iPhone app you build yourself with Xcode (not in the App Store) | iPhone, Android, the web and a Mac app. Started in the US in September 2026; since November also in Australia and the UK. Meta's newsroom has the current list |
 
 ## Where Muse is ahead
 

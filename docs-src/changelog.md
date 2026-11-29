@@ -1,27 +1,36 @@
 ---
 title: Changelog
-summary: What changed in each version of Mochi Squad. The released versions match the app's list under What's new?; the In development part follows the development branch.
-app: 0.2.1
+summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
+app: 0.3.0
 ---
 
-## In development
+## 0.3.0
 
-Not in a download yet; on the branch `iphone-app`. Details: [In development](in-development.md).
+The current download, and the source code on `main`. Overview with links: [What's new in 0.3.0](in-development.md).
 
-- **Mochi on your iPhone.** Pair with a QR code, talk to your coordinator, answer your agents' questions, save a task as a routine and see your squad in a widget and a Live Activity.
-- **Right-click an agent.** New chat, edit, schedule as routine, group, pass its knowledge to a colleague, stop, or archive.
-- **Groups inside a squad.** Members know what the others worked on last; `@group` in the squad chat reaches all of them.
-- **Archive.** Archived agents and their routines rest until you bring them back.
-- **Mochi Memory in Obsidian.** Connect finds your vault; a switch lets agents read your other notes, read only.
-- **Go on when a plan is used up.** An agent at its limit can continue on another plan of yours, which then gets the chat word for word, also at the other provider. On its own it switches only within the same program; a switch to the other program is always asked first; [what that sends where](in-development.md#go-on-when-a-plan-is-used-up).
-- **Full access without start-up questions.** The app answers the clients' start-up and permission questions; real choices stay with you, and the agent is told to ask before anything that costs money. The coordinator can ask for full access; you confirm.
-- **Codex models right after sign-in**, several Claude plans, Mochi looking after your squads, agents created from the chat, and the word *squad* everywhere.
+- Includes everything listed under [0.2.1](#021), which never came as a download.
+- **Mochi on your iPhone.** Pair with a QR code, talk to your coordinator, answer your agents' questions, save a task as a routine and see your squad in a widget and a Live Activity. Hold the microphone to talk like a voice message. The app is not in the App Store; you build it yourself with Xcode (see [iPhone app](iphone-app.md)).
+- **Groups and archive.** Right-click an agent to start a new chat, edit it, schedule it as a routine, put it in a group, pass its knowledge to a colleague, stop it or archive it. `@Facebook` in the squad chat reaches every member of the group "Facebook". Archived agents and their routines rest until you bring them back from the archive symbol at the top of the list.
+- **Mochi Memory in Obsidian.** "Connect to Obsidian" finds your vault and moves the memory into a folder "Mochi Memory" there. A switch, off until you turn it on, lets restricted agents read your other notes in that vault, read only.
+- **Go on when a plan is used up.** An agent whose plan reaches its limit can continue with another plan of yours and comes back once its own plan starts over. The plan that takes over gets the latest chat word for word (at most about 60,000 characters). In Settings you choose: ask each time, switch on its own, or wait. It switches on its own only within the same program and only when the usage numbers confirm the limit; a switch to the other program, and so to another company, is always asked first. Routines stay on the agent's own plan.
+- **Several Claude plans.** Add further Claude plans like ChatGPT plans and choose one per agent; the usage gauge shows each plan.
+- **Full access without questions.** For agents with full access the app answers the start-up and permission questions, in Claude Code and Codex alike; real choices still reach you. The agent is told to ask you before anything that costs money; that is an instruction to the model, not a lock. The coordinator can request full access for a new agent, and you confirm with one click.
+- **More reliable.** The Mac confirms an iPhone message only once it is saved and does not hand it to a program a second time by itself, also after a restart; "Not passed on" lets you send it again. A plan switch needs the usage numbers, not just a line on the screen. Many smaller fixes for routines, plan switching, pairing and deleting.
+- **Questions in plain words.** When an agent's program asks something (trust this folder, full access, a command), you read it in simple words with clear buttons, on the Mac and on the iPhone.
+- **Mochi looks after your squads.** If you switch it on in Settings, Mochi notices a failed routine, a stuck agent or a waiting question and suggests what to do; nothing happens until you say yes.
+- **Agents from the chat.** Ask your coordinator for a new agent with a name, role and model; it creates it, and the newcomer introduces itself in the squad chat.
+- **Squads.** A team of agents with its folder is now called a squad, and the team chat the squad chat.
+- **Your language.** Until you pick one, the app follows your Mac: German for any German, English for everything else.
+- **Wake for routines.** If you like, the Mac wakes a minute before a routine.
+- **ChatGPT models right after sign-in.** A freshly signed-in Codex offers its models at once.
+- **New icon.** The coordinator Mochi on navy, for Mac and iPhone.
+- Mochi no longer reads answers aloud; dictation stays.
 
 ## 0.2.1
 
-Not a download yet: build it from source on `main`. The current download is 0.2.0.
+Never a download of its own: everything below is part of 0.3.0.
 
-- **Tidy up long chats.** "Summarise and start fresh" in the context tab writes a short summary and continues in a fresh chat; suggested once the context fills up.
+- **Tidy up long chats.** “Summarise and start fresh” in the context tab writes a short summary and continues in a fresh chat; suggested once the context fills up.
 - **Start routines from your phone or a link.** Send a keyword such as #report on Telegram or WhatsApp, or open a routine's start link from Shortcuts, Raycast or a script; text you add goes along as the task.
 - **Clear words on subscriptions.** The README explains what Anthropic and OpenAI say about using your own plan with Mochi Squad.
 - **Mochi Memory.** Your agents remember lasting facts about you and your projects and know them from their next start. Plain notes you can correct in the app or open in Obsidian.
@@ -66,4 +75,4 @@ Not a download yet: build it from source on `main`. The current download is 0.2.
 - When closing, agents can keep running in the background
 - Routines with test run and run log
 
-Sources: [CHANGELOG.md on main](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.md) for 0.2.1 and older; the In development part follows [CHANGELOG.md on the branch iphone-app](https://github.com/fabianheimann5128/mochi-squad/blob/iphone-app/CHANGELOG.md).
+Source: [CHANGELOG.md on main](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.md).

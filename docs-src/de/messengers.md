@@ -1,17 +1,17 @@
 ---
 title: Telegram und WhatsApp
 summary: Schreib deinem Koordinator vom Handy aus. Er weiß, woran jeder Agent arbeitet, verteilt Aufgaben und antwortet dir im Messenger.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## So funktioniert es {#how-it-works}
 
-Beide richtest du in den [Einstellungen](settings.md) unter **Messenger** ein. Ein Messenger verbindet dein Handy mit dem Squad-Chat eines Projekts. Du sprichst dabei nur mit dem Koordinator, und er erreicht die anderen Agenten für dich.
+Beide richtest du in den [Einstellungen](settings.md) unter **Dein Handy** ein, neben der [iPhone-App](iphone-app.md). Ein Messenger verbindet dein Handy mit dem Squad-Chat eines Squads. Du sprichst dabei nur mit dem Koordinator, und er erreicht die anderen Agenten für dich.
 
 - Auf dein Handy kommen nur die Antworten des Koordinators und die Hinweise der App. Was die anderen Agenten schreiben, bleibt in der App.
 - Nach deiner letzten Nachricht vom Handy folgen dir die Antworten noch 30 Minuten lang dorthin.
 - Auch Ergebnisse von Routinen, Warnungen zu deinem Abo und [Starts per Stichwort](routines.md#keyword) landen auf deinem Handy.
-- Hast du mehrere Projekte, wählst du unter **Squad-Chat von** aus, welches gemeint ist.
+- Hast du mehrere Squads, wählst du unter **Squad-Chat von** aus, welcher gemeint ist.
 - Der Messenger kann nur Text lesen. Bilder und Dateien schickst du in der App.
 
 Für beide muss Mochi Squad auf deinem Mac geöffnet sein, und der Mac darf nicht schlafen.

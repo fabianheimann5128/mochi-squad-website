@@ -1,7 +1,7 @@
 ---
 title: Was es kostet
 summary: Mochi Squad kostet nichts, und zwar für alle. Bezahlen musst du nur das Claude- oder ChatGPT-Abo, mit dem deine Agenten arbeiten, und das hast du vielleicht schon.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Mochi Squad: 0 € {#mochi-squad-0}
@@ -33,7 +33,7 @@ Hast du schon ein Team-, Business- oder Enterprise-Abo deiner Firma? Dann brauch
 - In der App siehst du, wie viel von jedem Abo schon verbraucht ist, und bei 80 % und 95 % bekommst du eine Warnung. Mehr dazu unter [Abo-Verbrauch](plan-usage.md).
 
 > [!NOTE]
-> In der nächsten Version kann ein Chat an ein anderes deiner Abos übergehen, wenn eins aufgebraucht ist, nach deiner Zustimmung auch zum jeweils anderen Anbieter. Was dabei wohin geht, steht unter [In Entwicklung](in-development.md#go-on-when-a-plan-is-used-up).
+> Ist eins deiner Abos aufgebraucht, kann ein Agent seinen Chat an ein anderes deiner Abos übergeben, nach deiner Zustimmung auch an den jeweils anderen Anbieter. Was dabei wohin geht, steht unter [Wenn ein Abo aufgebraucht ist](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 
 ## Wie viel brauche ich? {#how-much-do-i-need}
 

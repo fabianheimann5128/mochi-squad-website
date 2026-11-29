@@ -1,7 +1,7 @@
 ---
 title: What it costs
 summary: Mochi Squad costs nothing, for anyone. The only cost is the Claude or ChatGPT plan your agents run on, which you may already have.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Mochi Squad: €0
@@ -33,7 +33,7 @@ Already on your company's Team, Business or Enterprise plan? Then you need no ex
 - The gauge in the app shows how much of each plan is used and warns you at 80 % and 95 %. See [Plan usage](plan-usage.md).
 
 > [!NOTE]
-> The next version can hand a chat to another of your plans when one is used up, also to the other provider after you agree. What that sends where is explained under [In development](in-development.md#go-on-when-a-plan-is-used-up).
+> When one of your plans is used up, an agent can hand its chat to another of your plans, also to the other provider after you agree. What that sends where is explained under [When a plan is used up](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 
 ## How much do I need?
 

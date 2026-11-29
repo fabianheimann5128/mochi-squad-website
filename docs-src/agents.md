@@ -1,7 +1,7 @@
 ---
 title: Agents
 summary: Change what an agent is, what it does and which model it thinks with. Or remove it.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Edit an agent
@@ -16,8 +16,8 @@ Open the agent's chat and click **Edit agent** in the header. You can change:
 | **Character** | Optional keywords on tone and way of working. |
 | **Provider** | **Anthropic · Claude Code** or **OpenAI · Codex**. |
 | **Model** | The model and the reasoning depth. |
-| **ChatGPT plan** | Only for Codex agents, when you added [more ChatGPT plans](chatgpt-plans.md). |
-| **Rights** | **Read only**, **Edit in project** or **Full access**. See [Access levels](access-levels.md). |
+| **Claude plan** or **ChatGPT plan** | Which of your plans the agent works with, when you added [more plans](chatgpt-plans.md) for its program. |
+| **Rights** | **Read only**, **Edit in the folder** or **Full access**. See [Access levels](access-levels.md). |
 | **Computer** | Whether it may operate the computer. See [Operating the computer](computer-use.md). |
 
 Click **Save**.
@@ -60,5 +60,36 @@ You can also switch the model, the access level and **Operate computer** right i
 
 In **Edit agent**, click the trash icon and confirm **Remove agent**. Its routines are removed with it. Its chat histories stay under **More chats**. The coordinator cannot be removed.
 
-> [!TIP]
-> The next version adds a right-click menu on agents with groups and an archive, so you can put an agent aside without removing it. See [In development](in-development.md).
+To put an agent aside without removing it, [archive](#archive) it instead.
+
+## Right-click an agent {#right-click-an-agent}
+
+Right-click an agent in the list:
+
+- **New chat …** starts fresh without the old conversation. It makes the agent faster and uses less of your plan; name, role, rights and memory stay, and the old chat stays under **More chats**.
+- **Edit …** opens **Edit agent**; **Schedule as routine …** opens a new [routine](routines.md) for it.
+- **Group** puts the agent into a group: **New group …**, an existing group, or **Take out of the group** (see below).
+- **Pass knowledge to** sends a short summary of the agent's latest chat to a colleague. Colleagues with more rights (full access, operating the computer) are greyed out.
+- **Stop** appears while the agent is working.
+- **Archive …** at the bottom.
+
+Each of these steps first shows one sheet that says what will happen.
+
+## Groups inside a squad {#groups}
+
+Group agents that work together, for example *Facebook* with a researcher, a reviewer and a writer.
+
+- An agent is in at most one group. The coordinator is in none; it serves the whole squad.
+- In the list a group is a heading you can fold. Right-click it for **Rename group …** or **Dissolve group**.
+- Members learn at their start what their group colleagues worked on last. A colleague with more rights shares with weaker members; text never flows the other way to a more powerful one.
+- In the [squad chat](team-chat.md), `@Facebook` reaches every member of the group. A group name cannot be the same as an agent's name or a word like *all*.
+
+## Archive {#archive}
+
+An archived agent rests: it leaves the list, the squad chat and the coordinator's reach, its session ends and its routines pause. Nothing is deleted.
+
+Open the archive with the archive symbol at the top of the list. Click an archived agent to:
+
+- **Bring back** the agent with its chats and settings.
+- **Delete chats …** moves the agent's own chat histories to the Trash, where you can still get them back until you empty it.
+- **Delete agent …** removes the agent and its routines for good. Its chats stay readable under **More chats**.

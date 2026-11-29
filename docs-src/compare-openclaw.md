@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and OpenClaw
 summary: A factual comparison with OpenClaw (formerly Clawdbot and Moltbot), the open-source personal agent you reach through messengers. As of 29 November 2026.
-app: 0.2.1
+app: 0.3.0
 ---
 
 OpenClaw, earlier called **Clawdbot** and then **Moltbot**, is a free, open-source personal agent that runs on your own hardware and that you reach through messengers. Statements about OpenClaw come from its [README](https://github.com/openclaw/openclaw) and its documentation on [several agents](https://docs.openclaw.ai/concepts/multi-agent) and the [Mac app](https://docs.openclaw.ai/platforms/mac/bun) as of **29 November 2026**.
@@ -15,7 +15,7 @@ OpenClaw, earlier called **Clawdbot** and then **Moltbot**, is a free, open-sour
 | Where it runs | Your Mac | Your computer or server: macOS, Linux, Windows (WSL2) |
 | Models | Claude Code and Codex, the official programs on your own plan | Many hosted and local models, Claude and Codex among them |
 | What an agent may do by default | Sandbox (read only, or edit in the project). Full access only if you switch it on | Tools run directly on the computer for the main session unless you set up a sandbox |
-| How you use it | Native Mac app with chat, console and squad chat; iPhone app in development; Telegram and WhatsApp | Messengers (WhatsApp, Telegram, iMessage, Signal, Slack, Discord and more), plus companion apps |
+| How you use it | Native Mac app with chat, console and squad chat; iPhone app you build yourself with Xcode; Telegram and WhatsApp | Messengers (WhatsApp, Telegram, iMessage, Signal, Slack, Discord and more), plus companion apps |
 | Setup | Install the app, choose a folder | An installer on the command line (macOS, Linux, WSL2); on the Mac also an app that sets up a local configuration without Terminal |
 
 ## Where OpenClaw is ahead

@@ -1,7 +1,7 @@
 ---
 title: Signing in
 summary: Connect Claude Code or Codex to your own Claude or ChatGPT plan. Mochi Squad never sees your password or tokens.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## How it works

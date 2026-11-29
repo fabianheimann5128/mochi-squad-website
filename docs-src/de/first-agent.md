@@ -1,7 +1,7 @@
 ---
 title: Dein erster Agent
 summary: Einen Agenten legst du mit sechs kurzen Fragen an. Jeder bekommt einen Namen, einen Job und seinen eigenen Mochi.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Den Agenten anlegen {#create-the-agent}
@@ -15,7 +15,7 @@ Der Assistent stellt dir auf jeder Seite eine Frage. Sobald du sie beantwortet h
 3. **Was ist …s Aufgabe?** Beschreib, was dieser Agent tun soll. Aufgaben, die regelmäßig wiederkehren, richtest du später als [Routinen](routines.md) ein.
 4. **Wie soll … sich verhalten?** Ein paar Stichworte dazu, wie der Agent klingen und arbeiten soll, zum Beispiel „gründlich und skeptisch, trockener Humor“.
 5. **Welchen Anbieter und welches Modell soll … haben?** Wähl **Anthropic · Claude Code** oder **OpenAI · Codex** und dann ein Modell. Die Denktiefe kannst du ruhig auf Automatisch lassen. Mehr dazu unter [Agenten](agents.md#models).
-6. **Was darf …?** Wähl **Nur lesen**, **Im Projekt ändern** oder **Vollzugriff** und leg fest, ob der Agent den Computer bedienen darf. Was die Stufen bedeuten, steht unter [Zugriffsstufen](access-levels.md).
+6. **Was darf …?** Wähl **Nur lesen**, **Im Ordner ändern** oder **Vollzugriff** und leg fest, ob der Agent den Computer bedienen darf. Was die Stufen bedeuten, steht unter [Zugriffsstufen](access-levels.md).
 
 Klick zum Schluss auf **Mochi anlegen**, dann taucht der neue Agent in der Chatliste auf.
 

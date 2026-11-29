@@ -17,6 +17,7 @@ routines
 skills
 memory
 messengers
+iphone-app
 computer-use
 plan-usage
 tidy-up

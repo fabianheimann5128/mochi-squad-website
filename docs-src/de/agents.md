@@ -1,7 +1,7 @@
 ---
 title: Agenten
 summary: Ändere, wer ein Agent ist, was er tut und mit welchem Modell er denkt. Oder entferne ihn.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Einen Agenten bearbeiten {#edit-an-agent}
@@ -16,8 +16,8 @@ app: 0.2.1
 | **Charakter** | Wenn du willst, ein paar Stichworte dazu, wie er klingen und arbeiten soll. |
 | **Anbieter** | **Anthropic · Claude Code** oder **OpenAI · Codex**. |
 | **Modell** | Das Modell und die Denktiefe. |
-| **ChatGPT-Abo** | Nur bei Codex-Agenten, wenn du [weitere ChatGPT-Abos](chatgpt-plans.md) hinzugefügt hast. |
-| **Rechte** | **Nur lesen**, **Im Projekt ändern** oder **Vollzugriff**. Mehr dazu unter [Zugriffsstufen](access-levels.md). |
+| **Claude-Abo** oder **ChatGPT-Abo** | Mit welchem deiner Abos der Agent arbeitet, wenn du für sein Programm [weitere Abos](chatgpt-plans.md) hinzugefügt hast. |
+| **Rechte** | **Nur lesen**, **Im Ordner ändern** oder **Vollzugriff**. Mehr dazu unter [Zugriffsstufen](access-levels.md). |
 | **Computer** | Ob er den Computer bedienen darf. Mehr dazu unter [Den Computer bedienen](computer-use.md). |
 
 Klick auf **Speichern**.
@@ -60,5 +60,36 @@ Das Modell, die Zugriffsstufe und **Computer bedienen** kannst du auch direkt im
 
 Klick in **Agent bearbeiten** auf den Papierkorb und bestätige mit **Agent entfernen**. Seine Routinen werden dabei mit entfernt. Seine Chatverläufe bleiben unter **Weitere Chats** erhalten. Den Koordinator kannst du nicht entfernen.
 
-> [!TIP]
-> Die nächste Version bringt ein Rechtsklick-Menü für Agenten mit Gruppen und einem Archiv. Dann kannst du einen Agenten beiseitelegen, ohne ihn zu entfernen. Mehr dazu unter [In Entwicklung](in-development.md).
+Willst du einen Agenten nur beiseitelegen, ohne ihn zu entfernen, dann [archiviere](#archive) ihn.
+
+## Rechtsklick auf einen Agenten {#right-click-an-agent}
+
+Wenn du in der Liste mit der rechten Maustaste auf einen Agenten klickst, findest du:
+
+- **Neuer Chat …** fängt frisch an, ohne das alte Gespräch. Das macht den Agenten schneller und verbraucht weniger von deinem Abo. Name, Rolle, Rechte und Gedächtnis bleiben erhalten, und der alte Chat bleibt unter **Weitere Chats**.
+- **Bearbeiten …** öffnet **Agent bearbeiten**; **Als Routine einplanen …** legt eine neue [Routine](routines.md) für ihn an.
+- **Gruppe** steckt den Agenten in eine Gruppe: **Neue Gruppe …**, eine vorhandene Gruppe oder **Aus der Gruppe nehmen** (siehe unten).
+- **Wissen weitergeben an** schickt einem Kollegen eine kurze Zusammenfassung des letzten Chats dieses Agenten. Kollegen mit mehr Rechten (Vollzugriff, Computer bedienen) sind ausgegraut.
+- **Stoppen** erscheint, solange der Agent arbeitet.
+- **Archivieren …** ganz unten.
+
+Bei jedem dieser Schritte erklärt dir zuerst ein Fenster, was passieren wird.
+
+## Gruppen in einem Squad {#groups}
+
+Agenten, die zusammenarbeiten, kannst du in einer Gruppe bündeln, zum Beispiel *Facebook* mit einem Researcher, einem Reviewer und einem Autor.
+
+- Ein Agent ist in höchstens einer Gruppe. Der Koordinator ist in keiner, denn er ist für den ganzen Squad da.
+- In der Liste ist eine Gruppe eine Überschrift, die du zuklappen kannst. Mit einem Rechtsklick darauf findest du **Gruppe umbenennen …** und **Gruppe auflösen**.
+- Beim Start erfahren die Mitglieder, woran ihre Gruppenkollegen zuletzt gearbeitet haben. Ein Kollege mit mehr Rechten teilt mit schwächeren Mitgliedern, aber Text fließt nie in die andere Richtung zu einem mächtigeren.
+- Im [Squad-Chat](team-chat.md) erreichst du mit `@Facebook` jedes Mitglied der Gruppe. Eine Gruppe darf nicht so heißen wie ein Agent oder wie ein Wort wie *all*.
+
+## Archiv {#archive}
+
+Ein archivierter Agent ruht: Er verschwindet aus der Liste und aus dem Squad-Chat, der Koordinator erreicht ihn nicht mehr, seine Sitzung endet und seine Routinen pausieren. Gelöscht wird dabei nichts.
+
+Das Archiv öffnest du mit dem Archiv-Symbol oben in der Liste. Klick dort auf einen archivierten Agenten, dann kannst du:
+
+- **Zurückholen**: Der Agent kommt mit seinen Chats und Einstellungen zurück.
+- **Chats löschen …** verschiebt die Chatverläufe des Agenten in den Papierkorb, wo du sie zurückholen kannst, bis du ihn leerst.
+- **Agent löschen …** entfernt den Agenten und seine Routinen endgültig. Seine Chats kannst du weiter unter **Weitere Chats** lesen.

@@ -1,7 +1,7 @@
 ---
 title: Sicherheitsmodell
 summary: Wovor Mochi Squad dich schützt, wovor nicht, und wie du eine Sicherheitslücke meldest. Den vollständigen Text findest du in SECURITY.md.
-app: 0.2.1
+app: 0.3.0
 ---
 
 Diese Seite fasst das Wichtigste zusammen. Die vollständige und verbindliche Beschreibung steht in [SECURITY.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/SECURITY.md) im Repository.
@@ -12,7 +12,7 @@ Bitte eröffne dafür kein öffentliches Issue, sondern nutze **Report a vulnera
 
 ## Das Wichtigste in Kürze {#in-short}
 
-- **Von Anfang an in der Sandbox.** Agenten mit **Nur lesen** oder **Im Projekt ändern** laufen in der Sandbox von Claude Code oder Codex. Dort können sie weder deine Zugangsdaten lesen noch außerhalb des Projekts schreiben, sie können die Programmeinstellungen und Git-Hooks im Projekt nicht ändern und erreichen keine lokalen Netzwerk-Ports. Startet die Sandbox nicht, beendet sich das Programm.
+- **Von Anfang an in der Sandbox.** Agenten mit **Nur lesen** oder **Im Ordner ändern** laufen in der Sandbox von Claude Code oder Codex. Dort können sie weder deine Zugangsdaten lesen noch außerhalb des Projekts schreiben, sie können die Programmeinstellungen und Git-Hooks im Projekt nicht ändern und erreichen keine lokalen Netzwerk-Ports. Startet die Sandbox nicht, beendet sich das Programm.
 - **Vollzugriff und die Bedienung des Computers schaltest du bewusst ein.** Damit fallen für diesen Agenten die Schutzmaßnahmen weg. Routinen bekommen diese Rechte nie.
 - **Rückfragen landen bei dir.** Wenn ein Programm vor einer Aktion nachfragt, entscheidest du über eine Karte im Chat. Bevor deine Antwort rausgeht, prüft die App, ob die Frage noch dieselbe ist.
 - **Keine Zugangsdaten.** Mochi Squad speichert weder Passwörter noch Tokens deiner Abos. Das Telegram-Token liegt in deinem Schlüsselbund.

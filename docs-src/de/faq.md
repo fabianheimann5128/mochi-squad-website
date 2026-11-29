@@ -1,7 +1,7 @@
 ---
 title: Häufige Fragen
 summary: Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Kostet Mochi Squad etwas? {#does-mochi-squad-cost-anything}
@@ -30,7 +30,7 @@ Nein, denn Mochi Squad betreibt keinen eigenen Server, und deine Dateien liegen 
 
 ## Können Agenten auf meinem Mac etwas kaputt machen? {#can-agents-break-things-on-my-mac}
 
-Mit **Nur lesen** und **Im Projekt ändern** arbeiten sie in einer Sandbox. Dort können sie nichts außerhalb des Projekts schreiben und deine Zugangsdaten nicht lesen. Mit **Vollzugriff** dürfen sie dagegen alles, was auch dein Benutzerkonto darf. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+Mit **Nur lesen** und **Im Ordner ändern** arbeiten sie in einer Sandbox. Dort können sie nichts außerhalb des Projekts schreiben und deine Zugangsdaten nicht lesen. Mit **Vollzugriff** dürfen sie dagegen alles, was auch dein Benutzerkonto darf. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 
 ## Wie viele Agenten kann ich haben? {#how-many-agents-can-i-have}
 
@@ -40,13 +40,25 @@ So viele du willst. Gleichzeitig laufen aber höchstens 8 Sitzungen.
 
 Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änderung im Ordner starten, laufen auch dann. Routinen mit Stichwort brauchen die geöffnete App, aber ein Start-Link öffnet sie für dich. In jedem Fall muss dein Mac wach sein. Mehr dazu unter [Routinen](routines.md).
 
+## Welche Version ist der Download? {#which-version-is-the-download}
+
+| Version | Wo du sie bekommst |
+|---|---|
+| 0.3.0 | Der signierte [Download](install.md) und der Quellcode auf `main` |
+
+Die iPhone-App steckt nicht im Download. Siehe die nächste Frage.
+
+## Gibt es eine iPhone-App? {#is-there-an-iphone-app}
+
+Ja, aber nicht im App Store. Du baust sie selbst mit Xcode aus dem Quellcode und lässt sie im iOS-Simulator oder auf deinem eigenen iPhone laufen. Eine selbst gebaute Kopie erreicht den Mac nur im selben WLAN. Mehr dazu unter [iPhone-App](iphone-app.md). Telegram und WhatsApp funktionieren, ohne dass du etwas baust: siehe [Telegram und WhatsApp](messengers.md).
+
 ## Läuft es unter Windows oder Linux? {#does-it-work-on-windows-or-linux}
 
 Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer.
 
 ## Welche Sprachen spricht es? {#which-languages-does-it-speak}
 
-Die Oberfläche gibt es auf Deutsch und Englisch. Deine Agenten antworten in der Sprache, in der du ihnen schreibst.
+Die Oberfläche gibt es auf Deutsch und Englisch; solange du keine Sprache wählst, richtet sie sich nach deinem Mac. Deine Agenten antworten in der Sprache, in der du ihnen schreibst.
 
 ## Kann ich es ohne Internet nutzen? {#can-i-use-it-without-internet}
 

@@ -1,7 +1,7 @@
 ---
 title: First launch
 summary: The first time you open Mochi Squad, it sets itself up in three short steps. Here is what each one asks.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Apple's command line tools
@@ -22,11 +22,11 @@ If you closed Apple's window by mistake, click **Open the installer again**.
 
 Click **Continue**.
 
-## Step 2: your first project
+## Step 2: your first squad {#step-2-your-first-project}
 
-Agents always work in a folder: a code project, a collection of texts, whatever you like. Mochi Squad suggests `~/Mochi Squad` and creates it for you. Click the folder to choose another one.
+Every squad works in a folder: code, a collection of texts, whatever you like. You can add more squads later. Mochi Squad suggests `~/Mochi Squad` and creates it for you. Click the folder to choose another one.
 
-Some folders are not allowed, such as your whole home folder or `~/Library`. See [Projects](first-project.md#which-folders-are-allowed).
+Some folders are not allowed, such as your whole home folder or `~/Library`. See [Squads](first-project.md#which-folders-are-allowed).
 
 Click **Continue**.
 
@@ -42,14 +42,18 @@ You see one row for **Claude Code** and one for **Codex**. Each row shows its st
 
 One program is enough. While this step is open, Mochi Squad checks every few seconds, so a program you install or sign in to now shows up by itself. If only Codex is installed, your coordinator runs with Codex.
 
-Leave **Keep Mochi Squad in the Dock** ticked if you want the icon to stay in your Dock. Then click **Let's go**.
+Leave **Keep Mochi Squad in the Dock** ticked if you want the icon to stay in your Dock. Then click **Continue**.
+
+## Step 4: Mochi on your phone
+
+This step offers the [iPhone app](iphone-app.md) (which you build yourself with Xcode), Telegram and WhatsApp. You can also set them up later in Settings under **Your phone**. Click **Let's go**.
 
 ## What you see next
 
 The main window opens with your coordinator selected. From left to right:
 
 - **The icon bar**: new agent, processes, connectors, skills, Mochi Memory, and at the bottom your plan usage, what's new, feedback and your initial for Settings.
-- **The chat list**: the project menu at the top, the squad chat, your agents and **More chats**.
+- **The chat list**: the squad menu and the archive symbol at the top, the squad chat, your agents and **More chats**.
 - **The chat** with the selected agent.
 - **The right column** with the tabs **Computer**, **Routines** and **Context**. It appears on wide windows; on narrow ones you open it on demand.
 

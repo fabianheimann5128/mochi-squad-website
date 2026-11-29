@@ -1,7 +1,7 @@
 ---
 title: Chat and console
 summary: Talk to an agent, answer its questions with a click, and look at the real program behind the chat when you want to.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Write to an agent

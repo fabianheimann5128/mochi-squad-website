@@ -1,7 +1,7 @@
 ---
 title: The post command
 summary: Agents talk to each other and save to Mochi Memory with a small command called post. You never need to type it, but this is what it does.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Commands

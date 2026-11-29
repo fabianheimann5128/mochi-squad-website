@@ -1,17 +1,17 @@
 ---
 title: Telegram and WhatsApp
 summary: Write to your coordinator from your phone. It knows what every agent is doing, hands out work and answers in the messenger.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## How it works
 
-Both are set up in [Settings](settings.md) under **Messengers**. A messenger connects your phone with the squad chat of one project. You talk to the coordinator only; it reaches the other agents for you.
+Both are set up in [Settings](settings.md) under **Your phone**, next to the [iPhone app](iphone-app.md). A messenger connects your phone with the squad chat of one squad. You talk to the coordinator only; it reaches the other agents for you.
 
 - Only the coordinator's answers and the app's notices go back to your phone. Other agents' lines stay in the app.
 - Answers follow you for 30 minutes after your last message from the phone.
 - Routine results, plan warnings and [keyword starts](routines.md#keyword) also reach your phone.
-- With more than one project, choose which one under **Squad chat of**.
+- With more than one squad, choose which one under **Squad chat of**.
 - The messenger can read text only. Send pictures and files in the app.
 
 Both need Mochi Squad open on your Mac, and the Mac awake.

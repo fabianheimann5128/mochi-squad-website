@@ -1,33 +1,42 @@
 ---
 title: Was ist neu
-summary: Was sich in jeder Version von Mochi Squad geändert hat. Die veröffentlichten Versionen entsprechen der Liste unter Was ist neu? in der App; der Teil In Entwicklung folgt dem Entwicklungszweig.
-app: 0.2.1
+summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
+app: 0.3.0
 ---
 
-## In Entwicklung {#in-development}
+## 0.3.0 {#030}
 
-Noch in keinem Download enthalten, sondern auf dem Branch `iphone-app`. Mehr dazu unter [In Entwicklung](in-development.md).
+Der aktuelle Download und der Quellcode auf `main`. Überblick mit Links: [Neu in 0.3.0](in-development.md).
 
-- **Mochi auf dem iPhone.** Per QR-Code koppeln, mit deinem Koordinator schreiben, Rückfragen deiner Agenten beantworten, einen Auftrag als Routine speichern und deinen Squad im Widget und in einer Live-Aktivität sehen.
-- **Rechtsklick auf einen Agenten.** Neuer Chat, Bearbeiten, als Routine einplanen, in eine Gruppe stecken, sein Wissen an einen Kollegen weitergeben, stoppen oder archivieren.
-- **Gruppen im Squad.** Die Mitglieder wissen, woran die anderen zuletzt gearbeitet haben, und `@group` im Squad-Chat erreicht alle.
-- **Archiv.** Archivierte Agenten und ihre Routinen ruhen, bis du sie zurückholst.
-- **Mochi Memory in Obsidian.** „Mit Obsidian verbinden“ findet deinen Obsidian-Notizordner (Vault), und ein Schalter lässt Agenten deine anderen Notizen lesen, nur lesen.
-- **Weiterarbeiten, wenn ein Abo aufgebraucht ist.** Ein Agent am Limit kann mit einem anderen Abo von dir weitermachen, das dann den Chat im Wortlaut bekommt, auch beim anderen Anbieter. Von selbst wechselt er nur innerhalb desselben Programms; ein Wechsel zum anderen Programm wird immer vorher gefragt; [was dabei wohin geht](in-development.md#go-on-when-a-plan-is-used-up).
-- **Vollzugriff ohne Startfragen.** Start- und Freigabefragen übernimmt die App. Vor kostenpflichtigen Aktionen soll der Agent dich fragen. Echte Auswahlfragen bleiben bei dir. Der Koordinator kann Vollzugriff anfragen, und du bestätigst.
-- **Codex-Modelle direkt nach der Anmeldung**, mehrere Claude-Abos, Mochi schaut nach deinen Squads, Agenten aus dem Chat anlegen und überall das Wort *Squad*.
+- Enthält alles, was unter [0.2.1](#021) steht; 0.2.1 gab es nie als Download.
+- **Mochi auf dem iPhone.** Per QR-Code koppeln, mit dem Koordinator schreiben, Rückfragen deiner Agenten beantworten, einen Auftrag als Routine speichern und deinen Squad im Widget und in einer Live-Aktivität sehen. Mikrofon halten und sprechen wie bei einer Sprachnachricht. Die App ist nicht im App Store; du baust sie selbst mit Xcode (siehe [iPhone-App](iphone-app.md)).
+- **Gruppen und Archiv.** Per Rechtsklick auf einen Agenten startest du einen neuen Chat, bearbeitest ihn, planst ihn als Routine ein, steckst ihn in eine Gruppe, gibst sein Wissen an einen Kollegen weiter, stoppst oder archivierst ihn. `@Facebook` im Squad-Chat erreicht alle Mitglieder der Gruppe „Facebook“. Archivierte Agenten und ihre Routinen ruhen, bis du sie über das Archiv-Symbol oben in der Liste zurückholst.
+- **Mochi Memory in Obsidian.** „Mit Obsidian verbinden“ findet deinen Vault und legt das Gedächtnis dort in einen Ordner „Mochi Memory“. Ein Schalter, aus, bis du ihn einschaltest, lässt eingeschränkte Agenten deine anderen Notizen in diesem Vault lesen, nur lesen.
+- **Weiterarbeiten, wenn ein Abo aufgebraucht ist.** Ist das Abo eines Agenten am Limit, kann er mit einem anderen Abo von dir weitermachen und wechselt zurück, sobald sein eigenes Abo neu beginnt. Das übernehmende Abo bekommt den letzten Chat im Wortlaut (höchstens etwa 60.000 Zeichen). In den Einstellungen wählst du: jedes Mal fragen, selbst wechseln oder warten. Selbst gewechselt wird nur innerhalb desselben Programms und nur, wenn die Verbrauchszahlen das Limit bestätigen; ein Wechsel zum anderen Programm, und damit zu einer anderen Firma, wird immer vorher gefragt. Routinen bleiben beim eigenen Abo des Agenten.
+- **Mehrere Claude-Abos.** Weitere Claude-Abos legst du an wie ChatGPT-Abos und wählst eines pro Agent; die Verbrauchsanzeige zeigt jedes Abo.
+- **Vollzugriff ohne Rückfragen.** Für Agenten mit Vollzugriff beantwortet die App die Start- und Freigabefragen, in Claude Code wie in Codex; echte Auswahlfragen bleiben bei dir. Vor kostenpflichtigen Aktionen soll der Agent dich fragen; das ist eine Anweisung an das Modell, keine Sperre. Der Koordinator kann für einen neuen Agenten Vollzugriff anfragen, du bestätigst mit einem Klick.
+- **Zuverlässiger.** Der Mac bestätigt eine Nachricht vom iPhone erst, wenn sie gespeichert ist, und übergibt sie nicht von selbst ein zweites Mal an ein Programm, auch nicht nach einem Neustart; bei „Nicht weitergegeben“ sendest du sie noch einmal. Ein Abowechsel braucht die Verbrauchszahlen, eine Zeile auf dem Bildschirm allein reicht nicht. Dazu viele kleinere Korrekturen bei Routinen, Abowechsel, Kopplung und Löschen.
+- **Rückfragen in einfachen Worten.** Fragt das Programm eines Agenten etwas (Ordner vertrauen, Vollzugriff, ein Befehl), liest du es in einfachen Worten mit klaren Knöpfen, am Mac und auf dem iPhone.
+- **Mochi schaut nach deinen Squads.** Wenn du es in den Einstellungen einschaltest, bemerkt Mochi eine fehlgeschlagene Routine, einen hängenden Agenten oder eine wartende Frage und schlägt etwas vor; es passiert nichts ohne dein Ja.
+- **Agenten aus dem Chat.** Bitte deinen Koordinator um einen neuen Agenten mit Name, Rolle und Modell; er legt ihn an, und der Neue stellt sich im Squad-Chat vor.
+- **Squads.** Ein Team aus Agenten mit seinem Ordner heißt jetzt Squad, der Team-Chat Squad-Chat.
+- **Deine Sprache.** Bis du eine wählst, folgt die App deinem Mac: Deutsch für jedes Deutsch, sonst Englisch.
+- **Für Routinen aufwecken.** Auf Wunsch weckt sich der Mac eine Minute vor einer Routine.
+- **ChatGPT-Modelle direkt nach der Anmeldung.** Ein frisch angemeldetes Codex bietet seine Modelle sofort an.
+- **Neues Icon.** Der Koordinator-Mochi auf Marineblau, für Mac und iPhone.
+- Mochi liest Antworten nicht mehr vor; Diktieren bleibt.
 
 ## 0.2.1 {#021}
 
-Noch kein Download: Du baust diese Version selbst aus dem Quellcode auf `main`. Der aktuelle Download ist 0.2.0.
+Nie ein eigener Download: Alles hier steckt in 0.3.0.
 
 - **Lange Chats aufräumen.** „Zusammenfassen und frisch weitermachen“ im Kontext-Tab schreibt eine kurze Zusammenfassung und macht in einem frischen Chat weiter; wird vorgeschlagen, sobald der Kontext voll wird.
-- **Routinen vom Handy oder per Link starten.** Schick ein Stichwort wie #report per Telegram oder WhatsApp, oder öffne den Start-Link einer Routine aus Kurzbefehlen, Raycast oder einem Skript; mitgeschickter Text geht als Auftrag mit.
-- **Klare Worte zu den Abos.** Die README erklärt, was Anthropic und OpenAI dazu sagen, das eigene Abo mit Mochi Squad zu nutzen.
-- **Mochi Memory.** Deine Agenten merken sich Bleibendes über dich und deine Projekte und wissen es ab ihrem nächsten Start. Es sind schlichte Notizen, die du in der App korrigierst oder in Obsidian öffnest.
-- **Abo-Verbrauch auf einen Blick.** Ein Anzeiger in der linken Leiste zeigt, wie viel von deinen Claude- und ChatGPT-Abos verbraucht ist; bei 80 % und 95 % bekommst du eine Warnung, auch aufs Handy.
-- **Routinen, die sich nur melden, wenn es zählt.** Sie laufen alle paar Stunden oder wenn sich ein Ordner ändert, melden das Ergebnis als Mitteilung und per Telegram oder WhatsApp und bleiben still, wenn es nichts Neues gibt.
-- **Der Mac bleibt wach**, solange Agenten arbeiten; eine Einstellung hält ihn dauerhaft wach, für einen Mac, auf dem dein Squad läuft.
+- **Routinen vom Handy oder per Link starten.** Schick ein Stichwort wie #bericht per Telegram oder WhatsApp, oder öffne den Start-Link einer Routine aus Kurzbefehlen, Raycast oder einem Skript; mitgeschickter Text geht als Auftrag mit.
+- **Klare Worte zu den Abos.** Die README erklärt, was Anthropic und OpenAI zur Nutzung des eigenen Abos mit Mochi Squad sagen.
+- **Mochi Memory.** Deine Agenten merken sich Bleibendes über dich und deine Projekte und wissen es ab ihrem nächsten Start. Schlichte Notizen, die du in der App korrigierst oder in Obsidian öffnest.
+- **Abo-Verbrauch auf einen Blick.** Ein Anzeiger in der linken Leiste zeigt, wie viel von deinen Claude- und ChatGPT-Abos verbraucht ist; bei 80 % und 95 % kommt eine Warnung, auch aufs Handy.
+- **Routinen, die sich nur melden, wenn es zählt.** Alle paar Stunden oder wenn sich ein Ordner ändert, Ergebnis als Mitteilung und per Telegram oder WhatsApp, still, wenn es nichts Neues gibt.
+- **Der Mac bleibt wach**, solange Agenten arbeiten; eine Einstellung hält ihn dauerhaft wach, für einen Mac, der deinen Squad laufen lässt.
 - **Kontext und Mac auf einen Blick.** Ein Ringdiagramm zeigt, was den Kontext eines Agenten füllt; der Computer-Tab zeigt Prozessor, Speicher und Temperatur live.
 - **Skills verknüpfen sich selbst.** Jeder Skill, den du in Claude Code oder Codex hast, ist ab dem ersten Start da und bleibt aktuell; neue oder geänderte Skills erscheinen von allein.
 - **Skills-Fenster aufgeräumt.** Suche, Filter nach Herkunft, eine Zeile pro Skill und ein Menü, um ihn im Finder zu zeigen oder wegzulassen.
@@ -66,4 +75,4 @@ Noch kein Download: Du baust diese Version selbst aus dem Quellcode auf `main`. 
 - Beim Schließen können Agenten im Hintergrund weiterlaufen
 - Routinen mit Testlauf und Ablaufprotokoll
 
-Quellen: [CHANGELOG.md auf main](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.md) für 0.2.1 und älter; der Teil In Entwicklung folgt der [CHANGELOG.md im Zweig iphone-app](https://github.com/fabianheimann5128/mochi-squad/blob/iphone-app/CHANGELOG.md).
+Quelle: [CHANGELOG.md auf main](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.de.md).

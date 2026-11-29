@@ -1,7 +1,7 @@
 ---
 title: The Context and Computer tabs
 summary: The right column shows what an agent is doing right now, what fills its context, and how your Mac is coping.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Open the right column

@@ -1,25 +1,25 @@
 ---
-title: Projects
-summary: A project is a folder your agents work in. Add more, switch between them, or remove one.
-app: 0.2.1
+title: Squads
+summary: A squad is a folder with its own coordinator and agents. Add more, switch between them, or remove one.
+app: 0.3.0
 ---
 
-## What a project is
+## What a squad is {#what-a-project-is}
 
-Every project is a folder on your Mac with its own coordinator, its own agents and its own squad chat. Agents may read everything inside their project folder. Only agents you allow may write there. See [Access levels](access-levels.md).
+Every squad works in a folder on your Mac and has its own coordinator, its own agents and its own squad chat. Agents may read everything inside their squad's folder. Only agents you allow may write there. See [Access levels](access-levels.md).
 
-## Switch, add or remove a project
+## Switch, add or remove a squad {#switch-add-or-remove-a-project}
 
-Click the project name at the top of the chat list. The menu shows:
+Click the squad name at the top of the chat list. The menu shows:
 
-- your projects, with a tick next to the open one,
-- **Add project folder …** to choose another folder,
+- your squads, with a tick next to the open one,
+- **Add squad …** to choose another folder,
 - **Show in Finder** to open the current folder,
-- **Remove project from Mochi Squad …**, when you have more than one project.
+- **Remove squad from Mochi Squad …**, when you have more than one squad.
 
-A new project gets its own coordinator as soon as you open it.
+A new squad gets its own coordinator as soon as you open it.
 
-Removing a project removes its agents and their routines from Mochi Squad. The folder and the chat histories stay on your Mac.
+Removing a squad removes its agents and their routines from Mochi Squad. The folder and the chat histories stay on your Mac.
 
 ## Which folders are allowed
 

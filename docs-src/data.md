@@ -1,7 +1,7 @@
 ---
 title: Where your data is
 summary: Mochi Squad keeps everything on your Mac and runs no server of its own. Here is what is stored where, what leaves your Mac, and how to reset.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## What leaves your Mac
@@ -10,8 +10,8 @@ app: 0.2.1
 - **Dictation** stays on the Mac where macOS offers on-device recognition; otherwise Apple processes the audio.
 - **Messengers**, if you connect them: what you write and what your squad answers there travels through Telegram or WhatsApp.
 
-> [!NOTE]
-> The next version adds two ways out, both described under [In development](in-development.md): the iPhone app reaches the Mac in your network and otherwise through your own private iCloud, end-to-end encrypted; and when a plan is used up, a chat can go on with another of your plans, which then receives the recent conversation word for word, also at the other provider; a switch to the other provider is always asked first.
+- **The iPhone app**, if you pair it: the iPhone talks to your Mac directly in the same Wi-Fi, end-to-end encrypted, with no Mochi Squad server in between. A copy you build yourself has no iCloud connection, so it works only in the same network. The iPhone keeps the recent conversation, the squad overview and your answers' receipts on the device. See [iPhone app](iphone-app.md).
+- **Another plan**, if an agent switches plans when one is used up: its latest conversation goes word for word to the company of the plan that takes over, which can be the other provider. A switch to the other provider is always asked first. See [When a plan is used up](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 
 ## Where it is stored
 
@@ -19,7 +19,7 @@ app: 0.2.1
 |---|---|
 | Settings, agents, routines, squad chat | `~/Library/Application Support/Mochi Squad/` |
 | Chat histories of the agents | with Claude Code (`~/.claude`) or Codex (`~/.codex`) |
-| Sign-in and histories of **extra** ChatGPT plans | `~/Library/Application Support/Mochi Squad/accounts/` |
+| Sign-in and histories of **extra** Claude and ChatGPT plans | `~/Library/Application Support/Mochi Squad/accounts/` |
 | Sign-in of your main subscriptions | in the respective program; Mochi Squad stores no credentials of them |
 | Mochi Memory | `~/Mochi Memory/` or the folder you chose, as Markdown notes |
 | Skills you added | `~/Library/Application Support/Mochi Squad/skills/`, with a copy for the agents in `~/Library/Caches/dev.mochisquad.app/skills/` |

@@ -38,7 +38,7 @@ So "your data never leaves your Mac" would be wrong. What is true: there is no e
 
 ## What is stored locally?
 
-For your records and for deletion requests, it helps to know what lives where. According to [files the app writes](/docs/files/), version 0.2.1 stores:
+For your records and for deletion requests, it helps to know what lives where. According to [files the app writes](/docs/files/), version 0.3.0 stores:
 
 | What | Where |
 |---|---|
@@ -83,7 +83,7 @@ Go through these points before an agent sees personal data, meaning anything tha
 An app cannot settle legal questions, but it can limit what an agent sees and does. In Mochi Squad you set this per agent ([access levels and the sandbox](/docs/access-levels/)):
 
 - **Read only:** the agent reads in the project and asks you in the chat when it needs more. A blank new agent starts here.
-- **Edit in project** (called "Edit in folder" in the next version): the agent may only write inside the project.
+- **Edit in the folder**: the agent may only write inside the project.
 - **Full access:** no sandbox, no confirmations. You switch it on deliberately, and routines never get it.
 
 With the first two levels, the agent runs in the sandbox of Claude Code or Codex, a walled-off environment. Mochi Squad sets it up so that the agent cannot read your credentials, the keychain or browser and mail data, among other places, and cannot reach local network services. One limit matters a lot for data protection, and [the security model](/docs/security/) states it plainly: every agent reads the whole project folder. The folder is your real data boundary. An agent that reads foreign web pages or files can also follow instructions hidden in them ("prompt injection"); its rights limit the damage but do not prevent it.

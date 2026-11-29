@@ -1,25 +1,25 @@
 ---
-title: Projekte
-summary: Ein Projekt ist ein Ordner, in dem deine Agenten arbeiten. Du kannst weitere Projekte hinzufügen, zwischen ihnen wechseln oder eins wieder entfernen.
-app: 0.2.1
+title: Squads
+summary: Ein Squad ist ein Ordner mit eigenem Koordinator und eigenen Agenten. Du kannst weitere Squads hinzufügen, zwischen ihnen wechseln oder einen wieder entfernen.
+app: 0.3.0
 ---
 
-## Was ein Projekt ist {#what-a-project-is}
+## Was ein Squad ist {#what-a-project-is}
 
-Jedes Projekt ist ein Ordner auf deinem Mac und hat einen eigenen Koordinator, eigene Agenten und einen eigenen Squad-Chat. Lesen dürfen alle Agenten alles in ihrem Projektordner, schreiben aber nur die, denen du es erlaubst. Wie das geht, steht unter [Zugriffsstufen](access-levels.md).
+Jeder Squad arbeitet in einem Ordner auf deinem Mac und hat einen eigenen Koordinator, eigene Agenten und einen eigenen Squad-Chat. Lesen dürfen alle Agenten alles im Ordner ihres Squads, schreiben aber nur die, denen du es erlaubst. Wie das geht, steht unter [Zugriffsstufen](access-levels.md).
 
-## Projekt wechseln, hinzufügen oder entfernen {#switch-add-or-remove-a-project}
+## Squad wechseln, hinzufügen oder entfernen {#switch-add-or-remove-a-project}
 
-Klick oben in der Chatliste auf den Namen des Projekts. Im Menü findest du:
+Klick oben in der Chatliste auf den Namen des Squads. Im Menü findest du:
 
-- deine Projekte, wobei das gerade geöffnete einen Haken hat,
-- **Projektordner hinzufügen …**, wenn du einen weiteren Ordner wählen willst,
-- **Im Finder zeigen**, um den aktuellen Ordner zu öffnen,
-- **Projekt aus Mochi Squad entfernen …**, sobald du mehr als ein Projekt hast.
+- deine Squads, wobei der gerade geöffnete einen Haken hat,
+- **Squad hinzufügen …**, wenn du einen weiteren Ordner wählen willst,
+- **Im Finder öffnen**, um den aktuellen Ordner zu öffnen,
+- **Squad aus Mochi Squad entfernen …**, sobald du mehr als einen Squad hast.
 
-Sobald du ein neues Projekt öffnest, bekommt es seinen eigenen Koordinator.
+Sobald du einen neuen Squad öffnest, bekommt er seinen eigenen Koordinator.
 
-Wenn du ein Projekt entfernst, verschwinden seine Agenten und deren Routinen aus Mochi Squad. Der Ordner selbst und die Chatverläufe bleiben auf deinem Mac erhalten.
+Wenn du einen Squad entfernst, verschwinden seine Agenten und deren Routinen aus Mochi Squad. Der Ordner selbst und die Chatverläufe bleiben auf deinem Mac erhalten.
 
 ## Welche Ordner erlaubt sind {#which-folders-are-allowed}
 

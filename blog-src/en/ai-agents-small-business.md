@@ -13,7 +13,7 @@ keywords: ai agents for small business, ai agent team, ai employees, ai agents f
 
 **In short:** An AI agent is an AI that doesn't just answer but works in your files itself: it reads documents, writes drafts, sorts folders and researches on the web. For a small business, the sensible start is a few well-defined jobs, such as weekly reports, quote drafts or meeting minutes, with a person checking every result before it leaves the building.
 
-*We build Mochi Squad. The examples refer to Mochi Squad 0.2.1, but the ideas apply to any agent built on Claude Code or Codex.*
+*We build Mochi Squad. The examples refer to Mochi Squad 0.3.0, but the ideas apply to any agent built on Claude Code or Codex.*
 
 ## Chatbot, AI agent, "AI employee": what's the difference?
 
@@ -30,10 +30,10 @@ Every job below names one of three access levels:
 | Level | What the agent may do | Good for |
 |---|---|---|
 | **Read only** | reads in the project folder, writes nothing | reviewing, summarising, answering in chat |
-| **Edit in project** | writes inside the project folder only, in a sandbox | drafts, reports, tidying folders |
+| **Edit in the folder** | writes inside the project folder only, in a sandbox | drafts, reports, tidying folders |
 | **Full access** | no sandbox, no confirmations, the whole Mac | rare exceptions only |
 
-A **sandbox** is a fenced-off area: the agent can't reach your passwords, your keychain or folders outside the project. A blank new agent starts on **Read only**, and full access is something you switch on deliberately. The details are in [access levels and the sandbox](/docs/access-levels/). In the next version the middle level is called "Edit in folder".
+A **sandbox** is a fenced-off area: the agent can't reach your passwords, your keychain or folders outside the project. A blank new agent starts on **Read only**, and full access is something you switch on deliberately. The details are in [access levels and the sandbox](/docs/access-levels/).
 
 ## 10 jobs with a ready-made first prompt
 
@@ -44,19 +44,19 @@ The prompts are examples; adjust folders and formats to your work.
 #### 1. Weekly report from exports
 
 - **Example prompt:** "Read every CSV file in `exports/week48`. Write a weekly report to `reports/week48.md`: three key figures compared with last week, anything unusual, open questions. Don't invent any numbers."
-- **Access:** Edit in project.
+- **Access:** Edit in the folder.
 - **A person checks:** two or three figures against the source. Set it up as an "At a time" routine and it runs every Friday on its own.
 
 #### 2. Drafts for the blog, newsletter and social media
 
 - **Example prompt:** "Turn `notes/trade-fair.md` into a newsletter draft of about 300 words and three short LinkedIn versions. Follow `style/tone.md`. Flag every statement that isn't in the notes."
-- **Access:** Edit in project.
+- **Access:** Edit in the folder.
 - **A person checks:** tone, facts and everything flagged. Your style guide can live in a [skill](/docs/skills/), an instruction file the agent picks up on its own when a task fits.
 
 #### 3. Competitor check
 
 - **Example prompt:** "Look at the pricing and news pages of the three companies in `competitors/list.md`. Note in `competitors/status.md` what has changed since last time, with link and date."
-- **Access:** Edit in project, plus the web. A Claude agent asks you in the chat before it searches; a routine needs the option "May search the web and read pages". Codex agents only search the web with full access, so use Claude here.
+- **Access:** Edit in the folder, plus the web. A Claude agent asks you in the chat before it searches; a routine needs the option "May search the web and read pages". Codex agents only search the web with full access, so use Claude here.
 - **A person checks:** the links. With "Only tell me when there is something new", a Monday routine stays silent when nothing changed.
 
 ### Sales
@@ -64,13 +64,13 @@ The prompts are examples; adjust folders and formats to your work.
 #### 4. Quote draft
 
 - **Example prompt:** "Using the enquiry in `enquiries/miller.txt`, the template `templates/quote.md` and `prices.csv`, write a quote draft. Use only items from the price list, and at the end list everything in the enquiry that is unclear."
-- **Access:** Edit in project.
+- **Access:** Edit in the folder.
 - **A person checks:** every item, every price, deadlines and commitments. A quote never goes out unchecked.
 
 #### 5. Lead research
 
 - **Example prompt:** "For the companies in `leads/list.csv`, research publicly available details: industry, rough size, website, one current topic. Write a table to `leads/research.md` with a source for each row. Leave a field empty if you can't find it."
-- **Access:** Edit in project, plus the web (Claude agent).
+- **Access:** Edit in the folder, plus the web (Claude agent).
 - **A person checks:** sources and how current they are. Stick to company details rather than profiles of private individuals; more in [AI agents and the GDPR](/blog/ai-agents-gdpr/).
 
 ### Office
@@ -78,19 +78,19 @@ The prompts are examples; adjust folders and formats to your work.
 #### 6. Sort and rename a folder
 
 - **Example prompt:** "Sort the files in `inbox/` into subfolders by client and year, and rename them as `YYYY-MM-DD_Client_Content`. Delete nothing. Log every rename in `inbox/log.md`."
-- **Access:** Edit in project; the folder must be inside the project.
+- **Access:** Edit in the folder; the folder must be inside the project.
 - **A person checks:** the log. Make a backup first. A "When a folder changes" routine then files new arrivals on its own.
 
 #### 7. Minutes from notes
 
 - **Example prompt:** "Turn `notes/meeting-11-28.md` into minutes: attendees, decisions, action items with owner and due date. Anything ambiguous goes under 'Open'."
-- **Access:** Edit in project.
+- **Access:** Edit in the folder.
 - **A person checks:** decisions and owners before the minutes go round.
 
 #### 8. Tidy up the invoice list
 
 - **Example prompt:** "Read `accounts/open-items.csv`. Sort by due date, flag everything more than 14 days overdue, and write a friendly reminder draft for each client to `drafts/reminders.md`."
-- **Access:** Edit in project; for an analysis in the chat only, **Read only** is enough.
+- **Access:** Edit in the folder; for an analysis in the chat only, **Read only** is enough.
 - **A person checks:** that the payment hasn't already arrived. You send the reminder yourself, and no agent ever triggers payments or bookings.
 
 ### Web and data
@@ -98,20 +98,20 @@ The prompts are examples; adjust folders and formats to your work.
 #### 9. Small website fixes
 
 - **Example prompt:** "In `website/`, the opening hours on the contact page are out of date. Put in the hours from `info/opening-hours.md`, check every page for broken internal links and show me each file you changed."
-- **Access:** Edit in project. In the sandbox the agent can't start a local test server; you open that yourself.
+- **Access:** Edit in the folder. In the sandbox the agent can't start a local test server; you open that yourself.
 - **A person checks:** the changes in a preview. Publishing stays with you.
 
 #### 10. Clean up a data export
 
 - **Example prompt:** "Clean `export/customers.csv`: remove duplicate rows, use YYYY-MM-DD dates, keep postcodes as text. Write the result to a new file, leave the original untouched and note how many rows you changed."
-- **Access:** Edit in project.
+- **Access:** Edit in the folder.
 - **A person checks:** row counts before and after, plus a few spot checks.
 
 ## Why a squad instead of one bot?
 
 One agent for everything soon loses the thread. Several agents with one role each work better, for example Mira as a researcher with web access, Otto as a writer for drafts and minutes, and Rita as a reviewer who only reads and checks the others' drafts for mistakes.
 
-Every project has a **coordinator**. Write to it when you're not sure who should handle something; it sees what everyone is working on and hands out tasks. In the [squad chat](/docs/team-chat/) you address one agent with `@Mira` and everyone with `@all`. Agents can bring each other in too, for instance Otto asking Rita for a review. In version 0.2.1 the entry in the app is still labelled "Team".
+Every project has a **coordinator**. Write to it when you're not sure who should handle something; it sees what everyone is working on and hands out tasks. In the [squad chat](/docs/team-chat/) you address one agent with `@Mira` and everyone with `@all`. Agents can bring each other in too, for instance Otto asking Rita for a review.
 
 On the go you can reach the coordinator through Telegram or WhatsApp (an unofficial link); your Mac has to be awake for that.
 
@@ -130,7 +130,7 @@ To budget realistically:
 
 ## What rules should a small business set?
 
-- **As little access as possible.** Read only first, then Edit in project. Never full access for agents that read foreign web pages or files. In Mochi Squad, routines never run with full access anyway.
+- **As little access as possible.** Read only first, then Edit in the folder. Never full access for agents that read foreign web pages or files. In Mochi Squad, routines never run with full access anyway.
 - **Drafts, not sending.** Anything that goes to clients, authorities or the public is sent by a person.
 - **Never automatic:** payments, promises to clients, contracts, deleting, publishing.
 - **Back up before the first tidy-up.**
@@ -146,7 +146,7 @@ To budget realistically:
 ## How to run a 30-day pilot
 
 1. **Week 1:** Create one agent on Read only and let it summarise a folder of documents.
-2. **Week 2:** Switch it to Edit in project, take one job from the list and set up a [routine](/docs/routines/) for it.
+2. **Week 2:** Switch it to Edit in the folder, take one job from the list and set up a [routine](/docs/routines/) for it.
 3. **Week 3:** Add a reviewer and let the two work together in the squad chat.
 4. **Week 4:** Take stock. Throughout the pilot, note which results you used as they were and which you corrected. That's the only way to know whether it pays off for you.
 

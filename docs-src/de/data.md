@@ -1,7 +1,7 @@
 ---
 title: Wo deine Daten liegen
 summary: Mochi Squad speichert alles auf deinem Mac und betreibt keinen eigenen Server. Hier steht, was wo liegt, was deinen Mac verlässt und wie du alles zurücksetzt.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Was deinen Mac verlässt {#what-leaves-your-mac}
@@ -10,8 +10,8 @@ app: 0.2.1
 - **Diktate** bleiben auf dem Mac, wo macOS die Spracherkennung direkt auf dem Gerät anbietet. Sonst verarbeitet Apple den Ton.
 - **Messenger**, falls du sie verbindest: Was du dort schreibst und was dein Squad dort antwortet, läuft über Telegram oder WhatsApp.
 
-> [!NOTE]
-> Die nächste Version bringt zwei weitere Wege, beide unter [In Entwicklung](in-development.md) beschrieben: Die iPhone-App erreicht den Mac im eigenen Netz und sonst über deine private iCloud, Ende-zu-Ende-verschlüsselt. Und wenn ein Abo aufgebraucht ist, kann ein Chat mit einem anderen deiner Abos weitergehen, das dann den jüngsten Teil des Gesprächs im Wortlaut bekommt, auch beim anderen Anbieter; ein Wechsel zum anderen Anbieter wird immer vorher gefragt.
+- **Die iPhone-App**, falls du sie koppelst: Im selben WLAN spricht das iPhone direkt mit deinem Mac, Ende-zu-Ende-verschlüsselt und ohne Server von Mochi Squad dazwischen. Eine selbst gebaute Kopie hat keine iCloud-Verbindung und funktioniert deshalb nur im selben Netz. Das iPhone speichert das letzte Gespräch, den Überblick über den Squad und die Belege zu deinen Antworten auf dem Gerät. Mehr dazu unter [iPhone-App](iphone-app.md).
+- **Ein anderes Abo**, falls ein Agent wechselt, wenn ein Abo aufgebraucht ist: Sein jüngstes Gespräch geht im Wortlaut an die Firma des übernehmenden Abos, und das kann der andere Anbieter sein. Ein Wechsel zum anderen Anbieter wird immer vorher gefragt. Mehr dazu unter [Wenn ein Abo aufgebraucht ist](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 
 ## Wo was gespeichert ist {#where-it-is-stored}
 

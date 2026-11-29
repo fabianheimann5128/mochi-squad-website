@@ -1,7 +1,7 @@
 ---
 title: Download and install
 summary: Get Mochi Squad onto your Mac. It takes a minute and needs no Terminal.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## What you need
@@ -23,7 +23,7 @@ Mochi Squad itself is free. It uses no API keys.
 The disk image is signed with the maintainer's Developer ID and notarized by Apple, so macOS opens it without warnings about an unknown developer.
 
 > [!NOTE]
-> The download is version **0.2.0**. These docs describe **0.2.1**, which you get today by building from source (below); it comes as the next download. Features still in development are listed under [In development](in-development.md).
+> The download is version **0.3.0**, the version these docs describe. It is the Mac app only. The iPhone app is not in the App Store; you build it yourself with Xcode, see [iPhone app](iphone-app.md).
 
 ## Check the download
 
@@ -47,7 +47,7 @@ cd mochi-squad
 ./setup.sh
 ```
 
-`setup.sh` checks the requirements, builds the app, puts it into `~/Applications/Mochi Squad.app` and opens it. The first build takes a few minutes. To update, quit the app, pull, and run `./setup.sh` again.
+The source code on `main` is version 0.3.0. `setup.sh` checks the requirements, builds the Mac app, puts it into `~/Applications/Mochi Squad.app` and opens it. The first build takes a few minutes. To update, quit the app, pull, and run `./setup.sh` again.
 
 > [!NOTE]
 > A copy you built yourself does not look for updates. Only the signed download does.

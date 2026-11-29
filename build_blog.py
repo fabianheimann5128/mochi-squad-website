@@ -33,7 +33,7 @@ import build_docs as D
 ROOT = D.ROOT
 SRC = ROOT / "blog-src"
 SITE, DMG, REPO = D.SITE, D.DMG, D.REPO
-APP_VERSION = "0.2.0"  # the signed download behind DMG
+APP_VERSION = "0.3.0"  # the signed download behind DMG
 AUTHOR = {"name": "Fabian Heimann", "github": "https://github.com/fabianheimann5128", "slug": "fabian-heimann"}
 PERSON_ID = f"{SITE}/blog/authors/{AUTHOR['slug']}/#person"
 

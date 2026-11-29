@@ -1,7 +1,7 @@
 ---
 title: Security model
 summary: What Mochi Squad protects, what it does not, and how to report a vulnerability. The full text is in SECURITY.md.
-app: 0.2.1
+app: 0.3.0
 ---
 
 This page is a summary. The complete, binding description is [SECURITY.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/SECURITY.md) in the repository.
@@ -12,7 +12,7 @@ Please do not open a public issue. Use **Report a vulnerability** under the *Sec
 
 ## In short
 
-- **Sandbox by default.** Agents with **Read only** or **Edit in project** run in the sandbox of Claude Code or Codex. They cannot read your credentials, write outside the project, change program settings or Git hooks in the project, or reach local network ports. If the sandbox cannot start, the program quits.
+- **Sandbox by default.** Agents with **Read only** or **Edit in the folder** run in the sandbox of Claude Code or Codex. They cannot read your credentials, write outside the project, change program settings or Git hooks in the project, or reach local network ports. If the sandbox cannot start, the program quits.
 - **Full access and computer use are opt-in.** They turn the protections off for that agent. Routines never get them.
 - **Questions come to you.** When a program asks before acting, you decide with a card in the chat. Before an answer is sent, the app checks that the question is still the same.
 - **No credentials.** Mochi Squad stores no passwords or tokens of your subscriptions. The Telegram token sits in your keychain.

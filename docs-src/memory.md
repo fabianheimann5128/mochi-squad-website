@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Your agents remember lasting facts about you and your projects. You see every line, and you can correct or forget it.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## How it works
@@ -15,13 +15,13 @@ Open the memory with the brain in the icon bar (**Mochi Memory: what your agents
 ## What is in it
 
 - **About you**: facts about you. Every agent in every project gets them.
-- **Projects**: one note per project. Only that project's agents get it.
+- **Squads**: one note per squad. Only that squad's agents get it.
 
 Each line shows who saved it and when: *Learned by Mira* or *Added by you*. Lines saved today are marked **new**.
 
 ## Add something yourself
 
-Choose **About you** or a project, type in the field and click **Remember** (or press Return). One entry is one short sentence of up to 400 characters.
+Choose **About you** or a squad, type in the field and click **Remember** (or press Return). One entry is one short sentence of up to 400 characters.
 
 ## Correct or forget
 
@@ -34,13 +34,18 @@ Agents notice the change at their next start.
 
 ## Notes on your Mac, and Obsidian
 
-The notes are plain Markdown files in `~/Mochi Memory`: one called *About me* and one per project. You can open and edit them in any editor.
+The notes are plain Markdown files in `~/Mochi Memory`: one called *About me* and one per squad. You can open and edit them in any editor. **Change folder …** at the bottom of the memory window moves them to another folder. Only Mochi notes move; your other files stay where they are.
 
-- Click **Change folder …** to move them, for example into your Obsidian vault. If you pick the vault itself, Mochi Squad uses a folder *Mochi Squad* inside it. Only Mochi notes move; your other notes stay where they are.
-- **Open in Obsidian** appears when Obsidian is installed. It opens the note if the folder is inside a vault, otherwise the folder in Finder.
+### Connect to Obsidian {#connect-to-obsidian}
 
-> [!NOTE]
-> In the next version this becomes **Connect to Obsidian**: the app finds your vault by itself and uses a folder *Mochi Memory* inside it, and a switch decides whether agents may read your other notes there (read only). See [In development](in-development.md).
+When Obsidian is installed, **Connect to Obsidian** (next to the folder at the bottom) finds the vaults Obsidian knows on your Mac (a vault is an Obsidian notes folder). With several, you choose one. The memory then moves into a folder **Mochi Memory** inside the vault, and **View in Obsidian** opens it there.
+
+A switch, off by default, decides whether agents may read your other notes in that vault (**Agents may read my other notes in …**):
+
+- **Off:** agents that are not on full access can neither read nor change the vault.
+- **On:** they can read it, never change it.
+- The memory folder itself stays locked either way; agents save through the app.
+- A change applies from each agent's next start. An agent with full access is not limited by the switch.
 
 Each line in a note looks like `- text · author · 2026-11-27`.
 

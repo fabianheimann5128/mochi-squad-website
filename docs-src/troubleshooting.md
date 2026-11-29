@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting
 summary: What to do when something does not work. Find your problem by the message you see.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Signing in
@@ -54,7 +54,7 @@ Wait a few seconds and send the message again.
 
 A sandboxed agent is meant to fail at some things. If an agent says it is not allowed to do something:
 
-- **It cannot change a file in the project.** Its level is **Read only**. Switch it to **Edit in project**. See [Access levels](access-levels.md).
+- **It cannot change a file in the project.** Its level is **Read only**. Switch it to **Edit in the folder**. See [Access levels](access-levels.md).
 - **`git init`, `git remote add` or a change to `.git/config` fails.** The sandbox locks Git settings and hooks on purpose. Run the command yourself.
 - **It cannot start a development server or run tests that open a port.** Local ports are closed. Start the server yourself, or give the agent full access for this.
 - **It cannot read a file outside the project**, or in `~/.ssh`, `~/Library/Application Support` and similar places. That is the sandbox protecting your credentials.

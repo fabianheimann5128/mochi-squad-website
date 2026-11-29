@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Deine Agenten merken sich dauerhafte Dinge über dich und deine Projekte. Du siehst jede Zeile und kannst sie korrigieren oder vergessen lassen.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## So funktioniert es {#how-it-works}
@@ -15,13 +15,13 @@ Das Gedächtnis öffnest du mit dem Gehirn in der Symbolleiste (**Mochi Memory: 
 ## Was drinsteht {#what-is-in-it}
 
 - **Über dich**: Dinge über dich. Die bekommt jeder Agent in jedem Projekt.
-- **Projekte**: eine Notiz pro Projekt. Die bekommen nur die Agenten dieses Projekts.
+- **Squads**: eine Notiz pro Squad. Die bekommen nur die Agenten dieses Squads.
 
 Bei jeder Zeile steht, wer sie wann gespeichert hat: *Gelernt von Mira* oder *Von dir eingetragen*. Zeilen von heute sind mit **neu** markiert.
 
 ## Selbst etwas eintragen {#add-something-yourself}
 
-Wähl **Über dich** oder ein Projekt, schreib in das Feld und klick auf **Merken** (oder drück Return). Ein Eintrag ist ein kurzer Satz mit bis zu 400 Zeichen.
+Wähl **Über dich** oder einen Squad, schreib in das Feld und klick auf **Merken** (oder drück Return). Ein Eintrag ist ein kurzer Satz mit bis zu 400 Zeichen.
 
 ## Korrigieren oder vergessen {#correct-or-forget}
 
@@ -34,13 +34,18 @@ Die Agenten bemerken die Änderung bei ihrem nächsten Start.
 
 ## Notizen auf deinem Mac und Obsidian {#notes-on-your-mac-and-obsidian}
 
-Die Notizen sind einfache Markdown-Dateien in `~/Mochi Memory`: eine namens *About me* und eine pro Projekt. Du kannst sie in jedem Editor öffnen und bearbeiten.
+Die Notizen sind einfache Markdown-Dateien in `~/Mochi Memory`: eine namens *About me* und eine pro Squad. Du kannst sie in jedem Editor öffnen und bearbeiten. Mit **Ordner ändern …** unten im Memory-Fenster verschiebst du sie in einen anderen Ordner. Es ziehen nur die Mochi-Notizen um, deine übrigen Dateien bleiben, wo sie sind.
 
-- Mit **Ordner ändern …** verschiebst du sie, zum Beispiel in deinen Obsidian-Notizordner (Vault). Wählst du den Vault selbst aus, legt Mochi Squad darin einen Ordner *Mochi Squad* an. Es ziehen nur die Mochi-Notizen um, deine übrigen Notizen bleiben, wo sie sind.
-- **In Obsidian öffnen** erscheint, wenn Obsidian installiert ist. Liegt der Ordner in einem Vault, öffnet es die Notiz, sonst den Ordner im Finder.
+### Mit Obsidian verbinden {#connect-to-obsidian}
 
-> [!NOTE]
-> In der nächsten Version wird daraus **Mit Obsidian verbinden**: Die App findet deinen Vault von selbst und nutzt darin einen Ordner *Mochi Memory*, und ein Schalter legt fest, ob Agenten deine übrigen Notizen dort lesen dürfen (nur lesen). Mehr dazu unter [In Entwicklung](in-development.md).
+Ist Obsidian installiert, findet **Mit Obsidian verbinden** (unten neben dem Ordner) die Obsidian-Notizordner (Vaults), die Obsidian auf deinem Mac kennt. Gibt es mehrere, wählst du einen aus. Das Gedächtnis zieht dann in einen Ordner **Mochi Memory** in diesem Vault um, und **In Obsidian ansehen** öffnet es dort.
+
+Ein Schalter, der anfangs aus ist, legt fest, ob Agenten deine übrigen Notizen in diesem Vault lesen dürfen (**Agenten dürfen meine anderen Notizen in … lesen**):
+
+- **Aus:** Agenten ohne Vollzugriff können den Vault weder lesen noch ändern.
+- **An:** Sie können ihn lesen, aber nie ändern.
+- Der Gedächtnis-Ordner selbst bleibt in beiden Fällen gesperrt. Agenten speichern über die App.
+- Eine Änderung gilt für jeden Agenten ab seinem nächsten Start. Einen Agenten mit Vollzugriff schränkt der Schalter nicht ein.
 
 Jede Zeile in einer Notiz sieht so aus: `- text · author · 2026-11-27`.
 

@@ -38,7 +38,7 @@ Der Satz „Die Daten verlassen nie den Mac“ wäre also falsch. Richtig ist: E
 
 ## Was liegt lokal auf dem Mac?
 
-Für dein Verzeichnis und für Löschanfragen hilft es zu wissen, was wo liegt. Laut [Dateien, die die App anlegt](/docs/de/files/) gilt in Version 0.2.1:
+Für dein Verzeichnis und für Löschanfragen hilft es zu wissen, was wo liegt. Laut [Dateien, die die App anlegt](/docs/de/files/) gilt in Version 0.3.0:
 
 | Was | Wo |
 |---|---|
@@ -83,7 +83,7 @@ Diese Punkte solltest du durchgehen, bevor ein Agent personenbezogene Daten sieh
 Eine App löst keine Rechtsfragen, kann aber begrenzen, was ein Agent sieht und tut. In Mochi Squad legst du das je Agent fest ([Zugriffsstufen und Sandbox](/docs/de/access-levels/)):
 
 - **Nur lesen:** Der Agent liest im Projekt und fragt dich im Chat, wenn er mehr braucht. Mit dieser Stufe startet ein leerer neuer Agent.
-- **Im Projekt ändern** (in der nächsten Version „Im Ordner ändern“): Der Agent darf nur innerhalb des Projekts schreiben.
+- **Im Ordner ändern**: Der Agent darf nur innerhalb des Projekts schreiben.
 - **Vollzugriff:** keine Sandbox, keine Rückfragen. Diese Stufe schaltest du nur bewusst ein, Routinen bekommen sie nie.
 
 Bei den ersten beiden Stufen läuft der Agent in der Sandbox von Claude Code oder Codex, einer abgeschotteten Umgebung. Mochi Squad stellt sie so ein, dass er unter anderem deine Zugangsdaten, den Schlüsselbund, Browser- und Mail-Daten nicht lesen und keine lokalen Netzwerkdienste erreichen kann. Wichtig für den Datenschutz ist eine Grenze, die [das Sicherheitsmodell](/docs/de/security/) offen nennt: Jeder Agent liest den ganzen Projektordner. Der Ordner ist also deine eigentliche Datengrenze. Außerdem kann ein Agent, der fremde Webseiten oder Dateien liest, versteckten Anweisungen darin folgen („Prompt Injection“); die Rechte begrenzen den Schaden, verhindern das aber nicht.

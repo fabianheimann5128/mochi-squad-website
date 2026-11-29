@@ -1,14 +1,14 @@
 ---
 title: Abo-Verbrauch
 summary: Sieh nach, wie viel deine Agenten von deinen Claude- und ChatGPT-Abos verbraucht haben, und lass dich warnen, bevor dich ein Limit überrascht.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Die Anzeige {#the-gauge}
 
 Die runde Anzeige unten in der Symbolleiste zeigt den höchsten Verbrauch über alle deine Abos. Ab 80 % wechselt sie die Farbe, ab 95 % noch einmal.
 
-Ein Klick darauf öffnet **Abo-Verbrauch**. Für jedes Abo (Claude, ChatGPT und jedes weitere ChatGPT-Abo) siehst du zwei Balken, jeweils mit der Zeit, zu der er wieder bei null beginnt:
+Ein Klick darauf öffnet **Abo-Verbrauch**. Für jedes Abo (Claude, ChatGPT und jedes weitere Claude- oder ChatGPT-Abo, auch eines, das nur Routinen nutzen) siehst du zwei Balken, jeweils mit der Zeit, zu der er wieder bei null beginnt:
 
 - **5 Stunden**: das Fünf-Stunden-Limit,
 - **Woche**: das Wochenlimit.
@@ -30,4 +30,4 @@ Auch der [Tab Kontext](context-and-computer.md) jedes Agenten zeigt das 5-Stunde
 
 - Gib einfachen Agenten ein leichteres Modell (Sonnet oder Haiku). Mehr dazu unter [Agenten](agents.md#models).
 - [Räum lange Chats auf](tidy-up.md).
-- Verteil Codex-Agenten auf [mehrere ChatGPT-Abos](chatgpt-plans.md).
+- Verteil Agenten auf [mehrere Abos](chatgpt-plans.md) und leg fest, was passiert, [wenn ein Abo aufgebraucht ist](chatgpt-plans.md#go-on-when-a-plan-is-used-up).

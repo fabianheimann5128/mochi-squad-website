@@ -1,7 +1,7 @@
 ---
 title: Der erste Start
 summary: Wenn du Mochi Squad zum ersten Mal öffnest, richtet sich die App in drei kurzen Schritten ein. Hier erfährst du, was dich bei jedem Schritt erwartet.
-app: 0.2.1
+app: 0.3.0
 ---
 
 ## Apples Befehlszeilenwerkzeuge {#apples-command-line-tools}
@@ -22,11 +22,11 @@ Falls du Apples Fenster versehentlich geschlossen hast, klick auf **Installation
 
 Klick dann auf **Weiter**.
 
-## Schritt 2: dein erstes Projekt {#step-2-your-first-project}
+## Schritt 2: dein erster Squad {#step-2-your-first-project}
 
-Agenten arbeiten immer in einem bestimmten Ordner. Das kann ein Programmierprojekt sein, eine Sammlung von Texten oder alles andere, was du möchtest. Mochi Squad schlägt dir `~/Mochi Squad` vor und legt den Ordner für dich an. Wenn du lieber einen anderen nehmen willst, klick auf den Ordner.
+Jeder Squad arbeitet in einem Ordner. Das kann Code sein, eine Sammlung von Texten oder alles andere, was du möchtest. Weitere Squads kannst du später hinzufügen. Mochi Squad schlägt dir `~/Mochi Squad` vor und legt den Ordner für dich an. Wenn du lieber einen anderen nehmen willst, klick auf den Ordner.
 
-Ein paar Ordner sind tabu, zum Beispiel dein ganzer Benutzerordner oder `~/Library`. Mehr dazu unter [Projekte](first-project.md#which-folders-are-allowed).
+Ein paar Ordner sind tabu, zum Beispiel dein ganzer Benutzerordner oder `~/Library`. Mehr dazu unter [Squads](first-project.md#which-folders-are-allowed).
 
 Klick dann auf **Weiter**.
 
@@ -42,14 +42,18 @@ Hier siehst du je eine Zeile für **Claude Code** und für **Codex**, und jede z
 
 Ein Programm reicht völlig. Solange dieser Schritt offen ist, schaut Mochi Squad alle paar Sekunden nach. Wenn du also jetzt ein Programm installierst oder dich anmeldest, erscheint das ganz von selbst. Ist nur Codex installiert, nutzt dein Koordinator Codex.
 
-Wenn das Symbol im Dock bleiben soll, lass **Mochi Squad im Dock behalten** angehakt. Klick dann auf **Los geht's**.
+Wenn das Symbol im Dock bleiben soll, lass **Mochi Squad im Dock behalten** angehakt. Klick dann auf **Weiter**.
+
+## Schritt 4: Mochi auf deinem Handy {#step-4-mochi-on-your-phone}
+
+Dieser Schritt bietet dir die [iPhone-App](iphone-app.md) (die du selbst mit Xcode baust), Telegram und WhatsApp an. Einrichten kannst du sie auch später in den Einstellungen unter **Dein Handy**. Klick dann auf **Los geht's**.
 
 ## Was du danach siehst {#what-you-see-next}
 
 Jetzt öffnet sich das Hauptfenster, und dein Koordinator ist schon ausgewählt. Von links nach rechts siehst du:
 
 - **Die Symbolleiste** mit diesen Knöpfen: neuer Agent, Prozesse, Konnektoren, Skills und Mochi Memory. Weiter unten folgen dein Abo-Verbrauch, Was ist neu, Feedback und ein Knopf mit deinem Anfangsbuchstaben, der die Einstellungen öffnet.
-- **Die Chatliste**: ganz oben das Projektmenü, darunter der Squad-Chat, deine Agenten und **Weitere Chats**.
+- **Die Chatliste**: ganz oben das Squad-Menü und das Archiv-Symbol, darunter der Squad-Chat, deine Agenten und **Weitere Chats**.
 - **Den Chat** mit dem Agenten, den du gerade ausgewählt hast.
 - **Die rechte Spalte** mit den Tabs **Computer**, **Routinen** und **Kontext**. In einem breiten Fenster ist sie immer zu sehen, in einem schmalen blendest du sie bei Bedarf ein.
 

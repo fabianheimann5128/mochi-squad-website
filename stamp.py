@@ -1,5 +1,5 @@
-#!/usr/bin/python3
-"""Stamps the pages with a version of each stylesheet and script, so a browser or CDN never pairs a new page with old files.
+#!/usr/bin/env python3
+"""Stamps the pages with a version of each stylesheet, script and chrome image, so a browser or CDN never pairs a new page with old files.
 
 Run before every push (after python3 build_docs.py):  python3 stamp.py
 """
@@ -8,7 +8,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-ASSETS = ["styles.css", "app.js", "mochi.js", "docs.css", "docs.js"]
+# Scripts and styles, and the images every page shows in its chrome (logo, lockup, icon), so a phone never keeps an old logo.
+ASSETS = ["styles.css", "app.js", "mochi.js", "docs.css", "docs.js", "logo.svg", "logo-lockup.svg", "app-icon.png", "favicon.svg"]
 
 
 def version(name):

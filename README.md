@@ -19,7 +19,9 @@ python3 build_docs.py   # writes docs/ and docs/search.json
 python3 stamp.py        # always last, before every push
 ```
 
+Both scripts need Python 3.9 or newer and nothing else; the `python3` that comes with macOS is enough.
+
 `mochi.js` draws the 2D Mochis; outline and lighting follow the app's avatar, adapted from Rakazo (Apache-2.0).
 
 Bundled so that the page loads nothing from other servers: three.js r160 (MIT, `vendor/THREE-LICENSE`) and the
-Geist typefaces by Vercel (SIL Open Font License 1.1).
+Geist typefaces by Vercel (SIL Open Font License 1.1, full text with the copyright notice in `fonts/OFL.txt`).

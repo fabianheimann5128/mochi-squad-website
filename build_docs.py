@@ -1,7 +1,9 @@
-#!/usr/bin/python3
+#!/usr/bin/env python3
 """Builds the docs at /docs/ (English) and /docs/de/ (German) from the Markdown sources in docs-src/.
 
     python3 build_docs.py      # then python3 stamp.py, as before every push
+
+Needs Python 3.9 or newer (the python3 that comes with macOS is enough), standard library only.
 
 Standard library only. The sources use a small, plain subset of Markdown:
 headings (## and ###), paragraphs, lists (two levels), tables, fenced code,
@@ -52,6 +54,7 @@ LANGS = {
         "placeholder": "Search titles and headings", "empty": "Nothing found. Try another word.",
         "overview": "Overview", "toc": "On this page", "prev": "Previous", "next": "Next", "pager": "Previous and next page",
         "version": "Docs for version", "home_link": "Home", "legal": "Legal notice", "privacy": "Privacy",
+        "legal_url": "/impressum.html", "privacy_url": "/datenschutz.html", "og_alt": "The Mochi Squad logo: three round Mochis above the words mochi squad, on black",
         "switch": ("DE", "Deutsch"),
     },
     "de": {
@@ -63,6 +66,7 @@ LANGS = {
         "placeholder": "Titel und Überschriften durchsuchen", "empty": "Nichts gefunden. Versuch es mit einem anderen Wort.",
         "overview": "Übersicht", "toc": "Auf dieser Seite", "prev": "Zurück", "next": "Weiter", "pager": "Vorherige und nächste Seite",
         "version": "Doku für Version", "home_link": "Startseite", "legal": "Impressum", "privacy": "Datenschutz",
+        "legal_url": "/de/impressum.html", "privacy_url": "/de/datenschutz.html", "og_alt": "Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz",
         "switch": ("EN", "English"),
     },
 }
@@ -249,7 +253,8 @@ def render_list(lines, i, indent=0):
         i += 1
     tag = "ol" if ordered else "ul"
     body = "".join(f"<li>{inline(' '.join(text))}{''.join(subs)}</li>" for text, subs in items)
-    return f'<{tag}{" class=\"steps\"" if ordered and indent == 0 else ""}>{body}</{tag}>', i
+    steps = ' class="steps"' if ordered and indent == 0 else ""
+    return f"<{tag}{steps}>{body}</{tag}>", i
 
 
 # ---------- page ----------
@@ -274,7 +279,8 @@ def sidebar(parts, pages, current):
     for part in parts:
         links = "".join(f"<li>{page_link(s, pages, current)}</li>" for s in part["pages"])
         blocks.append(f'<div class="side-part"><p>{html.escape(part_title(part["title"]))}</p><ul>{links}</ul></div>')
-    home = f'<a class="side-home" href="{L("base")}"{" aria-current=\"page\"" if current == "index" else ""}>{L("overview")}</a>'
+    cur = ' aria-current="page"' if current == "index" else ""
+    home = f'<a class="side-home" href="{L("base")}"{cur}>{L("overview")}</a>'
     return home + "".join(blocks)
 
 
@@ -328,6 +334,15 @@ def page_html(slug, page, parts, pages, order):
 <meta property="og:description" content="{html.escape(meta['summary'])}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{url_of(slug)}">{locale}
+<meta property="og:image" content="{SITE}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{L("og_alt")}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(full_title)}">
+<meta name="twitter:description" content="{html.escape(meta['summary'])}">
+<meta name="twitter:image" content="{SITE}/og-image.png">
+<meta name="twitter:image:alt" content="{L("og_alt")}">
 <link rel="canonical" href="{SITE}{url_of(slug)}">{hreflang}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
@@ -363,7 +378,7 @@ def page_html(slug, page, parts, pages, order):
     <nav class="pager" aria-label="{L("pager")}">{pager(prev_slug, L("prev"), "prev")}{pager(next_slug, L("next"), "next")}</nav>
     <footer class="foot dfoot">
       <span><img src="/logo.svg" alt=""> mochi squad · {L("version")} {html.escape(meta['app'])}</span>
-      <span><a href="{home}">{L("home_link")}</a><a href="{base}">{L("docs")}</a><a href="{REPO}">GitHub</a><a href="/impressum.html">{L("legal")}</a><a href="/datenschutz.html">{L("privacy")}</a></span>
+      <span><a href="{home}">{L("home_link")}</a><a href="{base}">{L("docs")}</a><a href="{REPO}">GitHub</a><a href="{L("legal_url")}">{L("legal")}</a><a href="{L("privacy_url")}">{L("privacy")}</a></span>
     </footer>
   </main>
   {toc_html}
@@ -439,7 +454,12 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir()
     english = build("en", parts, None)
-    build("de", parts, english)
+    german = build("de", parts, english)
+    for slug in sorted(TRANSLATED):
+        en = {a for _, _, a in english[slug]["heads"]}
+        de = {a for _, _, a in german[slug]["heads"]}
+        if en != de:
+            print(f"warning: {slug}: anchors differ between the languages: only en {sorted(en - de)}, only de {sorted(de - en)}")
 
 
 if __name__ == "__main__":

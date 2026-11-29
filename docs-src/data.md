@@ -8,13 +8,13 @@ app: 0.2.1
 
 - **Your tasks and the files your agents read** go to Anthropic or OpenAI, through Claude Code or Codex, exactly as when you use those programs directly.
 - **Dictation** stays on the Mac where macOS offers on-device recognition; otherwise Apple processes the audio.
-- **Messengers**, if you connect them: what you write and what your team answers there travels through Telegram or WhatsApp.
+- **Messengers**, if you connect them: what you write and what your squad answers there travels through Telegram or WhatsApp.
 
 ## Where it is stored
 
 | What | Where |
 |---|---|
-| Settings, agents, routines, team chat | `~/Library/Application Support/Mochi Squad/` |
+| Settings, agents, routines, squad chat | `~/Library/Application Support/Mochi Squad/` |
 | Chat histories of the agents | with Claude Code (`~/.claude`) or Codex (`~/.codex`) |
 | Sign-in and histories of **extra** ChatGPT plans | `~/Library/Application Support/Mochi Squad/accounts/` |
 | Sign-in of your main subscriptions | in the respective program; Mochi Squad stores no credentials of them |
@@ -34,6 +34,6 @@ app: 0.2.1
 3. Delete the folder `~/Library/Application Support/Mochi Squad`.
 4. If you created routines, delete the files `~/Library/LaunchAgents/dev.mochisquad.app.routine.*.plist`.
 
-This removes settings, agents, routines and the team chat. It also removes the sign-ins **and chat histories of extra ChatGPT plans** and the WhatsApp session, because they live in that folder.
+This removes settings, agents, routines and the squad chat. It also removes the sign-ins **and chat histories of extra ChatGPT plans** and the WhatsApp session, because they live in that folder.
 
 What stays: the histories of your main Claude and ChatGPT sign-ins, the files you attached in your projects, and your Mochi Memory notes.

@@ -6,12 +6,12 @@ app: 0.2.1
 
 ## How it works
 
-Both are set up in [Settings](settings.md) under **Messengers**. A messenger connects your phone with the team chat of one project. You talk to the coordinator only; it reaches the other agents for you.
+Both are set up in [Settings](settings.md) under **Messengers**. A messenger connects your phone with the squad chat of one project. You talk to the coordinator only; it reaches the other agents for you.
 
 - Only the coordinator's answers and the app's notices go back to your phone. Other agents' lines stay in the app.
 - Answers follow you for 30 minutes after your last message from the phone.
 - Routine results, plan warnings and [keyword starts](routines.md#keyword) also reach your phone.
-- With more than one project, choose which one under **Team chat of**.
+- With more than one project, choose which one under **Squad chat of**.
 - The messenger can read text only. Send pictures and files in the app.
 
 Both need Mochi Squad open on your Mac, and the Mac awake.
@@ -27,7 +27,7 @@ Telegram uses a bot you create yourself. This is Telegram's official bot interfa
 5. Press **Start** in the chat with your bot.
 6. The window shows your account. Click **Yes, link it**.
 
-From now on only this account can write to your team. Messages from anyone else are ignored.
+From now on only this account can write to your squad. Messages from anyone else are ignored.
 
 The token is kept in your Mac's keychain. Mochi Squad asks Telegram for new messages itself; there is no server and no public address.
 

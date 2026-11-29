@@ -49,7 +49,7 @@ Leave **Keep Mochi Squad in the Dock** ticked if you want the icon to stay in yo
 The main window opens with your coordinator selected. From left to right:
 
 - **The icon bar**: new agent, processes, connectors, skills, Mochi Memory, and at the bottom your plan usage, what's new, feedback and your initial for Settings.
-- **The chat list**: the project menu at the top, the team chat, your agents and **More chats**.
+- **The chat list**: the project menu at the top, the squad chat, your agents and **More chats**.
 - **The chat** with the selected agent.
 - **The right column** with the tabs **Computer**, **Routines** and **Context**. It appears on wide windows; on narrow ones you open it on demand.
 

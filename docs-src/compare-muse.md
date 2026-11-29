@@ -10,7 +10,7 @@ Muse is Meta's personal AI agent for everyday tasks: it writes emails, books tra
 
 | | Mochi Squad | Muse |
 |---|---|---|
-| Made for | A team of agents for your projects: code, research, texts, routines | One personal assistant for everyday tasks |
+| Made for | A squad of agents for your projects: code, research, texts, routines | One personal assistant for everyday tasks |
 | Where agents work | On your Mac, in your folders | In a secure virtual machine on Meta's servers |
 | Models | Claude Code or Codex, chosen per agent | Meta's own model, Muse Spark |
 | Cost | Free; you bring your Claude or ChatGPT plan | Free tier; paid plans for more |
@@ -27,7 +27,7 @@ Muse is Meta's personal AI agent for everyday tasks: it writes emails, books tra
 
 ## Where Mochi Squad is different
 
-- **A team, not one assistant.** Several named agents with their own jobs, a coordinator and a squad chat. See [Meet the coordinator](meet-the-coordinator.md).
+- **A squad, not one assistant.** Several named agents with their own jobs, a coordinator and a squad chat. See [Meet the coordinator](meet-the-coordinator.md).
 - **Your files stay on your Mac,** and no part of the work runs on Meta's servers.
 - **You choose the models** and use the plan you already have.
 - **Open source,** so you can read what the app does.

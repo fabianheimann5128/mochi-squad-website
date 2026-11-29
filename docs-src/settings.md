@@ -13,7 +13,7 @@ Open Settings with the round button with your initial at the bottom of the icon 
 | **Language** | **English** or **Deutsch** for the interface. Agents answer in whatever language you write to them. |
 | **Agent programs** | Claude Code and Codex: installed or not, signed in or not, with **Sign in** or **Guide**. See [Signing in](sign-in.md). |
 | **More ChatGPT plans** | Extra ChatGPT plans for Codex agents. See [Several ChatGPT plans](chatgpt-plans.md). |
-| **Messengers** | Telegram and WhatsApp, with **Set up** or **Manage**, and with more than one project **Team chat of**. See [Telegram and WhatsApp](messengers.md). |
+| **Messengers** | Telegram and WhatsApp, with **Set up** or **Manage**, and with more than one project **Squad chat of**. See [Telegram and WhatsApp](messengers.md). |
 | **This Mac** | **Keep this Mac awake while Mochi Squad is open**. See [Keeping the Mac awake](keep-awake.md). |
 | **Keep in Dock** | Adds Mochi Squad to your Dock. Greyed out when it is already there. |
 | **Show data in Finder** | Opens the app's data folder. See [Where your data is](data.md). |

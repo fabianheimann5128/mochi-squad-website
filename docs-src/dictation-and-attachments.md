@@ -12,7 +12,7 @@ app: 0.2.1
 
 The first time, macOS asks to allow Mochi Squad the microphone and speech recognition. If you said no, allow it in System Settings › Privacy & Security.
 
-Recording ends when you send, when you press stop, and as soon as the app goes to the background. Dictation works in agent chats and in the team chat.
+Recording ends when you send, when you press stop, and as soon as the app goes to the background. Dictation works in agent chats and in the squad chat.
 
 Where macOS offers on-device recognition, the audio stays on your Mac. Otherwise Apple processes it.
 

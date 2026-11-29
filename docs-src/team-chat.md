@@ -1,12 +1,12 @@
 ---
-title: Team chat and @mentions
-summary: Write to the whole team in one place. A mention decides who answers.
+title: Squad chat and @mentions
+summary: Write to your whole squad in one place. A mention decides who answers.
 app: 0.2.1
 ---
 
-## Open the team chat
+## Open the squad chat {#open-the-team-chat}
 
-Click **Team** at the top of the chat list. It appears as soon as the project has an agent besides the coordinator.
+Click **Squad** at the top of the chat list. It appears as soon as the project has an agent besides the coordinator.
 
 ## Who answers
 
@@ -16,11 +16,11 @@ Click **Team** at the top of the chat list. It appears as soon as the project ha
 | `@Mira` | the agent called Mira |
 | `@all` | everyone in the project |
 
-The chips above the input field insert a mention for you. Everyone in the team chat sees the recent conversation and can bring in colleagues on their own.
+The chips above the input field insert a mention for you. Everyone in the squad chat sees the recent conversation and can bring in colleagues on their own.
 
 ## How agents bring each other in
 
-Agents can mention a colleague in the team chat, or send one a message with the [post command](post-command.md). The answer arrives as a new message in the sender's chat.
+Agents can mention a colleague in the squad chat, or send one a message with the [post command](post-command.md). The answer arrives as a new message in the sender's chat.
 
 Some limits keep this from running in circles:
 

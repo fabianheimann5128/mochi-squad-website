@@ -26,7 +26,7 @@ Not a download yet: build it from source on `main`. The current download is 0.2.
 - **Mochi Memory.** Your agents remember lasting facts about you and your projects and know them from their next start. Plain notes you can correct in the app or open in Obsidian.
 - **Plan usage at a glance.** A gauge in the left bar shows how much of your Claude and ChatGPT plans is used; at 80 % and 95 % you get a warning, also on your phone.
 - **Routines that only speak up when it matters.** Run every few hours or when a folder changes, report as a notification and on Telegram or WhatsApp, and stay silent when nothing is new.
-- **The Mac stays awake** while agents work; a setting keeps it awake all the time for a Mac that runs your team.
+- **The Mac stays awake** while agents work; a setting keeps it awake all the time for a Mac that runs your squad.
 - **Context and Mac at a glance.** A ring chart shows what fills an agent's context; the computer tab shows processor, memory and temperature live.
 - **Skills link themselves.** Every skill you have in Claude Code or Codex is there from the first launch and stays current; a new or changed skill shows up on its own.
 - **Skills window, tidied.** Search, filter by where a skill comes from, one line per skill, and a menu to show it in Finder or leave it out.
@@ -60,7 +60,7 @@ Not a download yet: build it from source on `main`. The current download is 0.2.
 - Several ChatGPT plans, selectable per agent
 - Attach images and files, with a preview in the chat
 - Dictate messages, with a level display
-- Team chat: without a mention the coordinator answers, @all addresses everyone
+- Squad chat: without a mention the coordinator answers, @all addresses everyone
 - Change model and access right in the info column, restart the session with one click
 - When closing, agents can keep running in the background
 - Routines with test run and run log

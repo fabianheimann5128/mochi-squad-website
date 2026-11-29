@@ -117,7 +117,7 @@ Write in the *Message yourself* chat only. Other chats are ignored on purpose.
 ### No answer on the phone
 
 - Mochi Squad must be open on your Mac, and the Mac awake.
-- The messenger talks to the team chat of one project. Check **Team chat of** in Settings.
+- The messenger talks to the squad chat of one project. Check **Squad chat of** in Settings.
 - Answers follow you for 30 minutes after your last phone message.
 - The messenger reads text only. Pictures and files are not passed on.
 

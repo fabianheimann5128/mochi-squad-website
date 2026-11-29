@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zugriffsstufen und Sandbox – Mochi Squad Doku</title>
+<meta name="description" content="Für jeden Agenten legst du fest, was er anfassen darf. Zwei der Stufen laufen in einer Sandbox, Vollzugriff schaltest du nur bewusst ein.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="Zugriffsstufen und Sandbox – Mochi Squad Doku">
+<meta property="og:description" content="Für jeden Agenten legst du fest, was er anfassen darf. Zwei der Stufen laufen in einer Sandbox, Vollzugriff schaltest du nur bewusst ein.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mochi-squad.com/docs/de/access-levels/">
+<meta property="og:locale" content="de_DE">
+<link rel="canonical" href="https://mochi-squad.com/docs/de/access-levels/">
+<link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/access-levels/">
+<link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/access-levels/">
+<link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/access-levels/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=208e1d27c2">
+<link rel="stylesheet" href="/docs.css?v=33decab656">
+<script src="/docs.js?v=75ee4df678" defer></script>
+</head>
+<body class="docs-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="dnav">
+  <a class="brand" href="/de/"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="dnav-docs" href="/docs/de/">Doku</a>
+  <button class="dsearch-open" type="button" aria-label="Doku durchsuchen"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Suchen</span><kbd>/</kbd></button>
+  <a class="dnav-lang" href="/docs/access-levels/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  <a class="btn btn-light btn-sm dnav-dl" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg"><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Für Mac herunterladen</span></a>
+  <button class="dmenu" type="button" aria-label="Menü" aria-expanded="false" aria-controls="side"><i></i><i></i></button>
+</header>
+<div class="dsearch" role="dialog" aria-modal="true" aria-label="Doku durchsuchen" hidden>
+  <div class="dsearch-box">
+    <label class="dsearch-field"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" placeholder="Titel und Überschriften durchsuchen" autocomplete="off" spellcheck="false" aria-label="Titel und Überschriften durchsuchen"><kbd>esc</kbd></label>
+    <ul class="dsearch-results" role="listbox"></ul>
+    <p class="dsearch-empty" hidden>Nichts gefunden. Versuch es mit einem anderen Wort.</p>
+  </div>
+</div>
+<div class="dwrap">
+  <nav class="side" id="side" aria-label="Doku"><a class="side-home" href="/docs/de/">Übersicht</a><div class="side-part"><p>Erste Schritte</p><ul><li><a href="/docs/de/install/">Herunterladen und installieren</a></li><li><a href="/docs/de/first-launch/">Der erste Start</a></li><li><a href="/docs/de/sign-in/">Anmelden</a></li><li><a href="/docs/de/first-project/">Projekte</a></li><li><a href="/docs/de/first-agent/">Dein erster Agent</a></li><li><a href="/docs/de/meet-the-coordinator/">Dein Koordinator</a></li><li><a href="/docs/de/updates/">Updates</a></li></ul></div><div class="side-part"><p>Anleitungen</p><ul><li><a href="/docs/de/agents/">Agenten</a></li><li><a href="/docs/de/access-levels/" aria-current="page">Zugriffsstufen und Sandbox</a></li><li><a href="/docs/de/chat/">Chat und Konsole</a></li><li><a href="/docs/de/team-chat/">Squad-Chat und @-Erwähnungen</a></li><li><a href="/docs/de/coordinator/">Der Koordinator und seine Werkzeuge</a></li><li><a href="/docs/de/routines/">Routinen</a></li><li><a href="/docs/de/skills/">Skills</a></li><li><a href="/docs/de/memory/">Mochi Memory</a></li><li><a href="/docs/de/messengers/">Telegram und WhatsApp</a></li><li><a href="/docs/de/computer-use/">Den Computer bedienen</a></li><li><a href="/docs/de/plan-usage/">Abo-Verbrauch</a></li><li><a href="/docs/de/tidy-up/">Lange Chats aufräumen</a></li><li><a href="/docs/de/chatgpt-plans/">Mehrere ChatGPT-Abos</a></li><li><a href="/docs/de/keep-awake/">Den Mac wach halten</a></li><li><a href="/docs/de/dictation-and-attachments/">Diktieren und Anhänge</a></li><li><a href="/docs/de/context-and-computer/">Die Tabs Kontext und Computer</a></li><li><a href="/docs/de/connectors/">Konnektoren</a></li></ul></div><div class="side-part"><p>Nachschlagen</p><ul><li><a href="/docs/de/settings/">Einstellungen</a></li><li><a href="/docs/de/data/">Wo deine Daten liegen</a></li><li><a href="/docs/de/post-command/">Der Befehl post</a></li><li><a href="/docs/de/start-links/">Start-Links</a></li><li><a href="/docs/de/keyboard-shortcuts/">Tastenkürzel</a></li><li><a href="/docs/de/files/">Dateien, die die App anlegt</a></li></ul></div><div class="side-part"><p>Hilfe</p><ul><li><a href="/docs/de/faq/">Häufige Fragen</a></li><li><a href="/docs/de/pricing/">Was es kostet</a></li><li><a href="/docs/de/work-and-license/">Mochi Squad bei der Arbeit</a></li><li><a href="/docs/de/compare/">Vergleich</a></li><li><a href="/docs/de/compare-openbot/">Mochi Squad und OpenBot</a></li><li><a href="/docs/de/compare-grok-bot/">Mochi Squad und Grok Bot</a></li><li><a href="/docs/de/compare-muse/">Mochi Squad und Muse</a></li><li><a href="/docs/de/compare-openclaw/">Mochi Squad und OpenClaw</a></li><li><a href="/docs/de/in-development/">In Entwicklung</a></li><li><a href="/docs/de/troubleshooting/">Hilfe bei Problemen</a></li><li><a href="/docs/de/subscriptions/">Ist das mit meinem Abo erlaubt?</a></li><li><a href="/docs/de/security/">Sicherheitsmodell</a></li><li><a href="/docs/de/feedback/">Einen Fehler melden oder eine Funktion vorschlagen</a></li><li><a href="/docs/de/changelog/">Was ist neu</a></li></ul></div></nav>
+  <main class="dmain" id="content">
+    <article class="doc">
+      <p class="kicker">Anleitungen</p>
+      <h1>Zugriffsstufen und Sandbox</h1>
+      <p class="lead">Für jeden Agenten legst du fest, was er anfassen darf. Zwei der Stufen laufen in einer Sandbox, Vollzugriff schaltest du nur bewusst ein.</p>
+      <h2 id="the-three-levels"><a class="hash" href="#the-three-levels" aria-hidden="true" tabindex="-1">#</a>Die drei Stufen</h2>
+<div class="table"><table><thead><tr><th>Stufe</th><th>Was der Agent darf</th></tr></thead><tbody><tr><td><strong>Nur lesen</strong></td><td>Er liest im Projekt und fragt dich im Chat, wenn er mehr braucht. Diese Stufe ist voreingestellt.</td></tr><tr><td><strong>Im Ordner ändern</strong></td><td>Er arbeitet in einer Sandbox und darf nur innerhalb des Projekts schreiben.</td></tr><tr><td><strong>Vollzugriff</strong></td><td>Er arbeitet ohne Sandbox und ohne Rückfragen und kann jede Datei und jedes Programm auf diesem Mac lesen, ändern und löschen.</td></tr></tbody></table></div>
+<p>Die Stufe wählst du beim Anlegen des Agenten. Ändern kannst du sie später in <strong>Agent bearbeiten</strong> unter <strong>Rechte</strong> oder im <a href="/docs/de/context-and-computer/">Tab Computer</a> unter <strong>Zugriff</strong>.</p>
+<h2 id="what-the-sandbox-locks"><a class="hash" href="#what-the-sandbox-locks" aria-hidden="true" tabindex="-1">#</a>Was die Sandbox sperrt</h2>
+<p>Mit <strong>Nur lesen</strong> und <strong>Im Ordner ändern</strong> läuft der Agent in der Sandbox von Claude Code oder Codex. Mochi Squad stellt sie so ein, dass der Agent</p>
+<ul><li>außerhalb des Projekts nichts schreiben kann und mit <strong>Nur lesen</strong> auch innerhalb nicht,</li><li>die Programmeinstellungen und Git-Hooks im Projekt nicht ändern kann (<code>.claude/</code>, <code>.codex/</code>, <code>.git/hooks/</code>, <code>.git/config</code>) und sich so auch nicht selbst mehr Rechte verschafft,</li><li>weder deine Zugangsdaten noch die Daten anderer Programme lesen kann, also zum Beispiel <code>~/.ssh</code>, <code>~/.aws</code>, <code>~/.claude</code>, <code>~/.codex</code>, den Schlüsselbund, <code>~/Library/Application Support</code> sowie die Daten deines Browsers und deiner Mail-App,</li><li>keine Dienste auf <code>localhost</code> und keine offenen Ports erreicht,</li><li>deinen Mochi-Memory-Ordner nicht direkt lesen kann.</li></ul>
+<p>Und falls die Sandbox einmal nicht startet, beendet sich das Programm, statt ungeschützt weiterzuarbeiten.</p>
+<p>Wenn das Programm etwas tun möchte, wofür es dein OK braucht, erscheint im Chat eine Karte. Mehr dazu unter <a href="/docs/de/chat/#answering-questions">Chat und Konsole</a>.</p>
+<h2 id="what-the-sandbox-gets-in-the-way-of"><a class="hash" href="#what-the-sandbox-gets-in-the-way-of" aria-hidden="true" tabindex="-1">#</a>Wobei dir die Sandbox im Weg steht</h2>
+<p>Diese Grenzen sind gewollt, aber bei manchen alltäglichen Dingen stören sie:</p>
+<ul><li><strong>Git einrichten.</strong> <code>git init</code> oder <code>git remote add</code> schlagen fehl, weil sie <code>.git/config</code> ändern. Diese Befehle führst du am besten selbst aus.</li><li><strong>Lokale Server und Tests, die einen Port öffnen.</strong> In der Sandbox kann ein Agent keinen Entwicklungsserver starten. Starte ihn selbst oder gib dem Agenten dafür Vollzugriff.</li><li><strong>Lesen außerhalb des Projekts.</strong> Die Datei-Werkzeuge lesen nur innerhalb des Projekts. Befehle, die in der Sandbox laufen, können auch außerhalb lesen, nur nicht an den gesperrten Stellen.</li></ul>
+<h2 id="full-access"><a class="hash" href="#full-access" aria-hidden="true" tabindex="-1">#</a>Vollzugriff</h2>
+<p>Mit Vollzugriff fallen all diese Grenzen weg. Claude Code läuft dann im Modus <code>bypassPermissions</code>, Codex mit <code>danger-full-access</code>. Der Agent kann deine Zugangsdaten lesen, die Daten der App ändern und anderen Agenten Dinge unterschieben.</p>
+<aside class="note note-warning"><b>Vorsicht</b><p>Gib Vollzugriff nur Agenten, denen du voll vertraust, und auf keinen Fall Agenten, die fremde Webseiten oder Dateien lesen. Routinen laufen nie mit Vollzugriff.</p></aside>
+<h2 id="rights-between-agents"><a class="hash" href="#rights-between-agents" aria-hidden="true" tabindex="-1">#</a>Rechte zwischen Agenten</h2>
+<p>Ein Agent mit Vollzugriff oder mit der Erlaubnis, den Computer zu bedienen, nimmt Aufträge nur von dir an oder von einem Kollegen, der dieselben Rechte hat. Ein eingeschränkter Agent kann ihm also keine Aufgabe geben, ihn nicht per Erwähnung in den Squad-Chat holen und ihm keine Agenten-Post schicken. Eine Antwort ist aber immer möglich, wenn der andere in der letzten halben Stunde geschrieben hat.</p>
+<p>Zwischen <strong>Nur lesen</strong> und <strong>Im Ordner ändern</strong> gibt es keine solche Schranke.</p>
+<h2 id="web-access"><a class="hash" href="#web-access" aria-hidden="true" tabindex="-1">#</a>Zugriff aufs Internet</h2>
+<ul><li>Im Chat fragt dich ein Claude-Agent, bevor er im Internet sucht oder eine Seite öffnet. Ein Codex-Agent kann nur mit Vollzugriff im Internet suchen.</li><li>Eine Routine darf nur ins Internet, wenn du <strong>Darf im Internet suchen und Seiten lesen</strong> ankreuzt. Mehr dazu unter <a href="/docs/de/routines/">Routinen</a>.</li></ul>
+<p>Das vollständige Sicherheitsmodell findest du unter <a href="/docs/de/security/">Sicherheit</a>.</p>
+    </article>
+    <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/agents/"><small>Zurück</small><b>Agenten</b></a><a class="pager-next" href="/docs/de/chat/"><small>Weiter</small><b>Chat und Konsole</b></a></nav>
+    <footer class="foot dfoot">
+      <span><img src="/logo.svg" alt=""> mochi squad · Doku für Version 0.2.1</span>
+      <span><a href="/de/">Startseite</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></span>
+    </footer>
+  </main>
+  <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#the-three-levels">Die drei Stufen</a></li><li><a href="#what-the-sandbox-locks">Was die Sandbox sperrt</a></li><li><a href="#what-the-sandbox-gets-in-the-way-of">Wobei dir die Sandbox im Weg steht</a></li><li><a href="#full-access">Vollzugriff</a></li><li><a href="#rights-between-agents">Rechte zwischen Agenten</a></li><li><a href="#web-access">Zugriff aufs Internet</a></li></ul></nav>
+</div>
+</body>
+</html>

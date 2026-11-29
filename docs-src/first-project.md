@@ -6,7 +6,7 @@ app: 0.2.1
 
 ## What a project is
 
-Every project is a folder on your Mac with its own coordinator, its own agents and its own team chat. Agents may read everything inside their project folder. Only agents you allow may write there. See [Access levels](access-levels.md).
+Every project is a folder on your Mac with its own coordinator, its own agents and its own squad chat. Agents may read everything inside their project folder. Only agents you allow may write there. See [Access levels](access-levels.md).
 
 ## Switch, add or remove a project
 

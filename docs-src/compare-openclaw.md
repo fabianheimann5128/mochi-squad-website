@@ -10,7 +10,7 @@ OpenClaw, earlier called **Clawdbot** and then **Moltbot**, is a free, open-sour
 
 | | Mochi Squad | OpenClaw |
 |---|---|---|
-| Made for | A team of named agents for your projects, in a Mac app | One personal agent you write to in your messengers |
+| Made for | A squad of named agents for your projects, in a Mac app | One personal agent you write to in your messengers |
 | License and cost | Apache-2.0, free | MIT, free |
 | Where it runs | Your Mac | Your computer or server: macOS, Linux, Windows (WSL2) |
 | Models | Claude Code and Codex, the official programs on your own plan | Many hosted and local models, Claude and Codex among them |
@@ -27,7 +27,7 @@ OpenClaw, earlier called **Clawdbot** and then **Moltbot**, is a free, open-sour
 ## Where Mochi Squad is different
 
 - **Safe by default.** New agents start in the sandbox of Claude Code or Codex. You turn on full access per agent, on purpose. See [Access levels](access-levels.md) and the [Security model](security.md).
-- **A team you can see.** Several agents with their own jobs, a coordinator, a squad chat and a live view of what each one does. See [Computer view](context-and-computer.md).
+- **A squad you can see.** Several agents with their own jobs, a coordinator, a squad chat and a live view of what each one does. See [Computer view](context-and-computer.md).
 - **No setup on the command line.** A signed Mac app that updates itself after asking.
 - **The official clients.** Your agents are the unmodified Claude Code and Codex, signed in with your own plan.
 

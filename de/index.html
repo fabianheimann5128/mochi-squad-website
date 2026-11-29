@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochi Squad – deine KI-Agenten auf dem Mac</title>
+<meta name="description" content="Mochi Squad ist eine kostenlose Mac-App für KI-Agenten mit Claude und ChatGPT. Du schreibst ihnen wie Kollegen, ohne Terminal und ohne Lizenzkosten. Auch für Firmen, Open Source.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="Mochi Squad – deine KI-Agenten auf dem Mac">
+<meta property="og:description" content="Mochi Squad ist eine kostenlose Mac-App für KI-Agenten mit Claude und ChatGPT. Du schreibst ihnen wie Kollegen, ohne Terminal und ohne Lizenzkosten. Auch für Firmen, Open Source.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mochi-squad.com/de/">
+<meta property="og:locale" content="de_DE">
+<link rel="canonical" href="https://mochi-squad.com/de/">
+<link rel="alternate" hreflang="en" href="https://mochi-squad.com/">
+<link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=208e1d27c2">
+<script type="importmap">{ "imports": { "three": "../vendor/three.module.min.js" } }</script>
+</head>
+<body class="hero-v2">
+
+<div class="loader" id="loader"><img src="../logo.svg" alt=""><b id="count">0</b><span>der Squad wacht auf</span></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div id="tags" aria-hidden="true"></div>
+
+<nav class="nav" id="nav">
+  <a class="brand" href="#top"><img class="lockup" src="../logo-lockup.svg" alt="Mochi Squad"></a>
+  <span class="nav-end"><a class="nav-link" href="../docs/de/">Doku</a><a class="nav-link" href="../" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a class="btn btn-light btn-sm" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic>Download für Mac</a></span>
+</nav>
+<aside class="rail" aria-hidden="true"><b id="rail-now">01</b><i><u id="rail-bar"></u></i><span>10</span></aside>
+
+<main>
+<section class="chapter hero" id="top" data-k="0">
+  <div class="hero-stage">
+    <p class="pill front"><i></i>Kostenlose Mac-App für Claude und ChatGPT</p>
+    <h1 class="mega" data-lines aria-label="Deine KI-Agenten. Direkt auf deinem Mac."><span>Deine KI&#8209;Agenten.</span><span class="soft">Direkt auf deinem Mac.</span></h1>
+    <p class="hero-lead front">Du schreibst ihnen wie Kollegen, und sie recherchieren, schreiben und werten aus. Mit dem Abo, das du schon hast, ohne Terminal und ohne Lizenzkosten.</p>
+    <div class="cta front">
+      <a class="btn btn-light" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download für Mac</a>
+      <a class="btn btn-ghost" href="#how" data-magnetic>So funktioniert's</a>
+    </div>
+    <ul class="proofs front"><li>Auch für Firmen kostenlos</li><li>Deine Daten bleiben auf dem Mac</li><li>Open Source</li></ul>
+    <p class="notmac front" hidden>Mochi Squad gibt es bisher nur für den Mac. Windows ist geplant: <a href="https://github.com/fabianheimann5128/mochi-squad">Folge dem Projekt auf GitHub</a>.</p>
+  </div>
+  <div class="scroll-hint"><i></i>scroll ruhig weiter, die beißen nicht</div>
+</section>
+
+<section class="chapter top" data-k="1">
+  <div class="copy">
+    <p class="kicker">Dein Squad</p>
+    <h2 class="big" data-lines><span>Ein Agent</span><span>für jede Aufgabe.</span></h2>
+    <p class="body">Marketing, Vertrieb, Büro oder Entwicklung: Jeder Agent bekommt einen Namen und eine Aufgabe und arbeitet in deinen echten Ordnern.</p>
+  </div>
+</section>
+
+<section class="chapter right" data-k="2">
+  <div class="copy">
+    <p class="kicker">Squad-Chat</p>
+    <h2 class="big" data-lines><span>Sie sprechen</span><span>sich selbst ab.</span></h2>
+    <p class="body">Mit <code>@name</code> sprichst du einen Agenten an, mit <code>@all</code> alle. Braucht einer Hilfe, holt er sich selbst einen Kollegen dazu.</p>
+  </div>
+</section>
+
+<section class="chapter left" data-k="3">
+  <div class="copy">
+    <p class="kicker">Nach Zeitplan</p>
+    <h2 class="big" data-lines><span>Sie arbeiten,</span><span>während du schläfst.</span></h2>
+    <p class="body">Gib ihnen feste Zeiten, und sie legen los, auch wenn die App zu ist: montags der Blick auf die Konkurrenz, freitags der Wochenbericht.</p>
+  </div>
+</section>
+
+<section class="chapter left phone-ch" id="phone-ch" data-k="4">
+  <div class="copy">
+    <p class="kicker">Vom Handy</p>
+    <h2 class="big" data-lines><span>Dein Squad</span><span>in der</span><span>Hosentasche.</span></h2>
+    <p class="body">Schreib deinem Koordinator über Telegram oder WhatsApp, bald auch in der eigenen iPhone-App. Er verteilt die Aufgaben und meldet sich, wenn etwas fertig ist.</p>
+  </div>
+  <div class="phone front" id="phone" aria-hidden="true">
+    <div class="phone-screen">
+      <div class="island"></div>
+      <div class="status"><b>9:41</b><span class="sys">
+        <svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+        <svg viewBox="0 0 16 12"><path d="M8 11.6 5.6 9.2a3.4 3.4 0 0 1 4.8 0zM3.5 7.1a6.4 6.4 0 0 1 9 0l1.4-1.4a8.4 8.4 0 0 0-11.8 0zM.7 4.3a10.4 10.4 0 0 1 14.6 0L16 3.6A11.6 11.6 0 0 0 0 3.6z"/></svg>
+        <i class="batt"><u></u></i></span></div>
+      <div class="phone-top"><span class="back">‹</span><i data-m="FFFFFF,none,oval,none"></i><div><b>Mochi</b><span id="phone-sub">Koordinator · online</span></div></div>
+      <div class="phone-chat">
+        <div class="msg day on"><span>Heute</span></div>
+        <div class="msg me" data-at=".26"><p>wie weit ist das Angebot für Müller?<small>9:41 ✓✓</small></p></div>
+        <div class="msg" data-at=".34"><p>Otto hat die Zahlen fertig. Theo hat noch einen Tippfehler gefunden.<small>9:41</small></p></div>
+        <div class="msg" data-at=".42"><p>Soll ich es dir als PDF schicken?<small>9:41</small></p></div>
+        <div class="msg me" data-at=".5"><p>ja bitte<small>9:42 ✓✓</small></p></div>
+        <div class="msg" data-at=".58"><p>Mach ich. Zwei Minuten.<small>9:42</small></p></div>
+        <div class="msg typing" id="typing"><p><i></i><i></i><i></i></p></div>
+      </div>
+      <div class="phone-input"><span>Nachricht</span><i></i></div>
+      <div class="banner" id="banner"><i data-m="FFFFFF,none,oval,none"></i><div><b>Mochi</b><span>Das Angebot liegt in deinem Ordner. Theo hat gegengelesen, Yuzu hat es abgelegt.</span></div><time>jetzt</time></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter right" data-k="5">
+  <div class="copy">
+    <p class="kicker">Für Chefs und IT</p>
+    <h2 class="big" data-lines><span>Sicher,</span><span>auch in der Firma.</span></h2>
+    <ul class="gains"><li><b>Erst die Sandbox.</b> Neue Agenten dürfen nur lesen.</li><li><b>Kein Server von uns.</b> Daten gehen nur an Anthropic oder OpenAI.</li><li><b>Keine Lizenz.</b> Kostenlos für alle Mitarbeitenden.</li><li><b>Rechte pro Agent.</b> Vollzugriff nur, wenn du ihn einschaltest.</li></ul>
+    <a class="doc-link" href="../docs/de/security/">Sicherheit<i aria-hidden="true">→</i></a>
+    <a class="doc-link" href="../docs/de/work-and-license/">Mochi in der Firma<i aria-hidden="true">→</i></a>
+  </div>
+</section>
+
+<section class="chapter left values" id="values" data-k="6">
+  <div class="copy">
+    <p class="kicker">Fünf Versprechen <span class="count"><b id="promise-now">1</b> / 5</span></p>
+    <div class="promises" id="promises"><div class="promise"><h2 class="big">Kostenlos.<span class="soft">Für immer.</span></h2><p class="body">Für Privatleute und Firmen, ohne Gebühren pro Kopf. Du zahlst nur dein Abo bei Claude oder ChatGPT, ab etwa 20 $ im Monat.</p></div><div class="promise"><h2 class="big">Offen.</h2><p class="body">Open Source unter Apache-2.0. Jede Zeile Code ist öffentlich, und an der Lizenz ändert sich nichts.</p></div><div class="promise"><h2 class="big">Einfach.</h2><p class="body">Kein Terminal, kein Vorwissen. Wenn du eine Mail schreiben kannst, kannst du Mochi Squad bedienen.</p></div><div class="promise"><h2 class="big">Deins bleibt deins.</h2><p class="body">Dein Abo, deine Daten, dein Mac. Wir haben keinen eigenen Server und sehen nichts davon.</p></div><div class="promise"><h2 class="big">Mit der Community.</h2><p class="body">Was als Nächstes gebaut wird, entscheiden die Menschen, die Mochi nutzen.</p></div></div>
+    <div class="ticks" id="ticks"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section class="chapter left install" id="how" data-k="8">
+  <div class="copy front">
+    <p class="kicker">So funktioniert's</p>
+    <h2 class="big" data-lines><span>In drei Schritten</span><span>startklar.</span></h2>
+    <p class="body">Herunterladen und mit deinem Claude- oder ChatGPT-Abo anmelden, Agenten anlegen, Aufgabe schreiben. Mehr braucht es nicht.</p>
+    <div class="dl-row">
+      <a class="btn btn-light btn-dl" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download für Mac</a>
+    </div>
+    <p class="dl-meta">Kostenlos · macOS 14 oder neuer · Apple Silicon und Intel</p>
+    <p class="notmac req" hidden>Mochi Squad gibt es bisher nur für den Mac. Windows ist geplant: <a href="https://github.com/fabianheimann5128/mochi-squad">Folge dem Projekt auf GitHub</a>.</p>
+    <a class="doc-link" href="../docs/de/pricing/">Was es kostet<i aria-hidden="true">→</i></a>
+  </div>
+  <div class="dmg front" id="dmg" aria-hidden="true">
+    <div class="dmg-win">
+      <div class="dmg-bar"><div class="dots"><i></i><i></i><i></i></div><span>Mochi Squad</span></div>
+      <div class="dmg-body">
+        <div class="dmg-item dmg-app"><img class="ghost" src="../app-icon.png" alt=""><img id="dmg-icon" src="../app-icon.png" alt=""><span>Mochi Squad</span></div>
+        <svg class="dmg-arrow" viewBox="0 0 120 24"><path d="M4 12h104" stroke-dasharray="2 7"/><path d="m100 4 9 8-9 8"/></svg>
+        <div class="dmg-item dmg-folder" id="dmg-folder"><i class="folder"></i><span>Programme</span></div>
+      </div>
+    </div>
+    <ol class="dmg-steps" id="dmg-steps"><li>Herunterladen</li><li>Agent anlegen</li><li>Loslegen</li></ol>
+    <div class="mac-dock" id="mac-dock"><i style="--c:#3a3a42"></i><i style="--c:#2c4a7a"></i><i style="--c:#4a3a2c"></i><i style="--c:#2c5a46"></i><img id="dock-icon" src="../app-icon.png" alt=""></div>
+  </div>
+</section>
+
+<section class="chapter left builder" id="faq" data-k="7">
+  <div class="copy front">
+    <p class="kicker">Fragen</p>
+    <h2 class="big" data-lines><span>Noch</span><span>Fragen?</span></h2>
+    <div class="faq-mini"><details><summary>Was kostet das?</summary><p>Mochi Squad selbst nichts, für niemanden. Deine Agenten laufen über ein Abo von Claude oder ChatGPT, ab etwa 20 $ im Monat pro Person, oder über das Business-Abo deiner Firma. Ohne API-Schlüssel gibt es keine Rechnungen, die mit jeder Anfrage wachsen.</p></details><details><summary>Dürfen wir das in der Firma nutzen?</summary><p>Ja. Die Apache-2.0-Lizenz erlaubt jede Nutzung, auch bei der Arbeit und für Kunden. Achtet nur darauf, dass eure Abos die Arbeit abdecken, zum Beispiel die Business-Abos von Anthropic oder OpenAI.</p></details><details><summary>Wo landen unsere Daten?</summary><p>Mochi Squad hat keinen Server und sieht nichts. Was deine Agenten lesen, geht über die offiziellen Programme an Anthropic oder OpenAI, genau wie bei direkter Nutzung.</p></details><details><summary>Muss ich programmieren können?</summary><p>Nein. Du schreibst ganz normal, wie in einem Messenger. Agenten fürs Marketing oder das Büro funktionieren genauso wie die für Entwickler.</p></details><details><summary>Was ist der Unterschied zu ChatGPT?</summary><p>ChatGPT ist ein einzelner Assistent im Browser. Mit Mochi Squad hast du mehrere Agenten mit eigenen Aufgaben, die in echten Ordnern auf deinem Mac arbeiten, sich absprechen und nach Zeitplan laufen.</p></details><details><summary>Gibt es das für Windows?</summary><p>Noch nicht. Windows und Linux sind geplant. Folge dem Projekt auf GitHub, dann erfährst du es zuerst.</p></details><details><summary>Gibt es das in zwei Jahren noch?</summary><p>Der Code steht unter Apache-2.0 und ist öffentlich. Niemand kann ihn wegnehmen: Selbst wenn wir aufhören würden, könnte jeder ihn weiterführen.</p></details></div>
+    <a class="doc-link" href="../docs/de/faq/">Alle Fragen<i aria-hidden="true">→</i></a>
+    <a class="doc-link" href="../docs/de/compare/">Vergleich mit anderen Apps<i aria-hidden="true">→</i></a>
+  </div>
+</section>
+
+<section class="chapter final" data-k="10">
+  <h2 class="mega" data-lines><span>Stell deinen</span><span>Squad zusammen.</span></h2>
+  <div class="cta front">
+    <a class="btn btn-light" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download für Mac</a>
+    <a class="btn btn-ghost" href="https://github.com/fabianheimann5128/mochi-squad" data-magnetic>Auf GitHub ansehen</a>
+  </div>
+  <footer class="foot front">
+    <span><img src="../logo.svg" alt=""> mochi squad · © 2026 · Apache-2.0 · für immer kostenlos</span>
+    <span><a href="../docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="../docs/de/security/">Sicherheit</a><a href="../docs/de/changelog/">Changelog</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../" hreflang="en" lang="en">English</a></span>
+    <p>Unabhängiges Projekt, kein Produkt von Anthropic, OpenAI, Telegram oder Meta. „Claude“, „ChatGPT“, „Telegram“ und „WhatsApp“ sind Marken ihrer Inhaber. Die WhatsApp-Anbindung ist inoffiziell.</p>
+  </footer>
+</section>
+</main>
+
+<!-- always one tap away: a dock that rises once the hero is gone and steps aside where the page has its own buttons -->
+<div class="dock" id="dock">
+  <img src="../logo.svg" alt="">
+  <div class="dock-txt"><b>Mochi Squad</b><span>Kostenlos · Open Source · macOS 14+</span></div>
+  <a class="btn btn-light btn-sm" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic>Herunterladen<i class="arrow" aria-hidden="true">↓</i></a>
+</div>
+
+<script id="notmac-check">if (!/Mac/i.test(navigator.platform || navigator.userAgent) || /iPhone|iPad|Android/i.test(navigator.userAgent)) document.querySelectorAll(".notmac").forEach((e) => (e.hidden = false));</script>
+<script src="../mochi.js?v=8c09a9621c"></script>
+<script type="module" src="../app.js?v=2cc6b21be7"></script>
+</body>
+</html>

@@ -44,7 +44,7 @@ Full access turns all of the above off. Claude Code runs in `bypassPermissions` 
 
 ## Rights between agents
 
-An agent with full access or computer use takes work only from you, or from a colleague who may do the same. A restricted agent cannot hand it a task, mention it into the team chat or send it agent post. An answer to someone who wrote within the last half hour is always possible.
+An agent with full access or computer use takes work only from you, or from a colleague who may do the same. A restricted agent cannot hand it a task, mention it into the squad chat or send it agent post. An answer to someone who wrote within the last half hour is always possible.
 
 Between **Read only** and **Edit in project** there is no such barrier.
 

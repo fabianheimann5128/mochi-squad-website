@@ -10,7 +10,7 @@ Click **+** at the top of the icon bar (or press <kbd>⌘N</kbd>). In an empty p
 
 The wizard asks one question per page. **Return** moves on once the page is answered.
 
-1. **What should your Mochi be called?** You address it by this name in the team chat. A free name is suggested; **Shuffle look** gives the Mochi a new look.
+1. **What should your Mochi be called?** You address it by this name in the squad chat. A free name is suggested; **Shuffle look** gives the Mochi a new look.
 2. **What is …'s job title?** Type your own or take a suggestion: **Developer**, **Researcher**, **Reviewer** or **Writer**. A suggestion fills in fitting tasks and rights, which you can change on the next pages.
 3. **What is …'s task?** What this agent should do. Recurring tasks are set up later as [routines](routines.md).
 4. **How should … behave?** A few keywords on tone and way of working, for example "thorough and sceptical, dry humour".
@@ -26,4 +26,4 @@ Open its chat. An empty chat offers three suggestions, such as *Introduce yourse
 The agent wakes up, starts its program and answers in the chat. See [Chat and console](chat.md).
 
 > [!TIP]
-> Names must be unique within a project. In the team chat it would otherwise be unclear who is meant.
+> Names must be unique within a project. In the squad chat it would otherwise be unclear who is meant.

@@ -7,7 +7,7 @@ app: 0.2.1
 | Shortcut | What it does |
 |---|---|
 | <kbd>⌘N</kbd> | New agent |
-| <kbd>⌘↩</kbd> | Send the message (agent chat and team chat) |
+| <kbd>⌘↩</kbd> | Send the message (agent chat and squad chat) |
 | <kbd>↩</kbd> | Continue in setup and in the new-agent wizard; save in a dialog |
 | <kbd>esc</kbd> | Cancel or close a dialog |
 | <kbd>↩</kbd> in Mochi Memory | Remember the line you typed, or save a correction |

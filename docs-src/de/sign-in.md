@@ -1,0 +1,31 @@
+---
+title: Anmelden
+summary: Verbinde Claude Code oder Codex mit deinem eigenen Claude- oder ChatGPT-Abo. Dein Passwort und deine Tokens bekommt Mochi Squad dabei nie zu sehen.
+app: 0.2.1
+---
+
+## So funktioniert es {#how-it-works}
+
+Mochi Squad startet auf deinem Mac die offiziellen Programme Claude Code und Codex. Angemeldet wirst du direkt in diesen Programmen, und zwar mit deinem eigenen Konto. Die Anmeldung bleibt dort; Mochi Squad speichert keine Zugangsdaten.
+
+## Anmelden {#sign-in}
+
+1. Klick neben Claude Code oder Codex auf **Anmelden**. Den Knopf findest du bei der Einrichtung und später in den [Einstellungen](settings.md) unter **Agent-Programme**.
+2. Es öffnet sich ein Fenster **Bei Claude Code anmelden** (oder **Codex**), und kurz darauf startet dein Browser.
+3. Bestätige dort die Anmeldung mit deinem Abo.
+4. Wenn das Programm nach einem Code fragt, füg ihn in das Fenster ein.
+
+Sobald die Anmeldung geklappt hat, schließt sich das Fenster von allein. Mit **Schließen** brichst du sie ab.
+
+## Später anmelden {#signing-in-later}
+
+Bei der Einrichtung kannst du ein Programm auch überspringen und dich später anmelden. Startet ein Agent mit einem Programm, bei dem du noch nicht angemeldet bist, erscheint in seinem Chat eine Karte: *… wartet auf deine Anmeldung*. Klick dann auf **Konsole** und melde dich dort mit deinem Abo an.
+
+## Welches Abo brauche ich? {#which-plan-do-i-need}
+
+- **Für Claude Code:** Claude Pro oder Max.
+- **Für Codex:** ChatGPT Plus oder Pro.
+
+Eins davon reicht. Jeder Agent, auch der Koordinator, kann mit beiden Programmen arbeiten. Bei Codex kannst du sogar [mehrere ChatGPT-Abos](chatgpt-plans.md) verwenden.
+
+Ob das alles so erlaubt ist, erfährst du unter [Dein Abo](subscriptions.md).

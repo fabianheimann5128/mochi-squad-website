@@ -1,0 +1,65 @@
+---
+title: Häufige Fragen
+summary: Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.
+app: 0.2.1
+---
+
+## Kostet Mochi Squad etwas? {#does-mochi-squad-cost-anything}
+
+Nein. Die App ist kostenlos und Open Source unter der Apache License 2.0. Das gilt auch für die Arbeit und für Unternehmen, und es fällt keine Gebühr pro Person an. Du brauchst nur ein Claude- oder ChatGPT-Abo, mit dem die Agenten arbeiten.
+
+## Darf ich es bei der Arbeit nutzen? {#can-i-use-it-at-work}
+
+Ja, und zwar kostenlos, egal ob du angestellt bist, als Freelancer arbeitest oder ein Unternehmen hast. Mehr dazu unter [Mochi Squad bei der Arbeit](work-and-license.md).
+
+## Brauche ich einen API-Schlüssel? {#do-i-need-an-api-key}
+
+Nein. Mochi Squad nutzt Claude Code und Codex mit dem Abo, mit dem du dich dort anmeldest.
+
+## Brauche ich Claude und ChatGPT? {#do-i-need-both-claude-and-chatgpt}
+
+Nein, eins von beiden reicht. Jeder Agent, auch der Koordinator, kann mit beiden arbeiten.
+
+## Ist das mit meinem Abo erlaubt? {#is-this-allowed-with-my-subscription}
+
+Das erklären wir unter [Dein Abo](subscriptions.md).
+
+## Sieht Mochi Squad meine Daten? {#does-mochi-squad-see-my-data}
+
+Nein, denn Mochi Squad betreibt keinen eigenen Server. Was deine Agenten lesen, geht über die Programme von Anthropic oder OpenAI an diese Anbieter, genauso wie wenn du die Programme direkt nutzt. Mehr dazu unter [Wo deine Daten liegen](data.md).
+
+## Können Agenten auf meinem Mac etwas kaputt machen? {#can-agents-break-things-on-my-mac}
+
+Mit **Nur lesen** und **Im Ordner ändern** arbeiten sie in einer Sandbox. Dort können sie nichts außerhalb des Projekts schreiben und deine Zugangsdaten nicht lesen. Mit **Vollzugriff** dürfen sie dagegen alles, was auch dein Benutzerkonto darf. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+
+## Wie viele Agenten kann ich haben? {#how-many-agents-can-i-have}
+
+So viele du willst. Gleichzeitig laufen aber höchstens 8 Sitzungen.
+
+## Laufen Routinen, wenn die App geschlossen ist? {#do-routines-run-when-the-app-is-closed}
+
+Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änderung im Ordner starten, laufen auch dann. Routinen mit Stichwort brauchen die geöffnete App, aber ein Start-Link öffnet sie für dich. In jedem Fall muss dein Mac wach sein. Mehr dazu unter [Routinen](routines.md).
+
+## Läuft es unter Windows oder Linux? {#does-it-work-on-windows-or-linux}
+
+Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer.
+
+## Welche Sprachen spricht es? {#which-languages-does-it-speak}
+
+Die Oberfläche gibt es auf Deutsch und Englisch. Deine Agenten antworten in der Sprache, in der du ihnen schreibst.
+
+## Kann ich es ohne Internet nutzen? {#can-i-use-it-without-internet}
+
+Nein, denn die Modelle der Agenten laufen bei Anthropic oder OpenAI.
+
+## Kann ich sehen, was ein Agent gerade tut? {#can-i-see-what-an-agent-does}
+
+Ja. Du kannst ihm im [Tab „Computer“](context-and-computer.md) zuschauen oder den Chat auf **Konsole** umstellen, dann siehst du das echte Programm.
+
+## Wie bekomme ich Updates? {#how-do-i-update}
+
+Die App aktualisiert sich selbst, fragt dich aber vorher. Mehr dazu unter [Updates](updates.md).
+
+## Wie entferne ich alles wieder? {#how-do-i-remove-everything}
+
+Wie das geht, steht unter [Zurücksetzen](data.md#resetting).

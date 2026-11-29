@@ -17,7 +17,7 @@ Through built-in tools it sees the state of all your projects, agents, sessions 
 ## How you reach it
 
 - In its own chat, at the top of the agent list.
-- In the [team chat](team-chat.md): a message without a mention goes to the coordinator.
+- In the [squad chat](team-chat.md): a message without a mention goes to the coordinator.
 - From your phone, through [Telegram or WhatsApp](messengers.md).
 
 Other agents cannot send the coordinator anything. Only you can.

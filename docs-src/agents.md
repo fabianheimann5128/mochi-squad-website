@@ -10,7 +10,7 @@ Open the agent's chat and click **Edit agent** in the header. You can change:
 
 | Field | What it means |
 |---|---|
-| **Name** | How you address it in the team chat. Must be unique in the project. |
+| **Name** | How you address it in the squad chat. Must be unique in the project. |
 | **Job** | Its job title, shown next to the name. The coordinator's job is fixed. |
 | **Tasks** | What it should do and what it should watch out for. |
 | **Character** | Optional keywords on tone and way of working. |

@@ -29,7 +29,7 @@ Every agent's briefing explains the command. Agents run it on their own.
 | Limit | Value |
 |---|---|
 | Length of one message | 12,000 characters. Longer content goes into a file; the agent sends its path. |
-| Messages per project | 24 per half hour, shared with the team chat and the coordinator's tasks. `list` and `remember` do not count. |
+| Messages per project | 24 per half hour, shared with the squad chat and the coordinator's tasks. `list` and `remember` do not count. |
 | Waiting for a busy agent | up to 15 minutes, then the message goes in anyway. After 20 minutes without delivery you get a notice. |
 | Length of a memory entry | 400 characters, no secrets. |
 

@@ -10,6 +10,17 @@ const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t *
 const bounce = (t) => { const n = 7.5625, d = 2.75; return t < 1 / d ? n * t * t : t < 2 / d ? n * (t -= 1.5 / d) * t + 0.75 : t < 2.5 / d ? n * (t -= 2.25 / d) * t + 0.9375 : n * (t -= 2.625 / d) * t + 0.984375; };
 const TAU = Math.PI * 2;
 const narrow = () => innerWidth < 900;
+// The German page (/de/) sets <html lang="de">; the words the scene writes itself come from here.
+const DE = document.documentElement.lang === "de";
+const T = DE ? {
+  jobs: ["Koordinator", "Recherche", "Vertrieb", "Lektorat", "Texte", "Marketing", "Büro", "Daten", "Entwicklung"],
+  talk: ["@Mira @Otto das Angebot für Müller braucht neue Preise", "gefunden: das war noch die alte Liste", "aktualisiert. @Theo liest du gegen?", "ein Tippfehler, dann raus damit", "super, ich sag's dem Chef"],
+  price: "0 €", stages: ["Erledigt", "Jetzt", "Als Nächstes", "Später", "Darüber hinaus"],
+  hires: ["das Marketing.", "den Vertrieb.", "das Büro.", "die Recherche.", "Texte.", "die Entwicklung.", "Berichte.", "die Nachtschicht."], team: "dein ganzer Squad.",
+  builderJobs: ["das Marketing", "Recherche", "Angebote", "Wochenberichte", "Texte", "Daten", "Code-Reviews", "das Büro", "die Nachtschicht"],
+  tops: { none: "Ohne", bear: "Bär", cat: "Katze", antenna: "Antenne", sprout: "Spross", crown: "Krone" }, colour: "Farbe",
+  typing: "schreibt …", online: "Koordinator · online",
+} : null;
 
 // ───────── page chrome ─────────
 $$("[data-m]").forEach((el) => { const [hex, top, eyes, extra] = el.dataset.m.split(","); el.innerHTML = Mochi.render({ hex, top, eyes, extra }, { plate: true }); });
@@ -26,21 +37,25 @@ $$("[data-magnetic]").forEach((el) => {
 });
 
 const chapters = $$(".chapter");
+// Each chapter names the scene it shows (data-k: 0 hero … 10 finale), so a page may leave scenes out.
+const K = chapters.map((c, i) => (c.dataset.k === undefined ? i : +c.dataset.k));
+const at$ = (state) => K.indexOf(state); // the chapter that shows a scene, or -1
 const middle = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in")), { rootMargin: "-45% 0px -45% 0px" });
 chapters.slice(1).forEach((c) => middle.observe(c));
 
 // ───────── the cast ─────────
 const CAST = [
   { hex: 0xf2f2f2, top: "none", name: "Mochi", job: "Coordinator" },
-  { hex: 0x2a92fe, top: "antenna", name: "Mira", job: "Researcher" },
-  { hex: 0xff781c, top: "cat", name: "Otto", job: "Developer" },
-  { hex: 0x00c972, top: "sprout", name: "Theo", job: "Reviewer" },
-  { hex: 0xa97efe, top: "bear", name: "Juna", job: "Writer" },
-  { hex: 0xff5eb1, top: "none", name: "Kiko", job: "Designer" },
-  { hex: 0xffaf38, top: "crown", name: "Yuzu", job: "Release" },
+  { hex: 0x2a92fe, top: "antenna", name: "Mira", job: "Research" },
+  { hex: 0xff781c, top: "cat", name: "Otto", job: "Sales" },
+  { hex: 0x00c972, top: "sprout", name: "Theo", job: "Review" },
+  { hex: 0xa97efe, top: "bear", name: "Juna", job: "Writing" },
+  { hex: 0xff5eb1, top: "none", name: "Kiko", job: "Marketing" },
+  { hex: 0xffaf38, top: "crown", name: "Yuzu", job: "Office" },
   { hex: 0x1cc3b0, top: "cat", name: "Nori", job: "Data" },
-  { hex: 0xff3e51, top: "antenna", name: "Bao", job: "Tester" },
+  { hex: 0xff3e51, top: "antenna", name: "Bao", job: "Development" },
 ];
+if (T) CAST.forEach((c, i) => (c.job = T.jobs[i]));
 const N = CAST.length, BUILD = 1; // BUILD: the Mochi the visitor dresses in the builder chapter
 
 const canvas = $("#stage");
@@ -178,7 +193,7 @@ const SHOTS = [
   { p: [0, 12, 13.5], l: [0, 0.3, 0], sx: -0.29, sy: 0, m: { sy: 0.2, far: 2 } },
   { p: [0, 3.6, 15], l: [0, 0.8, 0], sx: 0.25, sy: 0.06, m: { p: [0, 7, 15], sy: 0.2, far: 1.95 } },
   { p: [0, 2.2, 14], l: [0, 1.0, 0], sx: 0.07, sy: 0.24, m: { p: [0, 2.2, 14], l: [-3.2, 1.0, 0], sy: 0.3, far: 1.7 } },
-  { p: [7.5, 6.6, 15.5], l: [0, 1.0, 0], sx: -0.24, sy: 0.02, m: { sy: 0.25, far: 1.7 } },
+  { p: [8.4, 7.4, 18.5], l: [0, 1.0, 0], sx: -0.26, sy: 0.02, m: { sy: 0.25, far: 1.7 } },
   { p: [0, 2.7, 15.5], l: [0, 1.15, 0.6], sx: 0.27, sy: 0.04, m: { p: [0, 3.6, 19], l: [0, 1.0, 0.6], sy: 0.33, far: 1 } },
   { p: [0, 2.2, 11.5], l: [0, 1.25, 0], sx: 0.25, sy: 0.02, m: { sy: 0.36, far: 2.1 } },
   { p: [0, 1.4, 16.5], l: [0, 2.2, 0], sx: 0, sy: 0.19, m: { ...GRID, sy: 0.47 } },
@@ -189,21 +204,21 @@ const MOOD = [
   { glow: [16, 26, 58], spot: 1 }, { glow: [44, 18, 60] }, { glow: [12, 44, 36] }, { glow: [8, 14, 52], night: 1 }, { glow: [58, 16, 40] },
   { glow: [54, 38, 10], box: 1 }, { glow: [26, 28, 52] }, { glow: [14, 34, 66] }, { glow: [12, 28, 60] }, { glow: [10, 40, 58], road: 1 }, { glow: [48, 18, 62], party: 1 },
 ];
-const LAST = SHOTS.length - 1;
+const LAST = chapters.length - 1;
 // Pacing per chapter: [text starts leaving, text gone, scene starts moving]. The text always leaves before the scene changes.
-const PACE = (i) => i === 0 ? [0.42, 0.57, 0.55] : i === 4 ? [0.72, 0.8, 0.78] : i === 8 ? [0.74, 0.82, 0.8] : i === 6 ? [0.84, 0.9, 0.88] : [0.56, 0.72, 0.64];
+const PACE = (c) => { const i = K[c]; return i === 0 ? [0.42, 0.57, 0.55] : i === 4 ? [0.72, 0.8, 0.78] : i === 8 ? [0.74, 0.82, 0.8] : i === 6 ? [0.84, 0.9, 0.88] : [0.56, 0.72, 0.64]; };
 const get = (o, key, fallback = 0) => o[key] ?? fallback;
 
 // ───────── tags: names, speech, sleep ─────────
 const tagLayer = $("#tags");
 const tag = (cls, html) => { const el = document.createElement("div"); el.className = "tag " + cls; el.innerHTML = html; tagLayer.append(el); return el; };
 const names = cast.map((m) => tag("", `${m.look.name}<small>${m.look.job}</small>`));
-const TALK = [[0, 0.12, "@Mira @Otto checkout breaks on phones"], [1, 0.3, "found it: trailing space"], [2, 0.46, "fixed. @Theo review?"], [3, 0.62, "one nit, then ship it"], [0, 0.78, "nice. I'll tell the boss"]];
-const says = TALK.map(([who, , text]) => tag("say", text));
+const TALK = [[0, 0.12, "@Mira @Otto the Miller quote needs new prices"], [1, 0.3, "found it: last year's list"], [2, 0.46, "updated. @Theo proofread?"], [3, 0.62, "one typo, then send it"], [0, 0.78, "nice. I'll tell the boss"]];
+const says = TALK.map(([who, , text], i) => tag("say", T ? T.talk[i] : text));
 const zzz = [1, 5, 7].map(() => tag("zzz", "z z z"));
-const price = tag("price", "$0");
+const price = tag("price", T ? T.price : "$0");
 const promiseRows = $$("#promises .promise"), ticks = $$("#ticks i"), promiseCount = $("#promise-now");
-const stages = ["Done", "Now", "Next", "Later", "Beyond"].map((name, j) => tag("stage" + (j === 1 ? " now" : ""), name));
+const stages = (T ? T.stages : ["Done", "Now", "Next", "Later", "Beyond"]).map((name, j) => tag("stage" + (j === 1 ? " now" : ""), name));
 const roadRows = $$("#road-list li");
 let promiseNow = -1;
 const v3 = new THREE.Vector3();
@@ -216,18 +231,19 @@ function place(el, mochi, lift, on) {
 }
 
 // ───────── hero: the team gets hired one by one, the headline names each job ─────────
-const HIRES = ["researcher.", "developer.", "reviewer.", "writer.", "designer.", "night shift.", "data nerd.", "tester."];
+const HIRES = T ? T.hires : ["marketing.", "sales.", "the office.", "research.", "writing.", "development.", "reports.", "the night shift."], TEAM = T ? T.team : "your whole squad.";
 const backOut = (t) => { const c = 1.9; return t <= 0 ? 0 : 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
 let hireAt = Infinity; const HIRE_STEP = 0.34;
 const hirePop = (i, time) => clamp((time - hireAt - (i - 1) * HIRE_STEP) / 0.5);
 const hire = $("#hire");
-function say(text, hex) { hire.textContent = text; hire.style.setProperty("--hc", hex ?? "var(--text)"); hire.classList.remove("flip"); void hire.offsetWidth; hire.classList.add("flip"); }
-// "hired a" stays where it sits in "hired a team." and only the job word grows to the right.
-const hireLine = hire.closest("[data-lines] > span");
+function say(text, hex) { if (!hire) return; hire.textContent = text; hire.style.setProperty("--hc", hex ?? "var(--text)"); hire.classList.remove("flip"); void hire.offsetWidth; hire.classList.add("flip"); }
+// The rotating word stays where the final one sits and only grows to the right.
+const hireLine = hire?.closest("[data-lines] > span");
 function anchorHire() {
+  if (!hireLine) return;
   hireLine.style.textAlign = ""; hireLine.style.paddingLeft = "";
   if (getComputedStyle(hire).display === "block") return; // phones: the word has its own line
-  const keep = hire.textContent; hire.textContent = "team.";
+  const keep = hire.textContent; hire.textContent = TEAM;
   const text = document.createRange(); text.selectNodeContents(hireLine.firstElementChild);
   const free = hireLine.clientWidth - text.getBoundingClientRect().width;
   hire.textContent = keep;
@@ -239,27 +255,28 @@ function startHiring(now) {
   anchorHire();
   hireAt = now;
   if (scrollY > innerHeight * 0.3 || matchMedia("(prefers-reduced-motion: reduce)").matches) { hireAt = -99; return; }
-  HIRES.forEach((word, j) => setTimeout(() => { if (scrollY < innerHeight * 0.3) say(word, hexOf(CAST[j + 1].hex)); }, j * HIRE_STEP * 1000));
-  setTimeout(() => say("team."), HIRES.length * HIRE_STEP * 1000 + 250);
+  if (hire) HIRES.forEach((word, j) => setTimeout(() => { if (scrollY < innerHeight * 0.3) say(word, hexOf(CAST[j + 1].hex)); }, j * HIRE_STEP * 1000));
+  if (hire) setTimeout(() => say(TEAM), HIRES.length * HIRE_STEP * 1000 + 250);
 }
 
 // ───────── builder ─────────
-const NAMES = ["Kiko", "Miro", "Juna", "Pixel", "Nori", "Bao", "Yuzu", "Taro", "Momo", "Suki", "Pip"], JOBS = ["code reviewer", "researcher", "release manager", "bug hunter", "copywriter", "data wrangler", "test writer", "inbox tamer", "night shift"];
+const NAMES = ["Kiko", "Miro", "Juna", "Pixel", "Nori", "Bao", "Yuzu", "Taro", "Momo", "Suki", "Pip"], JOBS = ["marketer", "researcher", "sales assistant", "report writer", "copywriter", "data wrangler", "code reviewer", "office manager", "night shift"];
+if (T) JOBS.splice(0, JOBS.length, ...T.builderJobs);
 const COLOURS = [0xf2f2f2, 0xa97efe, 0x00c972, 0xff781c, 0x1cc3b0, 0x2a92fe, 0xffaf38, 0xff3e51, 0xff5eb1], TOPS = ["none", "bear", "cat", "antenna", "sprout", "crown"];
 const hexOf = (n) => "#" + n.toString(16).padStart(6, "0"), pick = (list) => list[Math.floor(Math.random() * list.length)];
-$("#c-hex").innerHTML = COLOURS.map((c) => `<button class="chip dot" style="--c:${hexOf(c)}" data-hex="${c}" aria-label="Colour"></button>`).join("");
-$("#c-top").innerHTML = TOPS.map((t) => `<button class="chip" data-top="${t}">${t[0].toUpperCase() + t.slice(1)}</button>`).join("");
+if ($("#c-hex")) $("#c-hex").innerHTML = COLOURS.map((c) => `<button class="chip dot" style="--c:${hexOf(c)}" data-hex="${c}" aria-label="${T ? T.colour : "Colour"}"></button>`).join("");
+if ($("#c-top")) $("#c-top").innerHTML = TOPS.map((t) => `<button class="chip" data-top="${t}">${T ? T.tops[t] : t[0].toUpperCase() + t.slice(1)}</button>`).join("");
 function dress(change, rename) {
   const m = cast[BUILD]; Object.assign(m.look, change);
   m.material.color.setHex(m.look.hex); m.material.sheenColor.setHex(m.look.hex).lerp(new THREE.Color(0xffffff), 0.5);
   Object.entries(m.hats).forEach(([name, group]) => (group.visible = name === m.look.top));
   m.sq = 0.3; m.vy = 3;
-  if (rename) { $("#b-name").textContent = pick(NAMES); $("#b-job").textContent = pick(JOBS); }
+  if (rename && $("#b-name")) { $("#b-name").textContent = pick(NAMES); $("#b-job").textContent = pick(JOBS); }
   $$("#c-hex .chip").forEach((c) => c.classList.toggle("on", +c.dataset.hex === m.look.hex)); $$("#c-top .chip").forEach((c) => c.classList.toggle("on", c.dataset.top === m.look.top));
   MOOD[7].glow = new THREE.Color(m.look.hex).multiplyScalar(0.3).toArray().map((v) => Math.round(v * 255));
 }
-$(".controls").addEventListener("click", (e) => { const c = e.target.closest(".chip"); if (c) dress(c.dataset.hex ? { hex: +c.dataset.hex } : { top: c.dataset.top }, false); });
-$("#shuffle").addEventListener("click", () => dress({ hex: pick(COLOURS.slice(1)), top: pick(TOPS) }, true));
+$(".controls")?.addEventListener("click", (e) => { const c = e.target.closest(".chip"); if (c) dress(c.dataset.hex ? { hex: +c.dataset.hex } : { top: c.dataset.top }, false); });
+$("#shuffle")?.addEventListener("click", () => dress({ hex: pick(COLOURS.slice(1)), top: pick(TOPS) }, true));
 dress({}, false);
 
 
@@ -306,14 +323,14 @@ const eye = new THREE.Vector3(), aim = new THREE.Vector3();
 
 function frame() {
   const dt = Math.min(clock.getDelta(), 0.05), time = clock.elapsedTime;
-  const at = chapterAt(scrollY);
+  const at = chapterAt(scrollY), st = K[at.index];
   const target = Math.min(LAST, at.index + smooth(PACE(at.index)[2], 0.98, at.part));
   chapters.forEach((c, i) => { // --out: 0 while the chapter's text is up, 1 once it has left
     const out = i === LAST ? 0 : i < at.index ? 1 : i > at.index ? 0 : smooth(PACE(i)[0], PACE(i)[1], at.part);
     const v = out.toFixed(3); if (c.dataset.out !== v) { c.dataset.out = v; c.style.setProperty("--out", v); }
   });
   nav.classList.toggle("at-top", scrollY < height * 0.55);
-  dock.classList.toggle("on", scrollY > height * 0.6 && at.index !== 8 && !(at.index === 7 && at.part > 0.75) && at.index !== LAST); // hidden where install and final buttons are on screen
+  dock.classList.toggle("on", scrollY > height * 0.6 && st !== 8 && !(st === 7 && at.part > 0.75) && at.index !== LAST); // hidden where install and final buttons are on screen
   position = lerp(position, target, 1 - Math.pow(0.0012, dt)); // smooth follow, frame-rate independent
   const k = Math.min(LAST - 1, Math.floor(position)), t = position - k;
   pointer.sx = lerp(pointer.sx, pointer.nx, 0.06); pointer.sy = lerp(pointer.sy, pointer.ny, 0.06);
@@ -323,9 +340,9 @@ function frame() {
   railNow.textContent = String(Math.round(position) + 1).padStart(2, "0"); railBar.style.height = (position / LAST) * 100 + "%";
 
   // Mood
-  const mood = (key) => lerp(get(MOOD[k], key), get(MOOD[k + 1], key), t);
+  const mood = (key) => lerp(get(MOOD[K[k]], key), get(MOOD[K[k + 1]], key), t);
   const night = mood("night"), boxed = mood("box"), party = mood("party");
-  glow = glow.map((v, i) => lerp(v, lerp(MOOD[k].glow[i], MOOD[k + 1].glow[i], t), 0.1));
+  glow = glow.map((v, i) => lerp(v, lerp(MOOD[K[k]].glow[i], MOOD[K[k + 1]].glow[i], t), 0.1));
   body.style.setProperty("--bg2", `rgb(${glow.map(Math.round).join(",")})`);
   hemi.intensity = lerp(1.25, 0.16, night); key.intensity = lerp(2.6, 0.35, night); key.color.setRGB(lerp(1, 0.55, night), lerp(1, 0.68, night), 1);
   lamp.intensity = night * 420 + mood("spot") * 160; stars.material.opacity = night * 0.9; moon.material.opacity = night; moon.visible = stars.visible = night > 0.05; moon.scale.setScalar(1.3 * night);
@@ -341,7 +358,7 @@ function frame() {
 
   // Camera. On phones every shot has its own framing: the scene sits below the text and stays inside a narrow frame.
   const wide = !narrow(), shot = (n) => { const o = SHOTS[n], m = o.m ?? {}; return wide ? { p: o.p, l: o.l, sx: o.sx, sy: o.sy, far: 1 } : { p: m.p ?? o.p, l: m.l ?? o.l, sx: 0, sy: m.sy ?? 0.3, far: m.far ?? 1.9 }; };
-  const a = shot(k), b = shot(k + 1);
+  const a = shot(K[k]), b = shot(K[k + 1]);
   aim.set(lerp(a.l[0], b.l[0], t), lerp(a.l[1], b.l[1], t), lerp(a.l[2], b.l[2], t));
   eye.set(lerp(a.p[0], b.p[0], t), lerp(a.p[1], b.p[1], t), lerp(a.p[2], b.p[2], t)).sub(aim).multiplyScalar(lerp(a.far, b.far, t)).add(aim);
   camera.position.set(eye.x + pointer.sx * 0.7, eye.y - pointer.sy * 0.4, eye.z); camera.lookAt(aim);
@@ -349,7 +366,7 @@ function frame() {
 
   // Cast
   cast.forEach((m, i) => {
-    const from = layout(k, i), to = layout(k + 1, i);
+    const from = layout(K[k], i), to = layout(K[k + 1], i);
     const own = clamp(t * 1.5 - (i / N) * 0.5); // everyone leaves a little after the one before
     const e = own * own * (3 - 2 * own);
     const val = (key, fallback = 0) => lerp(get(from, key, fallback), get(to, key, fallback), e);
@@ -376,17 +393,17 @@ function frame() {
   if (!wide) copies.forEach((c) => { const top = c.getBoundingClientRect().top; c.classList.toggle("on", top < height * 0.05 && top > -height * 0.6); });
 
   // Tags
-  const near = (c, span = 0.42) => Math.abs(position - c) < span;
+  const near = (state, span = 0.42) => { const c = at$(state); return c >= 0 && Math.abs(position - c) < span; };
   cast.forEach((m, i) => place(names[i], m, 2.3, near(1, 0.3) && (wide || i === 0)));
-  const talking = near(2) && at.index === 2;
+  const talking = near(2) && st === 2;
   TALK.forEach(([who, when], i) => { const next = TALK[i + 1]?.[1] ?? 2; place(says[i], cast[who], 2.3, talking && at.part >= when * 0.62 && at.part < next * 0.62 + 0.04); });
   [1, 5, 7].forEach((who, i) => place(zzz[i], cast[who], 2.2 + Math.sin(time * 1.5 + i) * 0.12, near(3, 0.3)));
   // Promises: one after the other lights up, and its Mochi hops. Roadmap: the phases light up along the road.
   const step = (part) => clamp(Math.floor((part - 0.08) / 0.11), 0, 4);
-  const promise = at.index === 6 ? clamp(Math.floor((at.part - 0.1) / 0.155), 0, 4) : at.index > 6 ? 4 : 0;
+  const promise = st === 6 ? clamp(Math.floor((at.part - 0.1) / 0.155), 0, 4) : at$(6) >= 0 && at.index > at$(6) ? 4 : 0;
   stage = lerp(stage, promise, 1 - Math.pow(0.004, dt));
-  if (promise !== promiseNow) { promiseNow = promise; if (at.index === 6) cast[FIVE[promise]].vy = 4.4; promiseCount.textContent = promise + 1; }
-  const showing = at.index === 6;
+  if (promise !== promiseNow) { promiseNow = promise; if (st === 6) cast[FIVE[promise]].vy = 4.4; if (promiseCount) promiseCount.textContent = promise + 1; }
+  const showing = st === 6;
   promiseRows.forEach((row, j) => { row.classList.toggle("on", showing && j === promise); row.classList.toggle("gone", j < promise); });
   ticks.forEach((tick, j) => tick.classList.toggle("on", j === promise));
   if (near(6, 0.6)) {
@@ -398,12 +415,13 @@ function frame() {
     ring.visible = hold > 0.02; ring.position.set(mine.root.position.x, 1.0 * mine.root.scale.x, mine.root.position.z); ring.scale.setScalar(hold * mine.root.scale.x); ring.rotation.set(Math.PI / 2 + Math.sin(time * 0.9) * 0.18, 0, time * 0.8);
   } else { ring.visible = false; glass(cast[FIVE[1]], 0); }
   place(price, cast[FIVE[0]], 2.5, showing && promise === 0 && near(6, 0.3));
-  const phase = at.index === 9 ? step(at.part) : at.index > 9 ? 4 : -1;
-  roadRows.forEach((row, j) => row.classList.toggle("on", at.index === 9 ? j === phase : false));
+  const phase = st === 9 ? step(at.part) : -1;
+  roadRows.forEach((row, j) => row.classList.toggle("on", st === 9 ? j === phase : false));
   stages.forEach((el, j) => { const on = near(9, 0.3) && stones.visible; el.classList.toggle("on", on); if (on) { v3.set(STONES[j][0], 0.1, STONES[j][1] + 1.7).project(camera); el.style.transform = `translate(${(v3.x * 0.5 + 0.5) * innerWidth}px, ${(-v3.y * 0.5 + 0.5) * innerHeight}px)`; } });
-  if (Math.abs(position - 4) < 1.3) {
-    const inPhone = at.index === 4 ? at.part : at.index > 4 ? 1 : 0;
-    const enter = wide ? smooth(0.06, 0.24, inPhone) : 1, leave = wide ? +chapters[4].dataset.out || 0 : 0;
+  const ph = at$(4);
+  if (ph >= 0 && Math.abs(position - ph) < 1.3) {
+    const inPhone = at.index === ph ? at.part : at.index > ph ? 1 : 0;
+    const enter = wide ? smooth(0.06, 0.24, inPhone) : 1, leave = wide ? +chapters[ph].dataset.out || 0 : 0;
     if (wide) {
       phone.style.opacity = (enter * (1 - leave)).toFixed(3);
       const rx = (1 - enter) * 30 + 5 - pointer.sy * 9, ry = -15 + pointer.sx * 18 - (1 - enter) * 12, rz = (1 - enter) * 7 + 1.5, dy = (1 - enter) * 16 - leave * 5;
@@ -418,14 +436,15 @@ function frame() {
       if (!mine && !on && inPhone >= when - 0.06) typing = true;
     });
     typingRow.classList.toggle("on", typing);
-    if (phoneSub.classList.contains("typing-now") !== typing) { phoneSub.textContent = typing ? "typing…" : "coordinator · online"; phoneSub.classList.toggle("typing-now", typing); }
+    if (phoneSub.classList.contains("typing-now") !== typing) { phoneSub.textContent = typing ? (T ? T.typing : "typing…") : (T ? T.online : "coordinator · online"); phoneSub.classList.toggle("typing-now", typing); }
     banner.classList.toggle("on", inPhone >= 0.66);
   }
 
   // Install: open the disk image, drag the app into Applications, it lands in the Dock and bounces; the squad cheers.
-  if (Math.abs(position - 8) < 1.3) {
-    const p = at.index === 8 ? at.part : at.index > 8 ? 1 : 0;
-    const enter = smooth(0.08, 0.24, p), leave = wide ? +chapters[8].dataset.out || 0 : 0;
+  const ins = at$(8);
+  if (ins >= 0 && Math.abs(position - ins) < 1.3) {
+    const p = at.index === ins ? at.part : at.index > ins ? 1 : 0;
+    const enter = smooth(0.08, 0.24, p), leave = wide ? +chapters[ins].dataset.out || 0 : 0;
     if (wide) {
       dmg.style.opacity = (enter * (1 - leave)).toFixed(3);
       dmg.style.transform = "perspective(1800px) translate3d(0," + ((1 - enter) * 12 - leave * 5).toFixed(2) + "vh,0) rotateX(" + ((1 - enter) * 18 + 4 - pointer.sy * 6).toFixed(2) + "deg) rotateY(" + (-9 + pointer.sx * 10).toFixed(2) + "deg) scale(" + (0.92 + enter * 0.08).toFixed(3) + ")";
@@ -450,7 +469,7 @@ function frame() {
 const count = $("#count");
 let shown = 0;
 const tick = setInterval(() => {
-  shown = Math.min(100, shown + 3 + Math.random() * 7); count.textContent = Math.floor(shown);
+  shown = Math.min(100, shown + 9 + Math.random() * 9); count.textContent = Math.floor(shown);
   if (shown >= 100) { clearInterval(tick); document.documentElement.classList.add("ready"); chapters[0].classList.add("in"); setTimeout(() => startHiring(clock.elapsedTime), 1300); }
 }, 40);
 renderer.compile(scene, camera);

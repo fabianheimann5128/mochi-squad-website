@@ -10,6 +10,8 @@
 .dnav .brand img { width: 28px; } .dnav .brand b { font-size: 17px; }
 .dnav-docs { font: 500 12.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--faint); padding-left: 14px; border-left: 1px solid var(--edge); }
 .dnav-docs:hover { color: var(--text); }
+.dnav-lang { font: 500 12.5px var(--mono); letter-spacing: .12em; color: var(--faint); padding: 6px 2px; } .dnav-lang:hover { color: var(--text); }
+.lang-en { color: var(--faint); font-size: .88em; }
 .dsearch-open { margin-left: auto; display: flex; align-items: center; gap: 10px; height: 40px; width: min(300px, 30vw); padding: 0 10px 0 14px; border-radius: 999px;
   border: 1px solid var(--edge); background: rgba(245,245,245,.05); color: var(--faint); font: 400 14px var(--body); cursor: pointer; transition: border-color .2s, background .2s; }
 .dsearch-open:hover { border-color: rgba(245,245,245,.24); background: rgba(245,245,245,.08); }
@@ -142,3 +144,6 @@ kbd { font: 500 11.5px var(--mono); padding: 2px 6px; border-radius: 6px; border
   .dsearch { padding-top: 70px; }
 }
 @media (max-width: 420px) { .dnav-docs { display: none; } }
+
+/* the logo lockup (brand/logo-lockup.svg): squad and wordmark */
+.brand img.lockup { width: auto; height: 30px; }

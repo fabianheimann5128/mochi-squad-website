@@ -4,7 +4,7 @@
   const dialog = $(".dsearch"), input = $(".dsearch input"), list = $(".dsearch-results"), empty = $(".dsearch-empty");
   let index = null, hits = [], at = 0, opener = null;
 
-  const load = () => index || (index = fetch("/docs/search.json").then((r) => r.json()).catch(() => []));
+  const load = () => index || (index = fetch(document.documentElement.lang === "de" ? "/docs/de/search.json" : "/docs/search.json").then((r) => r.json()).catch(() => []));
   const fold = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const mark = (text, words) => {

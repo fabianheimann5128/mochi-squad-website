@@ -20,7 +20,7 @@ In `~/Library/Application Support/Mochi Squad/`:
 | `routine-last/` | The last result of each routine, for "only tell me when there is something new" |
 | `locks/` | Keeps a routine from running twice at once |
 | `skills.json`, `skills-hidden.json`, `skills/` | Skills you added, who gets them, and hidden linked skills |
-| `team/` | The team chats |
+| `team/` | The squad chats |
 | `messengers/whatsapp/` | The WhatsApp helper, its library and your session |
 | `sessions/` | What each running session may do. Emptied at every launch. |
 | `accounts/codex/<plan>/` | Sign-in and histories of each extra ChatGPT plan |

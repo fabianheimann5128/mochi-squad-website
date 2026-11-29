@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Builds the docs at /docs/ from the Markdown sources in docs-src/.
+"""Builds the docs at /docs/ (English) and /docs/de/ (German) from the Markdown sources in docs-src/.
 
     python3 build_docs.py      # then python3 stamp.py, as before every push
 
@@ -17,6 +17,16 @@ names a source file without ".md". Each source starts with front matter:
     summary: One or two sentences on what you can do on this page.
     app: 0.2.1
     ---
+
+German: docs-src/de/<name>.md holds the German version of docs-src/<name>.md and is built to /docs/de/<name>/.
+Every page exists in both languages, and every German source must have an English one. nav.txt is shared,
+and the German part titles are in LANGS["de"]["parts"]. A link in a German source is written like in English
+([Routinen](routines.md#start-links)) and goes to the German page. German headings carry the English anchor
+(## Start-Links {#start-links}), so the same #anchor works in both languages and the language switch keeps it.
+Each page gets hreflang alternates and a small EN/DE switch in its header. Should a German page ever be
+missing, the build still runs: it prints a warning, and the German side bar, overview and links then point
+to the English page for it (no previous/next or search entry) until the translation is added.
+The UI strings of the template (search, "On this page", previous/next, notes, footer) are in LANGS.
 """
 import html
 import json
@@ -30,6 +40,37 @@ OUT = ROOT / "docs"
 SITE = "https://mochi-squad.com"
 DMG = "https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg"
 REPO = "https://github.com/fabianheimann5128/mochi-squad"
+
+# The language being built; set by build() before anything is rendered.
+LANG = "en"
+LANGS = {
+    "en": {
+        "src": SRC, "out": OUT, "base": "/docs/", "home": "/", "parts": {},
+        "notes": {"NOTE": "Note", "TIP": "Tip", "WARNING": "Careful"},
+        "skip": "Skip to content", "docs": "Docs", "docs_title": "Mochi Squad docs", "title_suffix": " – Mochi Squad docs",
+        "search_open": "Search the docs", "search": "Search", "download": "Download for Mac", "menu": "Menu",
+        "placeholder": "Search titles and headings", "empty": "Nothing found. Try another word.",
+        "overview": "Overview", "toc": "On this page", "prev": "Previous", "next": "Next", "pager": "Previous and next page",
+        "version": "Docs for version", "home_link": "Home", "legal": "Legal notice", "privacy": "Privacy",
+        "switch": ("DE", "Deutsch"),
+    },
+    "de": {
+        "src": SRC / "de", "out": OUT / "de", "base": "/docs/de/", "home": "/de/",
+        "parts": {"Getting started": "Erste Schritte", "Guides": "Anleitungen", "Reference": "Nachschlagen", "Help": "Hilfe"},
+        "notes": {"NOTE": "Hinweis", "TIP": "Tipp", "WARNING": "Vorsicht"},
+        "skip": "Zum Inhalt springen", "docs": "Doku", "docs_title": "Mochi Squad Doku", "title_suffix": " – Mochi Squad Doku",
+        "search_open": "Doku durchsuchen", "search": "Suchen", "download": "Für Mac herunterladen", "menu": "Menü",
+        "placeholder": "Titel und Überschriften durchsuchen", "empty": "Nichts gefunden. Versuch es mit einem anderen Wort.",
+        "overview": "Übersicht", "toc": "Auf dieser Seite", "prev": "Zurück", "next": "Weiter", "pager": "Vorherige und nächste Seite",
+        "version": "Doku für Version", "home_link": "Startseite", "legal": "Impressum", "privacy": "Datenschutz",
+        "switch": ("EN", "English"),
+    },
+}
+TRANSLATED = set()  # slugs with a German source, filled by main()
+
+
+def L(key):
+    return LANGS[LANG][key]
 
 
 # ---------- sources ----------
@@ -47,8 +88,8 @@ def read_nav():
     return parts
 
 
-def read_page(slug):
-    text = (SRC / f"{slug}.md").read_text()
+def read_page(slug, lang="en"):
+    text = (LANGS[lang]["src"] / f"{slug}.md").read_text()
     meta = {}
     if text.startswith("---\n"):
         head, text = text[4:].split("\n---\n", 1)
@@ -56,12 +97,22 @@ def read_page(slug):
             key, _, value = line.partition(":")
             meta[key.strip()] = value.strip()
     for key in ("title", "summary", "app"):
-        assert meta.get(key), f"{slug}.md: front matter needs {key}"
+        assert meta.get(key), f"{lang}/{slug}.md: front matter needs {key}"
     return meta, text
 
 
-def url_of(slug):
-    return "/docs/" if slug == "index" else f"/docs/{slug}/"
+def url_of(slug, lang=None):
+    """The page in the given language (default: the one being built); German falls back to English."""
+    lang = lang or LANG
+    if lang == "de" and slug not in TRANSLATED:
+        lang = "en"
+    base = LANGS[lang]["base"]
+    return base if slug == "index" else f"{base}{slug}/"
+
+
+def english_only(slug):
+    """True when a German page is missing and the German build has to send it to the English version."""
+    return LANG == "de" and slug not in TRANSLATED
 
 
 # ---------- Markdown ----------
@@ -92,15 +143,14 @@ def inline(text):
         if page:
             assert (SRC / f"{page.group(1)}.md").exists(), f"broken link to {target}"
             target = url_of(page.group(1)) + (page.group(2) or "")
+            if english_only(page.group(1)):
+                return f'<a href="{html.escape(target)}" hreflang="en">{label}</a>'
         external = target.startswith("http")
         rel = ' rel="noopener"' if external else ""
         return f'<a href="{html.escape(target)}"{rel}>{label}</a>'
 
     text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, text)
     return re.sub(r"\x00(\d+)\x00", lambda m: f"<code>{html.escape(codes[int(m.group(1))], quote=False)}</code>", text)
-
-
-NOTES = {"NOTE": "Note", "TIP": "Tip", "WARNING": "Careful"}
 
 
 def render(text):
@@ -146,7 +196,7 @@ def render(text):
             if note:
                 kind, body = note.group(1), body[1:]
             inner, _ = render("\n".join(body))
-            out.append(f'<aside class="note note-{kind.lower()}"><b>{NOTES[kind]}</b>{inner}</aside>')
+            out.append(f'<aside class="note note-{kind.lower()}"><b>{L("notes")[kind]}</b>{inner}</aside>')
             continue
         if line.startswith("|"):
             rows = []
@@ -208,22 +258,45 @@ ICON_DL = '<svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M
 ICON_SEARCH = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
 
 
+def part_title(part):
+    return L("parts").get(part, part)
+
+
+def page_link(slug, pages, current=None):
+    """A link in the side bar or the overview."""
+    cur = ' aria-current="page"' if slug == current else ""
+    hreflang = ' hreflang="en"' if english_only(slug) else ""
+    return f'<a href="{url_of(slug)}"{hreflang}{cur}>{html.escape(pages[slug]["meta"]["title"])}</a>'
+
+
 def sidebar(parts, pages, current):
     blocks = []
     for part in parts:
-        links = "".join(
-            f'<li><a href="{url_of(s)}"{" aria-current=\"page\"" if s == current else ""}>{html.escape(pages[s]["meta"]["title"])}</a></li>'
-            for s in part["pages"]
-        )
-        blocks.append(f'<div class="side-part"><p>{html.escape(part["title"])}</p><ul>{links}</ul></div>')
-    home = f'<a class="side-home" href="/docs/"{" aria-current=\"page\"" if current == "index" else ""}>Overview</a>'
+        links = "".join(f"<li>{page_link(s, pages, current)}</li>" for s in part["pages"])
+        blocks.append(f'<div class="side-part"><p>{html.escape(part_title(part["title"]))}</p><ul>{links}</ul></div>')
+    home = f'<a class="side-home" href="{L("base")}"{" aria-current=\"page\"" if current == "index" else ""}>{L("overview")}</a>'
     return home + "".join(blocks)
+
+
+def alternates(slug):
+    """hreflang links and the header switch, only for pages that exist in both languages."""
+    if slug not in TRANSLATED:
+        return "", ""
+    en, de = SITE + url_of(slug, "en"), SITE + url_of(slug, "de")
+    links = (f'\n<link rel="alternate" hreflang="en" href="{en}">'
+             f'\n<link rel="alternate" hreflang="de" href="{de}">'
+             f'\n<link rel="alternate" hreflang="x-default" href="{en}">')
+    other = "en" if LANG == "de" else "de"
+    code, name = L("switch")
+    switch = (f'\n  <a class="dnav-lang" href="{url_of(slug, other)}" hreflang="{other}" lang="{other}"'
+              f' title="{name}" aria-label="{name}">{code}</a>')
+    return links, switch
 
 
 def page_html(slug, page, parts, pages, order):
     meta, body, heads = page["meta"], page["html"], page["heads"]
     title = meta["title"]
-    part = next((p["title"] for p in parts if slug in p["pages"]), None)
+    part = next((part_title(p["title"]) for p in parts if slug in p["pages"]), None)
     idx = order.index(slug)
     prev_slug = order[idx - 1] if idx > 0 else None
     next_slug = order[idx + 1] if idx + 1 < len(order) else None
@@ -236,12 +309,15 @@ def page_html(slug, page, parts, pages, order):
     toc = [h for h in heads if h[0] == 2]
     toc_html = ""
     if len(toc) > 1:
-        toc_html = '<nav class="toc" aria-label="On this page"><p>On this page</p><ul>' + "".join(
+        toc_html = f'<nav class="toc" aria-label="{L("toc")}"><p>{L("toc")}</p><ul>' + "".join(
             f'<li><a href="#{a}">{t}</a></li>' for _, t, a in toc) + "</ul></nav>"
-    kicker = f'<p class="kicker">{html.escape(part)}</p>' if part else '<p class="kicker">Docs</p>'
-    full_title = "Mochi Squad docs" if slug == "index" else f"{title} – Mochi Squad docs"
+    kicker = f'<p class="kicker">{html.escape(part)}</p>' if part else f'<p class="kicker">{L("docs")}</p>'
+    full_title = L("docs_title") if slug == "index" else f"{title}{L('title_suffix')}"
+    hreflang, switch = alternates(slug)
+    locale = '\n<meta property="og:locale" content="de_DE">' if LANG == "de" else ""
+    base, home = L("base"), L("home")
     return f"""<!doctype html>
-<html lang="en">
+<html lang="{LANG}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -251,8 +327,8 @@ def page_html(slug, page, parts, pages, order):
 <meta property="og:title" content="{html.escape(full_title)}">
 <meta property="og:description" content="{html.escape(meta['summary'])}">
 <meta property="og:type" content="article">
-<meta property="og:url" content="{SITE}{url_of(slug)}">
-<link rel="canonical" href="{SITE}{url_of(slug)}">
+<meta property="og:url" content="{SITE}{url_of(slug)}">{locale}
+<link rel="canonical" href="{SITE}{url_of(slug)}">{hreflang}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
@@ -260,23 +336,23 @@ def page_html(slug, page, parts, pages, order):
 <script src="/docs.js" defer></script>
 </head>
 <body class="docs-page">
-<a class="skip" href="#content">Skip to content</a>
+<a class="skip" href="#content">{L("skip")}</a>
 <header class="dnav">
-  <a class="brand" href="/"><img src="/logo.svg" alt=""><b>mochi squad</b></a>
-  <a class="dnav-docs" href="/docs/">Docs</a>
-  <button class="dsearch-open" type="button" aria-label="Search the docs">{ICON_SEARCH}<span>Search</span><kbd>/</kbd></button>
-  <a class="btn btn-light btn-sm dnav-dl" href="{DMG}">{ICON_DL}<span>Download for Mac</span></a>
-  <button class="dmenu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="side"><i></i><i></i></button>
+  <a class="brand" href="{home}"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="dnav-docs" href="{base}">{L("docs")}</a>
+  <button class="dsearch-open" type="button" aria-label="{L("search_open")}">{ICON_SEARCH}<span>{L("search")}</span><kbd>/</kbd></button>{switch}
+  <a class="btn btn-light btn-sm dnav-dl" href="{DMG}">{ICON_DL}<span>{L("download")}</span></a>
+  <button class="dmenu" type="button" aria-label="{L("menu")}" aria-expanded="false" aria-controls="side"><i></i><i></i></button>
 </header>
-<div class="dsearch" role="dialog" aria-modal="true" aria-label="Search the docs" hidden>
+<div class="dsearch" role="dialog" aria-modal="true" aria-label="{L("search_open")}" hidden>
   <div class="dsearch-box">
-    <label class="dsearch-field">{ICON_SEARCH}<input type="search" placeholder="Search titles and headings" autocomplete="off" spellcheck="false" aria-label="Search titles and headings"><kbd>esc</kbd></label>
+    <label class="dsearch-field">{ICON_SEARCH}<input type="search" placeholder="{L("placeholder")}" autocomplete="off" spellcheck="false" aria-label="{L("placeholder")}"><kbd>esc</kbd></label>
     <ul class="dsearch-results" role="listbox"></ul>
-    <p class="dsearch-empty" hidden>Nothing found. Try another word.</p>
+    <p class="dsearch-empty" hidden>{L("empty")}</p>
   </div>
 </div>
 <div class="dwrap">
-  <nav class="side" id="side" aria-label="Docs">{sidebar(parts, pages, slug)}</nav>
+  <nav class="side" id="side" aria-label="{L("docs")}">{sidebar(parts, pages, slug)}</nav>
   <main class="dmain" id="content">
     <article class="doc">
       {kicker}
@@ -284,10 +360,10 @@ def page_html(slug, page, parts, pages, order):
       <p class="lead">{inline(meta['summary'])}</p>
       {body}
     </article>
-    <nav class="pager" aria-label="Previous and next page">{pager(prev_slug, "Previous", "prev")}{pager(next_slug, "Next", "next")}</nav>
+    <nav class="pager" aria-label="{L("pager")}">{pager(prev_slug, L("prev"), "prev")}{pager(next_slug, L("next"), "next")}</nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg" alt=""> mochi squad · Docs for version {html.escape(meta['app'])}</span>
-      <span><a href="/">Home</a><a href="/docs/">Docs</a><a href="{REPO}">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
+      <span><img src="/logo.svg" alt=""> mochi squad · {L("version")} {html.escape(meta['app'])}</span>
+      <span><a href="{home}">{L("home_link")}</a><a href="{base}">{L("docs")}</a><a href="{REPO}">GitHub</a><a href="/impressum.html">{L("legal")}</a><a href="/datenschutz.html">{L("privacy")}</a></span>
     </footer>
   </main>
   {toc_html}
@@ -301,9 +377,45 @@ def overview_cards(parts, pages):
     """The docs home lists the four parts with their pages."""
     cards = []
     for n, part in enumerate(parts, 1):
-        links = "".join(f'<li><a href="{url_of(s)}">{html.escape(pages[s]["meta"]["title"])}</a></li>' for s in part["pages"])
-        cards.append(f'<section class="part-card"><p class="kicker">0{n}</p><h2 id="{slugify(part["title"])}">{html.escape(part["title"])}</h2><ul>{links}</ul></section>')
+        title = part_title(part["title"])
+        links = "".join(f"<li>{page_link(s, pages)}</li>" for s in part["pages"])
+        cards.append(f'<section class="part-card"><p class="kicker">0{n}</p><h2 id="{slugify(title)}">{html.escape(title)}</h2><ul>{links}</ul></section>')
     return '<div class="part-cards">' + "".join(cards) + "</div>"
+
+
+def build(lang, parts, english):
+    """Renders one language into its folder. english: the English pages the German build falls back to."""
+    global LANG
+    LANG = lang
+    order_all = ["index"] + [s for p in parts for s in p["pages"]]
+    pages = {}
+    for slug in order_all:
+        if english_only(slug):
+            pages[slug] = english[slug]
+            continue
+        meta, text = read_page(slug, lang)
+        if lang == "de":
+            assert meta["app"] == english[slug]["meta"]["app"], f"de/{slug}.md describes another app version than {slug}.md"
+        body, heads = render(text)
+        pages[slug] = {"meta": meta, "html": body, "heads": heads}
+    pages["index"] = dict(pages["index"], html=pages["index"]["html"] + overview_cards(parts, pages))
+    order = [s for s in order_all if not english_only(s)]  # previous and next stay in this language
+
+    out = L("out")
+    out.mkdir(parents=True, exist_ok=True)
+    index = []
+    for slug in order_all:
+        part = next((part_title(p["title"]) for p in parts if slug in p["pages"]), L("docs"))
+        if english_only(slug):
+            continue  # a missing German page stays out of the German search
+        target = out / ("index.html" if slug == "index" else f"{slug}/index.html")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(page_html(slug, pages[slug], parts, pages, order))
+        index.append({"t": pages[slug]["meta"]["title"], "u": url_of(slug), "p": part, "s": pages[slug]["meta"]["summary"],
+                      "h": [[t, a] for _, t, a in pages[slug]["heads"]]})
+    (out / "search.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    print(f"built {len(order)} pages into {out.relative_to(ROOT)}/")
+    return pages
 
 
 def main():
@@ -313,26 +425,21 @@ def main():
     listed = set(order)
     for src in SRC.glob("*.md"):
         assert src.stem in listed, f"{src.name} is not listed in nav.txt"
-    pages = {}
-    for slug in order:
-        meta, text = read_page(slug)
-        body, heads = render(text)
-        pages[slug] = {"meta": meta, "html": body, "heads": heads}
-    pages["index"]["html"] += overview_cards(parts, pages)
+    TRANSLATED.update(src.stem for src in LANGS["de"]["src"].glob("*.md"))
+    for slug in TRANSLATED:
+        assert slug in listed, f"de/{slug}.md has no English page in nav.txt"
+    assert "index" in TRANSLATED, "the German docs need de/index.md"
+    missing = [s for s in order if s not in TRANSLATED]
+    if missing:
+        print("warning: no German version yet for " + ", ".join(missing) + " (the German docs link to English there)")
+    for part in parts:
+        assert part["title"] in LANGS["de"]["parts"], f"no German title for the part {part['title']}"
 
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    index = []
-    for slug in order:
-        target = OUT / ("index.html" if slug == "index" else f"{slug}/index.html")
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(page_html(slug, pages[slug], parts, pages, order))
-        part = next((p["title"] for p in parts if slug in p["pages"]), "Docs")
-        index.append({"t": pages[slug]["meta"]["title"], "u": url_of(slug), "p": part, "s": pages[slug]["meta"]["summary"],
-                      "h": [[t, a] for _, t, a in pages[slug]["heads"]]})
-    (OUT / "search.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
-    print(f"built {len(order)} pages into docs/")
+    english = build("en", parts, None)
+    build("de", parts, english)
 
 
 if __name__ == "__main__":

@@ -83,12 +83,23 @@ An agent you gave **full access** works on its own, in Claude Code and Codex ali
 
 Your coordinator can ask for full access when it creates an agent for you. The agent starts with **Edit in the folder** until you click **Give full access** in the app.
 
+## Go on when a plan is used up
+
+When an agent's plan reaches its limit, it can continue with another plan of yours instead of stopping:
+
+- **Which plan:** first another plan of the same program (the agent keeps its model), then the other program, Claude or ChatGPT. Only plans that are signed in and not full.
+- **The chat goes on.** The plan that takes over summarises the conversation, and the agent carries on with the open task. Its own settings stay as they are.
+- **Back on its own.** Once its own plan starts over, the agent switches back, when it is not in the middle of an answer. Until then the chat says which plan it is working with, with **Back now** beside it.
+- **Your choice.** In Settings, under the plans: **Ask me** (the default, with a card in the chat), **Switch on its own**, or **Wait**.
+
+Routines do not switch yet, and the question appears on the Mac only.
+
 ## Also new
 
 - **Codex models right after sign-in.** A freshly signed-in Codex offers its models at once.
 - **Several Claude plans**, chosen per agent, like ChatGPT plans.
 - **Mochi looks after your squads.** Switch it on in Settings: it notices a failed routine, a stuck agent or a waiting question and suggests what to do. Nothing happens until you say yes.
 - **Agents from the chat.** Ask your coordinator for a new agent; it creates it, and the newcomer introduces itself in the squad chat.
-- **Squads.** A team of agents with its folder is now called a squad everywhere, and the team chat the squad chat.
+- **Squads.** A group of agents with its folder is now called a squad everywhere, and its shared chat the squad chat.
 - **Your language.** Until you pick one, the app follows your Mac.
 - **Wake for routines.** Optionally the Mac wakes a minute before a routine.

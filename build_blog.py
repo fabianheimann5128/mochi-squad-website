@@ -55,6 +55,7 @@ T = {
         "index_title": "Blog", "blog_name": "Mochi Squad Blog",
         "index_desc": "Articles on working with AI agents on the Mac: comparisons, jobs for a small business and data protection, from the maker of Mochi Squad.",
         "articles": "Articles", "repo": "Mochi Squad on GitHub",
+        "read": "Read", "hero_line": "Working with AI agents, explained.",
         "author_desc": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app for AI agents with Claude Code and Codex.",
         "author_text": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app that runs the official Claude Code and Codex as named agents on your own plan. The source code is public under the Apache-2.0 licence.",
         "foot": "Blog", "switch": ("DE", "Deutsch"), "legal": "Legal notice", "privacy": "Privacy",
@@ -79,6 +80,7 @@ T = {
         "index_title": "Blog", "blog_name": "Mochi Squad Blog",
         "index_desc": "Artikel über die Arbeit mit KI-Agenten auf dem Mac: Vergleiche, Aufgaben im kleinen Unternehmen und Datenschutz, vom Entwickler von Mochi Squad.",
         "articles": "Artikel", "repo": "Mochi Squad auf GitHub",
+        "read": "Weiterlesen", "hero_line": "Arbeiten mit KI-Agenten, erklärt.",
         "author_desc": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für KI-Agenten mit Claude Code und Codex auf dem Mac.",
         "author_text": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für den Mac, die das offizielle Claude Code und Codex als benannte Agenten mit deinem eigenen Abo startet. Der Quellcode ist öffentlich, unter der Lizenz Apache-2.0.",
         "foot": "Blog", "switch": ("EN", "English"), "legal": "Impressum", "privacy": "Datenschutz",
@@ -88,6 +90,23 @@ T = {
     },
 }
 OTHER = {"en": "de", "de": "en"}
+
+# Each article has its own Mochi (front matter "mascot: hex,top,eyes,extra", the looks of /mochi.js); blog.js draws them.
+DEFAULT_MASCOT = ["FFFFFF", "none", "oval", "none"]
+AUTHOR_MASCOT = "FFFFFF,none,shiny,glasses"
+
+
+def mascot_look(value):
+    parts = [v.strip() for v in value.split(",")] if value.strip() else []
+    parts = (parts + DEFAULT_MASCOT[len(parts):])[:4]
+    assert re.fullmatch(r"[0-9A-Fa-f]{6}", parts[0]), f"mascot: {value} needs a hex colour first"
+    parts[0] = parts[0].upper()
+    return {"hex": parts[0], "data": ",".join(parts)}
+
+
+def mochi_slot(cls, data, fallback=""):
+    """A placeholder that blog.js fills with a Mochi (decorative)."""
+    return f'<i class="{cls}" data-mochi="{data}" aria-hidden="true">{fallback}</i>'
 
 
 def fmt_date(iso, lang):
@@ -143,6 +162,7 @@ def read_post(lang, slug):
     teaser = re.sub(r"^" + T[lang]["lead_label"] + r"\s*", "", lead_md)
     minutes = max(1, math.ceil(words / T[lang]["words_per_min"]))
     return {"meta": meta, "lang": lang, "slug": slug, "h1": h1[2:].strip(), "lead": D.inline(lead_md), "teaser": teaser,
+            "mascot": mascot_look(meta.get("mascot", "")),
             "html": body_html, "heads": heads, "words": words, "minutes": minutes,
             "url": f"{T[lang]['blog']}{slug}/", "og": f"/blog/og/{slug}.png"}
 
@@ -226,6 +246,9 @@ def head(lang, title, desc, path, alt_path, og_image, og_alt, og_type="website",
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/docs.css">
 <script src="/docs.js" defer></script>
+<link rel="stylesheet" href="/blog.css">
+<script src="/mochi.js" defer></script>
+<script src="/blog.js" defer></script>
 {ld(schema) if schema else ""}
 </head>"""
 
@@ -297,10 +320,52 @@ def author_ld(lang):
 ORG_REF = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Mochi Squad", "url": f"{SITE}/"}
 
 
-def post_card(p):
+def post_card(p, index=False):
+    """A glass card in the article's colour, with its Mochi. On the index the title is a heading and the lead the teaser."""
     t = T[p["lang"]]
-    return (f'<li><a href="{p["url"]}"><b>{esc(p["meta"]["title"])}</b><span>{esc(p["meta"]["description"])}</span>'
-            f'<small>{t["minutes"].format(n=p["minutes"])}</small></a></li>')
+    title = esc(p["meta"]["title"])
+    if index:
+        teaser = re.sub(r"</?a\b[^>]*>", "", D.inline(p["teaser"]))
+        text = f'<h2>{title}</h2><p class="pcard-text">{teaser}</p>'
+        meta = f'<time datetime="{p["meta"]["date"]}">{fmt_date(p["meta"]["date"], p["lang"])}</time> · {t["minutes"].format(n=p["minutes"])}'
+    else:
+        text = f'<b>{title}</b><span class="pcard-text">{esc(p["meta"]["description"])}</span>'
+        meta = t["minutes"].format(n=p["minutes"])
+    return (f'<li class="pcard" style="--m:#{p["mascot"]["hex"]}"><a href="{p["url"]}">'
+            f'{mochi_slot("pcard-m", p["mascot"]["data"])}{text}'
+            f'<small class="pcard-meta"><span>{meta}</span><em>{t["read"]} <i aria-hidden="true">→</i></em></small></a></li>')
+
+
+def faq_accordion(body):
+    """The FAQ section (an H2 followed by H3 questions) becomes a list of details/summary accordions."""
+    m = re.search(r'<h2 id="(faq|häufige-fragen|haeufige-fragen)">.*?</h2>', body)
+    if not m:
+        return body
+    end = body.find("<h2 ", m.end())
+    end = len(body) if end < 0 else end
+    section = body[m.end():end]
+    parts = re.split(r"(?=<h3 )", section)
+    if len(parts) < 2 or parts[0].strip():
+        return body
+    items = []
+    for part in parts[1:]:
+        q = re.match(r'<h3 id="([^"]+)">(.*?)</h3>', part, re.S)
+        if not q:
+            return body
+        title = re.sub(r'<a class="hash"[^>]*>#</a>', "", q.group(2))
+        items.append(f'<details class="faq-item" id="{q.group(1)}"><summary><h3>{title}</h3><i class="faq-x" aria-hidden="true"></i></summary>'
+                     f'<div class="faq-a">{part[q.end():].strip()}</div></details>')
+    return body[:m.end()] + '\n<div class="post-faq">' + "\n".join(items) + "</div>\n" + body[end:]
+
+
+def mark_wide_tables(body):
+    """Tables with many columns or long cells may use a wider measure than the reading column (blog.css)."""
+    def one(m):
+        table = m.group(0)
+        cols = len(re.findall(r"<th\b", table.split("</tr>", 1)[0]))
+        text = len(re.sub(r"<[^>]+>", "", table))
+        return table.replace('<div class="table">', '<div class="table table-wide">', 1) if cols >= 4 or text > 700 else table
+    return re.sub(r'<div class="table">.*?</table></div>', one, body, flags=re.S)
 
 
 def toc(lang, heads):
@@ -323,7 +388,8 @@ def split_sources(lang, body):
 def with_inline_cta(lang, body):
     """Puts the plain download line before the section that starts after about a third of the article."""
     t = T[lang]
-    cta = (f'<aside class="cta-inline"><p>{t["cta_inline"]} <a href="{DMG}">{t["cta_inline_link"]}</a></p></aside>')
+    cta = (f'<aside class="cta-inline"><span class="cta-squad" data-squad="3" aria-hidden="true"></span><p>{t["cta_inline"]}</p>'
+           f'<a class="btn btn-light btn-sm" href="{DMG}">{D.ICON_DL}<span>{t["cta_inline_link"]}</span></a></aside>')
     text_len = lambda s: len(re.sub(r"<[^>]+>", "", s))
     total = text_len(body)
     for m in re.finditer(r"<h2 ", body):
@@ -351,30 +417,31 @@ def article_page(p, posts):
          "keywords": [k.strip() for k in meta.get("keywords", "").split(",") if k.strip()]},
         crumb_ld(items)]}
     body, sources = split_sources(lang, p["html"])
-    body = with_inline_cta(lang, body)
+    body = faq_accordion(mark_wide_tables(with_inline_cta(lang, body)))
     related = "".join(post_card(o) for o in posts[lang] if o["id"] != p["id"])
     docs = "".join(f'<li><a href="{D.LANGS[lang]["base"]}{s}/">{esc(doc_title(s, lang))}</a></li>' for s in p["docs"][:3])
-    meta_line = (f'<p class="post-meta">{t["by"]} <a href="{t["author"]}" rel="author">{AUTHOR["name"]}</a>'
+    meta_line = (f'<p class="post-meta">{mochi_slot("meta-m", AUTHOR_MASCOT)}{t["by"]} <a href="{t["author"]}" rel="author">{AUTHOR["name"]}</a>'
                  f' · {t["published"]} <time datetime="{published}">{fmt_date(published, lang)}</time>'
                  f' · {t["checked"]} <time datetime="{modified}">{fmt_date(modified, lang)}</time>'
                  f' · {t["minutes"].format(n=p["minutes"])}</p>')
     page = head(lang, title, meta["description"], p["url"], other["url"], p["og"], t["og_alt"], "article", extra, schema)
     page += chrome_top(lang, other["url"])
     page += f"""
-    <article class="doc post">
+    <article class="doc post" style="--m:#{p['mascot']['hex']}" data-mascot="{p['mascot']['data']}">
       {crumbs(lang, items)}
       <h1>{esc(p['h1'])}</h1>
-      <p class="lead">{p['lead']}</p>
       {meta_line}
+      <div class="lead-box">{mochi_slot("lead-m", p['mascot']['data'])}<p class="lead">{p['lead']}</p></div>
       {toc(lang, p['heads'])}
       {body}
       <section class="cta-end" aria-labelledby="cta-end-title">
+        <div class="cta-squad" data-squad="5" aria-hidden="true"></div>
         <h2 id="cta-end-title">{t['cta_title']}</h2>
         <p>{t['cta_text']}</p>
         <p class="cta-row"><a class="btn btn-light btn-sm" href="{DMG}">{D.ICON_DL}<span>{t['cta_dmg']}</span></a><a class="btn btn-ghost btn-sm" href="{D.LANGS[lang]['base']}first-agent/">{t['cta_first']}</a><a class="btn btn-ghost btn-sm" href="{REPO}">GitHub</a></p>
       </section>
       <section class="author-box" aria-labelledby="about-author">
-        <img src="/brand/logo-mochi.svg" alt="" width="56" height="43">
+        {mochi_slot("author-m", AUTHOR_MASCOT, '<img src="/brand/logo-mochi.svg" alt="" width="56" height="43">')}
         <div>
           <p class="kicker" id="about-author">{t['about']}</p>
           <p class="author-name"><a href="{t['author']}" rel="author">{AUTHOR['name']}</a>, {t['role']}</p>
@@ -384,7 +451,7 @@ def article_page(p, posts):
       </section>
       <section class="post-related" aria-labelledby="related-title">
         <h2 id="related-title">{t['related']}</h2>
-        <ul class="post-cards">{related}</ul>
+        <ul class="post-cards pgrid">{related}</ul>
         <p class="kicker docs-kicker">{t['in_docs']}</p>
         <ul class="post-docs">{docs}</ul>
       </section>
@@ -406,18 +473,20 @@ def index_page(lang, posts):
                        "url": SITE + p["url"], "datePublished": p["meta"]["date"], "dateModified": p["meta"]["updated"],
                        "author": {"@id": PERSON_ID}} for p in posts[lang]]},
         crumb_ld(items)]}
-    lis = "".join(
-        f'<li><h2><a href="{p["url"]}">{esc(p["meta"]["title"])}</a></h2><p>{esc(p["teaser"])}</p>'
-        f'<p class="post-meta"><time datetime="{p["meta"]["date"]}">{fmt_date(p["meta"]["date"], lang)}</time> · {t["minutes"].format(n=p["minutes"])}</p></li>'
-        for p in posts[lang])
+    lis = "".join(post_card(p, index=True) for p in posts[lang])
     page = head(lang, f"Blog | Mochi Squad", t["index_desc"], t["blog"], T[OTHER[lang]]["blog"], "/og-image.png", t["site_og_alt"], schema=schema)
     page += chrome_top(lang, T[OTHER[lang]]["blog"])
     page += f"""
     <article class="doc blog-index">
       {crumbs(lang, items)}
-      <h1>{t['index_title']}</h1>
-      <p class="lead">{t['index_desc']}</p>
-      <ul class="post-list">{lis}</ul>
+      <header class="blog-hero">
+        <p class="kicker">{t['blog_name']}</p>
+        <h1>{t['index_title']}</h1>
+        <p class="blog-hero-line">{t['hero_line']}</p>
+        <p class="lead">{t['index_desc']}</p>
+        <div class="hero-peek" data-mochi="FFFFFF,none,shiny,none" aria-hidden="true"></div>
+      </header>
+      <ul class="post-grid pgrid">{lis}</ul>
     </article>"""
     return page + chrome_bottom(lang)
 
@@ -437,13 +506,13 @@ def author_page(lang, posts):
     page += f"""
     <article class="doc author-page">
       {crumbs(lang, items)}
-      <img class="author-avatar" src="/brand/logo-mochi.svg" alt="" width="72" height="55">
+      {mochi_slot("author-avatar", AUTHOR_MASCOT, '<img src="/brand/logo-mochi.svg" alt="" width="72" height="55">')}
       <h1>{AUTHOR['name']}</h1>
       <p class="lead">{t['role'][0].upper() + t['role'][1:]}.</p>
       <p>{t['author_text']}</p>
       <p class="author-links"><a href="{AUTHOR['github']}" rel="me noopener">GitHub: fabianheimann5128</a><a href="{REPO}">{t['repo']}</a></p>
       <h2 id="articles">{t['articles']}</h2>
-      <ul class="post-cards">{lis}</ul>
+      <ul class="post-cards pgrid">{lis}</ul>
     </article>"""
     return page + chrome_bottom(lang)
 

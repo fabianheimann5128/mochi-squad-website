@@ -7,6 +7,7 @@ translation: ai-agents-gdpr
 date: 2026-11-29
 updated: 2026-11-29
 keywords: ki-agenten dsgvo, claude dsgvo, chatgpt dsgvo unternehmen, avv chatgpt, ki datenschutz firma
+mascot: 00C972,sprout,oval,glasses
 ---
 
 # KI-Agenten und DSGVO: Was bei lokalen Agenten mit Claude- oder ChatGPT-Abo gilt (Checkliste)

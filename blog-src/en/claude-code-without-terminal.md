@@ -7,6 +7,7 @@ translation: claude-code-ohne-terminal
 date: 2026-11-29
 updated: 2026-11-29
 keywords: claude code without terminal, claude code gui, claude code desktop app, codex gui mac, best claude code gui
+mascot: 2A92FE,antenna,shiny,none
 ---
 
 # How to use Claude Code without the terminal: every option compared

@@ -84,10 +84,15 @@ kbd { font: 500 11.5px var(--mono); padding: 2px 6px; border-radius: 6px; border
 .code pre { overflow-x: auto; padding: 16px 18px; }
 .code code { background: none; padding: 0; font: 400 13.5px/1.65 var(--mono); color: #e6e6e6; white-space: pre; word-break: normal; }
 .code-lang { position: absolute; right: 12px; top: 9px; font: 500 10.5px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
-.table { margin: 16px 0 22px; overflow-x: auto; border-radius: 14px; border: 1px solid var(--edge); }
+/* tables never cut a word or a cell: a table that does not fit scrolls inside its rounded box, with a soft edge where more is hidden */
+.table { margin: 16px 0 22px; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; border-radius: 14px; border: 1px solid var(--edge);
+  background: linear-gradient(90deg, #0b0b0d 30%, rgba(11,11,13,0)) left / 36px 100% no-repeat local, linear-gradient(270deg, #0b0b0d 30%, rgba(11,11,13,0)) right / 36px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(160,180,255,.28), transparent) left / 14px 100% no-repeat scroll, radial-gradient(farthest-side at 100% 50%, rgba(160,180,255,.28), transparent) right / 14px 100% no-repeat scroll; }
 .table table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
 .table th { text-align: left; font-weight: 600; color: var(--text); background: rgba(245,245,245,.04); }
-.table th, .table td { padding: 10px 14px; border-bottom: 1px solid var(--edge); vertical-align: top; line-height: 1.5; color: rgba(245,245,245,.82); }
+.table th, .table td { padding: 10px 14px; border-bottom: 1px solid var(--edge); vertical-align: top; line-height: 1.5; color: rgba(245,245,245,.82); overflow-wrap: normal; word-break: normal; hyphens: manual; min-width: 6.5em; }
+.table th:first-child, .table td:first-child { min-width: 8.5em; }
+.table code { word-break: normal; overflow-wrap: anywhere; }
 .table tr:last-child td { border-bottom: 0; }
 .note { margin: 18px 0 22px; padding: 14px 18px 15px; border-radius: 14px; border: 1px solid rgba(143,176,255,.25); background: rgba(47,107,255,.08); }
 .note > b { display: block; font: 500 11.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #8fb0ff; margin-bottom: 4px; }

@@ -7,6 +7,7 @@ translation: ai-agents-small-business
 date: 2026-11-29
 updated: 2026-11-29
 keywords: ki-agenten unternehmen, ki-agenten kmu, ki mitarbeiter, ki agenten marketing, ki im büro automatisieren, agenten-squad
+mascot: FF781C,cat,oval,blush
 ---
 
 # KI-Agenten für kleine Unternehmen: 10 Aufgaben, die ein Agenten-Squad heute übernimmt

@@ -7,6 +7,7 @@ translation: ki-agenten-kleine-unternehmen
 date: 2026-11-29
 updated: 2026-11-29
 keywords: ai agents for small business, ai agent team, ai employees, ai agents for marketing agency, agent squad
+mascot: FF781C,cat,oval,blush
 ---
 
 # AI agents for small business: 10 jobs an agent squad can do today

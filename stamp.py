@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 # Scripts and styles, and the images every page shows in its chrome (logo, lockup, icon), so a phone never keeps an old logo.
-ASSETS = ["styles.css", "app.js", "mochi.js", "docs.css", "docs.js", "logo.svg", "logo-lockup.svg", "app-icon.png", "favicon.svg"]
+ASSETS = ["styles.css", "app.js", "mochi.js", "docs.css", "docs.js", "blog.css", "blog.js", "logo.svg", "logo-lockup.svg", "app-icon.png", "favicon.svg"]
 
 
 def version(name):

@@ -1,0 +1,30 @@
+# Mochi Squad
+
+> Free, open-source (Apache-2.0) Mac app that turns the official Claude Code and Codex CLIs into a squad of named AI agents you chat with – no terminal, no API keys, runs on your own Claude or ChatGPT plan. No own server; macOS 14+.
+
+Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
+
+## Docs
+- [Install](https://mochi-squad.com/docs/install/): download and first launch
+- [Your first agent](https://mochi-squad.com/docs/first-agent/)
+- [Access levels and the sandbox](https://mochi-squad.com/docs/access-levels/)
+- [Routines](https://mochi-squad.com/docs/routines/): scheduled runs
+- [Telegram and WhatsApp](https://mochi-squad.com/docs/messengers/)
+- [Where your data is](https://mochi-squad.com/docs/data/)
+- [Security model](https://mochi-squad.com/docs/security/)
+- [Using it at work and the licence](https://mochi-squad.com/docs/work-and-license/)
+- [Is this allowed with my subscription?](https://mochi-squad.com/docs/subscriptions/)
+- [Compare with other apps](https://mochi-squad.com/docs/compare/)
+
+## Blog
+- [Claude Code without the terminal: every option compared](https://mochi-squad.com/blog/claude-code-without-terminal/)
+- [AI Agents for Small Business: 10 Jobs a Squad Can Do Today](https://mochi-squad.com/blog/ai-agents-small-business/)
+- [AI Agents and GDPR: A Checklist for Claude and ChatGPT](https://mochi-squad.com/blog/ai-agents-gdpr/)
+
+## Deutsch
+- [Dokumentation](https://mochi-squad.com/docs/de/)
+- [Blog](https://mochi-squad.com/de/blog/)
+
+## Optional
+- [Changelog](https://mochi-squad.com/docs/changelog/)
+- [Source code](https://github.com/fabianheimann5128/mochi-squad)

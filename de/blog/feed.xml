@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <title>Mochi Squad Blog</title>
+  <subtitle>Artikel über die Arbeit mit KI-Agenten auf dem Mac: Vergleiche, Aufgaben im kleinen Unternehmen und Datenschutz, vom Entwickler von Mochi Squad.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://mochi-squad.com/de/blog/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://mochi-squad.com/de/blog/"/>
+  <id>https://mochi-squad.com/de/blog/</id>
+  <updated>2026-11-29T00:00:00Z</updated>
+  <author><name>Fabian Heimann</name><uri>https://github.com/fabianheimann5128</uri></author>
+  <icon>https://mochi-squad.com/favicon.svg</icon>
+  <entry>
+    <title>Claude Code ohne Terminal nutzen: alle Wege im Vergleich</title>
+    <link rel="alternate" type="text/html" href="https://mochi-squad.com/de/blog/claude-code-ohne-terminal/"/>
+    <id>https://mochi-squad.com/de/blog/claude-code-ohne-terminal/</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Ja, Claude Code lässt sich ohne Terminal nutzen. Der offizielle Weg ist die Claude-Desktop-App mit dem Tab „Code“ (macOS, Windows, Linux als Beta, bezahltes Abo nötig); für Arbeit ohne Programmieren gibt es Cowork. Daneben stehen Codex in der ChatGPT-Desktop-App, Open-Source-Oberflächen wie opcode und CloudCLI sowie Mochi Squad, eine kostenlose Mac-App, die Claude Code und Codex als benannte Agenten nebeneinander arbeiten lässt.</summary>
+  </entry>
+  <entry>
+    <title>KI-Agenten für kleine Unternehmen: 10 Aufgaben für heute</title>
+    <link rel="alternate" type="text/html" href="https://mochi-squad.com/de/blog/ki-agenten-kleine-unternehmen/"/>
+    <id>https://mochi-squad.com/de/blog/ki-agenten-kleine-unternehmen/</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Ein KI-Agent ist eine KI, die nicht nur antwortet, sondern in deinen Dateien selbst arbeitet: Sie liest Unterlagen, schreibt Entwürfe, sortiert Ordner und recherchiert im Netz. Für kleine Unternehmen lohnt es sich, mit wenigen, klar umrissenen Aufgaben anzufangen, etwa Wochenberichten, Angebotsentwürfen oder Protokollen, und jedes Ergebnis von einem Menschen prüfen zu lassen, bevor es das Haus verlässt.</summary>
+  </entry>
+  <entry>
+    <title>KI-Agenten und DSGVO: Checkliste für Claude und ChatGPT</title>
+    <link rel="alternate" type="text/html" href="https://mochi-squad.com/de/blog/ki-agenten-dsgvo/"/>
+    <id>https://mochi-squad.com/de/blog/ki-agenten-dsgvo/</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Auch wenn ein KI-Agent auf deinem Mac läuft, gehen die Inhalte, die er liest, an den KI-Anbieter, also an Anthropic oder OpenAI. Ob der Einsatz zur DSGVO passt, entscheiden deshalb vor allem dein Vertrag mit diesem Anbieter, deine Rechtsgrundlage und deine eigenen Pflichten als verantwortliche Stelle, nicht die App auf dem Mac. Für Firmendaten kommen in der Regel nur die Business-Angebote infrage, weil die Anbieter nur dort einen Vertrag zur Auftragsverarbeitung (AVV) beschreiben.</summary>
+  </entry>
+</feed>

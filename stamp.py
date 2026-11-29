@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Stamps the pages with a version of each stylesheet, script and chrome image, so a browser or CDN never pairs a new page with old files.
 
-Run before every push (after python3 build_docs.py):  python3 stamp.py
+Run before every push, last:  python3 build_docs.py && python3 build_blog.py && python3 stamp.py
 """
 import hashlib
 import re
@@ -16,7 +16,8 @@ def version(name):
     return hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:10]
 
 
-pages = list(ROOT.glob("*.html")) + list((ROOT / "de").glob("*.html")) + list((ROOT / "docs").rglob("*.html"))
+pages = (list(ROOT.glob("*.html")) + list((ROOT / "de").glob("*.html")) + list((ROOT / "docs").rglob("*.html"))
+         + list((ROOT / "blog").rglob("*.html")) + list((ROOT / "de" / "blog").rglob("*.html")))
 for page in pages:
     text = page.read_text()
     for name in ASSETS:

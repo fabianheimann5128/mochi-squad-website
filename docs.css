@@ -147,3 +147,81 @@ kbd { font: 500 11.5px var(--mono); padding: 2px 6px; border-radius: 6px; border
 
 /* the logo lockup (brand/logo-lockup.svg): squad and wordmark */
 .brand img.lockup { width: auto; height: 30px; }
+
+/* Blog link next to Docs in the top bar */
+.dnav-blog + .dnav-docs { border-left: 0; padding-left: 0; }
+.dnav-docs[aria-current="page"] { color: var(--text); }
+.doc h4 { font: 600 16.5px/1.3 var(--body); letter-spacing: -.01em; margin: 24px 0 8px; scroll-margin-top: 90px; position: relative; }
+.doc h4 .hash { display: none; }
+
+/* "From the blog" at the end of a docs page */
+.from-blog { max-width: 720px; margin-top: 48px; padding: 18px 20px; border-radius: 16px; border: 1px solid var(--edge); background: rgba(245,245,245,.03); }
+.from-blog .kicker { margin-bottom: 8px; }
+.from-blog a { display: block; padding: 6px 0; }
+.from-blog a b { display: block; font-weight: 550; } .from-blog a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.from-blog a span { display: block; font-size: 14.5px; color: var(--dim); margin-top: 2px; }
+
+/* blog: one reading column */
+.blog-page .bwrap { display: block; max-width: 800px; }
+.blog-page .doc, .blog-page .dfoot { max-width: 720px; margin-left: auto; margin-right: auto; }
+.post { overflow-wrap: break-word; }
+.crumbs ol { list-style: none; padding: 0; margin: 0 0 18px; font: 500 12px/1.7 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+.doc .crumbs li { display: inline; margin: 0; font: inherit; color: inherit; } .crumbs li + li::before { content: "›"; margin: 0 8px; }
+.doc .crumbs a { color: var(--faint); text-decoration: none; } .doc .crumbs a:hover { color: var(--text); }
+.crumbs li[aria-current] { color: var(--dim); overflow-wrap: anywhere; }
+.doc .lead strong { color: var(--text); }
+.doc .post-meta { font-size: 14px; color: var(--faint); margin: -18px 0 30px; line-height: 1.6; }
+.doc .post-meta a { color: var(--dim); }
+.toc-inline { margin: 0 0 34px; padding: 16px 20px 14px; border-radius: 16px; border: 1px solid var(--edge); background: rgba(245,245,245,.03); }
+.toc-inline p { font: 500 11.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin-bottom: 8px; }
+.doc .toc-inline ol { margin: 0; padding-left: 22px; }
+.doc .toc-inline li { font-size: 15px; } .doc .toc-inline li + li { margin-top: 3px; }
+.doc .toc-inline a { text-decoration: none; color: var(--dim); } .doc .toc-inline a:hover { color: var(--text); }
+.cta-inline { margin: 38px 0 6px; padding: 14px 18px; border-radius: 14px; border: 1px solid rgba(143,176,255,.25); background: rgba(47,107,255,.08); }
+.doc .cta-inline p { font-size: 15.5px; }
+.cta-end { margin-top: 56px; padding: 24px 24px 22px; border-radius: 18px; border: 1px solid var(--edge); background: rgba(245,245,245,.03); }
+.doc .cta-end h2 { margin: 0 0 8px; }
+.doc .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.doc .cta-row a { text-decoration: none; color: inherit; }
+.doc .cta-row .btn-light { color: #111; }
+.author-box { display: flex; gap: 18px; align-items: flex-start; margin-top: 28px; padding: 22px 24px; border-radius: 18px; border: 1px solid var(--edge); }
+.author-box img { flex: none; width: 56px; height: auto; margin-top: 4px; }
+.author-box .kicker { margin-bottom: 4px; }
+.doc .author-name { color: var(--text); font-weight: 550; }
+.doc .author-box p + p { margin-top: 6px; }
+.doc .author-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.author-avatar { width: 72px; height: auto; margin: 6px 0 18px; display: block; }
+.post-related h2 { margin-top: 56px; }
+.doc .post-cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.doc .post-cards li { margin: 0; }
+.doc .post-cards a { display: block; height: 100%; padding: 16px 18px; border-radius: 14px; border: 1px solid var(--edge); text-decoration: none; transition: border-color .2s, background .2s; }
+.doc .post-cards a:hover { border-color: rgba(245,245,245,.28); background: rgba(245,245,245,.04); }
+.post-cards b { display: block; font-weight: 600; color: var(--text); line-height: 1.3; }
+.post-cards span { display: block; font-size: 14.5px; color: var(--dim); margin-top: 6px; line-height: 1.5; }
+.post-cards small { display: block; font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin-top: 10px; }
+.docs-kicker { margin-top: 28px; }
+.doc .post-docs { margin-top: 8px; }
+.sources { margin-top: 8px; }
+.doc .sources h2 { font-size: 21px; margin-top: 56px; }
+.doc .sources p, .doc .sources li { font-size: 14px; color: var(--dim); }
+.doc .sources a { overflow-wrap: anywhere; }
+.doc .post-list { list-style: none; padding: 0; margin-top: 10px; }
+.doc .post-list > li { padding: 26px 0; border-top: 1px solid var(--edge); margin: 0; }
+.doc .post-list h2 { margin: 0 0 8px; font-size: 25px; }
+.doc .post-list h2 a { text-decoration: none; } .doc .post-list h2 a:hover { text-decoration: underline; text-decoration-color: rgba(245,245,245,.35); }
+.doc .post-list .post-meta { margin: 10px 0 0; }
+@media (max-width: 860px) {
+  .blog-page .bwrap { padding: 0 16px; }
+  .author-box { padding: 18px; gap: 14px; } .author-box img { width: 44px; }
+  .cta-end { padding: 20px 18px; }
+}
+/* phones: the docs keep Blog in the menu, the blog keeps both links in the bar (its search goes first on the smallest screens) */
+.side-blog { display: none; }
+@media (max-width: 420px) {
+  .blog-page .dnav-docs { display: inline; }
+  .dnav-docs { letter-spacing: .06em; }
+  .dnav .brand img.lockup { height: 24px; }
+  .side .side-blog { display: block; }
+}
+@media (max-width: 359px) { .blog-page .dsearch-open { display: none; } }
+.blog-page .doc h1 { font-size: clamp(34px, 4.6vw, 56px); line-height: 1.03; letter-spacing: -.045em; }

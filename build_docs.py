@@ -6,7 +6,7 @@
 Needs Python 3.9 or newer (the python3 that comes with macOS is enough), standard library only.
 
 Standard library only. The sources use a small, plain subset of Markdown:
-headings (## and ###), paragraphs, lists (two levels), tables, fenced code,
+headings (## to ####), paragraphs, lists (two levels), tables, fenced code,
 **bold**, *italic*, `code`, <kbd>…</kbd>, links and GitHub-style notes
 (> [!NOTE], > [!TIP], > [!WARNING]). A link to another page is written as
 its source file name, for example [Routines](routines.md#start-links).
@@ -56,6 +56,7 @@ LANGS = {
         "version": "Docs for version", "home_link": "Home", "legal": "Legal notice", "privacy": "Privacy",
         "legal_url": "/impressum.html", "privacy_url": "/datenschutz.html", "og_alt": "The Mochi Squad logo: three round Mochis above the words mochi squad, on black",
         "switch": ("DE", "Deutsch"),
+        "blog": "/blog/", "from_blog": "From the blog",
     },
     "de": {
         "src": SRC / "de", "out": OUT / "de", "base": "/docs/de/", "home": "/de/",
@@ -68,9 +69,11 @@ LANGS = {
         "version": "Doku für Version", "home_link": "Startseite", "legal": "Impressum", "privacy": "Datenschutz",
         "legal_url": "/de/impressum.html", "privacy_url": "/de/datenschutz.html", "og_alt": "Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz",
         "switch": ("EN", "English"),
+        "blog": "/de/blog/", "from_blog": "Aus dem Blog",
     },
 }
 TRANSLATED = set()  # slugs with a German source, filled by main()
+BLOG = ROOT / "blog-src"  # the blog sources (see build_blog.py); the docs only read their titles for "From the blog"
 
 
 def L(key):
@@ -93,16 +96,49 @@ def read_nav():
 
 
 def read_page(slug, lang="en"):
-    text = (LANGS[lang]["src"] / f"{slug}.md").read_text()
+    meta, text = front_matter((LANGS[lang]["src"] / f"{slug}.md").read_text())
+    for key in ("title", "summary", "app"):
+        assert meta.get(key), f"{lang}/{slug}.md: front matter needs {key}"
+    return meta, text
+
+
+def front_matter(text):
+    """Splits "---" front matter from the body. Values may be quoted."""
     meta = {}
     if text.startswith("---\n"):
         head, text = text[4:].split("\n---\n", 1)
         for line in head.splitlines():
             key, _, value = line.partition(":")
-            meta[key.strip()] = value.strip()
-    for key in ("title", "summary", "app"):
-        assert meta.get(key), f"{lang}/{slug}.md: front matter needs {key}"
+            value = value.strip()
+            if len(value) > 1 and value[0] == value[-1] and value[0] in "\"'":
+                value = value[1:-1]
+            meta[key.strip()] = value
     return meta, text
+
+
+def blog_posts():
+    """The blog articles that belong to each docs page: {slug: [post id, ...]}, plus the posts by id."""
+    if not (BLOG / "posts.json").exists():
+        return {}, {}
+    posts = {p["id"]: p for p in json.loads((BLOG / "posts.json").read_text())}
+    by_doc = {}
+    for post in posts.values():
+        for doc in post.get("docs", []):
+            by_doc.setdefault(doc, []).append(post["id"])
+    return by_doc, posts
+
+
+def from_blog(slug):
+    """The "From the blog" box at the end of a docs page, with the articles that belong to it."""
+    by_doc, posts = blog_posts()
+    links = []
+    for pid in by_doc.get(slug, [])[:2]:
+        post_slug = posts[pid][LANG]
+        meta, _ = front_matter((BLOG / LANG / f"{post_slug}.md").read_text())
+        links.append(f'<a href="{L("blog")}{post_slug}/"><b>{html.escape(meta["title"])}</b><span>{html.escape(meta["description"])}</span></a>')
+    if not links:
+        return ""
+    return f'<aside class="from-blog" aria-label="{L("from_blog")}"><p class="kicker">{L("from_blog")}</p>{"".join(links)}</aside>'
 
 
 def url_of(slug, lang=None):
@@ -163,14 +199,14 @@ def render(text):
     out, heads, i = [], [], 0
 
     def para_end(j):
-        return j >= len(lines) or not lines[j].strip() or re.match(r"^(#{2,3} |```|> |\||\s*[-*] |\s*\d+\. )", lines[j])
+        return j >= len(lines) or not lines[j].strip() or re.match(r"^(#{2,4} |```|> |\||\s*[-*] |\s*\d+\. )", lines[j])
 
     while i < len(lines):
         line = lines[i]
         if not line.strip():
             i += 1
             continue
-        m = re.match(r"^(#{2,3}) (.+?)(?: \{#([a-z0-9-]+)\})?$", line)
+        m = re.match(r"^(#{2,4}) (.+?)(?: \{#([a-z0-9-]+)\})?$", line)
         if m:
             level, title = len(m.group(1)), m.group(2)
             anchor = m.group(3) or slugify(title)
@@ -281,7 +317,8 @@ def sidebar(parts, pages, current):
         blocks.append(f'<div class="side-part"><p>{html.escape(part_title(part["title"]))}</p><ul>{links}</ul></div>')
     cur = ' aria-current="page"' if current == "index" else ""
     home = f'<a class="side-home" href="{L("base")}"{cur}>{L("overview")}</a>'
-    return home + "".join(blocks)
+    blog = f'<a class="side-blog" href="{L("blog")}">Blog</a>'  # only on phones, where the top bar has no room for it
+    return blog + home + "".join(blocks)
 
 
 def alternates(slug):
@@ -354,6 +391,7 @@ def page_html(slug, page, parts, pages, order):
 <a class="skip" href="#content">{L("skip")}</a>
 <header class="dnav">
   <a class="brand" href="{home}"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="dnav-docs dnav-blog" href="{L("blog")}">Blog</a>
   <a class="dnav-docs" href="{base}">{L("docs")}</a>
   <button class="dsearch-open" type="button" aria-label="{L("search_open")}">{ICON_SEARCH}<span>{L("search")}</span><kbd>/</kbd></button>{switch}
   <a class="btn btn-light btn-sm dnav-dl" href="{DMG}">{ICON_DL}<span>{L("download")}</span></a>
@@ -375,10 +413,11 @@ def page_html(slug, page, parts, pages, order):
       <p class="lead">{inline(meta['summary'])}</p>
       {body}
     </article>
+    {from_blog(slug)}
     <nav class="pager" aria-label="{L("pager")}">{pager(prev_slug, L("prev"), "prev")}{pager(next_slug, L("next"), "next")}</nav>
     <footer class="foot dfoot">
       <span><img src="/logo.svg" alt=""> mochi squad · {L("version")} {html.escape(meta['app'])}</span>
-      <span><a href="{home}">{L("home_link")}</a><a href="{base}">{L("docs")}</a><a href="{REPO}">GitHub</a><a href="{L("legal_url")}">{L("legal")}</a><a href="{L("privacy_url")}">{L("privacy")}</a></span>
+      <span><a href="{home}">{L("home_link")}</a><a href="{L("blog")}">Blog</a><a href="{base}">{L("docs")}</a><a href="{REPO}">GitHub</a><a href="{L("legal_url")}">{L("legal")}</a><a href="{L("privacy_url")}">{L("privacy")}</a></span>
     </footer>
   </main>
   {toc_html}

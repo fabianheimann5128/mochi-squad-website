@@ -97,29 +97,32 @@
   document.addEventListener("keydown", (e) => {
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && document.activeElement !== input;
     if (e.key === "Escape" && !dialog.hidden) close();
-    else if (e.key === "Escape" && side.classList.contains("open")) closeMenu(true);
+    else if (e.key === "Escape" && side && side.classList.contains("open")) closeMenu(true);
     else if (!typing && dialog.hidden && (e.key === "/" || (e.key.toLowerCase() === "k" && (e.metaKey || e.ctrlKey)))) { e.preventDefault(); open(); }
   });
 
   // Phones: the side bar is a menu behind a button. Escape closes it and gives the focus back to the button.
+  // The blog has no side bar and no menu button.
   function closeMenu(refocus) {
-    if (!side.classList.contains("open")) return;
+    if (!side || !side.classList.contains("open")) return;
     side.classList.remove("open");
     menu.setAttribute("aria-expanded", false);
     document.body.style.overflow = "";
     if (refocus) menu.focus();
   }
-  menu.addEventListener("click", () => {
-    if (side.classList.contains("open")) return closeMenu(false);
-    side.classList.add("open");
-    menu.setAttribute("aria-expanded", true);
-    document.body.style.overflow = "hidden";
-  });
-  side.addEventListener("click", (e) => { if (e.target.closest("a")) closeMenu(false); });
+  if (menu && side) {
+    menu.addEventListener("click", () => {
+      if (side.classList.contains("open")) return closeMenu(false);
+      side.classList.add("open");
+      menu.setAttribute("aria-expanded", true);
+      document.body.style.overflow = "hidden";
+    });
+    side.addEventListener("click", (e) => { if (e.target.closest("a")) closeMenu(false); });
+  }
 
-  // The language switch keeps the section: German headings carry the English anchors.
+  // The language switch keeps the section: German headings carry the English anchors (in the docs, not in the blog).
   const lang = $(".dnav-lang");
-  if (lang) lang.addEventListener("click", () => { if (location.hash.length > 1) lang.href = lang.href.split("#")[0] + location.hash; });
+  if (lang && side) lang.addEventListener("click", () => { if (location.hash.length > 1) lang.href = lang.href.split("#")[0] + location.hash; });
 
   // Table of contents: the section in view is marked.
   const links = [...document.querySelectorAll(".toc a")];

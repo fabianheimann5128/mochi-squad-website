@@ -1,0 +1,8 @@
+[
+  {"id": "claude-code-terminal", "en": "claude-code-without-terminal", "de": "claude-code-ohne-terminal",
+   "docs": ["install", "first-launch", "first-agent", "compare"]},
+  {"id": "agents-small-business", "en": "ai-agents-small-business", "de": "ki-agenten-kleine-unternehmen",
+   "docs": ["agents", "team-chat", "coordinator", "routines"]},
+  {"id": "agents-gdpr", "en": "ai-agents-gdpr", "de": "ki-agenten-dsgvo",
+   "docs": ["data", "security", "access-levels", "work-and-license", "subscriptions"]}
+]

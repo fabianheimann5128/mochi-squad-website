@@ -26,11 +26,13 @@ code { font: 500 .88em var(--mono); background: rgba(245,245,245,.1); padding: .
 @media (hover: none) { .cursor { display: none; } }
 
 /* loader */
-.loader { position: fixed; inset: 0; z-index: 100; background: #0a0a0a; display: grid; place-content: center; justify-items: center; gap: 10px; transition: transform 1s var(--ease) .1s; }
+.loader { position: fixed; inset: 0; z-index: 100; background: #0a0a0a; display: grid; place-content: center; justify-items: center; gap: 10px; pointer-events: none; transition: transform 1s var(--ease) .1s, visibility 0s 1.2s; }
 .loader img { width: 84px; animation: hop .6s var(--ease) infinite alternate; }
 .loader b { font: 700 clamp(80px, 14vw, 200px)/1 var(--body); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
 .loader span { font: 500 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
-.ready .loader { transform: translateY(-101%); }
+.ready .loader { transform: translateY(-101%); visibility: hidden; }
+/* the loader belongs to the 3D stage: without script or without WebGL it never shows */
+html:not(.js) .loader, .no3d .loader { display: none; }
 @keyframes hop { to { transform: translateY(-12px) scale(.96, 1.04); } }
 
 /* chrome */
@@ -254,7 +256,7 @@ code { font: 500 .88em var(--mono); background: rgba(245,245,245,.1); padding: .
   .phone-ch .phone { transform: translateY(40px) rotate(4deg); transition: opacity .7s, transform 1.1s var(--ease); } .in.phone-ch .phone { opacity: 1; transform: rotate(2deg); }
   .final .cta { margin-bottom: 34svh; }
 }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01s !important; transition-duration: .01s !important; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01s !important; animation-iteration-count: 1 !important; transition-duration: .01s !important; scroll-behavior: auto !important; } }
 
 /* legal pages */
 .legal-page .nav { position: static; }
@@ -362,3 +364,61 @@ code { font: 500 .88em var(--mono); background: rgba(245,245,245,.1); padding: .
 /* finale: two clean lines that never break */
 .final .mega { font-size: clamp(46px, 8.6vw, 176px); line-height: .95; } .final .mega > span { white-space: nowrap; }
 @media (max-width: 900px) { .final .mega { font-size: 10.5vw; } }
+
+/* keyboard: a visible focus everywhere, and nothing focusable stays hidden */
+:focus-visible { outline: 2px solid #4d9bff; outline-offset: 3px; border-radius: 6px; }
+.btn:focus-visible { border-radius: 999px; }
+.nav.hide:focus-within { transform: none; }
+.nav.at-top .btn:focus-visible { opacity: 1; translate: none; pointer-events: auto; }
+.dock:focus-within { translate: -50% 0; opacity: 1; }
+@media (max-width: 900px) { .dock:focus-within { translate: 0 0; } }
+.chapter > .copy:focus-within, .hero-stage:focus-within { opacity: 1 !important; filter: none !important; translate: none !important; }
+.copy:focus-within :is(.kicker, .body, .btn, .doc-link, .gains, .faq-mini, .dl-row, .dl-meta, .req) { opacity: 1; transform: none; }
+.faq-mini details p a { color: var(--text); border-bottom: 1px solid var(--edge); }
+
+/* narrow phones (320 px): the two hero buttons stack instead of running over the edges */
+@media (max-width: 380px) { .hero .cta { flex-wrap: wrap; justify-content: center; } .hero .btn { padding: 0 18px; } }
+
+/* still page: no script, or no WebGL. Every chapter shows its text; the phone and the install window show their last frame. */
+:is(html:not(.js), html.no3d) #stage, :is(html:not(.js), html.no3d) .scroll-hint { display: none; }
+:is(html:not(.js), html.no3d) :is(.pill, .hero-lead, .hero .cta, .proofs, .hero .notmac) { opacity: 1; translate: none; }
+:is(html:not(.js), html.no3d) .copy :is(.kicker, .body, .btn, .doc-link, .gains, .faq-mini, .dl-row, .dl-meta, .req) { opacity: 1; transform: none; }
+:is(html:not(.js), html.no3d) .chapter .copy { opacity: 1; }
+:is(html:not(.js), html.no3d) [data-lines] > span > i { transform: none; }
+:is(html:not(.js), html.no3d) .promises { gap: clamp(26px, 4vh, 44px); }
+:is(html:not(.js), html.no3d) .promise { grid-area: auto; opacity: 1; transform: none; pointer-events: auto; }
+:is(html:not(.js), html.no3d) .promise .big { font-size: clamp(36px, 4.2vw, 64px); }
+:is(html:not(.js), html.no3d) .promise .body { margin-top: 10px; }
+:is(html:not(.js), html.no3d) .kicker .count, :is(html:not(.js), html.no3d) .ticks { display: none; }
+:is(html:not(.js), html.no3d) .phone-ch .phone, :is(html:not(.js), html.no3d) .dmg { opacity: 1; transform: none; }
+:is(html:not(.js), html.no3d) .msg[data-at] { grid-template-rows: 1fr; margin-top: .45em; }
+:is(html:not(.js), html.no3d) .msg[data-at] p { opacity: 1; transform: none; }
+:is(html:not(.js), html.no3d) .values { min-height: 0; }
+
+/* phones: nothing overflows the nav, and no mock-up or scene ever covers text */
+@media (max-width: 900px) {
+  .nav { gap: 16px; }
+  .nav .nav-end .btn { display: none; } /* on phones the dock at the bottom carries the download button */
+  .chapter .copy, .hero-stage { z-index: 2; }
+  /* phone and install chapters: the text comes first and scrolls on, the mock-up follows below it and stays */
+  .phone-ch .copy, .install .copy { position: relative; min-height: 0; padding-bottom: 30px; }
+  .phone-ch .phone { top: max(84px, 11svh); margin: 0 auto; height: min(62svh, 560px); }
+  .install .dmg { top: max(84px, 12svh); margin: 0 auto; }
+}
+@media (max-width: 480px) { .brand img.lockup { height: 24px; } }
+
+/* phones: long text blocks get a quiet backing so the scene behind them never hurts legibility */
+@media (max-width: 900px) {
+  .copy .gains, .copy .faq-mini { background: rgba(10,10,10,.74); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-radius: 16px; padding: 12px 14px; margin-left: -14px; margin-right: -14px; }
+  .copy .doc-link { text-shadow: 0 1px 8px #0a0a0a; }
+}
+@media (max-width: 900px) { .chapter .copy { padding-bottom: 104px; } .phone-ch .copy, .install .copy { padding-bottom: 30px; } }
+:is(html:not(.js), html.no3d) .chapter:not(.hero):not(.final) { min-height: 100svh; }
+:is(html:not(.js), html.no3d) .chapter .copy { position: relative; top: auto !important; min-height: 100svh; }
+:is(html:not(.js), html.no3d) .nav { position: absolute; }
+
+/* the logo is the wide three-Mochi symbol (brand/logo-squad.svg): sized by width, never squeezed into a square */
+.loader img { width: 156px; height: auto; }
+@media (max-width: 600px) { .loader img { width: 124px; } }
+.dock > img { object-fit: contain; }
+.foot img { width: 30px; height: auto; vertical-align: -3px; }

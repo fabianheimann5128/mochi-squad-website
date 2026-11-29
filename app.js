@@ -1,5 +1,7 @@
 // Mochi Squad website. One fixed WebGL stage: nine Mochis that act out every chapter while the page scrolls.
 // Each chapter is a "state" (where everyone stands, where the camera is, what the light does); scrolling blends states.
+// The page is plain HTML underneath: without WebGL (or when this script fails) it stays a still, fully usable page,
+// and with "reduce motion" the stage draws one calm picture per chapter instead of an animation.
 import * as THREE from "three";
 
 const $ = (s, root = document) => root.querySelector(s);
@@ -15,10 +17,7 @@ const DE = document.documentElement.lang === "de";
 const T = DE ? {
   jobs: ["Koordinator", "Recherche", "Vertrieb", "Lektorat", "Texte", "Marketing", "Büro", "Daten", "Entwicklung"],
   talk: ["@Mira @Otto das Angebot für Müller braucht neue Preise", "gefunden: das war noch die alte Liste", "aktualisiert. @Theo liest du gegen?", "ein Tippfehler, dann raus damit", "super, ich sag's dem Chef"],
-  price: "0 €", stages: ["Erledigt", "Jetzt", "Als Nächstes", "Später", "Darüber hinaus"],
-  hires: ["das Marketing.", "den Vertrieb.", "das Büro.", "die Recherche.", "Texte.", "die Entwicklung.", "Berichte.", "die Nachtschicht."], team: "dein ganzer Squad.",
-  builderJobs: ["das Marketing", "Recherche", "Angebote", "Wochenberichte", "Texte", "Daten", "Code-Reviews", "das Büro", "die Nachtschicht"],
-  tops: { none: "Ohne", bear: "Bär", cat: "Katze", antenna: "Antenne", sprout: "Spross", crown: "Krone" }, colour: "Farbe",
+  price: "0 €",
   typing: "schreibt …", online: "Koordinator · online",
 } : null;
 
@@ -43,6 +42,38 @@ const at$ = (state) => K.indexOf(state); // the chapter that shows a scene, or -
 const middle = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in")), { rootMargin: "-45% 0px -45% 0px" });
 chapters.slice(1).forEach((c) => middle.observe(c));
 
+// Phones: a chapter text that is taller than the screen sticks with its end at the bottom instead of its start at the
+// top, so every line can be read and none hides behind the dock.
+function fitCopies() {
+  $$(".chapter .copy").forEach((c) => {
+    const sticky = innerWidth < 900 && getComputedStyle(c).position === "sticky";
+    const over = sticky ? c.offsetHeight - innerHeight : 0;
+    const top = over > 0 ? -over + "px" : "";
+    if (c.style.top !== top) c.style.top = top;
+  });
+}
+addEventListener("resize", fitCopies); new ResizeObserver(fitCopies).observe(document.body);
+$$(".chapter .copy").forEach((c) => new ResizeObserver(fitCopies).observe(c));
+fitCopies();
+
+// ───────── without WebGL: a still page ─────────
+const root = document.documentElement;
+const calmMotion = matchMedia("(prefers-reduced-motion: reduce)");
+function stillPage() {
+  root.classList.add("no3d", "ready");
+  chapters.forEach((c) => c.classList.add("in"));
+}
+// The head script gives up on the stage after a few seconds (class no3d); a stage that would start later stays off.
+const webgl = !root.classList.contains("no3d") && (() => {
+  try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch { return false; }
+})();
+if (!webgl) stillPage();
+else {
+  try { stage3D(); } catch (error) { console.warn("Mochi Squad: the 3D stage could not start, the page stays still.", error); $("#stage").hidden = true; stillPage(); }
+}
+
+function stage3D() {
+
 // ───────── the cast ─────────
 const CAST = [
   { hex: 0xf2f2f2, top: "none", name: "Mochi", job: "Coordinator" },
@@ -56,10 +87,11 @@ const CAST = [
   { hex: 0xff3e51, top: "antenna", name: "Bao", job: "Development" },
 ];
 if (T) CAST.forEach((c, i) => (c.job = T.jobs[i]));
-const N = CAST.length, BUILD = 1; // BUILD: the Mochi the visitor dresses in the builder chapter
+const N = CAST.length, BUILD = 1; // BUILD: the Mochi that stands alone in the questions chapter
 
 const canvas = $("#stage");
 const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+window.MOCHI_3D = true; // tells the head script that the stage started
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -137,23 +169,12 @@ const bitState = Array.from({ length: CONFETTI }, () => ({ x: (Math.random() - 0
 bitState.forEach((_, i) => bits.setColorAt(i, new THREE.Color(CAST[1 + (i % (N - 1))].hex)));
 bits.visible = false; scene.add(bits);
 
-// The road: five stepping stones, one per phase. They rise out of the floor in the roadmap chapter.
-const stones = new THREE.Group();
-const stoneShape = new THREE.CylinderGeometry(1.25, 1.25, 0.1, 64), ringShape = new THREE.TorusGeometry(1.25, 0.03, 8, 96);
-const stoneLooks = [0x00c972, 0x4d9bff, 0x8a8a94, 0x6a6a74, 0x4c4c56];
-[0, 1, 2, 3, 4].forEach((j) => {
-  const lit = j < 2;
-  const disc = new THREE.Mesh(stoneShape, new THREE.MeshStandardMaterial({ color: lit ? 0x1b1f2a : 0x141416, roughness: 0.6, emissive: stoneLooks[j], emissiveIntensity: lit ? 0.22 : 0.03 }));
-  const ring = new THREE.Mesh(ringShape, new THREE.MeshBasicMaterial({ color: stoneLooks[j], transparent: true, opacity: lit ? 1 : 0.55 }));
-  ring.rotation.x = Math.PI / 2; ring.position.y = 0.06; disc.receiveShadow = true;
-  const stone = new THREE.Group(); stone.add(disc, ring); stone.userData.j = j; stones.add(stone);
-});
-scene.add(stones);
+// "Yours stays yours": a ring that keeps the Mochi together.
 const ring = new THREE.Mesh(new THREE.TorusGeometry(1.28, 0.035, 12, 120), new THREE.MeshBasicMaterial({ color: 0xff9ecf })); ring.visible = false; scene.add(ring);
 
 // ───────── chapter states ─────────
 let stage = 0; // which promise is on, as a smoothed number 0…4
-const FIVE = [1, 2, 3, 5, 6], STONES = [0, 1, 2, 3, 4].map((j) => [-4.4 + j * 2.0, 3.2 - j * 2.7]);
+const FIVE = [1, 2, 3, 5, 6];
 const arcX = (i) => (i - 4.5) * 1.5, arcZ = (i) => -2.6 + Math.abs(i - 4.5) * 0.55;
 function layout(k, i) {
   if (narrow() && k === 8) return { x: (i - 4) * 0.5, z: 3, s: 0.42 };
@@ -176,11 +197,6 @@ function layout(k, i) {
       const back = { x: lerp(rest.x, near.x, gather), z: lerp(rest.z, near.z, gather), s: lerp(rest.s, near.s, gather) };
       return { x: lerp(back.x, 0, w), z: lerp(back.z, 2.3, w), s: lerp(back.s, 1.3, w) };
     }
-    case 9: { // the road: the squad on what is done, the coordinator on "now", a scout one step ahead
-      if (i === 0) return { x: STONES[1][0], z: STONES[1][1], s: 0.85 };
-      if (i === 8) return { x: STONES[2][0], z: STONES[2][1], s: 0.55 };
-      const a = (i - 1) / 7 * TAU; return { x: STONES[0][0] + Math.sin(a) * 0.95, z: STONES[0][1] + Math.cos(a) * 0.95, s: 0.42 };
-    }
     case 7: return i === BUILD ? { x: 0, z: 0, s: 1.35, spin: 1 } : { x: (i % 2 ? 1 : -1) * (15 + i * 1.5), z: -3, s: 0.8 };
     case 8: return { x: 2.75 + (i - 4) * 0.58, z: 1.6 - Math.abs(i - 4) * 0.12, s: 0.45 }; // a small crowd under the window, watching the install
     default: return { x: (i - 4) * 1.4, z: -Math.abs(i - 4) * 0.3, s: 0.95, jump: 1 };
@@ -193,16 +209,16 @@ const SHOTS = [
   { p: [0, 12, 13.5], l: [0, 0.3, 0], sx: -0.29, sy: 0, m: { sy: 0.2, far: 2 } },
   { p: [0, 3.6, 15], l: [0, 0.8, 0], sx: 0.25, sy: 0.06, m: { p: [0, 7, 15], sy: 0.2, far: 1.95 } },
   { p: [0, 2.2, 14], l: [0, 1.0, 0], sx: 0.07, sy: 0.24, m: { p: [0, 2.2, 14], l: [-3.2, 1.0, 0], sy: 0.3, far: 1.7 } },
-  { p: [8.4, 7.4, 18.5], l: [0, 1.0, 0], sx: -0.26, sy: 0.02, m: { sy: 0.25, far: 1.7 } },
+  { p: [8.4, 7.4, 18.5], l: [0, 1.0, 0], sx: -0.26, sy: 0.02, m: { sy: 0.54, far: 2.5 } },
   { p: [0, 2.7, 15.5], l: [0, 1.15, 0.6], sx: 0.27, sy: 0.04, m: { p: [0, 3.6, 19], l: [0, 1.0, 0.6], sy: 0.33, far: 1 } },
-  { p: [0, 2.2, 11.5], l: [0, 1.25, 0], sx: 0.25, sy: 0.02, m: { sy: 0.36, far: 2.1 } },
+  { p: [0, 2.2, 11.5], l: [0, 1.25, 0], sx: 0.25, sy: 0.02, m: { sy: 0.44, far: 2.4 } },
   { p: [0, 1.4, 16.5], l: [0, 2.2, 0], sx: 0, sy: 0.19, m: { ...GRID, sy: 0.47 } },
-  { p: [-5, 7.2, 17.5], l: [-0.4, 0.3, -2.2], sx: -0.23, sy: 0.02, m: { p: [-5, 15, 31], l: [-0.6, 0, -2.2], sy: 0.34, far: 1 } },
+  null, // 9: the roadmap scene is retired; the other scenes keep their numbers
   { p: [0, 1.6, 15], l: [0, 2.2, 0], sx: 0, sy: 0.17, m: { ...GRID, sy: 0.2 } },
 ];
 const MOOD = [
   { glow: [16, 26, 58], spot: 1 }, { glow: [44, 18, 60] }, { glow: [12, 44, 36] }, { glow: [8, 14, 52], night: 1 }, { glow: [58, 16, 40] },
-  { glow: [54, 38, 10], box: 1 }, { glow: [26, 28, 52] }, { glow: [14, 34, 66] }, { glow: [12, 28, 60] }, { glow: [10, 40, 58], road: 1 }, { glow: [48, 18, 62], party: 1 },
+  { glow: [54, 38, 10], box: 1 }, { glow: [26, 28, 52] }, { glow: [14, 34, 66] }, { glow: [12, 28, 60] }, { glow: [10, 40, 58] }, { glow: [48, 18, 62], party: 1 },
 ];
 const LAST = chapters.length - 1;
 // Pacing per chapter: [text starts leaving, text gone, scene starts moving]. The text always leaves before the scene changes.
@@ -218,8 +234,6 @@ const says = TALK.map(([who, , text], i) => tag("say", T ? T.talk[i] : text));
 const zzz = [1, 5, 7].map(() => tag("zzz", "z z z"));
 const price = tag("price", T ? T.price : "$0");
 const promiseRows = $$("#promises .promise"), ticks = $$("#ticks i"), promiseCount = $("#promise-now");
-const stages = (T ? T.stages : ["Done", "Now", "Next", "Later", "Beyond"]).map((name, j) => tag("stage" + (j === 1 ? " now" : ""), name));
-const roadRows = $$("#road-list li");
 let promiseNow = -1;
 const v3 = new THREE.Vector3();
 function place(el, mochi, lift, on) {
@@ -230,55 +244,15 @@ function place(el, mochi, lift, on) {
   el.style.transform = `translate(${clamp((v3.x * 0.5 + 0.5) * innerWidth, half, innerWidth - half)}px, ${(-v3.y * 0.5 + 0.5) * innerHeight}px)`;
 }
 
-// ───────── hero: the team gets hired one by one, the headline names each job ─────────
-const HIRES = T ? T.hires : ["marketing.", "sales.", "the office.", "research.", "writing.", "development.", "reports.", "the night shift."], TEAM = T ? T.team : "your whole squad.";
+// ───────── hero: the squad gets hired one by one ─────────
 const backOut = (t) => { const c = 1.9; return t <= 0 ? 0 : 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
 let hireAt = Infinity; const HIRE_STEP = 0.34;
 const hirePop = (i, time) => clamp((time - hireAt - (i - 1) * HIRE_STEP) / 0.5);
-const hire = $("#hire");
-function say(text, hex) { if (!hire) return; hire.textContent = text; hire.style.setProperty("--hc", hex ?? "var(--text)"); hire.classList.remove("flip"); void hire.offsetWidth; hire.classList.add("flip"); }
-// The rotating word stays where the final one sits and only grows to the right.
-const hireLine = hire?.closest("[data-lines] > span");
-function anchorHire() {
-  if (!hireLine) return;
-  hireLine.style.textAlign = ""; hireLine.style.paddingLeft = "";
-  if (getComputedStyle(hire).display === "block") return; // phones: the word has its own line
-  const keep = hire.textContent; hire.textContent = TEAM;
-  const text = document.createRange(); text.selectNodeContents(hireLine.firstElementChild);
-  const free = hireLine.clientWidth - text.getBoundingClientRect().width;
-  hire.textContent = keep;
-  hireLine.style.textAlign = "left"; hireLine.style.paddingLeft = Math.max(0, free / 2) + "px";
-}
-document.fonts.ready.then(anchorHire); addEventListener("resize", anchorHire);
-
 function startHiring(now) {
-  anchorHire();
-  hireAt = now;
-  if (scrollY > innerHeight * 0.3 || matchMedia("(prefers-reduced-motion: reduce)").matches) { hireAt = -99; return; }
-  if (hire) HIRES.forEach((word, j) => setTimeout(() => { if (scrollY < innerHeight * 0.3) say(word, hexOf(CAST[j + 1].hex)); }, j * HIRE_STEP * 1000));
-  if (hire) setTimeout(() => say(TEAM), HIRES.length * HIRE_STEP * 1000 + 250);
+  hireAt = scrollY > innerHeight * 0.3 || calmMotion.matches ? -99 : now;
 }
-
-// ───────── builder ─────────
-const NAMES = ["Kiko", "Miro", "Juna", "Pixel", "Nori", "Bao", "Yuzu", "Taro", "Momo", "Suki", "Pip"], JOBS = ["marketer", "researcher", "sales assistant", "report writer", "copywriter", "data wrangler", "code reviewer", "office manager", "night shift"];
-if (T) JOBS.splice(0, JOBS.length, ...T.builderJobs);
-const COLOURS = [0xf2f2f2, 0xa97efe, 0x00c972, 0xff781c, 0x1cc3b0, 0x2a92fe, 0xffaf38, 0xff3e51, 0xff5eb1], TOPS = ["none", "bear", "cat", "antenna", "sprout", "crown"];
-const hexOf = (n) => "#" + n.toString(16).padStart(6, "0"), pick = (list) => list[Math.floor(Math.random() * list.length)];
-if ($("#c-hex")) $("#c-hex").innerHTML = COLOURS.map((c) => `<button class="chip dot" style="--c:${hexOf(c)}" data-hex="${c}" aria-label="${T ? T.colour : "Colour"}"></button>`).join("");
-if ($("#c-top")) $("#c-top").innerHTML = TOPS.map((t) => `<button class="chip" data-top="${t}">${T ? T.tops[t] : t[0].toUpperCase() + t.slice(1)}</button>`).join("");
-function dress(change, rename) {
-  const m = cast[BUILD]; Object.assign(m.look, change);
-  m.material.color.setHex(m.look.hex); m.material.sheenColor.setHex(m.look.hex).lerp(new THREE.Color(0xffffff), 0.5);
-  Object.entries(m.hats).forEach(([name, group]) => (group.visible = name === m.look.top));
-  m.sq = 0.3; m.vy = 3;
-  if (rename && $("#b-name")) { $("#b-name").textContent = pick(NAMES); $("#b-job").textContent = pick(JOBS); }
-  $$("#c-hex .chip").forEach((c) => c.classList.toggle("on", +c.dataset.hex === m.look.hex)); $$("#c-top .chip").forEach((c) => c.classList.toggle("on", c.dataset.top === m.look.top));
-  MOOD[7].glow = new THREE.Color(m.look.hex).multiplyScalar(0.3).toArray().map((v) => Math.round(v * 255));
-}
-$(".controls")?.addEventListener("click", (e) => { const c = e.target.closest(".chip"); if (c) dress(c.dataset.hex ? { hex: +c.dataset.hex } : { top: c.dataset.top }, false); });
-$("#shuffle")?.addEventListener("click", () => dress({ hex: pick(COLOURS.slice(1)), top: pick(TOPS) }, true));
-dress({}, false);
-
+// The questions chapter: one Mochi alone, and the light takes its colour.
+MOOD[7].glow = new THREE.Color(CAST[BUILD].hex).multiplyScalar(0.3).toArray().map((v) => Math.round(v * 255));
 
 // "Open.": the Mochi turns to glass so you can see right through it
 function glass(m, v) {
@@ -290,7 +264,7 @@ function glass(m, v) {
 // Click a Mochi and it hops.
 const ray = new THREE.Raycaster(), tap = new THREE.Vector2();
 addEventListener("click", (e) => {
-  if (e.target.closest("a, button, input")) return;
+  if (calmMotion.matches || e.target.closest("a, button, input, summary")) return;
   tap.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); ray.setFromCamera(tap, camera);
   const hit = ray.intersectObjects(cast.map((m) => m.root), true)[0];
   if (!hit) return;
@@ -314,15 +288,18 @@ function chapterAt(y) {
   return { index: 0, part: 0 };
 }
 const dmg = $("#dmg"), dmgIcon = $("#dmg-icon"), dmgFolder = $("#dmg-folder"), macDock = $("#mac-dock"), dmgSteps = $$("#dmg-steps li"); let dmgWas = false;
+const ownButtons = $$(".dl-row .btn");
 const dock = $("#dock"), nav = $("#nav"), railNow = $("#rail-now"), railBar = $("#rail-bar"), body = document.body;
 const phone = $("#phone"), phoneLines = $$(".phone-chat .msg[data-at]"), typingRow = $("#typing"), phoneSub = $("#phone-sub"), banner = $("#banner");
 const copies = $$(".chapter .copy");
 const clock = new THREE.Clock();
-let position = 0, lastScroll = scrollY, glow = [16, 26, 58];
+let position = 0, lastScroll = scrollY, glow = [16, 26, 58], drawn = "";
 const eye = new THREE.Vector3(), aim = new THREE.Vector3();
 
 function frame() {
-  const dt = Math.min(clock.getDelta(), 0.05), time = clock.elapsedTime;
+  // Reduce motion: time stands still, the scene jumps to the chapter on screen and is drawn only when that changes.
+  const calm = calmMotion.matches;
+  const dt = calm ? 0 : Math.min(clock.getDelta(), 0.05), time = calm ? 0 : clock.elapsedTime;
   const at = chapterAt(scrollY), st = K[at.index];
   const target = Math.min(LAST, at.index + smooth(PACE(at.index)[2], 0.98, at.part));
   chapters.forEach((c, i) => { // --out: 0 while the chapter's text is up, 1 once it has left
@@ -330,10 +307,11 @@ function frame() {
     const v = out.toFixed(3); if (c.dataset.out !== v) { c.dataset.out = v; c.style.setProperty("--out", v); }
   });
   nav.classList.toggle("at-top", scrollY < height * 0.55);
-  dock.classList.toggle("on", scrollY > height * 0.6 && st !== 8 && !(st === 7 && at.part > 0.75) && at.index !== LAST); // hidden where install and final buttons are on screen
-  position = lerp(position, target, 1 - Math.pow(0.0012, dt)); // smooth follow, frame-rate independent
+  const own = ownButtons.some((b) => { const r = b.getBoundingClientRect(); return r.bottom > 0 && r.top < height; });
+  dock.classList.toggle("on", scrollY > height * 0.6 && !own && !(st === 7 && at.part > 0.75) && at.index !== LAST); // hidden while the page's own download button is on screen
+  position = calm ? Math.round(target) : lerp(position, target, 1 - Math.pow(0.0012, dt)); // smooth follow, frame-rate independent
   const k = Math.min(LAST - 1, Math.floor(position)), t = position - k;
-  pointer.sx = lerp(pointer.sx, pointer.nx, 0.06); pointer.sy = lerp(pointer.sy, pointer.ny, 0.06);
+  pointer.sx = calm ? 0 : lerp(pointer.sx, pointer.nx, 0.06); pointer.sy = calm ? 0 : lerp(pointer.sy, pointer.ny, 0.06);
   pointer.cx = lerp(pointer.cx, pointer.x, 0.22); pointer.cy = lerp(pointer.cy, pointer.y, 0.22);
   cursor.style.transform = `translate(${pointer.cx}px, ${pointer.cy}px)`;
   if (Math.abs(scrollY - lastScroll) > 6) { nav.classList.toggle("hide", scrollY > lastScroll && scrollY > 300); lastScroll = scrollY; }
@@ -342,13 +320,11 @@ function frame() {
   // Mood
   const mood = (key) => lerp(get(MOOD[K[k]], key), get(MOOD[K[k + 1]], key), t);
   const night = mood("night"), boxed = mood("box"), party = mood("party");
-  glow = glow.map((v, i) => lerp(v, lerp(MOOD[K[k]].glow[i], MOOD[K[k + 1]].glow[i], t), 0.1));
+  glow = glow.map((v, i) => lerp(v, lerp(MOOD[K[k]].glow[i], MOOD[K[k + 1]].glow[i], t), calm ? 1 : 0.1));
   body.style.setProperty("--bg2", `rgb(${glow.map(Math.round).join(",")})`);
   hemi.intensity = lerp(1.25, 0.16, night); key.intensity = lerp(2.6, 0.35, night); key.color.setRGB(lerp(1, 0.55, night), lerp(1, 0.68, night), 1);
   lamp.intensity = night * 420 + mood("spot") * 160; stars.material.opacity = night * 0.9; moon.material.opacity = night; moon.visible = stars.visible = night > 0.05; moon.scale.setScalar(1.3 * night);
   box.visible = boxed > 0.01; box.position.set(0, boxSize[1] / 2 + (1 - bounce(clamp(boxed * 1.25))) * 14, 0);
-  const road = mood("road"); stones.visible = road > 0.01;
-  if (stones.visible) stones.children.forEach((stone, j) => { const up = smooth(j * 0.12, j * 0.12 + 0.5, road); stone.position.set(STONES[j][0], -0.6 + up * 0.65, STONES[j][1]); stone.scale.setScalar(0.6 + up * 0.4); });
   bits.visible = party > 0.02;
   if (bits.visible) {
     const dummy = frame.dummy ??= new THREE.Object3D();
@@ -366,6 +342,7 @@ function frame() {
 
   // Cast
   cast.forEach((m, i) => {
+    if (calm) { m.y = 0; m.vy = 0; m.sq = 0; m.hop = 9; m.blink = 9; }
     const from = layout(K[k], i), to = layout(K[k + 1], i);
     const own = clamp(t * 1.5 - (i / N) * 0.5); // everyone leaves a little after the one before
     const e = own * own * (3 - 2 * own);
@@ -373,13 +350,13 @@ function frame() {
     const sleep = val("sleep"), jump = val("jump"), spin = val("spin"), s = val("s", 1);
     const arc = Math.sin(own * Math.PI) * 0.9 * Math.min(1, Math.hypot(get(to, "x") - get(from, "x"), get(to, "z") - get(from, "z")) / 3); // a hop on the way over
     m.hop -= dt; if (m.hop < 0) { m.hop = 2.5 + Math.random() * 5; if (!sleep) m.vy = 2.2 + Math.random(); }
-    if (jump > 0.5 && m.y <= 0.001) m.vy = 3.2 + Math.random() * 2.4;
+    if (jump > 0.5 && m.y <= 0.001 && !calm) m.vy = 3.2 + Math.random() * 2.4;
     m.vy -= 14 * dt; m.y = Math.max(0, m.y + m.vy * dt); if (m.y === 0 && m.vy < 0) { m.sq = Math.min(0.28, -m.vy * 0.045); m.vy = 0; }
     m.sq = lerp(m.sq, 0, 1 - Math.pow(0.002, dt));
     const y = val("y") + arc + m.y, breathe = Math.sin(time * 1.6 + i) * 0.014, squeeze = m.sq + breathe + sleep * 0.16 - clamp(m.vy * 0.02, -0.08, 0.1);
     m.root.position.set(val("x"), y, val("z"));
     m.root.rotation.y = val("ry") + spin * time * 0.6 + (1 - sleep) * (1 - spin) * pointer.sx * 0.5;
-    const popped = i === 0 ? 1 : lerp(backOut(hirePop(i, time)), 1, clamp(position * 3));
+    const popped = i === 0 || calm ? 1 : lerp(backOut(hirePop(i, time)), 1, clamp(position * 3));
     if (i > 0 && popped > 0.05 && !m.hired) { m.hired = true; m.vy = 4.2; m.sq = 0.3; }
     m.root.scale.setScalar(s * Math.max(0.001, popped));
     m.squash.scale.set(1 + squeeze * 0.55, 1 - squeeze, 1 + squeeze * 0.55);
@@ -390,7 +367,7 @@ function frame() {
   });
 
   // On phones the text of a chapter appears once it has reached the top, instead of sliding through the scene.
-  if (!wide) copies.forEach((c) => { const top = c.getBoundingClientRect().top; c.classList.toggle("on", top < height * 0.05 && top > -height * 0.6); });
+  if (!wide) copies.forEach((c) => { const r = c.getBoundingClientRect(); c.classList.toggle("on", r.top < height * 0.05 && r.bottom > height * 0.4); });
 
   // Tags
   const near = (state, span = 0.42) => { const c = at$(state); return c >= 0 && Math.abs(position - c) < span; };
@@ -398,11 +375,10 @@ function frame() {
   const talking = near(2) && st === 2;
   TALK.forEach(([who, when], i) => { const next = TALK[i + 1]?.[1] ?? 2; place(says[i], cast[who], 2.3, talking && at.part >= when * 0.62 && at.part < next * 0.62 + 0.04); });
   [1, 5, 7].forEach((who, i) => place(zzz[i], cast[who], 2.2 + Math.sin(time * 1.5 + i) * 0.12, near(3, 0.3)));
-  // Promises: one after the other lights up, and its Mochi hops. Roadmap: the phases light up along the road.
-  const step = (part) => clamp(Math.floor((part - 0.08) / 0.11), 0, 4);
+  // Promises: one after the other lights up, and its Mochi hops.
   const promise = st === 6 ? clamp(Math.floor((at.part - 0.1) / 0.155), 0, 4) : at$(6) >= 0 && at.index > at$(6) ? 4 : 0;
-  stage = lerp(stage, promise, 1 - Math.pow(0.004, dt));
-  if (promise !== promiseNow) { promiseNow = promise; if (st === 6) cast[FIVE[promise]].vy = 4.4; if (promiseCount) promiseCount.textContent = promise + 1; }
+  stage = calm ? promise : lerp(stage, promise, 1 - Math.pow(0.004, dt));
+  if (promise !== promiseNow) { promiseNow = promise; if (st === 6 && !calm) cast[FIVE[promise]].vy = 4.4; if (promiseCount) promiseCount.textContent = promise + 1; }
   const showing = st === 6;
   promiseRows.forEach((row, j) => { row.classList.toggle("on", showing && j === promise); row.classList.toggle("gone", j < promise); });
   ticks.forEach((tick, j) => tick.classList.toggle("on", j === promise));
@@ -415,9 +391,6 @@ function frame() {
     ring.visible = hold > 0.02; ring.position.set(mine.root.position.x, 1.0 * mine.root.scale.x, mine.root.position.z); ring.scale.setScalar(hold * mine.root.scale.x); ring.rotation.set(Math.PI / 2 + Math.sin(time * 0.9) * 0.18, 0, time * 0.8);
   } else { ring.visible = false; glass(cast[FIVE[1]], 0); }
   place(price, cast[FIVE[0]], 2.5, showing && promise === 0 && near(6, 0.3));
-  const phase = st === 9 ? step(at.part) : -1;
-  roadRows.forEach((row, j) => row.classList.toggle("on", st === 9 ? j === phase : false));
-  stages.forEach((el, j) => { const on = near(9, 0.3) && stones.visible; el.classList.toggle("on", on); if (on) { v3.set(STONES[j][0], 0.1, STONES[j][1] + 1.7).project(camera); el.style.transform = `translate(${(v3.x * 0.5 + 0.5) * innerWidth}px, ${(-v3.y * 0.5 + 0.5) * innerHeight}px)`; } });
   const ph = at$(4);
   if (ph >= 0 && Math.abs(position - ph) < 1.3) {
     const inPhone = at.index === ph ? at.part : at.index > ph ? 1 : 0;
@@ -431,7 +404,7 @@ function frame() {
     let typing = false;
     phoneLines.forEach((row) => {
       const when = +row.dataset.at, on = inPhone >= when, mine = row.classList.contains("me");
-      if (on && !row.classList.contains("on") && !mine) { cast[0].vy = 3.6; cast[0].sq = 0.25; }
+      if (on && !row.classList.contains("on") && !mine && !calm) { cast[0].vy = 3.6; cast[0].sq = 0.25; }
       row.classList.toggle("on", on);
       if (!mine && !on && inPhone >= when - 0.06) typing = true;
     });
@@ -455,13 +428,14 @@ function frame() {
     dmgIcon.style.opacity = dropped ? 0 : 1; dmgIcon.style.transition = dropped ? "transform .35s ease-in, opacity .3s" : "none";
     dmgIcon.parentNode.classList.toggle("lift", drag > 0.01 && !dropped); dmgIcon.parentNode.classList.toggle("dropped", dropped);
     dmgFolder.classList.toggle("hover", drag > 0.75 && !dropped);
-    if (dropped !== dmgWas) { dmgWas = dropped; dmgFolder.classList.toggle("got", dropped); if (dropped) cast.forEach((m, i) => { m.vy = 3.4 + (i % 3) * 0.8; }); }
+    if (dropped !== dmgWas) { dmgWas = dropped; dmgFolder.classList.toggle("got", dropped); if (dropped && !calm) cast.forEach((m, i) => { m.vy = 3.4 + (i % 3) * 0.8; }); }
     macDock.classList.toggle("has", dropped); macDock.classList.toggle("launch", launched);
     const step = p < 0.3 ? 0 : !dropped ? 1 : 2;
     dmgSteps.forEach((li, j) => { li.classList.toggle("on", j === step); li.classList.toggle("done", j < step || (j === 2 && launched)); });
   }
 
-  renderer.render(scene, camera);
+  const picture = calm ? [position, width, height, stage, promise].join() : "";
+  if (!calm || picture !== drawn) { renderer.render(scene, camera); drawn = picture; }
   requestAnimationFrame(frame);
 }
 
@@ -474,3 +448,4 @@ const tick = setInterval(() => {
 }, 40);
 renderer.compile(scene, camera);
 requestAnimationFrame(frame);
+} // stage3D

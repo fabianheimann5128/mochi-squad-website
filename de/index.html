@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<script>/* 3D stage: the loader shows only with script; without a started stage the page turns still after a few seconds */document.documentElement.classList.add("js");setTimeout(function(){var r=document.documentElement;r.classList.add("ready");},3500);setTimeout(function(){if(window.MOCHI_3D)return;var r=document.documentElement;r.classList.add("no3d","ready");document.querySelectorAll(".chapter").forEach(function(c){c.classList.add("in")});},6000);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mochi Squad – deine KI-Agenten auf dem Mac</title>
 <meta name="description" content="Mochi Squad ist eine kostenlose Mac-App für KI-Agenten mit Claude und ChatGPT. Du schreibst ihnen wie Kollegen, ohne Terminal und ohne Lizenzkosten. Auch für Firmen, Open Source.">
@@ -10,26 +11,35 @@
 <meta property="og:description" content="Mochi Squad ist eine kostenlose Mac-App für KI-Agenten mit Claude und ChatGPT. Du schreibst ihnen wie Kollegen, ohne Terminal und ohne Lizenzkosten. Auch für Firmen, Open Source.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mochi-squad.com/de/">
+<meta property="og:image" content="https://mochi-squad.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mochi Squad – deine KI-Agenten auf dem Mac">
+<meta name="twitter:description" content="Mochi Squad ist eine kostenlose Mac-App für KI-Agenten mit Claude und ChatGPT. Du schreibst ihnen wie Kollegen, ohne Terminal und ohne Lizenzkosten. Auch für Firmen, Open Source.">
+<meta name="twitter:image" content="https://mochi-squad.com/og-image.png">
+<meta name="twitter:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
 <meta property="og:locale" content="de_DE">
 <link rel="canonical" href="https://mochi-squad.com/de/">
 <link rel="alternate" hreflang="en" href="https://mochi-squad.com/">
 <link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/">
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../styles.css?v=208e1d27c2">
+<link rel="stylesheet" href="../styles.css?v=cae9532167">
 <script type="importmap">{ "imports": { "three": "../vendor/three.module.min.js" } }</script>
 </head>
 <body class="hero-v2">
 
-<div class="loader" id="loader"><img src="../logo.svg" alt=""><b id="count">0</b><span>der Squad wacht auf</span></div>
+<div class="loader" id="loader"><img src="../logo.svg?v=c803e074a7" alt=""><b id="count">0</b><span>der Squad wacht auf</span></div>
 <canvas id="stage" aria-hidden="true"></canvas>
 <div class="grain" aria-hidden="true"></div>
 <div class="cursor" id="cursor" aria-hidden="true"></div>
 <div id="tags" aria-hidden="true"></div>
 
 <nav class="nav" id="nav">
-  <a class="brand" href="#top"><img class="lockup" src="../logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="brand" href="#top"><img class="lockup" src="../logo-lockup.svg?v=e3dfe3199f" alt="Mochi Squad"></a>
   <span class="nav-end"><a class="nav-link" href="../docs/de/">Doku</a><a class="nav-link" href="../" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a class="btn btn-light btn-sm" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic>Download für Mac</a></span>
 </nav>
 <aside class="rail" aria-hidden="true"><b id="rail-now">01</b><i><u id="rail-bar"></u></i><span>10</span></aside>
@@ -44,7 +54,7 @@
       <a class="btn btn-light" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download für Mac</a>
       <a class="btn btn-ghost" href="#how" data-magnetic>So funktioniert's</a>
     </div>
-    <ul class="proofs front"><li>Auch für Firmen kostenlos</li><li>Deine Daten bleiben auf dem Mac</li><li>Open Source</li></ul>
+    <ul class="proofs front"><li>Auch für Firmen kostenlos</li><li>Kein Server von uns</li><li>Open Source</li></ul>
     <p class="notmac front" hidden>Mochi Squad gibt es bisher nur für den Mac. Windows ist geplant: <a href="https://github.com/fabianheimann5128/mochi-squad">Folge dem Projekt auf GitHub</a>.</p>
   </div>
   <div class="scroll-hint"><i></i>scroll ruhig weiter, die beißen nicht</div>
@@ -70,7 +80,8 @@
   <div class="copy">
     <p class="kicker">Nach Zeitplan</p>
     <h2 class="big" data-lines><span>Sie arbeiten,</span><span>während du schläfst.</span></h2>
-    <p class="body">Gib ihnen feste Zeiten, und sie legen los, auch wenn die App zu ist: montags der Blick auf die Konkurrenz, freitags der Wochenbericht.</p>
+    <p class="body">Gib ihnen feste Zeiten, und sie legen los, auch wenn die App zu ist, solange dein Mac eingeschaltet und wach ist: montags der Blick auf die Konkurrenz, freitags der Wochenbericht.</p>
+    <a class="doc-link" href="../docs/de/keep-awake/">Den Mac wach halten<i aria-hidden="true">→</i></a>
   </div>
 </section>
 
@@ -107,16 +118,17 @@
   <div class="copy">
     <p class="kicker">Für Chefs und IT</p>
     <h2 class="big" data-lines><span>Sicher,</span><span>auch in der Firma.</span></h2>
-    <ul class="gains"><li><b>Erst die Sandbox.</b> Neue Agenten dürfen nur lesen.</li><li><b>Kein Server von uns.</b> Daten gehen nur an Anthropic oder OpenAI.</li><li><b>Keine Lizenz.</b> Kostenlos für alle Mitarbeitenden.</li><li><b>Rechte pro Agent.</b> Vollzugriff nur, wenn du ihn einschaltest.</li></ul>
+    <ul class="gains"><li><b>Erst die Sandbox.</b> Ein leerer neuer Agent darf nur lesen; die Vorlagen Entwickler, Researcher und Autor dürfen auch im Projekt ändern.</li><li><b>Kein Server von uns.</b> Deine Dateien liegen auf deinem Mac. Woran deine Agenten arbeiten, geht an Anthropic oder OpenAI, über Telegram oder WhatsApp nur, wenn du sie verbindest.</li><li><b>Keine Lizenzgebühr.</b> Kostenlos für alle Mitarbeitenden.</li><li><b>Rechte pro Agent.</b> Vollzugriff nur, wenn du ihn einschaltest.</li></ul>
     <a class="doc-link" href="../docs/de/security/">Sicherheit<i aria-hidden="true">→</i></a>
     <a class="doc-link" href="../docs/de/work-and-license/">Mochi in der Firma<i aria-hidden="true">→</i></a>
+    <a class="doc-link" href="../docs/de/data/">Wo deine Daten liegen<i aria-hidden="true">→</i></a>
   </div>
 </section>
 
 <section class="chapter left values" id="values" data-k="6">
   <div class="copy">
     <p class="kicker">Fünf Versprechen <span class="count"><b id="promise-now">1</b> / 5</span></p>
-    <div class="promises" id="promises"><div class="promise"><h2 class="big">Kostenlos.<span class="soft">Für immer.</span></h2><p class="body">Für Privatleute und Firmen, ohne Gebühren pro Kopf. Du zahlst nur dein Abo bei Claude oder ChatGPT, ab etwa 20 $ im Monat.</p></div><div class="promise"><h2 class="big">Offen.</h2><p class="body">Open Source unter Apache-2.0. Jede Zeile Code ist öffentlich, und an der Lizenz ändert sich nichts.</p></div><div class="promise"><h2 class="big">Einfach.</h2><p class="body">Kein Terminal, kein Vorwissen. Wenn du eine Mail schreiben kannst, kannst du Mochi Squad bedienen.</p></div><div class="promise"><h2 class="big">Deins bleibt deins.</h2><p class="body">Dein Abo, deine Daten, dein Mac. Wir haben keinen eigenen Server und sehen nichts davon.</p></div><div class="promise"><h2 class="big">Mit der Community.</h2><p class="body">Was als Nächstes gebaut wird, entscheiden die Menschen, die Mochi nutzen.</p></div></div>
+    <div class="promises" id="promises"><div class="promise"><h2 class="big">Kostenlos.<span class="soft">Für immer.</span></h2><p class="body">Für Privatleute und Firmen, ohne Gebühren pro Kopf. Deine Agenten laufen über dein eigenes Abo bei Claude oder ChatGPT.</p></div><div class="promise"><h2 class="big">Offen.</h2><p class="body">Open Source unter Apache-2.0. Jede Zeile Code ist öffentlich, und an der Lizenz ändert sich nichts.</p></div><div class="promise"><h2 class="big">Einfach.</h2><p class="body">Kein Terminal, kein Vorwissen. Wenn du eine Mail schreiben kannst, kannst du Mochi Squad bedienen.</p></div><div class="promise"><h2 class="big">Deins bleibt deins.</h2><p class="body">Dein Abo, deine Dateien, dein Mac. Wir haben keinen eigenen Server und sehen nichts davon.</p></div><div class="promise"><h2 class="big">Mit der Community.</h2><p class="body">Was als Nächstes gebaut wird, entscheiden die Menschen, die Mochi nutzen.</p></div></div>
     <div class="ticks" id="ticks"><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
@@ -137,13 +149,13 @@
     <div class="dmg-win">
       <div class="dmg-bar"><div class="dots"><i></i><i></i><i></i></div><span>Mochi Squad</span></div>
       <div class="dmg-body">
-        <div class="dmg-item dmg-app"><img class="ghost" src="../app-icon.png" alt=""><img id="dmg-icon" src="../app-icon.png" alt=""><span>Mochi Squad</span></div>
+        <div class="dmg-item dmg-app"><img class="ghost" src="../app-icon.png?v=fb63b7a26a" alt=""><img id="dmg-icon" src="../app-icon.png?v=fb63b7a26a" alt=""><span>Mochi Squad</span></div>
         <svg class="dmg-arrow" viewBox="0 0 120 24"><path d="M4 12h104" stroke-dasharray="2 7"/><path d="m100 4 9 8-9 8"/></svg>
         <div class="dmg-item dmg-folder" id="dmg-folder"><i class="folder"></i><span>Programme</span></div>
       </div>
     </div>
     <ol class="dmg-steps" id="dmg-steps"><li>Herunterladen</li><li>Agent anlegen</li><li>Loslegen</li></ol>
-    <div class="mac-dock" id="mac-dock"><i style="--c:#3a3a42"></i><i style="--c:#2c4a7a"></i><i style="--c:#4a3a2c"></i><i style="--c:#2c5a46"></i><img id="dock-icon" src="../app-icon.png" alt=""></div>
+    <div class="mac-dock" id="mac-dock"><i style="--c:#3a3a42"></i><i style="--c:#2c4a7a"></i><i style="--c:#4a3a2c"></i><i style="--c:#2c5a46"></i><img id="dock-icon" src="../app-icon.png?v=fb63b7a26a" alt=""></div>
   </div>
 </section>
 
@@ -151,7 +163,7 @@
   <div class="copy front">
     <p class="kicker">Fragen</p>
     <h2 class="big" data-lines><span>Noch</span><span>Fragen?</span></h2>
-    <div class="faq-mini"><details><summary>Was kostet das?</summary><p>Mochi Squad selbst nichts, für niemanden. Deine Agenten laufen über ein Abo von Claude oder ChatGPT, ab etwa 20 $ im Monat pro Person, oder über das Business-Abo deiner Firma. Ohne API-Schlüssel gibt es keine Rechnungen, die mit jeder Anfrage wachsen.</p></details><details><summary>Dürfen wir das in der Firma nutzen?</summary><p>Ja. Die Apache-2.0-Lizenz erlaubt jede Nutzung, auch bei der Arbeit und für Kunden. Achtet nur darauf, dass eure Abos die Arbeit abdecken, zum Beispiel die Business-Abos von Anthropic oder OpenAI.</p></details><details><summary>Wo landen unsere Daten?</summary><p>Mochi Squad hat keinen Server und sieht nichts. Was deine Agenten lesen, geht über die offiziellen Programme an Anthropic oder OpenAI, genau wie bei direkter Nutzung.</p></details><details><summary>Muss ich programmieren können?</summary><p>Nein. Du schreibst ganz normal, wie in einem Messenger. Agenten fürs Marketing oder das Büro funktionieren genauso wie die für Entwickler.</p></details><details><summary>Was ist der Unterschied zu ChatGPT?</summary><p>ChatGPT ist ein einzelner Assistent im Browser. Mit Mochi Squad hast du mehrere Agenten mit eigenen Aufgaben, die in echten Ordnern auf deinem Mac arbeiten, sich absprechen und nach Zeitplan laufen.</p></details><details><summary>Gibt es das für Windows?</summary><p>Noch nicht. Windows und Linux sind geplant. Folge dem Projekt auf GitHub, dann erfährst du es zuerst.</p></details><details><summary>Gibt es das in zwei Jahren noch?</summary><p>Der Code steht unter Apache-2.0 und ist öffentlich. Niemand kann ihn wegnehmen: Selbst wenn wir aufhören würden, könnte jeder ihn weiterführen.</p></details></div>
+    <div class="faq-mini"><details><summary>Was kostet das?</summary><p>Mochi Squad selbst kostet nichts, für niemanden, und braucht keine API-Schlüssel. Deine Agenten laufen über dein eigenes Abo: Claude Pro, Max oder Ultra, ChatGPT Plus oder Pro oder das Firmenabo deiner Firma bei Claude (Team, Enterprise) oder ChatGPT (Business, Enterprise). Ob der Anbieter Nutzung über das Abo hinaus berechnet, legst du in deinem Konto dort fest. <a href="../docs/de/pricing/">Was es kostet</a></p></details><details><summary>Dürfen wir das in der Firma nutzen?</summary><p>Ja. Die Apache-2.0-Lizenz erlaubt jede Nutzung von Mochi Squad, auch bei der Arbeit und für Kunden. Ob eure Konten bei Claude oder ChatGPT so genutzt werden dürfen, ist eine eigene Frage: Das regelt euer Vertrag mit Anthropic oder OpenAI, bei Firmenabos deren Geschäftsbedingungen. <a href="../docs/de/work-and-license/">Mochi in der Firma</a></p></details><details><summary>Wo landen unsere Daten?</summary><p>Mochi Squad hat keinen Server und sieht nichts. Deine Dateien liegen auf deinem Mac. Was deine Agenten lesen und schreiben, geht über die offiziellen Programme an Anthropic oder OpenAI, genau wie bei direkter Nutzung. Über Telegram oder WhatsApp laufen Nachrichten nur, wenn du sie verbindest, und das Diktat kann Apple nutzen. <a href="../docs/de/data/">Wo deine Daten liegen</a></p></details><details><summary>Muss ich programmieren können?</summary><p>Nein. Du schreibst ganz normal, wie in einem Messenger. Agenten fürs Marketing oder das Büro funktionieren genauso wie die für Entwickler.</p></details><details><summary>Was ist der Unterschied zu ChatGPT?</summary><p>Die Apps von OpenAI können selbst schon viel: ChatGPT Work und Codex arbeiten mit Dateien, und Codex lässt mehrere Agenten laufen. Mochi Squad bringt Claude Code und Codex in einer Mac-App zusammen: Agenten mit Namen und eigenen Aufgaben, ein Squad-Chat, in dem sie sich absprechen, und Routinen nach Zeitplan. <a href="../docs/de/compare/">Zum Vergleich</a></p></details><details><summary>Gibt es das für Windows?</summary><p>Noch nicht. Windows und Linux sind geplant. Folge dem Projekt auf GitHub, dann erfährst du es zuerst.</p></details><details><summary>Gibt es das in zwei Jahren noch?</summary><p>Der Code steht unter Apache-2.0 und ist öffentlich. Niemand kann ihn wegnehmen: Selbst wenn wir aufhören würden, könnte jeder ihn weiterführen.</p></details></div>
     <a class="doc-link" href="../docs/de/faq/">Alle Fragen<i aria-hidden="true">→</i></a>
     <a class="doc-link" href="../docs/de/compare/">Vergleich mit anderen Apps<i aria-hidden="true">→</i></a>
   </div>
@@ -164,8 +176,8 @@
     <a class="btn btn-ghost" href="https://github.com/fabianheimann5128/mochi-squad" data-magnetic>Auf GitHub ansehen</a>
   </div>
   <footer class="foot front">
-    <span><img src="../logo.svg" alt=""> mochi squad · © 2026 · Apache-2.0 · für immer kostenlos</span>
-    <span><a href="../docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="../docs/de/security/">Sicherheit</a><a href="../docs/de/changelog/">Changelog</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../" hreflang="en" lang="en">English</a></span>
+    <span><img src="../logo.svg?v=c803e074a7" alt=""> mochi squad · © 2026 · Apache-2.0 · für immer kostenlos</span>
+    <span><a href="../docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="../docs/de/security/">Sicherheit</a><a href="../docs/de/changelog/">Changelog</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="../" hreflang="en" lang="en">English</a></span>
     <p>Unabhängiges Projekt, kein Produkt von Anthropic, OpenAI, Telegram oder Meta. „Claude“, „ChatGPT“, „Telegram“ und „WhatsApp“ sind Marken ihrer Inhaber. Die WhatsApp-Anbindung ist inoffiziell.</p>
   </footer>
 </section>
@@ -173,13 +185,13 @@
 
 <!-- always one tap away: a dock that rises once the hero is gone and steps aside where the page has its own buttons -->
 <div class="dock" id="dock">
-  <img src="../logo.svg" alt="">
+  <img src="../logo.svg?v=c803e074a7" alt="">
   <div class="dock-txt"><b>Mochi Squad</b><span>Kostenlos · Open Source · macOS 14+</span></div>
   <a class="btn btn-light btn-sm" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic>Herunterladen<i class="arrow" aria-hidden="true">↓</i></a>
 </div>
 
 <script id="notmac-check">if (!/Mac/i.test(navigator.platform || navigator.userAgent) || /iPhone|iPad|Android/i.test(navigator.userAgent)) document.querySelectorAll(".notmac").forEach((e) => (e.hidden = false));</script>
 <script src="../mochi.js?v=8c09a9621c"></script>
-<script type="module" src="../app.js?v=2cc6b21be7"></script>
+<script type="module" src="../app.js?v=422b25995b"></script>
 </body>
 </html>

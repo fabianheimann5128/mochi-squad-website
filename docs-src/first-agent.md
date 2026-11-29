@@ -11,7 +11,7 @@ Click **+** at the top of the icon bar (or press <kbd>⌘N</kbd>). In an empty p
 The wizard asks one question per page. **Return** moves on once the page is answered.
 
 1. **What should your Mochi be called?** You address it by this name in the squad chat. A free name is suggested; **Shuffle look** gives the Mochi a new look.
-2. **What is …'s job title?** Type your own or take a suggestion: **Developer**, **Researcher**, **Reviewer** or **Writer**. A suggestion fills in fitting tasks and rights, which you can change on the next pages.
+2. **What is …'s job title?** Type your own or take a suggestion: **Developer**, **Researcher**, **Reviewer** or **Writer**. A suggestion fills in fitting tasks and rights (Developer, Researcher and Writer may edit in the project, Reviewer only reads), which you can change on the next pages.
 3. **What is …'s task?** What this agent should do. Recurring tasks are set up later as [routines](routines.md).
 4. **How should … behave?** A few keywords on tone and way of working, for example "thorough and sceptical, dry humour".
 5. **Which provider and model should … use?** Choose **Anthropic · Claude Code** or **OpenAI · Codex**, then a model. The reasoning depth can stay on automatic. See [Agents](agents.md#models).

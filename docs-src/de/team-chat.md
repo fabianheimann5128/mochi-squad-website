@@ -6,7 +6,10 @@ app: 0.2.1
 
 ## Den Squad-Chat öffnen {#open-the-team-chat}
 
-Klick oben in der Chatliste auf **Squad**. Der Eintrag erscheint, sobald das Projekt neben dem Koordinator noch einen weiteren Agenten hat.
+Klick oben in der Chatliste auf den Eintrag für den Squad. Er erscheint, sobald das Projekt neben dem Koordinator noch einen weiteren Agenten hat.
+
+> [!NOTE]
+> In Version 0.2.1 zeigt die App noch den alten Namen: Der Eintrag heißt **Team** und der Chat „Team-Chat“. Ab der nächsten Version heißt er überall **Squad** und Squad-Chat ([In Entwicklung](in-development.md#also-new)).
 
 ## Wer antwortet {#who-answers}
 

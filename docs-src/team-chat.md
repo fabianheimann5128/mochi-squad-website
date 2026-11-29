@@ -6,7 +6,10 @@ app: 0.2.1
 
 ## Open the squad chat {#open-the-team-chat}
 
-Click **Squad** at the top of the chat list. It appears as soon as the project has an agent besides the coordinator.
+Click the squad entry at the top of the chat list. It appears as soon as the project has an agent besides the coordinator.
+
+> [!NOTE]
+> In version 0.2.1 the app still shows the old name: the entry is labelled **Team**, and the chat "Team chat". The next version calls it **Squad** and squad chat everywhere ([In development](in-development.md#also-new)).
 
 ## Who answers
 

@@ -16,7 +16,7 @@ Das Fenster **Bei … anmelden** schließt sich erst von selbst, wenn das Progra
 
 ### „… wartet auf deine Anmeldung“ {#is-waiting-for-you-to-sign-in}
 
-Das Programm des Agenten ist noch nicht angemeldet. Klick auf **Open console** und melde dich dort mit deinem Abo an. Steht dort *Anmeldung nicht bestätigt*, beende die Sitzung mit **×** und schick deine Nachricht noch einmal.
+Das Programm des Agenten ist noch nicht angemeldet. Klick auf **Konsole öffnen** und melde dich dort mit deinem Abo an. Steht dort *Anmeldung nicht bestätigt*, beende die Sitzung mit **×** und schick deine Nachricht noch einmal.
 
 ### „Not logged in“ in der Konsole {#not-logged-in-in-the-console}
 
@@ -32,7 +32,7 @@ Installiere das Programm und starte die Sitzung neu. In den Einstellungen öffne
 
 ### „… konnte nicht starten“ {#could-not-start}
 
-Die Sitzung wurde beendet, bevor sie arbeiten konnte. Die Karte zeigt die letzten Zeilen des Programms, und mit **Open console** liest du mehr. Häufige Ursachen: Das Programm braucht ein Update, oder es ist nicht angemeldet.
+Die Sitzung wurde beendet, bevor sie arbeiten konnte. Die Karte zeigt die letzten Zeilen des Programms, und mit **Konsole öffnen** liest du mehr. Häufige Ursachen: Das Programm braucht ein Update, oder es ist nicht angemeldet.
 
 ### „Es laufen bereits 8 Sitzungen“ {#8-sessions-are-already-running}
 
@@ -54,7 +54,7 @@ Warte ein paar Sekunden und schick die Nachricht noch einmal.
 
 Ein Agent in der Sandbox soll manche Dinge gar nicht können. Sagt dir ein Agent, dass er etwas nicht darf:
 
-- **Er kann keine Datei im Projekt ändern.** Seine Stufe ist **Nur lesen**. Stell ihn auf **Im Ordner ändern** um. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+- **Er kann keine Datei im Projekt ändern.** Seine Stufe ist **Nur lesen**. Stell ihn auf **Im Projekt ändern** um. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 - **`git init`, `git remote add` oder eine Änderung an `.git/config` scheitert.** Die Sandbox sperrt Git-Einstellungen und Hooks mit Absicht. Führ den Befehl selbst aus.
 - **Er kann keinen Entwicklungsserver starten und keine Tests ausführen, die einen Port öffnen.** Lokale Ports sind gesperrt. Starte den Server selbst oder gib dem Agenten dafür Vollzugriff.
 - **Er kann keine Datei außerhalb des Projekts lesen** oder in `~/.ssh`, `~/Library/Application Support` und ähnlichen Orten. So schützt die Sandbox deine Zugangsdaten.

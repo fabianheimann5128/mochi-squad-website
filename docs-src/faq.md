@@ -26,7 +26,7 @@ See [Your subscription](subscriptions.md).
 
 ## Does Mochi Squad see my data?
 
-No. It runs no server of its own. What your agents read goes to Anthropic or OpenAI through their own programs, as when you use them directly. See [Where your data is](data.md).
+No. It runs no server of its own, and your files are stored on your Mac. What your agents read and write goes to Anthropic or OpenAI through their own programs, as when you use them directly. Messengers and dictation add their own ways if you use them. See [Where your data is](data.md).
 
 ## Can agents break things on my Mac?
 

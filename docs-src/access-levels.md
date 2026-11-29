@@ -8,9 +8,13 @@ app: 0.2.1
 
 | Level | What the agent may do |
 |---|---|
-| **Read only** | Reads in the project and asks you in the chat when it needs more. This is the default. |
+| **Read only** | Reads in the project and asks you in the chat when it needs more. A blank new agent starts here. |
 | **Edit in project** | Works in a sandbox that may only write inside the project. |
 | **Full access** | No sandbox and no confirmations: it can read, change and delete every file and app on this Mac. |
+
+The templates of the new-agent wizard bring their own level: **Developer**, **Researcher** and **Writer** start with **Edit in project**, **Reviewer** with **Read only**. You can change it before you create the agent.
+
+Within its level an agent does not ask: reading, and with **Edit in project** also writing inside the project, happen without a question.
 
 Set the level when you create the agent, in **Edit agent** under **Rights**, or in the [Computer tab](context-and-computer.md) under **Access**.
 

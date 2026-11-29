@@ -1,6 +1,6 @@
 ---
 title: Was ist neu
-summary: Was sich in jeder Version von Mochi Squad geändert hat. Dieselbe Liste zeigt dir die App unter Was ist neu?
+summary: Was sich in jeder Version von Mochi Squad geändert hat. Die veröffentlichten Versionen entsprechen der Liste unter Was ist neu? in der App; der Teil In Entwicklung folgt dem Entwicklungszweig.
 app: 0.2.1
 ---
 
@@ -12,8 +12,9 @@ Noch in keinem Download enthalten, sondern auf dem Branch `iphone-app`. Mehr daz
 - **Rechtsklick auf einen Agenten.** Neuer Chat, Bearbeiten, als Routine einplanen, in eine Gruppe stecken, sein Wissen an einen Kollegen weitergeben, stoppen oder archivieren.
 - **Gruppen im Squad.** Die Mitglieder wissen, woran die anderen zuletzt gearbeitet haben, und `@group` im Squad-Chat erreicht alle.
 - **Archiv.** Archivierte Agenten und ihre Routinen ruhen, bis du sie zurückholst.
-- **Mochi Memory in Obsidian.** „Mit Obsidian verbinden“ findet deinen Vault, und ein Schalter lässt Agenten deine anderen Notizen lesen, nur lesen.
-- **Vollzugriff heißt: keine Rückfragen**, außer vor allem, was Geld kostet. Der Koordinator kann Vollzugriff anfragen, und du bestätigst.
+- **Mochi Memory in Obsidian.** „Mit Obsidian verbinden“ findet deinen Obsidian-Notizordner (Vault), und ein Schalter lässt Agenten deine anderen Notizen lesen, nur lesen.
+- **Weiterarbeiten, wenn ein Abo aufgebraucht ist.** Ein Agent am Limit kann mit einem anderen Abo von dir weitermachen, nach Rückfrage oder von selbst; [was dabei wohin geht](in-development.md#go-on-when-a-plan-is-used-up).
+- **Vollzugriff ohne Startfragen.** Start- und Freigabefragen übernimmt die App. Vor kostenpflichtigen Aktionen soll der Agent dich fragen. Echte Auswahlfragen bleiben bei dir. Der Koordinator kann Vollzugriff anfragen, und du bestätigst.
 - **Codex-Modelle direkt nach der Anmeldung**, mehrere Claude-Abos, Mochi schaut nach deinen Squads, Agenten aus dem Chat anlegen und überall das Wort *Squad*.
 
 ## 0.2.1 {#021}
@@ -55,7 +56,7 @@ Noch kein Download: Du baust diese Version selbst aus dem Quellcode auf `main`. 
 
 - Geführtes Anlegen von Agenten: Name, Job, Aufgabe, Verhalten, Anbieter und Modell, Zugriff
 - Eigene Mochi-Figuren mit Ohren, Mützen, Augen und Extras
-- Drei Zugriffsstufen je Agent: Nur lesen, Im Ordner ändern, Vollzugriff
+- Drei Zugriffsstufen je Agent: Nur lesen, Im Projekt ändern, Vollzugriff
 - Computer bedienen: Codex steuert Programme und den Browser, Claude den Chrome-Browser
 - Mehrere ChatGPT-Abos, je Agent wählbar
 - Bilder und Dateien anhängen, mit Vorschau im Chat
@@ -65,4 +66,4 @@ Noch kein Download: Du baust diese Version selbst aus dem Quellcode auf `main`. 
 - Beim Schließen können Agenten im Hintergrund weiterlaufen
 - Routinen mit Testlauf und Ablaufprotokoll
 
-Die Quelle ist [CHANGELOG.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.md) im Repository.
+Quellen: [CHANGELOG.md auf main](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.md) für 0.2.1 und älter; der Teil In Entwicklung folgt der [CHANGELOG.md im Zweig iphone-app](https://github.com/fabianheimann5128/mochi-squad/blob/iphone-app/CHANGELOG.md).

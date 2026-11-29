@@ -10,20 +10,29 @@
 <meta property="og:description" content="Mochi Squad keeps everything on your Mac and runs no server of its own. Here is what is stored where, what leaves your Mac, and how to reset.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://mochi-squad.com/docs/data/">
+<meta property="og:image" content="https://mochi-squad.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Mochi Squad logo: three round Mochis above the words mochi squad, on black">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Where your data is – Mochi Squad docs">
+<meta name="twitter:description" content="Mochi Squad keeps everything on your Mac and runs no server of its own. Here is what is stored where, what leaves your Mac, and how to reset.">
+<meta name="twitter:image" content="https://mochi-squad.com/og-image.png">
+<meta name="twitter:image:alt" content="The Mochi Squad logo: three round Mochis above the words mochi squad, on black">
 <link rel="canonical" href="https://mochi-squad.com/docs/data/">
 <link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/data/">
 <link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/data/">
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/data/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=208e1d27c2">
+<link rel="stylesheet" href="/styles.css?v=cae9532167">
 <link rel="stylesheet" href="/docs.css?v=33decab656">
-<script src="/docs.js?v=75ee4df678" defer></script>
+<script src="/docs.js?v=f92b5907b4" defer></script>
 </head>
 <body class="docs-page">
 <a class="skip" href="#content">Skip to content</a>
 <header class="dnav">
-  <a class="brand" href="/"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="brand" href="/"><img class="lockup" src="/logo-lockup.svg?v=e3dfe3199f" alt="Mochi Squad"></a>
   <a class="dnav-docs" href="/docs/">Docs</a>
   <button class="dsearch-open" type="button" aria-label="Search the docs"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
   <a class="dnav-lang" href="/docs/de/data/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a>
@@ -46,6 +55,7 @@
       <p class="lead">Mochi Squad keeps everything on your Mac and runs no server of its own. Here is what is stored where, what leaves your Mac, and how to reset.</p>
       <h2 id="what-leaves-your-mac"><a class="hash" href="#what-leaves-your-mac" aria-hidden="true" tabindex="-1">#</a>What leaves your Mac</h2>
 <ul><li><strong>Your tasks and the files your agents read</strong> go to Anthropic or OpenAI, through Claude Code or Codex, exactly as when you use those programs directly.</li><li><strong>Dictation</strong> stays on the Mac where macOS offers on-device recognition; otherwise Apple processes the audio.</li><li><strong>Messengers</strong>, if you connect them: what you write and what your squad answers there travels through Telegram or WhatsApp.</li></ul>
+<aside class="note note-note"><b>Note</b><p>The next version adds two ways out, both described under <a href="/docs/in-development/">In development</a>: the iPhone app reaches the Mac in your network and otherwise through your own private iCloud, end-to-end encrypted; and when a plan is used up, a chat can go on with another of your plans, which then receives the recent conversation, also at the other provider.</p></aside>
 <h2 id="where-it-is-stored"><a class="hash" href="#where-it-is-stored" aria-hidden="true" tabindex="-1">#</a>Where it is stored</h2>
 <div class="table"><table><thead><tr><th>What</th><th>Where</th></tr></thead><tbody><tr><td>Settings, agents, routines, squad chat</td><td><code>~/Library/Application Support/Mochi Squad/</code></td></tr><tr><td>Chat histories of the agents</td><td>with Claude Code (<code>~/.claude</code>) or Codex (<code>~/.codex</code>)</td></tr><tr><td>Sign-in and histories of <strong>extra</strong> ChatGPT plans</td><td><code>~/Library/Application Support/Mochi Squad/accounts/</code></td></tr><tr><td>Sign-in of your main subscriptions</td><td>in the respective program; Mochi Squad stores no credentials of them</td></tr><tr><td>Mochi Memory</td><td><code>~/Mochi Memory/</code> or the folder you chose, as Markdown notes</td></tr><tr><td>Skills you added</td><td><code>~/Library/Application Support/Mochi Squad/skills/</code>, with a copy for the agents in <code>~/Library/Caches/dev.mochisquad.app/skills/</code></td></tr><tr><td>Telegram bot token</td><td>in your macOS keychain</td></tr><tr><td>WhatsApp session</td><td><code>~/Library/Application Support/Mochi Squad/messengers/</code></td></tr><tr><td>Files you attach to a message</td><td>in the project, under <code>.mochi-squad/attachments</code></td></tr><tr><td>Schedules of the routines</td><td><code>~/Library/LaunchAgents/dev.mochisquad.app.routine.*.plist</code></td></tr></tbody></table></div>
 <p><strong>Show data in Finder</strong> in <a href="/docs/settings/">Settings</a> opens the first folder. Every file is listed in <a href="/docs/files/">Files the app writes</a>.</p>
@@ -56,7 +66,7 @@
     </article>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/settings/"><small>Previous</small><b>Settings</b></a><a class="pager-next" href="/docs/post-command/"><small>Next</small><b>The post command</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg" alt=""> mochi squad · Docs for version 0.2.1</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.2.1</span>
       <span><a href="/">Home</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

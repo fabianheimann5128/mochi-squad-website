@@ -11,20 +11,29 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://mochi-squad.com/docs/de/security/">
 <meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://mochi-squad.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sicherheitsmodell – Mochi Squad Doku">
+<meta name="twitter:description" content="Wovor Mochi Squad dich schützt, wovor nicht, und wie du eine Sicherheitslücke meldest. Den vollständigen Text findest du in SECURITY.md.">
+<meta name="twitter:image" content="https://mochi-squad.com/og-image.png">
+<meta name="twitter:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
 <link rel="canonical" href="https://mochi-squad.com/docs/de/security/">
 <link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/security/">
 <link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/security/">
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/security/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=208e1d27c2">
+<link rel="stylesheet" href="/styles.css?v=cae9532167">
 <link rel="stylesheet" href="/docs.css?v=33decab656">
-<script src="/docs.js?v=75ee4df678" defer></script>
+<script src="/docs.js?v=f92b5907b4" defer></script>
 </head>
 <body class="docs-page">
 <a class="skip" href="#content">Zum Inhalt springen</a>
 <header class="dnav">
-  <a class="brand" href="/de/"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="brand" href="/de/"><img class="lockup" src="/logo-lockup.svg?v=e3dfe3199f" alt="Mochi Squad"></a>
   <a class="dnav-docs" href="/docs/de/">Doku</a>
   <button class="dsearch-open" type="button" aria-label="Doku durchsuchen"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Suchen</span><kbd>/</kbd></button>
   <a class="dnav-lang" href="/docs/security/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
@@ -49,15 +58,15 @@
 <h2 id="report-a-vulnerability"><a class="hash" href="#report-a-vulnerability" aria-hidden="true" tabindex="-1">#</a>Eine Sicherheitslücke melden</h2>
 <p>Bitte eröffne dafür kein öffentliches Issue, sondern nutze <strong>Report a vulnerability</strong> im Tab <em>Security</em> des <a href="https://github.com/fabianheimann5128/mochi-squad/security" rel="noopener">Repositorys</a>. Eine Antwort bekommst du innerhalb weniger Tage.</p>
 <h2 id="in-short"><a class="hash" href="#in-short" aria-hidden="true" tabindex="-1">#</a>Das Wichtigste in Kürze</h2>
-<ul><li><strong>Von Anfang an in der Sandbox.</strong> Agenten mit <strong>Nur lesen</strong> oder <strong>Im Ordner ändern</strong> laufen in der Sandbox von Claude Code oder Codex. Dort können sie weder deine Zugangsdaten lesen noch außerhalb des Projekts schreiben, sie können die Programmeinstellungen und Git-Hooks im Projekt nicht ändern und erreichen keine lokalen Netzwerk-Ports. Startet die Sandbox nicht, beendet sich das Programm.</li><li><strong>Vollzugriff und die Bedienung des Computers schaltest du bewusst ein.</strong> Damit fallen für diesen Agenten die Schutzmaßnahmen weg. Routinen bekommen diese Rechte nie.</li><li><strong>Rückfragen landen bei dir.</strong> Wenn ein Programm vor einer Aktion nachfragt, entscheidest du über eine Karte im Chat. Bevor deine Antwort rausgeht, prüft die App, ob die Frage noch dieselbe ist.</li><li><strong>Keine Zugangsdaten.</strong> Mochi Squad speichert weder Passwörter noch Tokens deiner Abos. Das Telegram-Token liegt in deinem Schlüsselbund.</li><li><strong>Agenten kommen nicht an den Koordinator heran.</strong> Das kannst nur du. Agenten mit mehr Rechten nehmen Aufträge nur von dir oder von Agenten mit denselben Rechten an.</li><li><strong>Die Werkzeuge des Koordinators</strong> sind nur auf deinem Mac erreichbar, brauchen für jede Sitzung einen eigenen Schlüssel und lehnen Anfragen aus einem Browser ab.</li><li><strong>Routinen bekommen weniger Vertrauen.</strong> Sie laden keine Hooks und keine Tool-Server, die ein Projekt mitbringt, und ins Internet dürfen sie nur, wenn du es erlaubst.</li><li><strong>Über das Gedächtnis lässt sich niemand steuern.</strong> Agenten mit mehr Rechten bekommen nur Gedächtnis-Einträge von dir oder von Agenten mit denselben Rechten.</li><li><strong>Messenger erreichen nur den Koordinator</strong>, und zwar nur von dem einen Konto oder Chat aus, den du gekoppelt hast.</li><li><strong>Signierte Updates.</strong> Der Download ist signiert und notarisiert. Ein Update wird nur installiert, wenn es die Signatur des Projekts trägt und du vorher zugestimmt hast.</li></ul>
+<ul><li><strong>Von Anfang an in der Sandbox.</strong> Agenten mit <strong>Nur lesen</strong> oder <strong>Im Projekt ändern</strong> laufen in der Sandbox von Claude Code oder Codex. Dort können sie weder deine Zugangsdaten lesen noch außerhalb des Projekts schreiben, sie können die Programmeinstellungen und Git-Hooks im Projekt nicht ändern und erreichen keine lokalen Netzwerk-Ports. Startet die Sandbox nicht, beendet sich das Programm.</li><li><strong>Vollzugriff und die Bedienung des Computers schaltest du bewusst ein.</strong> Damit fallen für diesen Agenten die Schutzmaßnahmen weg. Routinen bekommen diese Rechte nie.</li><li><strong>Rückfragen landen bei dir.</strong> Wenn ein Programm vor einer Aktion nachfragt, entscheidest du über eine Karte im Chat. Bevor deine Antwort rausgeht, prüft die App, ob die Frage noch dieselbe ist.</li><li><strong>Keine Zugangsdaten.</strong> Mochi Squad speichert weder Passwörter noch Tokens deiner Abos. Das Telegram-Token liegt in deinem Schlüsselbund.</li><li><strong>Agenten kommen nicht an den Koordinator heran.</strong> Das kannst nur du. Agenten mit mehr Rechten nehmen Aufträge nur von dir oder von Agenten mit denselben Rechten an.</li><li><strong>Die Werkzeuge des Koordinators</strong> sind nur auf deinem Mac erreichbar, brauchen für jede Sitzung einen eigenen Schlüssel und lehnen Anfragen aus einem Browser ab.</li><li><strong>Routinen bekommen weniger Vertrauen.</strong> Sie laden keine Hooks und keine Tool-Server, die ein Projekt mitbringt, und ins Internet dürfen sie nur, wenn du es erlaubst.</li><li><strong>Über das Gedächtnis lässt sich niemand steuern.</strong> Agenten mit mehr Rechten bekommen nur Gedächtnis-Einträge von dir oder von Agenten mit denselben Rechten.</li><li><strong>Messenger erreichen nur den Koordinator</strong>, und zwar nur von dem einen Konto oder Chat aus, den du gekoppelt hast.</li><li><strong>Signierte Updates.</strong> Der Download ist signiert und notarisiert. Ein Update wird nur installiert, wenn es die Signatur des Projekts trägt und du vorher zugestimmt hast.</li></ul>
 <h2 id="known-limits"><a class="hash" href="#known-limits" aria-hidden="true" tabindex="-1">#</a>Bekannte Grenzen</h2>
 <ul><li><strong>Prompt Injection.</strong> Ein Agent, der Webseiten oder fremde Dateien liest, kann darin versteckten Anweisungen folgen. Die Rechte begrenzen den möglichen Schaden, verhindern ihn aber nicht. Wichtige Projekte solltest du deshalb mit einer Versionsverwaltung sichern.</li><li><strong>Lesen im Projekt.</strong> Jeder Agent kann den gesamten Projektordner lesen. Leg dort also nichts Geheimes ab.</li><li><strong>Deine eigenen Tool-Server</strong> laufen außerhalb der Sandbox.</li><li><strong>Fremde Projekte</strong> können Einstellungen für Claude Code oder Codex mitbringen. Wenn das Programm fragt, ob du einem Projekt vertraust, sag nur bei Projekten Ja, deren Herkunft du kennst.</li><li><strong>Die Sandbox gehört zum Programm.</strong> Wie gut sie schützt, hängt von deiner Version von Claude Code oder Codex ab.</li><li><strong>Keine Trennung zwischen macOS-Benutzern.</strong> Vor anderen Programmen, die unter deinem eigenen Benutzerkonto laufen, schützt Mochi Squad nicht.</li></ul>
 <p>Die vollständige Liste mit allen Begründungen steht in <a href="https://github.com/fabianheimann5128/mochi-squad/blob/main/SECURITY.md#known-limits" rel="noopener">SECURITY.md</a>.</p>
     </article>
     <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/subscriptions/"><small>Zurück</small><b>Ist das mit meinem Abo erlaubt?</b></a><a class="pager-next" href="/docs/de/feedback/"><small>Weiter</small><b>Einen Fehler melden oder eine Funktion vorschlagen</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg" alt=""> mochi squad · Doku für Version 0.2.1</span>
-      <span><a href="/de/">Startseite</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.2.1</span>
+      <span><a href="/de/">Startseite</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>
   <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#report-a-vulnerability">Eine Sicherheitslücke melden</a></li><li><a href="#in-short">Das Wichtigste in Kürze</a></li><li><a href="#known-limits">Bekannte Grenzen</a></li></ul></nav>

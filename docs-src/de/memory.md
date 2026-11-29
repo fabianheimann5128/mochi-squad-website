@@ -36,11 +36,11 @@ Die Agenten bemerken die Änderung bei ihrem nächsten Start.
 
 Die Notizen sind einfache Markdown-Dateien in `~/Mochi Memory`: eine namens *About me* und eine pro Projekt. Du kannst sie in jedem Editor öffnen und bearbeiten.
 
-- Mit **Ordner ändern …** verschiebst du sie, zum Beispiel in deinen Obsidian-Tresor. Wählst du den Tresor selbst aus, legt Mochi Squad darin einen Ordner *Mochi Squad* an. Es ziehen nur die Mochi-Notizen um, deine übrigen Notizen bleiben, wo sie sind.
-- **In Obsidian öffnen** erscheint, wenn Obsidian installiert ist. Liegt der Ordner in einem Tresor, öffnet es die Notiz, sonst den Ordner im Finder.
+- Mit **Ordner ändern …** verschiebst du sie, zum Beispiel in deinen Obsidian-Notizordner (Vault). Wählst du den Vault selbst aus, legt Mochi Squad darin einen Ordner *Mochi Squad* an. Es ziehen nur die Mochi-Notizen um, deine übrigen Notizen bleiben, wo sie sind.
+- **In Obsidian öffnen** erscheint, wenn Obsidian installiert ist. Liegt der Ordner in einem Vault, öffnet es die Notiz, sonst den Ordner im Finder.
 
 > [!NOTE]
-> In der nächsten Version wird daraus **Mit Obsidian verbinden**: Die App findet deinen Tresor von selbst und nutzt darin einen Ordner *Mochi Memory*, und ein Schalter legt fest, ob Agenten deine übrigen Notizen dort lesen dürfen (nur lesen). Mehr dazu unter [In Entwicklung](in-development.md).
+> In der nächsten Version wird daraus **Mit Obsidian verbinden**: Die App findet deinen Vault von selbst und nutzt darin einen Ordner *Mochi Memory*, und ein Schalter legt fest, ob Agenten deine übrigen Notizen dort lesen dürfen (nur lesen). Mehr dazu unter [In Entwicklung](in-development.md).
 
 Jede Zeile in einer Notiz sieht so aus: `- text · author · 2026-11-27`.
 

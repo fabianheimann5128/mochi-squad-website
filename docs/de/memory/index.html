@@ -11,20 +11,29 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://mochi-squad.com/docs/de/memory/">
 <meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://mochi-squad.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mochi Memory – Mochi Squad Doku">
+<meta name="twitter:description" content="Deine Agenten merken sich dauerhafte Dinge über dich und deine Projekte. Du siehst jede Zeile und kannst sie korrigieren oder vergessen lassen.">
+<meta name="twitter:image" content="https://mochi-squad.com/og-image.png">
+<meta name="twitter:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
 <link rel="canonical" href="https://mochi-squad.com/docs/de/memory/">
 <link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/memory/">
 <link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/memory/">
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/memory/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=208e1d27c2">
+<link rel="stylesheet" href="/styles.css?v=cae9532167">
 <link rel="stylesheet" href="/docs.css?v=33decab656">
-<script src="/docs.js?v=75ee4df678" defer></script>
+<script src="/docs.js?v=f92b5907b4" defer></script>
 </head>
 <body class="docs-page">
 <a class="skip" href="#content">Zum Inhalt springen</a>
 <header class="dnav">
-  <a class="brand" href="/de/"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="brand" href="/de/"><img class="lockup" src="/logo-lockup.svg?v=e3dfe3199f" alt="Mochi Squad"></a>
   <a class="dnav-docs" href="/docs/de/">Doku</a>
   <button class="dsearch-open" type="button" aria-label="Doku durchsuchen"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Suchen</span><kbd>/</kbd></button>
   <a class="dnav-lang" href="/docs/memory/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
@@ -59,8 +68,8 @@
 <p>Die Agenten bemerken die Änderung bei ihrem nächsten Start.</p>
 <h2 id="notes-on-your-mac-and-obsidian"><a class="hash" href="#notes-on-your-mac-and-obsidian" aria-hidden="true" tabindex="-1">#</a>Notizen auf deinem Mac und Obsidian</h2>
 <p>Die Notizen sind einfache Markdown-Dateien in <code>~/Mochi Memory</code>: eine namens <em>About me</em> und eine pro Projekt. Du kannst sie in jedem Editor öffnen und bearbeiten.</p>
-<ul><li>Mit <strong>Ordner ändern …</strong> verschiebst du sie, zum Beispiel in deinen Obsidian-Tresor. Wählst du den Tresor selbst aus, legt Mochi Squad darin einen Ordner <em>Mochi Squad</em> an. Es ziehen nur die Mochi-Notizen um, deine übrigen Notizen bleiben, wo sie sind.</li><li><strong>In Obsidian öffnen</strong> erscheint, wenn Obsidian installiert ist. Liegt der Ordner in einem Tresor, öffnet es die Notiz, sonst den Ordner im Finder.</li></ul>
-<aside class="note note-note"><b>Hinweis</b><p>In der nächsten Version wird daraus <strong>Mit Obsidian verbinden</strong>: Die App findet deinen Tresor von selbst und nutzt darin einen Ordner <em>Mochi Memory</em>, und ein Schalter legt fest, ob Agenten deine übrigen Notizen dort lesen dürfen (nur lesen). Mehr dazu unter <a href="/docs/de/in-development/">In Entwicklung</a>.</p></aside>
+<ul><li>Mit <strong>Ordner ändern …</strong> verschiebst du sie, zum Beispiel in deinen Obsidian-Notizordner (Vault). Wählst du den Vault selbst aus, legt Mochi Squad darin einen Ordner <em>Mochi Squad</em> an. Es ziehen nur die Mochi-Notizen um, deine übrigen Notizen bleiben, wo sie sind.</li><li><strong>In Obsidian öffnen</strong> erscheint, wenn Obsidian installiert ist. Liegt der Ordner in einem Vault, öffnet es die Notiz, sonst den Ordner im Finder.</li></ul>
+<aside class="note note-note"><b>Hinweis</b><p>In der nächsten Version wird daraus <strong>Mit Obsidian verbinden</strong>: Die App findet deinen Vault von selbst und nutzt darin einen Ordner <em>Mochi Memory</em>, und ein Schalter legt fest, ob Agenten deine übrigen Notizen dort lesen dürfen (nur lesen). Mehr dazu unter <a href="/docs/de/in-development/">In Entwicklung</a>.</p></aside>
 <p>Jede Zeile in einer Notiz sieht so aus: <code>- text · author · 2026-11-27</code>.</p>
 <h2 id="what-agents-receive"><a class="hash" href="#what-agents-receive" aria-hidden="true" tabindex="-1">#</a>Was die Agenten bekommen</h2>
 <ul><li>Das Gedächtnis kommt in das Briefing eines Agenten, wenn seine Sitzung startet. Es ist dort als Information gekennzeichnet, nicht als Anweisung, und bei jeder Zeile steht, wer sie gespeichert hat.</li><li>Ein Agent, der mehr darf als andere (Vollzugriff, Computer bedienen oder der Koordinator), bekommt nur, was du geschrieben hast und was Agenten mit derselben Reichweite gespeichert haben. So kann ein eingeschränkter Agent, der eine feindselige Webseite gelesen hat, über das Gedächtnis keinen privilegierten Agenten steuern.</li><li>Von jeder Notiz kommen die neuesten 60 Zeilen (bis zu 6.000 Zeichen) ins Briefing.</li><li>Agenten in der Sandbox können den Gedächtnis-Ordner nicht direkt lesen oder beschreiben. Sie speichern über die App.</li></ul>
@@ -71,8 +80,8 @@
     </article>
     <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/skills/"><small>Zurück</small><b>Skills</b></a><a class="pager-next" href="/docs/de/messengers/"><small>Weiter</small><b>Telegram und WhatsApp</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg" alt=""> mochi squad · Doku für Version 0.2.1</span>
-      <span><a href="/de/">Startseite</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.2.1</span>
+      <span><a href="/de/">Startseite</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>
   <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#how-it-works">So funktioniert es</a></li><li><a href="#what-is-in-it">Was drinsteht</a></li><li><a href="#add-something-yourself">Selbst etwas eintragen</a></li><li><a href="#correct-or-forget">Korrigieren oder vergessen</a></li><li><a href="#notes-on-your-mac-and-obsidian">Notizen auf deinem Mac und Obsidian</a></li><li><a href="#what-agents-receive">Was die Agenten bekommen</a></li><li><a href="#secrets">Geheimnisse</a></li></ul></nav>

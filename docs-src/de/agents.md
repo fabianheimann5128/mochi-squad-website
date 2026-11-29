@@ -17,7 +17,7 @@ app: 0.2.1
 | **Anbieter** | **Anthropic · Claude Code** oder **OpenAI · Codex**. |
 | **Modell** | Das Modell und die Denktiefe. |
 | **ChatGPT-Abo** | Nur bei Codex-Agenten, wenn du [weitere ChatGPT-Abos](chatgpt-plans.md) hinzugefügt hast. |
-| **Rechte** | **Nur lesen**, **Im Ordner ändern** oder **Vollzugriff**. Mehr dazu unter [Zugriffsstufen](access-levels.md). |
+| **Rechte** | **Nur lesen**, **Im Projekt ändern** oder **Vollzugriff**. Mehr dazu unter [Zugriffsstufen](access-levels.md). |
 | **Computer** | Ob er den Computer bedienen darf. Mehr dazu unter [Den Computer bedienen](computer-use.md). |
 
 Klick auf **Speichern**.

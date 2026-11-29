@@ -1,6 +1,6 @@
 ---
 title: Changelog
-summary: What changed in each version of Mochi Squad. The app shows the same list under What's new?
+summary: What changed in each version of Mochi Squad. The released versions match the app's list under What's new?; the In development part follows the development branch.
 app: 0.2.1
 ---
 
@@ -13,7 +13,8 @@ Not in a download yet; on the branch `iphone-app`. Details: [In development](in-
 - **Groups inside a squad.** Members know what the others worked on last; `@group` in the squad chat reaches all of them.
 - **Archive.** Archived agents and their routines rest until you bring them back.
 - **Mochi Memory in Obsidian.** Connect finds your vault; a switch lets agents read your other notes, read only.
-- **Full access means no questions**, except before anything that costs money. The coordinator can ask for it; you confirm.
+- **Go on when a plan is used up.** An agent at its limit can continue on another plan of yours, after asking or on its own; [what that sends where](in-development.md#go-on-when-a-plan-is-used-up).
+- **Full access without start-up questions.** The app answers the clients' start-up and permission questions; real choices stay with you, and the agent is told to ask before anything that costs money. The coordinator can ask for full access; you confirm.
 - **Codex models right after sign-in**, several Claude plans, Mochi looking after your squads, agents created from the chat, and the word *squad* everywhere.
 
 ## 0.2.1
@@ -65,4 +66,4 @@ Not a download yet: build it from source on `main`. The current download is 0.2.
 - When closing, agents can keep running in the background
 - Routines with test run and run log
 
-The source is [CHANGELOG.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.md) in the repository.
+Sources: [CHANGELOG.md on main](https://github.com/fabianheimann5128/mochi-squad/blob/main/CHANGELOG.md) for 0.2.1 and older; the In development part follows [CHANGELOG.md on the branch iphone-app](https://github.com/fabianheimann5128/mochi-squad/blob/iphone-app/CHANGELOG.md).

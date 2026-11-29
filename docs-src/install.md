@@ -7,7 +7,7 @@ app: 0.2.1
 ## What you need
 
 - A Mac with macOS 14 (Sonoma) or newer. Apple silicon and Intel both work.
-- Claude Code with a Claude Pro or Max plan, or Codex with a ChatGPT Plus or Pro plan. One of the two is enough. Codex also comes with the ChatGPT app for Mac.
+- Claude Code with a Claude plan that includes it (Pro, Max, Ultra, or a Team or Enterprise seat), or Codex with a ChatGPT plan (Plus, Pro, Business, Enterprise or Edu; Free and Go with tight limits). One of the two is enough. Details in [What it costs](pricing.md#your-plan-what-you-may-already-pay).
 - Apple's command line tools. If they are missing, the app installs them for you on first launch.
 - Only for WhatsApp: [Node.js](https://nodejs.org) 20 or newer.
 

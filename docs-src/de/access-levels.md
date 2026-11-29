@@ -8,15 +8,19 @@ app: 0.2.1
 
 | Stufe | Was der Agent darf |
 |---|---|
-| **Nur lesen** | Er liest im Projekt und fragt dich im Chat, wenn er mehr braucht. Diese Stufe ist voreingestellt. |
-| **Im Ordner ändern** | Er arbeitet in einer Sandbox und darf nur innerhalb des Projekts schreiben. |
+| **Nur lesen** | Er liest im Projekt und fragt dich im Chat, wenn er mehr braucht. Mit dieser Stufe startet ein leerer neuer Agent. |
+| **Im Projekt ändern** | Er arbeitet in einer Sandbox und darf nur innerhalb des Projekts schreiben. |
 | **Vollzugriff** | Er arbeitet ohne Sandbox und ohne Rückfragen und kann jede Datei und jedes Programm auf diesem Mac lesen, ändern und löschen. |
+
+Die Vorlagen im Assistenten für neue Agenten bringen ihre eigene Stufe mit: **Entwickler**, **Researcher** und **Autor** starten mit **Im Projekt ändern**, **Reviewer** mit **Nur lesen**. Das kannst du ändern, bevor du den Agenten anlegst.
+
+Innerhalb seiner Stufe fragt ein Agent nicht nach: Lesen, und mit **Im Projekt ändern** auch Schreiben im Projekt, passiert ohne Rückfrage.
 
 Die Stufe wählst du beim Anlegen des Agenten. Ändern kannst du sie später in **Agent bearbeiten** unter **Rechte** oder im [Tab Computer](context-and-computer.md) unter **Zugriff**.
 
 ## Was die Sandbox sperrt {#what-the-sandbox-locks}
 
-Mit **Nur lesen** und **Im Ordner ändern** läuft der Agent in der Sandbox von Claude Code oder Codex. Mochi Squad stellt sie so ein, dass der Agent
+Mit **Nur lesen** und **Im Projekt ändern** läuft der Agent in der Sandbox von Claude Code oder Codex. Mochi Squad stellt sie so ein, dass der Agent
 
 - außerhalb des Projekts nichts schreiben kann und mit **Nur lesen** auch innerhalb nicht,
 - die Programmeinstellungen und Git-Hooks im Projekt nicht ändern kann (`.claude/`, `.codex/`, `.git/hooks/`, `.git/config`) und sich so auch nicht selbst mehr Rechte verschafft,
@@ -47,7 +51,7 @@ Mit Vollzugriff fallen all diese Grenzen weg. Claude Code läuft dann im Modus `
 
 Ein Agent mit Vollzugriff oder mit der Erlaubnis, den Computer zu bedienen, nimmt Aufträge nur von dir an oder von einem Kollegen, der dieselben Rechte hat. Ein eingeschränkter Agent kann ihm also keine Aufgabe geben, ihn nicht per Erwähnung in den Squad-Chat holen und ihm keine Agenten-Post schicken. Eine Antwort ist aber immer möglich, wenn der andere in der letzten halben Stunde geschrieben hat.
 
-Zwischen **Nur lesen** und **Im Ordner ändern** gibt es keine solche Schranke.
+Zwischen **Nur lesen** und **Im Projekt ändern** gibt es keine solche Schranke.
 
 ## Zugriff aufs Internet {#web-access}
 

@@ -10,20 +10,29 @@
 <meta property="og:description" content="A factual comparison with OpenClaw (formerly Clawdbot and Moltbot), the open-source personal agent you reach through messengers. As of 29 November 2026.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://mochi-squad.com/docs/compare-openclaw/">
+<meta property="og:image" content="https://mochi-squad.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Mochi Squad logo: three round Mochis above the words mochi squad, on black">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mochi Squad and OpenClaw – Mochi Squad docs">
+<meta name="twitter:description" content="A factual comparison with OpenClaw (formerly Clawdbot and Moltbot), the open-source personal agent you reach through messengers. As of 29 November 2026.">
+<meta name="twitter:image" content="https://mochi-squad.com/og-image.png">
+<meta name="twitter:image:alt" content="The Mochi Squad logo: three round Mochis above the words mochi squad, on black">
 <link rel="canonical" href="https://mochi-squad.com/docs/compare-openclaw/">
 <link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/compare-openclaw/">
 <link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/compare-openclaw/">
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/compare-openclaw/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=208e1d27c2">
+<link rel="stylesheet" href="/styles.css?v=cae9532167">
 <link rel="stylesheet" href="/docs.css?v=33decab656">
-<script src="/docs.js?v=75ee4df678" defer></script>
+<script src="/docs.js?v=f92b5907b4" defer></script>
 </head>
 <body class="docs-page">
 <a class="skip" href="#content">Skip to content</a>
 <header class="dnav">
-  <a class="brand" href="/"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="brand" href="/"><img class="lockup" src="/logo-lockup.svg?v=e3dfe3199f" alt="Mochi Squad"></a>
   <a class="dnav-docs" href="/docs/">Docs</a>
   <button class="dsearch-open" type="button" aria-label="Search the docs"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
   <a class="dnav-lang" href="/docs/de/compare-openclaw/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a>
@@ -44,18 +53,18 @@
       <p class="kicker">Help</p>
       <h1>Mochi Squad and OpenClaw</h1>
       <p class="lead">A factual comparison with OpenClaw (formerly Clawdbot and Moltbot), the open-source personal agent you reach through messengers. As of 29 November 2026.</p>
-      <p>OpenClaw, earlier called <strong>Clawdbot</strong> and then <strong>Moltbot</strong>, is a free, open-source personal agent that runs on your own hardware and that you reach through messengers. Statements about OpenClaw come from its <a href="https://github.com/openclaw/openclaw" rel="noopener">README</a> as of <strong>29 November 2026</strong>.</p>
+      <p>OpenClaw, earlier called <strong>Clawdbot</strong> and then <strong>Moltbot</strong>, is a free, open-source personal agent that runs on your own hardware and that you reach through messengers. Statements about OpenClaw come from its <a href="https://github.com/openclaw/openclaw" rel="noopener">README</a> and its documentation on <a href="https://docs.openclaw.ai/concepts/multi-agent" rel="noopener">several agents</a> and the <a href="https://docs.openclaw.ai/platforms/mac/bun" rel="noopener">Mac app</a> as of <strong>29 November 2026</strong>.</p>
 <h2 id="at-a-glance"><a class="hash" href="#at-a-glance" aria-hidden="true" tabindex="-1">#</a>At a glance</h2>
-<div class="table"><table><thead><tr><th></th><th>Mochi Squad</th><th>OpenClaw</th></tr></thead><tbody><tr><td>Made for</td><td>A squad of named agents for your projects, in a Mac app</td><td>One personal agent you write to in your messengers</td></tr><tr><td>License and cost</td><td>Apache-2.0, free</td><td>MIT, free</td></tr><tr><td>Where it runs</td><td>Your Mac</td><td>Your computer or server: macOS, Linux, Windows (WSL2)</td></tr><tr><td>Models</td><td>Claude Code and Codex, the official programs on your own plan</td><td>Many hosted and local models, Claude and Codex among them</td></tr><tr><td>What an agent may do by default</td><td>Sandbox (read only, or edit in the folder). Full access only if you switch it on</td><td>Tools run directly on the computer for the main session unless you set up a sandbox</td></tr><tr><td>How you use it</td><td>Native Mac app with chat, console and squad chat; iPhone app in development; Telegram and WhatsApp</td><td>Messengers (WhatsApp, Telegram, iMessage, Signal, Slack, Discord and more), plus companion apps</td></tr><tr><td>Setup</td><td>Install the app, choose a folder</td><td>Install from the command line, then configure</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th></th><th>Mochi Squad</th><th>OpenClaw</th></tr></thead><tbody><tr><td>Made for</td><td>A squad of named agents for your projects, in a Mac app</td><td>Personal agents you write to in your messengers; several isolated agents, each with its own workspace, can run in one gateway</td></tr><tr><td>License and cost</td><td>Apache-2.0, free</td><td>MIT, free</td></tr><tr><td>Where it runs</td><td>Your Mac</td><td>Your computer or server: macOS, Linux, Windows (WSL2)</td></tr><tr><td>Models</td><td>Claude Code and Codex, the official programs on your own plan</td><td>Many hosted and local models, Claude and Codex among them</td></tr><tr><td>What an agent may do by default</td><td>Sandbox (read only, or edit in the project). Full access only if you switch it on</td><td>Tools run directly on the computer for the main session unless you set up a sandbox</td></tr><tr><td>How you use it</td><td>Native Mac app with chat, console and squad chat; iPhone app in development; Telegram and WhatsApp</td><td>Messengers (WhatsApp, Telegram, iMessage, Signal, Slack, Discord and more), plus companion apps</td></tr><tr><td>Setup</td><td>Install the app, choose a folder</td><td>An installer on the command line (macOS, Linux, WSL2); on the Mac also an app that sets up a local configuration without Terminal</td></tr></tbody></table></div>
 <h2 id="where-openclaw-is-ahead"><a class="hash" href="#where-openclaw-is-ahead" aria-hidden="true" tabindex="-1">#</a>Where OpenClaw is ahead</h2>
-<ul><li><strong>Many more messengers and models,</strong> local models included.</li><li><strong>More platforms,</strong> including Linux and Windows.</li><li><strong>A very large community</strong> and many add-ons.</li></ul>
+<ul><li><strong>Many more messengers and models,</strong> local models included.</li><li><strong>More platforms,</strong> including Linux and Windows.</li><li><strong>Several agents too,</strong> each with its own workspace, routed from your messengers.</li><li><strong>A very large community</strong> and many add-ons.</li></ul>
 <h2 id="where-mochi-squad-is-different"><a class="hash" href="#where-mochi-squad-is-different" aria-hidden="true" tabindex="-1">#</a>Where Mochi Squad is different</h2>
-<ul><li><strong>Safe by default.</strong> New agents start in the sandbox of Claude Code or Codex. You turn on full access per agent, on purpose. See <a href="/docs/access-levels/">Access levels</a> and the <a href="/docs/security/">Security model</a>.</li><li><strong>A squad you can see.</strong> Several agents with their own jobs, a coordinator, a squad chat and a live view of what each one does. See <a href="/docs/context-and-computer/">Computer view</a>.</li><li><strong>No setup on the command line.</strong> A signed Mac app that updates itself after asking.</li><li><strong>The official clients.</strong> Your agents are the unmodified Claude Code and Codex, signed in with your own plan.</li></ul>
+<ul><li><strong>Safe by default.</strong> New agents start in the sandbox of Claude Code or Codex. You turn on full access per agent, on purpose. See <a href="/docs/access-levels/">Access levels</a> and the <a href="/docs/security/">Security model</a>.</li><li><strong>A squad you can see.</strong> Several agents with their own jobs, a coordinator, one squad chat everyone shares and a live view of what each one does. See <a href="/docs/context-and-computer/">Computer view</a>.</li><li><strong>A signed Mac app</strong> that updates itself after asking.</li><li><strong>The official clients.</strong> Your agents are the unmodified Claude Code and Codex, signed in with your own plan.</li></ul>
 <aside class="note note-note"><b>Note</b><p>Mochi Squad is an independent project, not affiliated with OpenClaw or its foundation. "CloudBot" is a frequent mishearing of the old name Clawdbot. Spotted a mistake? <a href="/docs/feedback/">Tell us</a>.</p></aside>
     </article>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/compare-muse/"><small>Previous</small><b>Mochi Squad and Muse</b></a><a class="pager-next" href="/docs/in-development/"><small>Next</small><b>In development</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg" alt=""> mochi squad · Docs for version 0.2.1</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.2.1</span>
       <span><a href="/">Home</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

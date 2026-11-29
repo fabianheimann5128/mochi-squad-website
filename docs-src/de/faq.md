@@ -26,11 +26,11 @@ Das erklären wir unter [Dein Abo](subscriptions.md).
 
 ## Sieht Mochi Squad meine Daten? {#does-mochi-squad-see-my-data}
 
-Nein, denn Mochi Squad betreibt keinen eigenen Server. Was deine Agenten lesen, geht über die Programme von Anthropic oder OpenAI an diese Anbieter, genauso wie wenn du die Programme direkt nutzt. Mehr dazu unter [Wo deine Daten liegen](data.md).
+Nein, denn Mochi Squad betreibt keinen eigenen Server, und deine Dateien liegen auf deinem Mac. Was deine Agenten lesen und schreiben, geht über die Programme von Anthropic oder OpenAI an diese Anbieter, genauso wie wenn du die Programme direkt nutzt. Messenger und Diktat kommen als eigene Wege dazu, wenn du sie nutzt. Mehr dazu unter [Wo deine Daten liegen](data.md).
 
 ## Können Agenten auf meinem Mac etwas kaputt machen? {#can-agents-break-things-on-my-mac}
 
-Mit **Nur lesen** und **Im Ordner ändern** arbeiten sie in einer Sandbox. Dort können sie nichts außerhalb des Projekts schreiben und deine Zugangsdaten nicht lesen. Mit **Vollzugriff** dürfen sie dagegen alles, was auch dein Benutzerkonto darf. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+Mit **Nur lesen** und **Im Projekt ändern** arbeiten sie in einer Sandbox. Dort können sie nichts außerhalb des Projekts schreiben und deine Zugangsdaten nicht lesen. Mit **Vollzugriff** dürfen sie dagegen alles, was auch dein Benutzerkonto darf. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 
 ## Wie viele Agenten kann ich haben? {#how-many-agents-can-i-have}
 

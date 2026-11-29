@@ -19,12 +19,13 @@ Sobald die Anmeldung geklappt hat, schließt sich das Fenster von allein. Mit **
 
 ## Später anmelden {#signing-in-later}
 
-Bei der Einrichtung kannst du ein Programm auch überspringen und dich später anmelden. Startet ein Agent mit einem Programm, bei dem du noch nicht angemeldet bist, erscheint in seinem Chat eine Karte: *… wartet auf deine Anmeldung*. Klick dann auf **Konsole** und melde dich dort mit deinem Abo an.
+Bei der Einrichtung kannst du ein Programm auch überspringen und dich später anmelden. Startet ein Agent mit einem Programm, bei dem du noch nicht angemeldet bist, erscheint in seinem Chat eine Karte: *… wartet auf deine Anmeldung*. Klick dann auf **Konsole öffnen** und melde dich dort mit deinem Abo an.
 
 ## Welches Abo brauche ich? {#which-plan-do-i-need}
 
-- **Für Claude Code:** Claude Pro oder Max.
-- **Für Codex:** ChatGPT Plus oder Pro.
+- **Für Claude Code:** Claude Pro, Max oder Ultra oder ein Team- oder Enterprise-Platz, in dem Claude Code enthalten ist.
+- **Für Codex:** ChatGPT Plus oder Pro oder ein Platz in Business, Enterprise oder Edu. Free und Go enthalten Codex mit engen Limits.
+- Was in welchem Abo steckt, mit Quellen: [Was es kostet](pricing.md#your-plan-what-you-may-already-pay).
 
 Eins davon reicht. Jeder Agent, auch der Koordinator, kann mit beiden Programmen arbeiten. Bei Codex kannst du sogar [mehrere ChatGPT-Abos](chatgpt-plans.md) verwenden.
 

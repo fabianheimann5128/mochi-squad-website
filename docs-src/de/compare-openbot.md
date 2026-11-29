@@ -4,15 +4,15 @@ summary: Ein sachlicher Vergleich mit OpenBot von Synthetify Labs, einer weitere
 app: 0.2.1
 ---
 
-Auch OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/openbot)) lässt Codex und Claude Code als Gruppe dauerhafter Agenten laufen, und zwar mit den Abos, die du schon hast. Wenn du dich zwischen den beiden entscheiden willst, helfen dir die folgenden Unterschiede. Alle Angaben zu OpenBot stammen aus der README, der Lizenzdatei und der Preisseite des Projekts, Stand **29. November 2026**. Dort ändert sich oft etwas, schau also am besten selbst noch einmal nach.
+Auch OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/openbot)) lässt Codex und Claude Code als Gruppe dauerhafter Agenten laufen, und zwar mit den Abos, die du schon hast. Wenn du dich zwischen den beiden entscheiden willst, helfen dir die folgenden Unterschiede. Alle Angaben zu OpenBot stammen aus der README, der [Lizenzdatei](https://github.com/nightly-labs/openbot/blob/main/LICENSE) und der [Preisseite](https://openbot.run/pricing) des Projekts, Stand **29. November 2026**. Dort ändert sich oft etwas, schau also am besten selbst noch einmal nach.
 
 ## Auf einen Blick {#at-a-glance}
 
 | | Mochi Squad | OpenBot |
 |---|---|---|
 | Lizenz | Apache-2.0 | seit 20. August 2026 PolyForm Noncommercial 1.0.0, davor Apache-2.0 |
-| Nutzung bei der Arbeit | kostenlos, ohne Gebühr pro Person | nur mit bezahlter Lizenz: ab 10 € im Monat für eine Person, 25 € im Monat für zwei und 10,80 € für jede weitere |
-| Was ein Agent von Haus aus darf | Er arbeitet in einer Sandbox („Nur lesen“ oder „Im Ordner ändern“). Vollzugriff bekommt er nur, wenn du ihn für diesen Agenten einschaltest. | Vollzugriff ohne Rückfrage (`danger-full-access`, Freigabe `never`), nachdem du beim ersten Start einmal zugestimmt hast |
+| Nutzung bei der Arbeit | kostenlos, ohne Gebühr pro Person | kostenlos für private Nutzung und für nichtkommerzielle Einrichtungen wie Vereine und Schulen. Kommerzielle Nutzung braucht eine bezahlte Lizenz: 10 € im Monat für eine Person, 25 € im Monat für ein Team aus zwei; weitere Plätze, jährliche Zahlung und gehostete Server haben eigene Preise auf der Preisseite |
+| Was ein Agent von Haus aus darf | Er arbeitet in einer Sandbox („Nur lesen“ oder „Im Projekt ändern“). Vollzugriff bekommt er nur, wenn du ihn für diesen Agenten einschaltest. | Vollzugriff ohne Rückfrage (`danger-full-access`, Freigabe `never`), nachdem du beim ersten Start einmal zugestimmt hast |
 | App | native Mac-App (Swift) | Electron-App |
 | Computer | Mac (macOS 14 oder neuer) | macOS, Windows, Linux, Server und Docker |
 | Handy | iPhone-App (in Entwicklung) | Apps für iPhone und Android, dazu der Browser |
@@ -33,7 +33,7 @@ Der Fairness halber:
 - **Dauerhaft kostenlos, auch für die Arbeit.** Mehr dazu unter [Mochi Squad bei der Arbeit](work-and-license.md).
 - **Von Haus aus abgesichert.** Neue Agenten starten in der Sandbox von Claude Code oder Codex, und über Vollzugriff entscheidest du für jeden Agenten einzeln. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 - **Schlank.** Mochi Squad ist eine native Mac-App und bringt keine eigene Browser-Engine mit.
-- **Nichts geht verloren** (iPhone-App, [in Entwicklung](in-development.md)). Nachrichten von deinem Handy bleiben auf dem Mac, bis sie erledigt sind, und du siehst, wann sie zugestellt und gelesen wurden.
+- **Bestätigte Zustellung** (iPhone-App, [in Entwicklung](in-development.md#mochi-on-your-iphone)). Der Mac bestätigt jede Nachricht von deinem Handy und hebt sie auf, bis sie erledigt ist. Kommt keine Bestätigung, schickt das Handy sie bis zu 30 Minuten lang erneut und zeigt sie danach als nicht zugestellt an, damit du sie noch einmal senden kannst.
 
 ## Umsteigen {#moving-over}
 

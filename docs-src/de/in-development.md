@@ -31,8 +31,15 @@ Du koppelst die iPhone-App über einen QR-Code mit deinem Mac. Danach kannst du 
 
 - **Zum Sprechen gedrückt halten**, wie bei einer Sprachnachricht: Loslassen schickt sie ab, nach links wischen bricht ab, nach oben wischen lässt dich freihändig weitersprechen.
 - **Zugestellt und gelesen.** Unter deinen Nachrichten siehst du, wann der Mac sie bekommen hat und wann dein Koordinator sie aufgegriffen hat, und zwar nur dann, wenn das wirklich passiert ist.
-- **Nichts geht verloren, nichts läuft doppelt.** Der Mac hebt jede Nachricht vom Handy auf, bis sie erledigt ist. Eine Nachricht geht immer an den Squad, für den sie geschrieben wurde. Ist dieser Squad auf dem Mac nicht mehr offen, fragt dich das Handy, ob du sie noch einmal schicken oder verwerfen möchtest.
+- **Bestätigte Zustellung.** Der Mac bestätigt jede Nachricht, die er vom Handy annimmt, und hebt sie auf, bis sie erledigt ist. Kommt keine Bestätigung, schickt das Handy die Nachricht bis zu 30 Minuten lang von selbst erneut; danach zeigt es sie als nicht zugestellt an, und du kannst sie noch einmal senden. Eine Nachricht geht immer an den Squad, für den sie geschrieben wurde. Ist dieser Squad auf dem Mac nicht mehr offen, fragt dich das Handy, ob du sie noch einmal schicken oder verwerfen möchtest.
 - **Du entscheidest nur über das, was du lesen kannst.** Das Handy bietet **Erlauben** oder **Mach** nur an, wenn die ganze Frage oder Aufgabe angekommen ist. Lange Texte öffnest du mit **Alles zeigen**.
+
+### Die iPhone-App ausprobieren {#trying-the-iphone-app}
+
+Die iPhone-App gibt es noch nicht im App Store. Zum Ausprobieren baust du beide Teile aus dem Zweig `iphone-app`: die Mac-App mit `./setup.sh` (oben) und die iPhone-App in Xcode aus `Mobile/MochiPhone.xcodeproj`, und zwar im iOS-Simulator oder auf deinem eigenen iPhone, signiert mit deinem eigenen Apple-Entwicklerkonto.
+
+- **Im selben Netz.** Eine selbst gebaute Kopie hat keine iCloud-Verbindung. Das Handy erreicht den Mac dann nur im selben lokalen Netzwerk.
+- **Unterwegs.** Fassungen mit iCloud verbinden sich zusätzlich über deine eigene private iCloud. Nachrichten zwischen Handy und Mac sind in beiden Fällen Ende-zu-Ende-verschlüsselt, und kein Server von Mochi Squad ist beteiligt.
 
 ## Rechtsklick auf einen Agenten {#right-click-an-agent}
 
@@ -68,29 +75,30 @@ Das Archiv öffnest du mit dem Archiv-Symbol oben in der Liste. Klick dort auf e
 
 ## Mochi Memory in Obsidian {#mochi-memory-in-obsidian}
 
-Im Fenster von Mochi Memory findet **Mit Obsidian verbinden** (unten neben dem Ordner) die Tresore, die Obsidian auf deinem Mac kennt. Gibt es mehrere, wählst du einen aus. Das Gedächtnis zieht dann in einen Ordner **Mochi Memory** in diesem Tresor um, und **In Obsidian ansehen** öffnet es dort.
+Im Fenster von Mochi Memory findet **Mit Obsidian verbinden** (unten neben dem Ordner) die Obsidian-Notizordner (Vaults), die Obsidian auf deinem Mac kennt. Gibt es mehrere, wählst du einen aus. Das Gedächtnis zieht dann in einen Ordner **Mochi Memory** in diesem Vault um, und **In Obsidian ansehen** öffnet es dort.
 
-Ein Schalter, der anfangs aus ist, legt fest, ob Agenten deine übrigen Notizen in diesem Tresor lesen dürfen:
+Ein Schalter, der anfangs aus ist, legt fest, ob Agenten deine übrigen Notizen in diesem Vault lesen dürfen:
 
-- **Aus:** Agenten ohne Vollzugriff können den Tresor weder lesen noch ändern.
+- **Aus:** Agenten ohne Vollzugriff können den Vault weder lesen noch ändern.
 - **An:** Sie können ihn lesen, aber nie ändern.
 - Der Gedächtnis-Ordner selbst bleibt in beiden Fällen gesperrt. Agenten speichern über die App.
 - Eine Änderung gilt für jeden Agenten ab seinem nächsten Start. Einen Agenten mit Vollzugriff schränkt der Schalter nicht ein.
 
 ## Vollzugriff ohne Rückfragen {#full-access-without-questions}
 
-Ein Agent, dem du **Vollzugriff** gegeben hast, arbeitet selbstständig, in Claude Code genauso wie in Codex. Er muss nicht bestätigen, dass er seinem Ordner vertraut, und die App beantwortet die Startfragen der Programme für ihn. Jede andere Frage des Programms kommt weiter bei dir an. Der Agent fragt dich nur, bevor er etwas tut, das Geld kostet.
+Ein Agent, dem du **Vollzugriff** gegeben hast, arbeitet selbstständig, in Claude Code genauso wie in Codex. Er muss nicht bestätigen, dass er seinem Ordner vertraut, und Start- und Freigabefragen der Programme beantwortet die App für ihn. Echte Auswahlfragen des Programms bleiben bei dir. Vor kostenpflichtigen Aktionen soll der Agent dich fragen; das ist eine Anweisung an das Modell, keine Sperre für deine Rechnung (siehe [Was es kostet](pricing.md)).
 
-Dein Koordinator kann Vollzugriff beantragen, wenn er einen Agenten für dich anlegt. Der Agent startet dann mit **Im Ordner ändern**, bis du in der App auf **Vollzugriff geben** klickst.
+Dein Koordinator kann Vollzugriff beantragen, wenn er einen Agenten für dich anlegt. Der Agent startet dann mit **Im Ordner ändern** (in 0.2.1: **Im Projekt ändern**), bis du in der App auf **Vollzugriff geben** klickst.
 
 ## Weiterarbeiten, wenn ein Abo aufgebraucht ist {#go-on-when-a-plan-is-used-up}
 
 Wenn das Abo eines Agenten an sein Limit kommt, kann er mit einem anderen Abo von dir weitermachen, statt stehen zu bleiben:
 
-- **Welches Abo:** zuerst ein anderes Abo desselben Programms (dann behält der Agent sein Modell), danach das jeweils andere Programm, Claude oder ChatGPT. Infrage kommen nur Abos, bei denen du angemeldet bist und die nicht voll sind.
+- **Welches Abo:** zuerst ein anderes Abo desselben Programms (dann behält der Agent sein Modell), danach das jeweils andere Programm, Claude oder ChatGPT. Infrage kommen nur Abos, bei denen du angemeldet bist und die nach dem zuletzt bekannten Stand unter 95 % liegen.
 - **Der Chat geht weiter.** Das Abo, das übernimmt, fasst das Gespräch zusammen, und der Agent macht mit der offenen Aufgabe weiter. Seine eigenen Einstellungen bleiben, wie sie sind.
+- **Was das andere Abo bekommt.** Um die Zusammenfassung zu schreiben, bekommt das übernehmende Abo den jüngsten Teil des Gesprächs, bis zu 60.000 Zeichen. Gehört dieses Abo zum anderen Anbieter, geht der Text an OpenAI statt an Anthropic oder umgekehrt, und zwar unter dem Konto dieses Abos, das auch ein privates sein kann. Die Zusammenfassung hat höchstens 6.000 Zeichen; der alte Chat bleibt auf deinem Mac lesbar.
 - **Zurück von selbst.** Sobald sein eigenes Abo wieder von vorn beginnt, wechselt der Agent zurück, sofern er nicht gerade mitten in einer Antwort steckt. Bis dahin steht im Chat, mit welchem Abo er arbeitet, und daneben **Jetzt zurück**.
-- **Du entscheidest.** In den Einstellungen wählst du unter den Abos: **Fragen** (voreingestellt, mit einer Karte im Chat), **Selbst wechseln** oder **Warten**.
+- **Du entscheidest.** In den Einstellungen wählst du unter den Abos: **Fragen** (voreingestellt, mit einer Karte im Chat), **Selbst wechseln** (wechselt ohne Klick, auch zum anderen Anbieter) oder **Warten** (der Agent pausiert, bis sein eigenes Abo wieder von vorn beginnt, und nichts geht an ein anderes Abo). Für vertrauliche Arbeit, oder wenn Firmen- und Privatabos nebeneinander angemeldet sind, wählst du besser **Warten** oder **Fragen**.
 
 Routinen wechseln noch nicht, und die Frage erscheint nur auf dem Mac.
 
@@ -100,6 +108,6 @@ Routinen wechseln noch nicht, und die Frage erscheint nur auf dem Mac.
 - **Mehrere Claude-Abos**, für jeden Agenten einzeln wählbar, so wie bei ChatGPT-Abos.
 - **Mochi schaut nach deinen Squads.** Wenn du das in den Einstellungen einschaltest, bemerkt Mochi eine fehlgeschlagene Routine, einen hängenden Agenten oder eine wartende Frage und schlägt vor, was zu tun ist. Es passiert nichts, bevor du Ja sagst.
 - **Agenten aus dem Chat.** Bitte deinen Koordinator um einen neuen Agenten: Er legt ihn an, und der Neue stellt sich im Squad-Chat vor.
-- **Squads.** Eine Gruppe von Agenten mit ihrem Ordner heißt jetzt überall Squad, und ihr gemeinsamer Chat heißt Squad-Chat.
+- **Squads.** Eine Gruppe von Agenten mit ihrem Ordner heißt jetzt überall Squad, und ihr gemeinsamer Chat heißt Squad-Chat. Die Zugriffsstufe **Im Projekt ändern** heißt jetzt **Im Ordner ändern**.
 - **Deine Sprache.** Solange du keine auswählst, richtet sich die App nach deinem Mac.
 - **Aufwachen für Routinen.** Auf Wunsch wacht der Mac eine Minute vor einer Routine auf.

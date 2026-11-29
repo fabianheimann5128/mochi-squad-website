@@ -31,8 +31,15 @@ Pair the iPhone app with your Mac through a QR code. Write or talk to your coord
 
 - **Hold to talk** like a voice message: let go to send, slide left to cancel, slide up to keep talking hands-free.
 - **Delivered and read.** Under your messages you see when the Mac got them and when your coordinator took them up, only when that really happened.
-- **Nothing gets lost or runs twice.** The Mac keeps every message from the phone until it is handled. A message always goes to the squad it was written for; if that squad is no longer open on the Mac, the phone asks you to send it again or discard it.
+- **Confirmed delivery.** The Mac confirms every message it accepts from the phone and keeps it until it is handled. Without that confirmation the phone sends the message again by itself for up to 30 minutes; after that it shows it as not delivered, and you can send it again. A message always goes to the squad it was written for; if that squad is no longer open on the Mac, the phone asks you to send it again or discard it.
 - **Decide only on what you can read.** The phone offers "Allow" or "Do it" only when the whole question or task reached it. Long texts open with "Show all".
+
+### Trying the iPhone app
+
+The iPhone app is not in the App Store yet. To try it you build both parts from the branch `iphone-app`: the Mac app with `./setup.sh` (above), and the iPhone app in Xcode from `Mobile/MochiPhone.xcodeproj`, run on the iOS Simulator or on your own iPhone, signed with your own Apple developer account.
+
+- **Same network.** A copy you build yourself has no iCloud connection, so the phone reaches the Mac only in the same local network.
+- **Away from home.** Builds with iCloud also connect through your own private iCloud. Messages between phone and Mac are encrypted end to end either way, and no Mochi Squad server is involved.
 
 ## Right-click an agent
 
@@ -68,7 +75,7 @@ Open the archive with the archive symbol at the top of the list. Click an archiv
 
 ## Mochi Memory in Obsidian
 
-In the Mochi Memory window, **Connect to Obsidian** (next to the folder at the bottom) finds the vaults Obsidian knows on your Mac. With several, you choose one. The memory then moves into a folder **Mochi Memory** inside the vault, and **View in Obsidian** opens it there.
+In the Mochi Memory window, **Connect to Obsidian** (next to the folder at the bottom) finds the vaults Obsidian knows on your Mac (a vault is an Obsidian notes folder). With several, you choose one. The memory then moves into a folder **Mochi Memory** inside the vault, and **View in Obsidian** opens it there.
 
 A switch, off by default, decides whether agents may read your other notes in that vault:
 
@@ -79,18 +86,19 @@ A switch, off by default, decides whether agents may read your other notes in th
 
 ## Full access without questions
 
-An agent you gave **full access** works on its own, in Claude Code and Codex alike. It is not asked to trust its folder, and the app answers the clients' start-up questions for it. Any other question of the client still reaches you. The agent asks you only before anything that costs money.
+An agent you gave **full access** works on its own, in Claude Code and Codex alike. It is not asked to trust its folder, and the app answers the clients' start-up and permission questions for it. Real choices the client asks you, for example between two options, still reach you. The agent is told to ask you before anything that costs money; that is an instruction to the model, not a lock on your bill (see [What it costs](pricing.md)).
 
-Your coordinator can ask for full access when it creates an agent for you. The agent starts with **Edit in the folder** until you click **Give full access** in the app.
+Your coordinator can ask for full access when it creates an agent for you. The agent starts with **Edit in the folder** (in 0.2.1: **Edit in project**) until you click **Give full access** in the app.
 
 ## Go on when a plan is used up
 
 When an agent's plan reaches its limit, it can continue with another plan of yours instead of stopping:
 
-- **Which plan:** first another plan of the same program (the agent keeps its model), then the other program, Claude or ChatGPT. Only plans that are signed in and not full.
+- **Which plan:** first another plan of the same program (the agent keeps its model), then the other program, Claude or ChatGPT. Only plans that are signed in and, by their last known usage, below 95 %.
 - **The chat goes on.** The plan that takes over summarises the conversation, and the agent carries on with the open task. Its own settings stay as they are.
+- **What the other plan gets.** To write the summary, the plan that takes over receives the recent conversation, up to 60,000 characters of it. If that plan belongs to the other provider, the text goes to OpenAI instead of Anthropic or the other way round, under the account of that plan, which may be a private one. The summary is at most 6,000 characters; the old chat stays readable on your Mac.
 - **Back on its own.** Once its own plan starts over, the agent switches back, when it is not in the middle of an answer. Until then the chat says which plan it is working with, with **Back now** beside it.
-- **Your choice.** In Settings, under the plans: **Ask me** (the default, with a card in the chat), **Switch on its own**, or **Wait**.
+- **Your choice.** In Settings, under the plans: **Ask me** (the default, with a card in the chat), **Switch on its own** (switches without a click, also to the other provider), or **Wait** (the agent pauses until its own plan starts over, and nothing goes to another plan). For confidential work, or when company and private plans are signed in side by side, choose **Wait** or **Ask me**.
 
 Routines do not switch yet, and the question appears on the Mac only.
 
@@ -100,6 +108,6 @@ Routines do not switch yet, and the question appears on the Mac only.
 - **Several Claude plans**, chosen per agent, like ChatGPT plans.
 - **Mochi looks after your squads.** Switch it on in Settings: it notices a failed routine, a stuck agent or a waiting question and suggests what to do. Nothing happens until you say yes.
 - **Agents from the chat.** Ask your coordinator for a new agent; it creates it, and the newcomer introduces itself in the squad chat.
-- **Squads.** A group of agents with its folder is now called a squad everywhere, and its shared chat the squad chat.
+- **Squads.** A group of agents with its folder is now called a squad everywhere, and its shared chat the squad chat. The access level **Edit in project** is now called **Edit in the folder**.
 - **Your language.** Until you pick one, the app follows your Mac.
 - **Wake for routines.** Optionally the Mac wakes a minute before a routine.

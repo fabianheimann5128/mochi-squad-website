@@ -10,6 +10,9 @@ app: 0.2.1
 - **Dictation** stays on the Mac where macOS offers on-device recognition; otherwise Apple processes the audio.
 - **Messengers**, if you connect them: what you write and what your squad answers there travels through Telegram or WhatsApp.
 
+> [!NOTE]
+> The next version adds two ways out, both described under [In development](in-development.md): the iPhone app reaches the Mac in your network and otherwise through your own private iCloud, end-to-end encrypted; and when a plan is used up, a chat can go on with another of your plans, which then receives the recent conversation, also at the other provider.
+
 ## Where it is stored
 
 | What | Where |

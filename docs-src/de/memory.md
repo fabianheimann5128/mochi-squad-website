@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Deine Agenten merken sich dauerhafte Dinge über dich und deine Projekte. Du siehst jede Zeile und kannst sie korrigieren oder vergessen lassen.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## So funktioniert es {#how-it-works}

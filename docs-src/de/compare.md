@@ -1,7 +1,7 @@
 ---
 title: Vergleich
 summary: Wie sich Mochi Squad von anderen Apps mit KI-Agenten unterscheidet, übersichtlich nebeneinandergestellt. Sachlich und mit Quellen, Stand 29. November 2026.
-app: 0.3.1
+app: 0.3.2
 ---
 
 Es gibt mehrere Apps, in denen KI-Agenten für dich arbeiten. Sie unterscheiden sich vor allem darin, **wo die Agenten laufen**, **wer wofür bezahlt** und **was ein Agent tun darf, ohne dich zu fragen**. Auf den Seiten unten vergleichen wir jeweils eine dieser Apps mit Mochi Squad und sagen auch, wo die andere App vorne liegt.

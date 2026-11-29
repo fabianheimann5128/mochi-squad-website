@@ -1,7 +1,7 @@
 ---
 title: Telegram und WhatsApp
 summary: Schreib deinem Koordinator vom Handy aus. Er weiß, woran jeder Agent arbeitet, verteilt Aufgaben und antwortet dir im Messenger.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## So funktioniert es {#how-it-works}

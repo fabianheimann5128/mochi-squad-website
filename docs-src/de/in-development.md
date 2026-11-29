@@ -1,10 +1,16 @@
 ---
-title: Neu in 0.3.1
-summary: Die neuen Funktionen von Mochi Squad 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Was noch in Entwicklung ist, beschreibt diese Doku nicht.
-app: 0.3.1
+title: Neu in 0.3.2
+summary: Die neuen Funktionen von Mochi Squad 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Was noch in Entwicklung ist, beschreibt diese Doku nicht.
+app: 0.3.2
 ---
 
-Version 0.3.1 ist der signierte [Download](install.md) und der Quellcode auf `main`. Was noch in Entwicklung ist, beschreibt diese Doku nicht.
+Version 0.3.2 ist der signierte [Download](install.md) und der Quellcode auf `main`. Was noch in Entwicklung ist, beschreibt diese Doku nicht.
+
+## Neu in 0.3.2 {#new-in-032}
+
+- **Veraltetes Claude Code oder Codex**: Statt eines rohen API-Fehlers sagt eine Karte *Claude Code ist veraltet (…). Für dieses Modell braucht es mindestens …* mit **Jetzt aktualisieren**. Das Update läuft erst nach deinem Klick, als du und ohne Admin-Rechte, danach startet die Sitzung des Agenten von selbst neu. Klappt es nicht: **Anderes Modell wählen** oder den offiziellen Installationsbefehl kopieren: [Claude Code / Codex ist veraltet](troubleshooting.md#client-out-of-date).
+- **Installierte Versionen in den Einstellungen**: Unter **Agent-Programme** steht bei jedem Programm seine Version; dasselbe Update gibt es dort und in der Ersteinrichtung, bevor der erste Agent startet: [Einstellungen](settings.md#agent-programs).
+- **In den Programme-Ordner verschieben**: Vom Disk-Image oder aus „Downloads“ gestartet, bietet die App einmal an, sich zu verschieben, damit Updates funktionieren: [In den Programme-Ordner verschieben](install.md#move-to-applications).
 
 ## Neu in 0.3.1 {#new-in-031}
 

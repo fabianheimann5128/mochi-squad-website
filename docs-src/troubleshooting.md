@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting
 summary: What to do when something does not work. Find your problem by the message you see.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Signing in
@@ -34,13 +34,27 @@ Install the program and start the session again. In Settings, **Guide** opens it
 
 The session ended before it could work. **Try again** starts it once more; **Details** shows the program's last lines. Common causes: the program needs an update, or it is not signed in.
 
+### "Claude Code is out of date" or "Codex is out of date" {#client-out-of-date}
+
+Some models need a newer program than the one on your Mac. Instead of the program's error, the chat shows a card, for example *Claude Code is out of date (2.1.131). This model needs at least 2.1.280.* The same card appears in [Settings](settings.md#agent-programs) under **Agent programs** and in the [first setup](first-launch.md#step-3-sign-in-with-your-subscription).
+
+Click **Update now**. Nothing is updated before you click. The app runs the program's own updater as you, without admin rights and without a password: `claude update` for Claude Code (`brew upgrade --cask claude-code` if you installed it with Homebrew), and Homebrew or npm for Codex. *Updating … …* shows while it runs; *This can take a minute. You can keep working meanwhile.* After a good update the card says *… updated to …* and the agent's session starts again by itself.
+
+When the app cannot do it itself, the card says *Mochi Squad cannot update it by itself here. Do this once:* and shows one line to follow, with **Copy** and **Check again**. That happens with a Codex that came with the ChatGPT app (*Update the ChatGPT app: open it and choose ChatGPT › Check for Updates…*) and with an npm installation that would need admin rights.
+
+If the update did not work (*The update did not work*):
+
+- **Choose another model** lists the models the installed version can run. The agent continues with the one you pick.
+- *Or install … afresh*: copy the line under it, for Claude Code the official install command `curl -fsSL https://claude.ai/install.sh | bash`, paste it into the Terminal app, press Return, then click **Try again**.
+- **Details** shows what the updater wrote; **Try again** runs the update once more.
+
 ### "8 sessions are already running"
 
 At most 8 sessions run at the same time. End one under **Processes** in the icon bar.
 
 ### "This Codex version does not know permission profiles"
 
-Mochi Squad checks before every launch that Codex enforces the sandbox. Update Codex and start the session again.
+Mochi Squad checks before every launch that Codex enforces the sandbox. This Codex is too old for that: the chat shows the update card with **Update now**, see [Claude Code or Codex is out of date](#client-out-of-date).
 
 ### "The tool servers of your Codex configuration could not be read"
 
@@ -146,6 +160,14 @@ Codex's computer control comes with the ChatGPT app for Mac. Mochi Squad keeps i
 - Dictation recognises the wrong language: set **Dictation** in [Settings](settings.md) to the language you speak.
 - *This project is read-only, so files cannot be attached*: the agent's level allows no writing in the project. Your text can still be sent.
 - *… is larger than 100 MB and was not attached*: send a smaller file, or put it into the project yourself.
+
+## Updating Mochi Squad {#updating-mochi-squad}
+
+### The update does not work because Mochi was started from the download {#update-fails-started-from-the-download}
+
+An update replaces the app where it is. When Mochi Squad runs from the disk image, or from a copy in Downloads that macOS moved to a hidden, read-only place, it cannot replace itself. That is why it asks once at launch: *Move Mochi Squad to the Applications folder?* Click **Move**; the app opens again from the Applications folder and the disk image is ejected. Your data stays where it is.
+
+If you clicked **Not now**, quit the app, drag **Mochi Squad** from the disk image or from Downloads into **Applications**, open it from there and choose **Mochi Squad › Check for Updates…** again. If the app says *Mochi Squad could not be moved*, do the same in the Finder. See [Move to Applications](install.md#move-to-applications).
 
 ## Something else
 

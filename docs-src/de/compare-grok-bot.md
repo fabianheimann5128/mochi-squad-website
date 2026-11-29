@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad und Grok Bot
 summary: Ein sachlicher Vergleich mit Grok Bot, dem Agenten-Dienst von xAI, der auf einem Cloud-Computer läuft. Stand 29. November 2026.
-app: 0.3.1
+app: 0.3.2
 ---
 
 Grok Bot gibt dir Agenten, die ständig laufen („Bots“) und auf einem Cloud-Computer arbeiten, der dir zugeteilt wird. Du installierst die App von Grok Bot und meldest dich mit einem Cursor-Konto an. Mit einem X-Abo kommt die Nutzung aus einem wöchentlichen Kontingent, das du dir mit Grok und Cursor teilst, und danach aus vorausbezahltem Guthaben; bei älteren Cursor-Abos rechnet Cursor die Nutzung über das Wochenlimit hinaus ab. Die Angaben zu Grok Bot stammen aus seiner [Einstiegsanleitung](https://docs.x.ai/grok-bot/get-started), seinen [FAQ](https://docs.x.ai/grok-bot/faq.md), seiner Seite zu [Freigaben, Sicherheit und Datenschutz](https://docs.x.ai/grok-bot/approvals-security-and-privacy.md) und der [Ankündigung des X-Abos](https://x.ai/news/x-subscription), Stand **29. November 2026**.

@@ -1,10 +1,16 @@
 ---
-title: What's new in 0.3.1
-summary: The new features of Mochi Squad 0.3.1 and 0.3.0 at a glance, each with the page that explains it. Nothing in development is documented in these docs.
-app: 0.3.1
+title: What's new in 0.3.2
+summary: The new features of Mochi Squad 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. Nothing in development is documented in these docs.
+app: 0.3.2
 ---
 
-Version 0.3.1 is the signed [download](install.md) and the source code on `main`. Nothing in development is documented in these docs.
+Version 0.3.2 is the signed [download](install.md) and the source code on `main`. Nothing in development is documented in these docs.
+
+## New in 0.3.2 {#new-in-032}
+
+- **Out-of-date Claude Code or Codex**: instead of a raw API error, a card says *Claude Code is out of date (…). This model needs at least …* with **Update now**. The update runs only after your click, as you and without admin rights, and the agent's session then starts again by itself. If it does not work, **Choose another model** or copy the official install command: [Claude Code or Codex is out of date](troubleshooting.md#client-out-of-date).
+- **Installed versions in Settings**: under **Agent programs** each program shows its version, and the same update is offered there and in the first setup before the first agent starts: [Settings](settings.md#agent-programs).
+- **Move to the Applications folder**: started from the disk image or from Downloads, the app offers once to move itself, so that updates work: [Move to Applications](install.md#move-to-applications).
 
 ## New in 0.3.1 {#new-in-031}
 

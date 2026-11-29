@@ -1,8 +1,12 @@
 ---
 title: First launch
 summary: The first time you open Mochi Squad, it sets itself up in three short steps. Here is what each one asks.
-app: 0.3.1
+app: 0.3.2
 ---
+
+## Started from the disk image?
+
+If you open Mochi Squad straight from the disk image or from Downloads, it first asks whether to move itself into the Applications folder. Click **Move**: updates only work from there. See [Move to Applications](install.md#move-to-applications).
 
 ## Apple's command line tools
 
@@ -39,6 +43,8 @@ You see one row for **Claude Code** and one for **Codex**. Each row shows its st
 | not installed | Click **Guide** to open the install page of that program. |
 | installed · sign in with your … plan | Click **Sign in**. See [Signing in](sign-in.md). |
 | signed in | Nothing. It is ready. |
+
+Next to the state you see the installed version, for example *signed in · 2.1.332*. If that version is too old for the model of your first agent, a card under the row says so and offers **Update now** before the first agent starts. See [Claude Code or Codex is out of date](troubleshooting.md#client-out-of-date).
 
 One program is enough. While this step is open, Mochi Squad checks every few seconds, so a program you install or sign in to now shows up by itself. If only Codex is installed, your coordinator runs with Codex.
 

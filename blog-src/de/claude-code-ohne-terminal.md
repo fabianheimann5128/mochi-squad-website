@@ -90,7 +90,7 @@ Der Unterschied liegt im Aufbau: Statt einzelner Sitzungen legst du **Agenten** 
 4. **Agent anlegen.** Klick auf **+** und beantworte sechs kurze Fragen: Name, Job, Aufgabe, Verhalten, Anbieter mit Modell und Rechte.
 5. **Erste Aufgabe geben.** Öffne den Chat des Agenten und schreib ihm, zum Beispiel: „Stell dich kurz vor und sag mir, wobei du helfen kannst.“
 
-Die ausführliche Anleitung findest du unter [ersten Agenten anlegen](/docs/de/first-agent/). Die aktuelle Version kannst du hier [für den Mac herunterladen](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). Der signierte Download enthält Version 0.3.1, die Version, die die Doku beschreibt.
+Die ausführliche Anleitung findest du unter [ersten Agenten anlegen](/docs/de/first-agent/). Die aktuelle Version kannst du hier [für den Mac herunterladen](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). Der signierte Download enthält Version 0.3.2, die Version, die die Doku beschreibt.
 
 ## Sicherheit: Was darf ein Agent auf deinem Mac?
 

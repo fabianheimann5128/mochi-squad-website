@@ -1,7 +1,7 @@
 ---
 title: Signing in
 summary: Connect Claude Code or Codex to your own Claude or ChatGPT plan. Mochi Squad never sees your password or tokens.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## How it works
@@ -16,6 +16,10 @@ Mochi Squad starts the official Claude Code and Codex programs on your Mac. You 
 4. If the program asks for a code, paste it into the window.
 
 The window closes by itself once the sign-in worked. **Close** cancels it.
+
+## Installed versions {#installed-versions}
+
+In [Settings](settings.md#agent-programs) under **Agent programs**, each row also shows the installed version of the program, for example *signed in · 2.1.332*. If it is too old for one of your agents' models, **Update now** appears right there. See [Claude Code or Codex is out of date](troubleshooting.md#client-out-of-date).
 
 ## Signing in later
 

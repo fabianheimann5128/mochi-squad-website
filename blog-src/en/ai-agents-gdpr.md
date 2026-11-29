@@ -39,7 +39,7 @@ So "your data never leaves your Mac" would be wrong. What is true: there is no e
 
 ## What is stored locally?
 
-For your records and for deletion requests, it helps to know what lives where. According to [files the app writes](/docs/files/), version 0.3.1 stores:
+For your records and for deletion requests, it helps to know what lives where. According to [files the app writes](/docs/files/), version 0.3.2 stores:
 
 | What | Where |
 |---|---|

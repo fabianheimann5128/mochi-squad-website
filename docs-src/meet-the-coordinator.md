@@ -1,7 +1,7 @@
 ---
 title: Meet your coordinator
 summary: Every project comes with a coordinator. It knows what all your agents are doing and hands out work for you.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## What it is for

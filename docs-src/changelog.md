@@ -1,12 +1,21 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.3.1
+app: 0.3.2
 ---
+
+## 0.3.2
+
+The current download, and the source code on `main`. Overview with links: [What's new in 0.3.2](in-development.md).
+
+- **Out-of-date Claude Code or Codex.** If a program is too old for an agent's model, the chat no longer shows the raw API error but a card that says so in plain words ("Claude Code is out of date (2.1.131). This model needs at least 2.1.280.") with "Update now". The update runs only after your click, as you, without admin rights, with the program's own updater (`claude update`; for Codex brew or npm, or the ChatGPT app it came with), and the agent's session then starts again by itself. If the update does not work, you can choose another model the installed version can run, or copy the official install command. Settings and the first setup show the installed versions and offer the same update before the first agent starts.
+- **Move to the Applications folder.** Started from the disk image, from Downloads or from a place macOS moved it to, Mochi Squad offers once to move itself into the Applications folder (or into Applications in your home folder when that needs no admin rights), so that updates work. An older copy goes to the Trash, the disk image is ejected, and your data stays where it is.
+
+More: [Claude Code or Codex is out of date](troubleshooting.md#client-out-of-date), [Move to Applications](install.md#move-to-applications).
 
 ## 0.3.1
 
-The current download, and the source code on `main`. Overview with links: [What's new in 0.3.1](in-development.md).
+Overview with links: [What's new in 0.3.1](in-development.md#new-in-031).
 
 - **You see what your agents do.** A message you send appears at once, with "Waiting until … is free" and then "Delivered"; if it cannot be delivered, "Send again" is right there. While an agent works, its steps show live in plain words ("reads …", "searches the web for …"), and each answer keeps a short "N steps" summary.
 - **Agents report back.** On a new task an agent first confirms in one sentence what it will do and gives short updates on longer work. Quiet routines stay quiet.

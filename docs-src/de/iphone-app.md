@@ -1,7 +1,7 @@
 ---
 title: iPhone-App
 summary: Schreib oder sprich vom iPhone aus mit deinem Koordinator, beantworte die Fragen deiner Agenten und sieh deinen Squad auf einen Blick. Die App gibt es nicht im App Store; du baust sie selbst mit Xcode.
-app: 0.3.1
+app: 0.3.2
 ---
 
 > [!NOTE]

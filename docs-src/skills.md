@@ -1,7 +1,7 @@
 ---
 title: Skills
 summary: Teach your agents how you want a kind of work done. Skills you already have are linked automatically.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## What a skill is

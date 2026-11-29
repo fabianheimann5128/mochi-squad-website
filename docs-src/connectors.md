@@ -1,7 +1,7 @@
 ---
 title: Connectors
 summary: Connectors are services (MCP servers) your agents may use. You see and add them in Mochi Squad; they live in Claude Code or Codex.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Open the list

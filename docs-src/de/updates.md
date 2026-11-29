@@ -1,12 +1,14 @@
 ---
 title: Updates
 summary: Mochi Squad hält sich selbst auf dem neuesten Stand. Du kannst aber auch von Hand nach einer neuen Version suchen.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Automatische Updates {#automatic-updates}
 
 Die App sucht von selbst nach einer neuen Version und fragt dich, bevor sie eine installiert. Die Updates kommen über [Sparkle](https://sparkle-project.org) aus dem neuesten GitHub-Release des Projekts. Eine neue Version wird nur installiert, wenn sie die Signatur des Projekts trägt.
+
+Updates funktionieren nur, wenn die App im Programme-Ordner liegt. Vom Disk-Image oder aus „Downloads“ gestartet, bietet sie an, sich dorthin zu verschieben: siehe [In den Programme-Ordner verschieben](install.md#move-to-applications).
 
 ## Von Hand suchen {#check-by-hand}
 

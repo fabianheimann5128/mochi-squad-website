@@ -1,7 +1,7 @@
 ---
 title: Hilfe bei Problemen
 summary: Was du tun kannst, wenn etwas nicht klappt. Am schnellsten findest du dein Problem über die Meldung, die du siehst.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Anmelden {#signing-in}
@@ -34,13 +34,27 @@ Installiere das Programm und starte die Sitzung neu. In den Einstellungen öffne
 
 Die Sitzung wurde beendet, bevor sie arbeiten konnte. Mit **Nochmal versuchen** startest du sie neu, **Details** zeigt die letzten Zeilen des Programms. Häufige Ursachen: Das Programm braucht ein Update, oder es ist nicht angemeldet.
 
+### „Claude Code ist veraltet“ oder „Codex ist veraltet“ {#client-out-of-date}
+
+Manche Modelle brauchen ein neueres Programm als das auf deinem Mac. Statt der Fehlermeldung des Programms zeigt der Chat dann eine Karte, zum Beispiel *Claude Code ist veraltet (2.1.131). Für dieses Modell braucht es mindestens 2.1.280.* Dieselbe Karte erscheint in den [Einstellungen](settings.md#agent-programs) unter **Agent-Programme** und in der [Ersteinrichtung](first-launch.md#step-3-sign-in-with-your-subscription).
+
+Klick auf **Jetzt aktualisieren**. Vor deinem Klick wird nichts aktualisiert. Die App startet den eigenen Updater des Programms als du, ohne Admin-Rechte und ohne Passwort: `claude update` für Claude Code (`brew upgrade --cask claude-code`, wenn du es mit Homebrew installiert hast) und Homebrew oder npm für Codex. Währenddessen steht dort *… wird aktualisiert …* und *Das kann eine Minute dauern. Du kannst solange weiterarbeiten.* Nach einem erfolgreichen Update zeigt die Karte *… auf … aktualisiert*, und die Sitzung des Agenten startet von selbst neu.
+
+Kann die App das Update nicht selbst machen, steht auf der Karte *Mochi Squad kann es hier nicht selbst aktualisieren. Mach das einmal:* mit einer Zeile zum Befolgen, dazu **Kopieren** und **Erneut prüfen**. Das ist bei einem Codex so, der mit der ChatGPT-App kam (*Aktualisiere die ChatGPT-App: öffne sie und wähle ChatGPT › Nach Updates suchen …*), und bei einer npm-Installation, die Admin-Rechte bräuchte.
+
+Hat das Update nicht geklappt (*Das Update hat nicht geklappt*):
+
+- **Anderes Modell wählen** listet die Modelle, die die installierte Version kann. Der Agent macht mit dem gewählten weiter.
+- *Oder installiere … neu*: Kopier die Zeile darunter, bei Claude Code den offiziellen Installationsbefehl `curl -fsSL https://claude.ai/install.sh | bash`, füg sie in die App Terminal ein, drück Return und klick dann auf **Nochmal versuchen**.
+- **Details** zeigt, was der Updater geschrieben hat; **Nochmal versuchen** startet das Update noch einmal.
+
 ### „Es laufen bereits 8 Sitzungen“ {#8-sessions-are-already-running}
 
 Gleichzeitig laufen höchstens 8 Sitzungen. Beende eine davon unter **Prozesse** in der Symbolleiste.
 
 ### „Diese Codex-Version kennt keine Berechtigungsprofile“ {#this-codex-version-does-not-know-permission-profiles}
 
-Vor jedem Start prüft Mochi Squad, ob Codex die Sandbox durchsetzt. Aktualisiere Codex und starte die Sitzung neu.
+Vor jedem Start prüft Mochi Squad, ob Codex die Sandbox durchsetzt. Dafür ist dieses Codex zu alt: Der Chat zeigt die Update-Karte mit **Jetzt aktualisieren**, siehe [Claude Code / Codex ist veraltet](#client-out-of-date).
 
 ### „Die Werkzeug-Server deiner Codex-Konfiguration ließen sich nicht lesen“ {#the-tool-servers-of-your-codex-configuration-could-not-be-read}
 
@@ -146,6 +160,14 @@ Die Computersteuerung von Codex kommt mit der ChatGPT-App für den Mac. Mochi Sq
 - Das Diktat erkennt die falsche Sprache: Stell in den [Einstellungen](settings.md) **Diktat** auf die Sprache, die du sprichst.
 - *… schreibgeschützt, deshalb lassen sich keine Dateien anhängen*: Die Stufe des Agenten erlaubt kein Schreiben im Projekt. Deinen Text kannst du trotzdem senden.
 - *… ist größer als 100 MB und wurde nicht angehängt*: Schick eine kleinere Datei oder leg sie selbst ins Projekt.
+
+## Mochi Squad aktualisieren {#updating-mochi-squad}
+
+### Update klappt nicht, weil Mochi aus dem Download gestartet wurde {#update-fails-started-from-the-download}
+
+Ein Update ersetzt die App dort, wo sie liegt. Läuft Mochi Squad vom Disk-Image oder aus einer Kopie in „Downloads“, die macOS an einen versteckten, schreibgeschützten Ort verlegt hat, kann sie sich nicht selbst ersetzen. Deshalb fragt sie beim Start einmal: *Mochi Squad in den Programme-Ordner verschieben?* Klick auf **Verschieben**; die App öffnet sich dann aus dem Programme-Ordner, und das Disk-Image wird ausgeworfen. Deine Daten bleiben, wo sie sind.
+
+Hast du **Nicht jetzt** gewählt, beende die App, zieh **Mochi Squad** vom Disk-Image oder aus „Downloads“ in den Ordner **Programme**, starte sie von dort und wähl noch einmal **Mochi Squad › Nach Updates suchen …**. Meldet die App *Mochi Squad ließ sich nicht verschieben*, mach dasselbe im Finder. Mehr dazu unter [In den Programme-Ordner verschieben](install.md#move-to-applications).
 
 ## Sonstiges {#something-else}
 

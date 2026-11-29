@@ -1,7 +1,7 @@
 ---
 title: Squads
 summary: Ein Squad ist ein Ordner mit eigenem Koordinator und eigenen Agenten. Du kannst weitere Squads hinzufügen, zwischen ihnen wechseln oder einen wieder entfernen.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Was ein Squad ist {#what-a-project-is}

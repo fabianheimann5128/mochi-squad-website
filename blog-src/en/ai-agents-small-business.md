@@ -14,7 +14,7 @@ mascot: FF781C,cat,oval,blush
 
 **In short:** An AI agent is an AI that doesn't just answer but works in your files itself: it reads documents, writes drafts, sorts folders and researches on the web. For a small business, the sensible start is a few well-defined jobs, such as weekly reports, quote drafts or meeting minutes, with a person checking every result before it leaves the building.
 
-*We build Mochi Squad. The examples refer to Mochi Squad 0.3.1, but the ideas apply to any agent built on Claude Code or Codex.*
+*We build Mochi Squad. The examples refer to Mochi Squad 0.3.2, but the ideas apply to any agent built on Claude Code or Codex.*
 
 ## Chatbot, AI agent, "AI employee": what's the difference?
 

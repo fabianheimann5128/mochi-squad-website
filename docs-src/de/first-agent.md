@@ -1,7 +1,7 @@
 ---
 title: Dein erster Agent
 summary: Einen Agenten legst du mit sechs kurzen Fragen an. Jeder bekommt einen Namen, einen Job und seinen eigenen Mochi.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Den Agenten anlegen {#create-the-agent}

@@ -1,7 +1,7 @@
 ---
 title: Wo deine Daten liegen
 summary: Mochi Squad speichert alles auf deinem Mac und betreibt keinen eigenen Server. Hier steht, was wo liegt, was deinen Mac verlässt und wie du alles zurücksetzt.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Was deinen Mac verlässt {#what-leaves-your-mac}

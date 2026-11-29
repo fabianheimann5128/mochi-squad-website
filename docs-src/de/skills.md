@@ -1,7 +1,7 @@
 ---
 title: Skills
 summary: Bring deinen Agenten bei, wie du eine bestimmte Art von Arbeit erledigt haben willst. Skills, die du schon hast, werden automatisch verknüpft.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Was ein Skill ist {#what-a-skill-is}

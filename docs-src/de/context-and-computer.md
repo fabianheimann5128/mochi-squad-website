@@ -1,7 +1,7 @@
 ---
 title: Die Tabs Kontext und Computer
 summary: In der rechten Spalte siehst du, was ein Agent gerade tut, was seinen Kontext füllt und wie es deinem Mac dabei geht.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Die rechte Spalte öffnen {#open-the-right-column}

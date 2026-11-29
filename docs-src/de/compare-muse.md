@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad und Muse
 summary: Ein sachlicher Vergleich mit Muse, dem persönlichen KI-Agenten von Meta. Stand 29. November 2026.
-app: 0.3.1
+app: 0.3.2
 ---
 
 Muse ist Metas persönlicher KI-Agent für Aufgaben im Alltag, etwa E-Mails und Einkäufe. Er arbeitet auf einem eigenen virtuellen Computer in der Cloud und macht deshalb weiter, auch wenn du die App schließt. Die Angaben zu Muse stammen aus [Metas Ankündigung](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) und den Starts in [Australien](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/) und [Großbritannien](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/), Stand **29. November 2026**.

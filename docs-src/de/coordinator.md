@@ -1,7 +1,7 @@
 ---
 title: Der Koordinator und seine Werkzeuge
 summary: Was der Koordinator mit seinen eingebauten Werkzeugen sehen und tun kann, und wo seine Grenzen liegen.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Seine Werkzeuge {#its-tools}

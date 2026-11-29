@@ -1,7 +1,7 @@
 ---
 title: FAQ
 summary: Short answers to the questions people ask most.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Does Mochi Squad cost anything?
@@ -44,7 +44,7 @@ Routines at a time, every few hours or on a folder change do. Keyword routines n
 
 | Version | Where you get it |
 |---|---|
-| 0.3.1 | The signed [download](install.md), and the source code on `main` |
+| 0.3.2 | The signed [download](install.md), and the source code on `main` |
 
 The iPhone app is not part of the download. See the next question.
 

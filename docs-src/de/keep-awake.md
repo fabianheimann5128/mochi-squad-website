@@ -1,7 +1,7 @@
 ---
 title: Den Mac wach halten
 summary: Dein Mac bleibt wach, solange Agenten arbeiten. Läuft dein Squad rund um die Uhr auf einem Mac, hältst du ihn am besten dauerhaft wach.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Während Agenten arbeiten {#while-agents-work}

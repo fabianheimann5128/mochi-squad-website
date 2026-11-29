@@ -1,8 +1,12 @@
 ---
 title: Der erste Start
 summary: Wenn du Mochi Squad zum ersten Mal öffnest, richtet sich die App in drei kurzen Schritten ein. Hier erfährst du, was dich bei jedem Schritt erwartet.
-app: 0.3.1
+app: 0.3.2
 ---
+
+## Vom Disk-Image gestartet? {#started-from-the-disk-image}
+
+Öffnest du Mochi Squad direkt vom Disk-Image oder aus „Downloads“, fragt die App zuerst, ob sie sich in den Programme-Ordner verschieben soll. Klick auf **Verschieben**: Nur von dort aus funktionieren Updates. Mehr dazu unter [In den Programme-Ordner verschieben](install.md#move-to-applications).
 
 ## Apples Befehlszeilenwerkzeuge {#apples-command-line-tools}
 
@@ -39,6 +43,8 @@ Hier siehst du je eine Zeile für **Claude Code** und für **Codex**, und jede z
 | nicht installiert | Klick auf **Anleitung**. Dann öffnet sich die Seite, auf der du das Programm installieren kannst. |
 | installiert · mit deinem …-Abo anmelden | Klick auf **Anmelden**. Wie das geht, steht unter [Anmelden](sign-in.md). |
 | angemeldet | Nichts, das Programm ist startklar. |
+
+Neben dem Zustand steht die installierte Version, zum Beispiel *angemeldet · 2.1.332*. Ist diese Version zu alt für das Modell deines ersten Agenten, sagt das eine Karte unter der Zeile und bietet **Jetzt aktualisieren** an, bevor der erste Agent startet. Mehr dazu unter [Claude Code / Codex ist veraltet](troubleshooting.md#client-out-of-date).
 
 Ein Programm reicht völlig. Solange dieser Schritt offen ist, schaut Mochi Squad alle paar Sekunden nach. Wenn du also jetzt ein Programm installierst oder dich anmeldest, erscheint das ganz von selbst. Ist nur Codex installiert, nutzt dein Koordinator Codex.
 

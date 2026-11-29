@@ -1,7 +1,7 @@
 ---
 title: Den Computer bedienen
 summary: Lass einen Agenten Bildschirm, Maus und Tastatur übernehmen oder deinen Browser steuern. Das ist anfangs aus, und du schaltest es für jeden Agenten einzeln ein.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## So schaltest du es ein {#switch-it-on}

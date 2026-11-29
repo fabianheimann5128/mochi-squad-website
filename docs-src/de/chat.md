@@ -1,7 +1,7 @@
 ---
 title: Chat und Konsole
 summary: Sprich mit einem Agenten, beantworte seine Fragen mit einem Klick und schau dir das echte Programm hinter dem Chat an, wann immer du willst.
-app: 0.3.1
+app: 0.3.2
 ---
 
 ## Einem Agenten schreiben {#write-to-an-agent}

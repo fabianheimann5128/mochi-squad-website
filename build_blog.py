@@ -463,6 +463,11 @@ def article_page(p, posts):
     return page
 
 
+def nowrap_hyphens(text):
+    """Keeps a hyphenated word such as "KI-Agenten" on one line in a display headline."""
+    return re.sub(r"(\S+-\S+)", r'<span class="nw">\1</span>', esc(text))
+
+
 def index_page(lang, posts):
     t = T[lang]
     items = [(t["home_name"], t["home"]), ("Blog", None)]
@@ -481,7 +486,7 @@ def index_page(lang, posts):
       {crumbs(lang, items)}
       <header class="blog-hero">
         <p class="kicker">{t['index_title']}</p>
-        <h1 class="big"><span>{t['hero_h1'][0]}</span> <span class="soft">{t['hero_h1'][1]}</span></h1>
+        <h1 class="big"><span>{nowrap_hyphens(t['hero_h1'][0])}</span> <span class="soft">{nowrap_hyphens(t['hero_h1'][1])}</span></h1>
         <p class="lead">{t['index_desc']}</p>
         <div class="hero-peek" data-mochi="FFFFFF,none,shiny,none" aria-hidden="true"></div>
       </header>

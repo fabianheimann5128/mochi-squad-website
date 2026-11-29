@@ -137,8 +137,9 @@
 .blog-hero::before { content: ""; position: absolute; z-index: -1; pointer-events: none; left: -10%; right: -10%; top: -160px; height: 620px;
   background: radial-gradient(26% 44% at 28% 50%, rgba(47,107,255,.24), transparent), radial-gradient(24% 40% at 60% 40%, rgba(169,126,254,.13), transparent), radial-gradient(18% 34% at 84% 64%, rgba(0,201,114,.09), transparent); }
 .blog-hero .kicker { margin-bottom: 20px; }
-.blog-page .doc .blog-hero h1 { font: 700 clamp(44px, 6.8vw, 122px)/.92 var(--body); letter-spacing: -.055em; max-width: 12.5ch; }
-.blog-hero h1 span { display: block; }
+.blog-page .doc .blog-hero h1 { font: 700 clamp(44px, 6.8vw, 122px)/.92 var(--body); letter-spacing: -.055em; text-wrap: balance; }
+.blog-hero h1 > span { display: block; }
+.blog-hero h1 .nw { white-space: nowrap; }
 .blog-page .doc .blog-hero .lead { margin: 36px 0 0; max-width: 54ch; }
 .hero-peek { --w: clamp(84px, 13vw, 168px); position: absolute; right: 5%; bottom: 0; width: var(--w); height: calc(var(--w) * .78); cursor: pointer; }
 .hp-clip { position: absolute; inset: 0; clip-path: inset(-60% -60% 0 -60%); }
@@ -226,6 +227,6 @@
 
 /* quiet motion: the Mochis sit still */
 @media (prefers-reduced-motion: reduce) {
-  .mochi-blink, .peek-in, .peek-tilt, .peek-hand, .peek-squish, .peek-z b, .cta-squad i, .hp-bob, .hero-peek .mochi-eyes { animation: none !important; }
+  .mochi-blink, .peek-in, .peek-tilt, .peek-hand, .peek-squish, .peek-z b, .cta-squad svg, .hp-bob, .hero-peek .mochi-eyes { animation: none !important; }
   .doc .pcard > a:hover, .pcard > a:hover .pcard-m { transform: none; }
 }

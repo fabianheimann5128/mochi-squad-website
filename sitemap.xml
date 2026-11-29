@@ -15,6 +15,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/"/>
   </url>
   <url>
+    <loc>https://mochi-squad.com/demo/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/demo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/demo/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/de/demo/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/demo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/demo/"/>
+  </url>
+  <url>
     <loc>https://mochi-squad.com/blog/claude-code-without-terminal/</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/claude-code-without-terminal/"/>
@@ -128,7 +142,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/chat/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/chat/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/chat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/chat/"/>
@@ -142,7 +156,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/chatgpt-plans/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/chatgpt-plans/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/chatgpt-plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/chatgpt-plans/"/>
@@ -226,7 +240,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/computer-use/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/computer-use/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/computer-use/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/computer-use/"/>
@@ -240,7 +254,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/connectors/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/connectors/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/connectors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/connectors/"/>
@@ -254,7 +268,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/context-and-computer/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/context-and-computer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/context-and-computer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/context-and-computer/"/>
@@ -268,7 +282,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/coordinator/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/coordinator/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/coordinator/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/coordinator/"/>
@@ -324,7 +338,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/feedback/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/feedback/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/feedback/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/feedback/"/>
@@ -492,7 +506,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/memory/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/memory/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/memory/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/memory/"/>
@@ -520,7 +534,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/plan-usage/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/plan-usage/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/plan-usage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/plan-usage/"/>
@@ -562,7 +576,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/routines/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/routines/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/routines/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/routines/"/>
@@ -576,7 +590,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/security/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/security/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/security/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/security/"/>
@@ -618,7 +632,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/skills/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/skills/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/skills/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/skills/"/>
@@ -632,7 +646,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/start-links/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/start-links/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/start-links/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/start-links/"/>
@@ -674,7 +688,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/tidy-up/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/tidy-up/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/tidy-up/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/tidy-up/"/>
@@ -702,7 +716,7 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/updates/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/updates/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/updates/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/updates/"/>

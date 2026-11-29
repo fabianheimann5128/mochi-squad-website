@@ -422,3 +422,6 @@ html:not(.js) .loader, .no3d .loader { display: none; }
 @media (max-width: 600px) { .loader img { width: 124px; } }
 .dock > img { object-fit: contain; }
 .foot img { width: 30px; height: auto; vertical-align: -3px; }
+
+/* the smallest phones: Demo, Blog, Docs and the language still fit beside the logo */
+@media (max-width: 380px) { .nav { gap: 12px; } .nav-end { gap: 12px; } .nav-link { font-size: 13px; } .nav .brand img.lockup { height: 20px; } }

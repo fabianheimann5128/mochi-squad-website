@@ -266,10 +266,10 @@ def chrome_top(lang, alt_path):
 <a class="skip" href="#content">{d["skip"]}</a>
 <header class="dnav">
   <a class="brand" href="{t['home']}"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="dnav-docs dnav-demo" href="{d['demo']}">Demo</a>
   <a class="dnav-docs dnav-blog" href="{t['blog']}" aria-current="page">Blog</a>
   <a class="dnav-docs" href="{t['docs']}">{d["docs"]}</a>
   <button class="dsearch-open" type="button" aria-label="{d["search_open"]}">{D.ICON_SEARCH}<span>{d["search"]}</span><kbd>/</kbd></button>{switch}
-  <a class="btn btn-light btn-sm dnav-dl" href="{DMG}">{D.ICON_DL}<span>{d["download"]}</span></a>
 </header>
 <div class="dsearch" role="dialog" aria-modal="true" aria-label="{d["search_open"]}" hidden>
   <div class="dsearch-box">
@@ -287,7 +287,7 @@ def chrome_bottom(lang):
     return f"""
     <footer class="foot dfoot">
       <span><img src="/logo.svg" alt=""> mochi squad · {t['foot']}</span>
-      <span><a href="{t['home']}">{d["home_link"]}</a><a href="{t['blog']}">Blog</a><a href="{t['docs']}">{d["docs"]}</a><a href="{t['feed']}">RSS</a><a href="{REPO}">GitHub</a><a href="{t['legal_url']}">{t['legal']}</a><a href="{t['privacy_url']}">{t['privacy']}</a></span>
+      <span><a href="{t['home']}">{d["home_link"]}</a><a href="{d['demo']}">Demo</a><a href="{t['blog']}">Blog</a><a href="{t['docs']}">{d["docs"]}</a><a href="{t['feed']}">RSS</a><a href="{REPO}">GitHub</a><a href="{t['legal_url']}">{t['legal']}</a><a href="{t['privacy_url']}">{t['privacy']}</a></span>
     </footer>
   </main>
 </div>
@@ -638,6 +638,7 @@ def sitemap(posts):
         entries.append((de, lastmod_de, alts))
 
     pair("/", "/de/", git_date(ROOT / "index.html"), git_date(ROOT / "de" / "index.html"))
+    pair("/demo/", "/de/demo/", git_date(ROOT / "demo" / "index.html"), git_date(ROOT / "de" / "demo" / "index.html"))
     for p in posts["en"]:
         de = next(o for o in posts["de"] if o["slug"] == p["meta"]["translation"])
         pair(p["url"], de["url"], p["meta"]["updated"], de["meta"]["updated"])

@@ -29,20 +29,23 @@
 <meta name="twitter:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=cae9532167">
-<link rel="stylesheet" href="/docs.css?v=1b5281e656">
+<link rel="stylesheet" href="/styles.css?v=67edc15092">
+<link rel="stylesheet" href="/docs.css?v=36df358377">
 <script src="/docs.js?v=e7b47005ef" defer></script>
+<link rel="stylesheet" href="/blog.css?v=8bb5bcddbe">
+<script src="/mochi.js?v=8c09a9621c" defer></script>
+<script src="/blog.js?v=2a2e6cb091" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://mochi-squad.com/de/blog/autoren/fabian-heimann/#page","url":"https://mochi-squad.com/de/blog/autoren/fabian-heimann/","inLanguage":"de","name":"Fabian Heimann","mainEntity":{"@type":"Person","@id":"https://mochi-squad.com/blog/authors/fabian-heimann/#person","name":"Fabian Heimann","url":"https://mochi-squad.com/de/blog/autoren/fabian-heimann/","sameAs":["https://github.com/fabianheimann5128"],"description":"Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für KI-Agenten mit Claude Code und Codex auf dem Mac.","jobTitle":"entwickelt Mochi Squad","worksFor":{"@id":"https://mochi-squad.com/#org"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://mochi-squad.com/de/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://mochi-squad.com/de/blog/"},{"@type":"ListItem","position":3,"name":"Fabian Heimann"}]}]}</script>
 </head>
 <body class="docs-page blog-page">
 <a class="skip" href="#content">Zum Inhalt springen</a>
 <header class="dnav">
   <a class="brand" href="/de/"><img class="lockup" src="/logo-lockup.svg?v=e3dfe3199f" alt="Mochi Squad"></a>
+  <a class="dnav-docs dnav-demo" href="/de/demo/">Demo</a>
   <a class="dnav-docs dnav-blog" href="/de/blog/" aria-current="page">Blog</a>
   <a class="dnav-docs" href="/docs/de/">Doku</a>
   <button class="dsearch-open" type="button" aria-label="Doku durchsuchen"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Suchen</span><kbd>/</kbd></button>
   <a class="dnav-lang" href="/blog/authors/fabian-heimann/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
-  <a class="btn btn-light btn-sm dnav-dl" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg"><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Für Mac herunterladen</span></a>
 </header>
 <div class="dsearch" role="dialog" aria-modal="true" aria-label="Doku durchsuchen" hidden>
   <div class="dsearch-box">
@@ -55,17 +58,17 @@
   <main class="dmain" id="content">
     <article class="doc author-page">
       <nav class="crumbs" aria-label="Navigationspfad"><ol><li><a href="/de/">Start</a></li><li><a href="/de/blog/">Blog</a></li><li aria-current="page">Fabian Heimann</li></ol></nav>
-      <img class="author-avatar" src="/brand/logo-mochi.svg" alt="" width="72" height="55">
+      <i class="author-avatar" data-mochi="FFFFFF,none,shiny,glasses" aria-hidden="true"><img src="/brand/logo-mochi.svg" alt="" width="72" height="55"></i>
       <h1>Fabian Heimann</h1>
       <p class="lead">Entwickelt Mochi Squad.</p>
       <p>Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für den Mac, die das offizielle Claude Code und Codex als benannte Agenten mit deinem eigenen Abo startet. Der Quellcode ist öffentlich, unter der Lizenz Apache-2.0.</p>
       <p class="author-links"><a href="https://github.com/fabianheimann5128" rel="me noopener">GitHub: fabianheimann5128</a><a href="https://github.com/fabianheimann5128/mochi-squad">Mochi Squad auf GitHub</a></p>
       <h2 id="articles">Artikel</h2>
-      <ul class="post-cards"><li><a href="/de/blog/claude-code-ohne-terminal/"><b>Claude Code ohne Terminal nutzen: alle Wege im Vergleich</b><span>Claude Code ohne Terminal: Desktop-App, Cowork, Codex, Open-Source-Oberflächen und Mochi Squad im ehrlichen Vergleich, Stand November 2026.</span><small>9 Min. Lesezeit</small></a></li><li><a href="/de/blog/ki-agenten-kleine-unternehmen/"><b>KI-Agenten für kleine Unternehmen: 10 Aufgaben für heute</b><span>Zehn Aufgaben, die KI-Agenten im kleinen Unternehmen heute übernehmen: mit Beispiel-Auftrag, nötigen Rechten und dem, was ein Mensch prüfen sollte.</span><small>8 Min. Lesezeit</small></a></li><li><a href="/de/blog/ki-agenten-dsgvo/"><b>KI-Agenten und DSGVO: Checkliste für Claude und ChatGPT</b><span>KI-Agenten und DSGVO: wohin Daten bei lokalen Agenten mit Claude- oder ChatGPT-Abo fließen, was Anthropic und OpenAI zusagen und was du prüfen musst.</span><small>9 Min. Lesezeit</small></a></li></ul>
+      <ul class="post-cards pgrid"><li class="pcard" style="--m:#2A92FE"><a href="/de/blog/claude-code-ohne-terminal/"><i class="pcard-m" data-mochi="2A92FE,antenna,shiny,none" aria-hidden="true"></i><b>Claude Code ohne Terminal nutzen: alle Wege im Vergleich</b><span class="pcard-text">Claude Code ohne Terminal: Desktop-App, Cowork, Codex, Open-Source-Oberflächen und Mochi Squad im ehrlichen Vergleich, Stand November 2026.</span><small class="pcard-meta"><span>9 Min. Lesezeit</span><em>Weiterlesen <i aria-hidden="true">→</i></em></small></a></li><li class="pcard" style="--m:#FF781C"><a href="/de/blog/ki-agenten-kleine-unternehmen/"><i class="pcard-m" data-mochi="FF781C,cat,oval,blush" aria-hidden="true"></i><b>KI-Agenten für kleine Unternehmen: 10 Aufgaben für heute</b><span class="pcard-text">Zehn Aufgaben, die KI-Agenten im kleinen Unternehmen heute übernehmen: mit Beispiel-Auftrag, nötigen Rechten und dem, was ein Mensch prüfen sollte.</span><small class="pcard-meta"><span>8 Min. Lesezeit</span><em>Weiterlesen <i aria-hidden="true">→</i></em></small></a></li><li class="pcard" style="--m:#00C972"><a href="/de/blog/ki-agenten-dsgvo/"><i class="pcard-m" data-mochi="00C972,sprout,oval,glasses" aria-hidden="true"></i><b>KI-Agenten und DSGVO: Checkliste für Claude und ChatGPT</b><span class="pcard-text">KI-Agenten und DSGVO: wohin Daten bei lokalen Agenten mit Claude- oder ChatGPT-Abo fließen, was Anthropic und OpenAI zusagen und was du prüfen musst.</span><small class="pcard-meta"><span>9 Min. Lesezeit</span><em>Weiterlesen <i aria-hidden="true">→</i></em></small></a></li></ul>
     </article>
     <footer class="foot dfoot">
       <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Blog</span>
-      <span><a href="/de/">Startseite</a><a href="/de/blog/">Blog</a><a href="/docs/de/">Doku</a><a href="/de/blog/feed.xml">RSS</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
+      <span><a href="/de/">Startseite</a><a href="/de/demo/">Demo</a><a href="/de/blog/">Blog</a><a href="/docs/de/">Doku</a><a href="/de/blog/feed.xml">RSS</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>
 </div>

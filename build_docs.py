@@ -56,7 +56,7 @@ LANGS = {
         "version": "Docs for version", "home_link": "Home", "legal": "Legal notice", "privacy": "Privacy",
         "legal_url": "/impressum.html", "privacy_url": "/datenschutz.html", "og_alt": "The Mochi Squad logo: three round Mochis above the words mochi squad, on black",
         "switch": ("DE", "Deutsch"),
-        "blog": "/blog/", "from_blog": "From the blog",
+        "blog": "/blog/", "from_blog": "From the blog", "demo": "/demo/",
     },
     "de": {
         "src": SRC / "de", "out": OUT / "de", "base": "/docs/de/", "home": "/de/",
@@ -69,7 +69,7 @@ LANGS = {
         "version": "Doku für Version", "home_link": "Startseite", "legal": "Impressum", "privacy": "Datenschutz",
         "legal_url": "/de/impressum.html", "privacy_url": "/de/datenschutz.html", "og_alt": "Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz",
         "switch": ("EN", "English"),
-        "blog": "/de/blog/", "from_blog": "Aus dem Blog",
+        "blog": "/de/blog/", "from_blog": "Aus dem Blog", "demo": "/de/demo/",
     },
 }
 TRANSLATED = set()  # slugs with a German source, filled by main()
@@ -317,7 +317,8 @@ def sidebar(parts, pages, current):
         blocks.append(f'<div class="side-part"><p>{html.escape(part_title(part["title"]))}</p><ul>{links}</ul></div>')
     cur = ' aria-current="page"' if current == "index" else ""
     home = f'<a class="side-home" href="{L("base")}"{cur}>{L("overview")}</a>'
-    blog = f'<a class="side-blog" href="{L("blog")}">Blog</a>'  # only on phones, where the top bar has no room for it
+    blog = (f'<a class="side-blog" href="{L("demo")}">Demo</a>'  # only on phones, where the top bar has no room for them
+            f'<a class="side-blog" href="{L("blog")}">Blog</a>')
     return blog + home + "".join(blocks)
 
 
@@ -391,10 +392,10 @@ def page_html(slug, page, parts, pages, order):
 <a class="skip" href="#content">{L("skip")}</a>
 <header class="dnav">
   <a class="brand" href="{home}"><img class="lockup" src="/logo-lockup.svg" alt="Mochi Squad"></a>
+  <a class="dnav-docs dnav-demo" href="{L("demo")}">Demo</a>
   <a class="dnav-docs dnav-blog" href="{L("blog")}">Blog</a>
-  <a class="dnav-docs" href="{base}">{L("docs")}</a>
+  <a class="dnav-docs" href="{base}" aria-current="page">{L("docs")}</a>
   <button class="dsearch-open" type="button" aria-label="{L("search_open")}">{ICON_SEARCH}<span>{L("search")}</span><kbd>/</kbd></button>{switch}
-  <a class="btn btn-light btn-sm dnav-dl" href="{DMG}">{ICON_DL}<span>{L("download")}</span></a>
   <button class="dmenu" type="button" aria-label="{L("menu")}" aria-expanded="false" aria-controls="side"><i></i><i></i></button>
 </header>
 <div class="dsearch" role="dialog" aria-modal="true" aria-label="{L("search_open")}" hidden>
@@ -417,7 +418,7 @@ def page_html(slug, page, parts, pages, order):
     <nav class="pager" aria-label="{L("pager")}">{pager(prev_slug, L("prev"), "prev")}{pager(next_slug, L("next"), "next")}</nav>
     <footer class="foot dfoot">
       <span><img src="/logo.svg" alt=""> mochi squad · {L("version")} {html.escape(meta['app'])}</span>
-      <span><a href="{home}">{L("home_link")}</a><a href="{L("blog")}">Blog</a><a href="{base}">{L("docs")}</a><a href="{REPO}">GitHub</a><a href="{L("legal_url")}">{L("legal")}</a><a href="{L("privacy_url")}">{L("privacy")}</a></span>
+      <span><a href="{home}">{L("home_link")}</a><a href="{L("demo")}">Demo</a><a href="{L("blog")}">Blog</a><a href="{base}">{L("docs")}</a><a href="{REPO}">GitHub</a><a href="{L("legal_url")}">{L("legal")}</a><a href="{L("privacy_url")}">{L("privacy")}</a></span>
     </footer>
   </main>
   {toc_html}

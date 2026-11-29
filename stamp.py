@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 # Scripts and styles, and the images every page shows in its chrome (logo, lockup, icon), so a phone never keeps an old logo.
-ASSETS = ["styles.css", "app.js", "mochi.js", "docs.css", "docs.js", "blog.css", "blog.js", "logo.svg", "logo-lockup.svg", "app-icon.png", "favicon.svg"]
+ASSETS = ["styles.css", "app.js", "mochi.js", "docs.css", "docs.js", "demo/demo.css", "demo/demo.js", "blog.css", "blog.js", "logo.svg", "logo-lockup.svg", "app-icon.png", "favicon.svg"]
 
 
 def version(name):
@@ -17,7 +17,8 @@ def version(name):
 
 
 pages = (list(ROOT.glob("*.html")) + list((ROOT / "de").glob("*.html")) + list((ROOT / "docs").rglob("*.html"))
-         + list((ROOT / "blog").rglob("*.html")) + list((ROOT / "de" / "blog").rglob("*.html")))
+         + list((ROOT / "blog").rglob("*.html")) + list((ROOT / "de" / "blog").rglob("*.html"))
+         + list((ROOT / "demo").rglob("*.html")) + list((ROOT / "de" / "demo").rglob("*.html")))
 for page in pages:
     text = page.read_text()
     for name in ASSETS:

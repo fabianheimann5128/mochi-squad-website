@@ -230,3 +230,22 @@ kbd { font: 500 11.5px var(--mono); padding: 2px 6px; border-radius: 6px; border
 }
 @media (max-width: 359px) { .blog-page .dsearch-open { display: none; } }
 .blog-page .doc h1 { font-size: clamp(34px, 4.6vw, 56px); line-height: 1.03; letter-spacing: -.045em; }
+
+/* Demo, Blog and Docs side by side in the top bar: only the first gets the dividing line */
+.dnav-docs + .dnav-docs { border-left: 0; padding-left: 0; }
+.demo-page .dnav-lang { margin-left: auto; }
+@media (max-width: 460px) {
+  .demo-page .dnav-docs, .blog-page .dnav-docs { display: inline; letter-spacing: .03em; font-size: 12px; }
+  .demo-page .dnav, .blog-page .dnav { gap: 9px; }
+  .demo-page .dnav .brand img.lockup, .blog-page .dnav .brand img.lockup { height: 20px; }
+}
+@media (max-width: 340px) {
+  .demo-page .dnav .brand img.lockup, .blog-page .dnav .brand img.lockup { height: 18px; }
+  .demo-page .dnav, .blog-page .dnav { gap: 8px; }
+}
+.dnav .brand, .dsearch-open, .dmenu, .dnav-lang { flex: none; }
+/* the docs keep Demo and Blog in their menu until the bar has room for them */
+@media (max-width: 560px) {
+  .docs-page:not(.blog-page):not(.demo-page) .dnav-docs { display: none; }
+  .side .side-blog { display: block; }
+}

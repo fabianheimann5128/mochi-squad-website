@@ -6,7 +6,6 @@
   const DE = document.documentElement.lang === "de";
   const tr = (en, de) => (DE ? de : en);
   const DMG = "https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg";
-  const FIRST = DE ? "/docs/de/first-agent/" : "/docs/first-agent/";
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const phone = () => document.documentElement.classList.contains("stacked");
 
@@ -169,8 +168,8 @@
   const reply = (id, text) => {
     const snip = text.length > 60 ? text.slice(0, 57).trim() + "…" : text;
     return LEAD[id] + " " + tr(
-      `But this is an interactive demo with sample data, so I can't really start on “${snip}” here.\n\nIn Mochi Squad on your Mac I would, on your own Claude or ChatGPT plan. [Download it for free](${DMG}) and [create your first agent](${FIRST}) in two minutes.`,
-      `Aber das hier ist eine interaktive Demo mit Beispieldaten, darum kann ich mit „${snip}“ nicht wirklich loslegen.\n\nIn Mochi Squad auf deinem Mac schon, mit deinem eigenen Claude- oder ChatGPT-Abo. [Lade es kostenlos herunter](${DMG}) und [leg deinen ersten Agenten an](${FIRST}), das dauert zwei Minuten.`);
+      `But this is an interactive demo with sample data, so I can't really start on “${snip}” here.\n\nIn Mochi Squad on your Mac I would, on your own Claude or ChatGPT plan. [Download it for free](${DMG}): it is set up in two minutes.`,
+      `Aber das hier ist eine interaktive Demo mit Beispieldaten, darum kann ich mit „${snip}“ nicht wirklich loslegen.\n\nIn Mochi Squad auf deinem Mac schon, mit deinem eigenen Claude- oder ChatGPT-Abo. [Lade es kostenlos herunter](${DMG}), das dauert zwei Minuten.`);
   };
   const SUGGEST = [tr("What can you do for me?", "Was kannst du für mich tun?"), tr("Summarise this week in three points.", "Fass diese Woche in drei Punkten zusammen."), tr("Turn this into a routine every Monday.", "Mach daraus eine Routine für jeden Montag.")];
 

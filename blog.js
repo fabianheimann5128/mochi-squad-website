@@ -94,7 +94,7 @@
   peek.style.setProperty("--m", getComputedStyle(article).getPropertyValue("--m"));
   // its eyes are driven here (the Mochi leans a little, so the pointer direction is turned with it)
   const svg = draw(mascot).replace('class="mochi-eyes"', 'class="peek-eyes"');
-  peek.innerHTML = `<div class="peek-in"><div class="peek-tilt"><div class="peek-squish">${svg}</div></div><i class="peek-shelf"></i><i class="peek-hand l"></i><i class="peek-hand r"></i><span class="peek-z"><b>z</b><b>z</b><b>z</b></span></div>`;
+  peek.innerHTML = `<div class="peek-in"><div class="peek-body"><div class="peek-tilt"><div class="peek-squish">${svg}</div></div></div><i class="peek-shelf"></i><i class="peek-hand l"></i><i class="peek-hand r"></i><span class="peek-z"><b>z</b><b>z</b><b>z</b></span></div>`;
   document.body.append(peek);
   const eyes = $(".peek-eyes", peek);
   const ANGLE = 7 * Math.PI / 180; // matches .peek-tilt in blog.css

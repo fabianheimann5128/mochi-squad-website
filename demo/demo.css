@@ -269,7 +269,7 @@
 .when .t svg.i { color: var(--d-dim); font-size: 14px; }
 .when .t .grow { flex: 1; }
 .days { display: flex; gap: 4px; }
-.days button { flex: 1; height: 26px; border-radius: 99px; font-size: 11.5px; background: var(--d-selected); color: var(--d-dim); }
+.days button { flex: 1; display: inline-flex; align-items: center; justify-content: center; padding: 0; text-align: center; height: 26px; border-radius: 99px; font-size: 11.5px; background: var(--d-selected); color: var(--d-dim); }
 .days button[aria-pressed="true"] { background: var(--d-primary); color: var(--d-on-primary); font-weight: 600; }
 .runs h4 { font-size: 15px; font-weight: 600; margin: 10px 0 0; letter-spacing: 0; }
 .run { padding: 6px 0; border-bottom: 1px solid var(--d-rule); }

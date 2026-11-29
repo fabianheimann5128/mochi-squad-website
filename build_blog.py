@@ -55,7 +55,7 @@ T = {
         "index_title": "Blog", "blog_name": "Mochi Squad Blog",
         "index_desc": "Articles on working with AI agents on the Mac: comparisons, jobs for a small business and data protection, from the maker of Mochi Squad.",
         "articles": "Articles", "repo": "Mochi Squad on GitHub",
-        "read": "Read", "hero_line": "Working with AI agents, explained.",
+        "read": "Read", "hero_h1": ("Working with AI agents,", "explained."),
         "author_desc": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app for AI agents with Claude Code and Codex.",
         "author_text": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app that runs the official Claude Code and Codex as named agents on your own plan. The source code is public under the Apache-2.0 licence.",
         "foot": "Blog", "switch": ("DE", "Deutsch"), "legal": "Legal notice", "privacy": "Privacy",
@@ -80,7 +80,7 @@ T = {
         "index_title": "Blog", "blog_name": "Mochi Squad Blog",
         "index_desc": "Artikel über die Arbeit mit KI-Agenten auf dem Mac: Vergleiche, Aufgaben im kleinen Unternehmen und Datenschutz, vom Entwickler von Mochi Squad.",
         "articles": "Artikel", "repo": "Mochi Squad auf GitHub",
-        "read": "Weiterlesen", "hero_line": "Arbeiten mit KI-Agenten, erklärt.",
+        "read": "Weiterlesen", "hero_h1": ("Arbeiten mit KI-Agenten,", "erklärt."),
         "author_desc": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für KI-Agenten mit Claude Code und Codex auf dem Mac.",
         "author_text": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für den Mac, die das offizielle Claude Code und Codex als benannte Agenten mit deinem eigenen Abo startet. Der Quellcode ist öffentlich, unter der Lizenz Apache-2.0.",
         "foot": "Blog", "switch": ("EN", "English"), "legal": "Impressum", "privacy": "Datenschutz",
@@ -480,9 +480,8 @@ def index_page(lang, posts):
     <article class="doc blog-index">
       {crumbs(lang, items)}
       <header class="blog-hero">
-        <p class="kicker">{t['blog_name']}</p>
-        <h1>{t['index_title']}</h1>
-        <p class="blog-hero-line">{t['hero_line']}</p>
+        <p class="kicker">{t['index_title']}</p>
+        <h1 class="big"><span>{t['hero_h1'][0]}</span> <span class="soft">{t['hero_h1'][1]}</span></h1>
         <p class="lead">{t['index_desc']}</p>
         <div class="hero-peek" data-mochi="FFFFFF,none,shiny,none" aria-hidden="true"></div>
       </header>

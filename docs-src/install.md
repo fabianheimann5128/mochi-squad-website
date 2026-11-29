@@ -25,6 +25,16 @@ The disk image is signed with the maintainer's Developer ID and notarized by App
 > [!NOTE]
 > The download is version **0.2.0**. These docs describe **0.2.1**, which you get today by building from source (below); it comes as the next download. Features still in development are listed under [In development](in-development.md).
 
+## Check the download
+
+macOS checks the signature when you open the app. To check it yourself, run this in Terminal after copying the app to Applications:
+
+```bash
+spctl --assess --verbose "/Applications/Mochi Squad.app"
+```
+
+It should say *accepted* and *source=Notarized Developer ID*. The [releases page](https://github.com/fabianheimann5128/mochi-squad/releases) lists a SHA-256 checksum for every file, and the app is built from the public source code.
+
 Next: [First launch](first-launch.md).
 
 ## Build it from source instead

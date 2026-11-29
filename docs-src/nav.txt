@@ -36,6 +36,7 @@ files
 
 # Help
 faq
+pricing
 work-and-license
 compare
 compare-openbot

@@ -33,7 +33,7 @@ To be fair about it:
 - **Free for work, for good.** See [Using Mochi Squad at work](work-and-license.md).
 - **Safe by default.** New agents start in the sandbox of Claude Code or Codex. Full access is a choice you make per agent. See [Access levels](access-levels.md).
 - **Light.** A native Mac app instead of a browser engine.
-- **Confirmed delivery** (iPhone app, [in development](in-development.md#mochi-on-your-iphone)). The Mac confirms each message from your phone and keeps it until it is handled. Without a confirmation the phone sends again for up to 30 minutes, then marks the message as not delivered so you can send it again.
+- **Confirmed delivery** (iPhone app, [in development](in-development.md#mochi-on-your-iphone)). The Mac confirms each message from your phone only once it is saved on its disk, and keeps it until it is handled; "Read" appears only when the coordinator's history holds the message. Without a confirmation the phone sends again for up to 30 minutes, then marks the message as not delivered so you can send it again.
 
 ## Moving over
 

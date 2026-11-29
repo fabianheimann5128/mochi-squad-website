@@ -13,7 +13,7 @@ Noch in keinem Download enthalten, sondern auf dem Branch `iphone-app`. Mehr daz
 - **Gruppen im Squad.** Die Mitglieder wissen, woran die anderen zuletzt gearbeitet haben, und `@group` im Squad-Chat erreicht alle.
 - **Archiv.** Archivierte Agenten und ihre Routinen ruhen, bis du sie zurückholst.
 - **Mochi Memory in Obsidian.** „Mit Obsidian verbinden“ findet deinen Obsidian-Notizordner (Vault), und ein Schalter lässt Agenten deine anderen Notizen lesen, nur lesen.
-- **Weiterarbeiten, wenn ein Abo aufgebraucht ist.** Ein Agent am Limit kann mit einem anderen Abo von dir weitermachen, nach Rückfrage oder von selbst; [was dabei wohin geht](in-development.md#go-on-when-a-plan-is-used-up).
+- **Weiterarbeiten, wenn ein Abo aufgebraucht ist.** Ein Agent am Limit kann mit einem anderen Abo von dir weitermachen, das dann den Chat im Wortlaut bekommt, auch beim anderen Anbieter. Von selbst wechselt er nur innerhalb desselben Programms; ein Wechsel zum anderen Programm wird immer vorher gefragt; [was dabei wohin geht](in-development.md#go-on-when-a-plan-is-used-up).
 - **Vollzugriff ohne Startfragen.** Start- und Freigabefragen übernimmt die App. Vor kostenpflichtigen Aktionen soll der Agent dich fragen. Echte Auswahlfragen bleiben bei dir. Der Koordinator kann Vollzugriff anfragen, und du bestätigst.
 - **Codex-Modelle direkt nach der Anmeldung**, mehrere Claude-Abos, Mochi schaut nach deinen Squads, Agenten aus dem Chat anlegen und überall das Wort *Squad*.
 

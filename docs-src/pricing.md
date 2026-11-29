@@ -33,7 +33,7 @@ Already on your company's Team, Business or Enterprise plan? Then you need no ex
 - The gauge in the app shows how much of each plan is used and warns you at 80 % and 95 %. See [Plan usage](plan-usage.md).
 
 > [!NOTE]
-> The next version can hand a chat to another of your plans when one is used up, also to the other provider. What that sends where is explained under [In development](in-development.md#go-on-when-a-plan-is-used-up).
+> The next version can hand a chat to another of your plans when one is used up, also to the other provider after you agree. What that sends where is explained under [In development](in-development.md#go-on-when-a-plan-is-used-up).
 
 ## How much do I need?
 

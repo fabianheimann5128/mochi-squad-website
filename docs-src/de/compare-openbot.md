@@ -33,7 +33,7 @@ Der Fairness halber:
 - **Dauerhaft kostenlos, auch für die Arbeit.** Mehr dazu unter [Mochi Squad bei der Arbeit](work-and-license.md).
 - **Von Haus aus abgesichert.** Neue Agenten starten in der Sandbox von Claude Code oder Codex, und über Vollzugriff entscheidest du für jeden Agenten einzeln. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 - **Schlank.** Mochi Squad ist eine native Mac-App und bringt keine eigene Browser-Engine mit.
-- **Bestätigte Zustellung** (iPhone-App, [in Entwicklung](in-development.md#mochi-on-your-iphone)). Der Mac bestätigt jede Nachricht von deinem Handy und hebt sie auf, bis sie erledigt ist. Kommt keine Bestätigung, schickt das Handy sie bis zu 30 Minuten lang erneut und zeigt sie danach als nicht zugestellt an, damit du sie noch einmal senden kannst.
+- **Bestätigte Zustellung** (iPhone-App, [in Entwicklung](in-development.md#mochi-on-your-iphone)). Der Mac bestätigt jede Nachricht von deinem Handy erst, wenn sie auf seiner Festplatte gespeichert ist, und hebt sie auf, bis sie erledigt ist; „Gelesen“ erscheint erst, wenn der Verlauf des Koordinators die Nachricht enthält. Kommt keine Bestätigung, schickt das Handy sie bis zu 30 Minuten lang erneut und zeigt sie danach als nicht zugestellt an, damit du sie noch einmal senden kannst.
 
 ## Umsteigen {#moving-over}
 

@@ -33,7 +33,7 @@ Hast du schon ein Team-, Business- oder Enterprise-Abo deiner Firma? Dann brauch
 - In der App siehst du, wie viel von jedem Abo schon verbraucht ist, und bei 80 % und 95 % bekommst du eine Warnung. Mehr dazu unter [Abo-Verbrauch](plan-usage.md).
 
 > [!NOTE]
-> In der nächsten Version kann ein Chat an ein anderes deiner Abos übergehen, wenn eins aufgebraucht ist, auch zum jeweils anderen Anbieter. Was dabei wohin geht, steht unter [In Entwicklung](in-development.md#go-on-when-a-plan-is-used-up).
+> In der nächsten Version kann ein Chat an ein anderes deiner Abos übergehen, wenn eins aufgebraucht ist, nach deiner Zustimmung auch zum jeweils anderen Anbieter. Was dabei wohin geht, steht unter [In Entwicklung](in-development.md#go-on-when-a-plan-is-used-up).
 
 ## Wie viel brauche ich? {#how-much-do-i-need}
 

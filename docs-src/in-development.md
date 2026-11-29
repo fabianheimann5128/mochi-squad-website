@@ -30,9 +30,12 @@ A copy you built yourself does not update itself.
 Pair the iPhone app with your Mac through a QR code. Write or talk to your coordinator, answer your agents' questions, save a task as a routine and see your squad in a widget and a Live Activity.
 
 - **Hold to talk** like a voice message: let go to send, slide left to cancel, slide up to keep talking hands-free.
-- **Delivered and read.** Under your messages you see when the Mac got them and when your coordinator took them up, only when that really happened.
-- **Confirmed delivery.** The Mac confirms every message it accepts from the phone and keeps it until it is handled. Without that confirmation the phone sends the message again by itself for up to 30 minutes; after that it shows it as not delivered, and you can send it again. A message always goes to the squad it was written for; if that squad is no longer open on the Mac, the phone asks you to send it again or discard it.
+- **Delivered** means the Mac has saved the message on its disk. It confirms only after that and keeps the message until it is handled. Without that confirmation the phone sends the message again by itself for up to 30 minutes; after that it shows it as not delivered, and you can send it again.
+- **Read** means the history of your coordinator's program holds exactly this message (for a keyword such as `#report`: the routine has started). Without that proof the message stays *Delivered*.
+- **Not passed on · again** means the Mac has the message but could not hand it on, for example because no session took it, the routine did not start, or it was too old after a restart of the Mac. *Again* sends it as a new message. A message once handed to a program is never handed on a second time by itself, also not after a restart.
+- **The right squad.** After pairing, the phone sends nothing until it knows the Mac's squad. A message always goes to the squad it was written for; if that squad is no longer open on the Mac, the phone asks you to send it again or discard it.
 - **Decide only on what you can read.** The phone offers "Allow" or "Do it" only when the whole question or task reached it. Long texts open with "Show all".
+- **Not on the lock screen:** a question about a folder shows the full path in the notification, and you decide it in the app. A question whose start is not visible on the Mac's screen is answered on the Mac only.
 
 ### Trying the iPhone app
 
@@ -95,12 +98,14 @@ Your coordinator can ask for full access when it creates an agent for you. The a
 When an agent's plan reaches its limit, it can continue with another plan of yours instead of stopping:
 
 - **Which plan:** first another plan of the same program (the agent keeps its model), then the other program, Claude or ChatGPT. Only plans that are signed in and, by their last known usage, below 95 %.
-- **The chat goes on.** The plan that takes over summarises the conversation, and the agent carries on with the open task. Its own settings stay as they are.
-- **What the other plan gets.** To write the summary, the plan that takes over receives the recent conversation, up to 60,000 characters of it. If that plan belongs to the other provider, the text goes to OpenAI instead of Anthropic or the other way round, under the account of that plan, which may be a private one. The summary is at most 6,000 characters; the old chat stays readable on your Mac.
-- **Back on its own.** Once its own plan starts over, the agent switches back, when it is not in the middle of an answer. Until then the chat says which plan it is working with, with **Back now** beside it.
-- **Your choice.** In Settings, under the plans: **Ask me** (the default, with a card in the chat), **Switch on its own** (switches without a click, also to the other provider), or **Wait** (the agent pauses until its own plan starts over, and nothing goes to another plan). For confidential work, or when company and private plans are signed in side by side, choose **Wait** or **Ask me**.
+- **The chat goes on** with the open task; the agent's own settings stay as they are.
+- **Your content goes to the other plan.** To write the summary, the plan that takes over receives the newest part of the conversation word for word, up to about 60,000 characters, once, when the switch happens. If that plan belongs to the other provider, your content goes to OpenAI instead of Anthropic or the other way round, under the account of that plan, which may be a private one. The summary is at most 6,000 characters (a chat too short to summarise goes over as it is); the old chat stays readable on your Mac, but what the summary left out is no longer in the agent's context.
+- **The card says so.** Before a switch that is asked, a card in the chat names the plan, its company and the model, and says that the chat goes there word for word.
+- **Your choice.** In Settings, under the plans: **Ask me** (the default), **Switch on its own** or **Wait** (the agent pauses until its own plan starts over, and nothing goes to another plan). **Switch on its own** switches without a click only to another plan of the same program, and only when that program's usage numbers confirm the limit. A switch to the other program, and so to another company, is always asked first. The box "From now on … without asking" appears only for a switch within one program and applies to all squads. For confidential work, or when company and private plans are signed in side by side, choose **Wait** or **Ask me**.
+- **Back on its own.** Once its own plan starts over, the agent switches back the same way, when it is not in the middle of an answer: the chat it wrote meanwhile goes to its own plan to be summarised. Until then the chat says which plan it is working with, with **Back now** beside it. An agent you stopped comes back without any run; its next start is on its own plan with a new chat.
+- **Removed plans.** Removing a plan ends every switch to it; the agent never falls back to your main sign-in silently.
 
-Routines do not switch yet, and the question appears on the Mac only.
+Routines always stay on the agent's own plan, so nothing unattended goes to another plan. Passing knowledge to a colleague is summarised with the plan that wrote the chat. The question appears on the Mac only.
 
 ## Also new
 

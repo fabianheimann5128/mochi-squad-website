@@ -13,7 +13,7 @@ Not in a download yet; on the branch `iphone-app`. Details: [In development](in-
 - **Groups inside a squad.** Members know what the others worked on last; `@group` in the squad chat reaches all of them.
 - **Archive.** Archived agents and their routines rest until you bring them back.
 - **Mochi Memory in Obsidian.** Connect finds your vault; a switch lets agents read your other notes, read only.
-- **Go on when a plan is used up.** An agent at its limit can continue on another plan of yours, after asking or on its own; [what that sends where](in-development.md#go-on-when-a-plan-is-used-up).
+- **Go on when a plan is used up.** An agent at its limit can continue on another plan of yours, which then gets the chat word for word, also at the other provider. On its own it switches only within the same program; a switch to the other program is always asked first; [what that sends where](in-development.md#go-on-when-a-plan-is-used-up).
 - **Full access without start-up questions.** The app answers the clients' start-up and permission questions; real choices stay with you, and the agent is told to ask before anything that costs money. The coordinator can ask for full access; you confirm.
 - **Codex models right after sign-in**, several Claude plans, Mochi looking after your squads, agents created from the chat, and the word *squad* everywhere.
 

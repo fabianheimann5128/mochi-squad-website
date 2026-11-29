@@ -11,7 +11,7 @@ app: 0.2.1
 - **Messenger**, falls du sie verbindest: Was du dort schreibst und was dein Squad dort antwortet, läuft über Telegram oder WhatsApp.
 
 > [!NOTE]
-> Die nächste Version bringt zwei weitere Wege, beide unter [In Entwicklung](in-development.md) beschrieben: Die iPhone-App erreicht den Mac im eigenen Netz und sonst über deine private iCloud, Ende-zu-Ende-verschlüsselt. Und wenn ein Abo aufgebraucht ist, kann ein Chat mit einem anderen deiner Abos weitergehen, das dann den jüngsten Teil des Gesprächs bekommt, auch beim anderen Anbieter.
+> Die nächste Version bringt zwei weitere Wege, beide unter [In Entwicklung](in-development.md) beschrieben: Die iPhone-App erreicht den Mac im eigenen Netz und sonst über deine private iCloud, Ende-zu-Ende-verschlüsselt. Und wenn ein Abo aufgebraucht ist, kann ein Chat mit einem anderen deiner Abos weitergehen, das dann den jüngsten Teil des Gesprächs im Wortlaut bekommt, auch beim anderen Anbieter; ein Wechsel zum anderen Anbieter wird immer vorher gefragt.
 
 ## Wo was gespeichert ist {#where-it-is-stored}
 

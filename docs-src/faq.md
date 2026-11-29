@@ -6,7 +6,11 @@ app: 0.2.1
 
 ## Does Mochi Squad cost anything?
 
-No. The app is free and open source under the Apache License 2.0. You need a Claude or ChatGPT plan for the agents to run on.
+No. The app is free and open source under the Apache License 2.0, at work and in companies too, with no per-seat fee. You need a Claude or ChatGPT plan for the agents to run on.
+
+## Can I use it at work?
+
+Yes, for free, as an employee, a freelancer or a company. See [Using Mochi Squad at work](work-and-license.md).
 
 ## Do I need an API key?
 

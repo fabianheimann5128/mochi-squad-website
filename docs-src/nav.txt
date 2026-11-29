@@ -36,6 +36,12 @@ files
 
 # Help
 faq
+work-and-license
+compare
+compare-openbot
+compare-grok-bot
+compare-muse
+compare-openclaw
 in-development
 troubleshooting
 subscriptions

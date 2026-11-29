@@ -8,7 +8,7 @@
   const DMG = "https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg";
   const FIRST = DE ? "/docs/de/first-agent/" : "/docs/first-agent/";
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const phone = () => matchMedia("(max-width: 799px)").matches;
+  const phone = () => matchMedia("(max-width: 899px)").matches;
 
   // ---------- icons (drawn after the SF Symbols the app uses) ----------
   const P = {
@@ -175,7 +175,7 @@
   const SUGGEST = [tr("What can you do for me?", "Was kannst du für mich tun?"), tr("Summarise this week in three points.", "Fass diese Woche in drei Punkten zusammen."), tr("Turn this into a routine every Monday.", "Mach daraus eine Routine für jeden Montag.")];
 
   // ---------- state ----------
-  const S = { sel: "mira", panel: !matchMedia("(max-width: 1240px)").matches, tab: "computer", folded: {}, archive: false, searching: false, query: "",
+  const S = { sel: "mira", panel: !matchMedia("(max-width: 899px)").matches, tab: "computer", folded: {}, archive: false, searching: false, query: "",
     listHidden: false, console: false, inChat: false, drafts: {}, routineSel: {}, routineDraft: {}, restartNote: {}, settings: { name: "Alex", coord: "Mochi", awake: true, wake: true, pulse: true, lang: DE ? "de" : "en" } };
   const started = Date.now();
 
@@ -428,6 +428,7 @@
         groups.map((g) => `<button type="button" class="dchip press" data-mention="${esc(g)}">@${esc(g)}<small>${tr("Group", "Gruppe")}</small></button>`).join("") +
         `<button type="button" class="dchip press" data-mention="${tr("all", "alle")}">@${tr("all", "alle")}</button>`;
     }
+    chips.classList.remove("at-end"); chips.scrollLeft = 0;
     sizeArea();
   }
   function sizeArea() {
@@ -456,10 +457,10 @@
       <div class="fact"><span>${tr("Provider", "Anbieter")}</span><span>${providerTitle(a.provider)}</span></div>
       <div class="fact"><span>${tr("Model", "Modell")}</span><select class="sel" data-field="model" aria-label="${tr("Model", "Modell")}">${opt(models, a.model)}</select></div>
       <div class="fact"><span>${tr("Access", "Zugriff")}</span><select class="sel" data-field="access" aria-label="${tr("Access", "Zugriff")}">${opt(ACCESS, a.access)}</select></div>
-      ${a.access === "full" ? `<p class="note warn">${tr("No sandbox and no confirmations: the agent can read, change and delete every file and app on this Mac. Only for agents you trust completely.", "Ohne Sandbox und ohne Rückfragen: Der Agent kann alle Dateien und Programme dieses Macs lesen, ändern und löschen. Nur für Agenten, denen du voll vertraust.")}</p>` : ""}
+      ${a.access === "full" ? `<p class="dnote warn">${tr("No sandbox and no confirmations: the agent can read, change and delete every file and app on this Mac. Only for agents you trust completely.", "Ohne Sandbox und ohne Rückfragen: Der Agent kann alle Dateien und Programme dieses Macs lesen, ändern und löschen. Nur für Agenten, denen du voll vertraust.")}</p>` : ""}
       <div class="fact"><span>${tr("Operate computer", "Computer bedienen")}</span><input type="checkbox" role="switch" class="switch" data-field="computer" aria-label="${tr("Operate computer", "Computer bedienen")}"${a.computer ? " checked" : ""}></div>
-      ${a.computer ? `<p class="note">${a.provider === "claude" ? tr("Takes over screen, mouse and keyboard in any app, and controls Chrome through the Claude extension.", "Übernimmt Bildschirm, Maus und Tastatur in jedem Programm und steuert Chrome über die Claude-Erweiterung.") : tr("Takes over screen, apps and browser through Codex's computer control.", "Übernimmt Bildschirm, Programme und Browser über die Computersteuerung von Codex.")}</p>` : ""}
-      ${live && S.restartNote[a.id] ? `<p class="note">${tr("The running session still works with the old settings.", "Die laufende Sitzung arbeitet noch mit den alten Einstellungen.")}${a.provider === "codex" ? tr(" Codex starts a new chat on restart.", " Codex beginnt beim Neustart einen neuen Chat.") : ""}</p><div><button type="button" class="pillb press" data-act="restart">${tr("Restart session", "Sitzung neu starten")}</button></div>` : ""}
+      ${a.computer ? `<p class="dnote">${a.provider === "claude" ? tr("Takes over screen, mouse and keyboard in any app, and controls Chrome through the Claude extension.", "Übernimmt Bildschirm, Maus und Tastatur in jedem Programm und steuert Chrome über die Claude-Erweiterung.") : tr("Takes over screen, apps and browser through Codex's computer control.", "Übernimmt Bildschirm, Programme und Browser über die Computersteuerung von Codex.")}</p>` : ""}
+      ${live && S.restartNote[a.id] ? `<p class="dnote">${tr("The running session still works with the old settings.", "Die laufende Sitzung arbeitet noch mit den alten Einstellungen.")}${a.provider === "codex" ? tr(" Codex starts a new chat on restart.", " Codex beginnt beim Neustart einen neuen Chat.") : ""}</p><div><button type="button" class="pillb press" data-act="restart">${tr("Restart session", "Sitzung neu starten")}</button></div>` : ""}
       ${live ? `<div class="fact"><span>${tr("Running for", "Läuft seit")}</span><span class="since" data-since="${a.since}">${clock(a.since + Math.floor((Date.now() - started) / 1000))}</span></div>` : ""}
     </div>`;
   }
@@ -510,11 +511,11 @@
         html += `<div class="t">${ic("clock")}<span>${tr("Every", "Alle")}</span><select class="sel" data-rf="every" aria-label="${tr("Every", "Alle")}">${[1, 2, 3, 4, 6, 12].map((h) => `<option value="${h}"${h === (v.every || 4) ? " selected" : ""}>${h === 1 ? tr("hour", "Stunde") : tr(`${h} hours`, `${h} Stunden`)}</option>`).join("")}</select><span class="grow"></span></div>`;
       } else if (v.kind === "folder") {
         html += `<div class="t">${ic("folder")}<span style="font-weight:400;font-size:13px">${esc(v.folder ? "~/" + SQUAD + "/" + v.folder : tr("No folder chosen", "Kein Ordner gewählt"))}</span><span class="grow"></span><button type="button" class="pillb press" data-act="r-folder">${v.folder ? tr("Change", "Ändern") : tr("Choose …", "Wählen …")}</button></div>
-          <p class="note">${tr("macOS starts the routine as soon as something in the folder changes, at most every two minutes.", "macOS startet die Routine, sobald sich im Ordner etwas ändert, höchstens alle zwei Minuten.")}</p>`;
+          <p class="dnote">${tr("macOS starts the routine as soon as something in the folder changes, at most every two minutes.", "macOS startet die Routine, sobald sich im Ordner etwas ändert, höchstens alle zwei Minuten.")}</p>`;
       } else if (v.kind === "keyword") {
-        html += `<div class="t">${ic("hash")}<span style="font-weight:400;font-size:13px">${tr("#report", "#bericht")}</span></div><p class="note">${tr("Write “#report …” to your coordinator on Telegram or WhatsApp. The routine starts, and the rest of your message goes along as part of the task. Works while Mochi Squad is open.", "Schreib „#bericht …“ per Telegram oder WhatsApp an deinen Koordinator. Die Routine startet, und der Rest deiner Nachricht geht als Teil des Auftrags mit. Funktioniert, solange Mochi Squad offen ist.")}</p>`;
+        html += `<div class="t">${ic("hash")}<span style="font-weight:400;font-size:13px">${tr("#report", "#bericht")}</span></div><p class="dnote">${tr("Write “#report …” to your coordinator on Telegram or WhatsApp. The routine starts, and the rest of your message goes along as part of the task. Works while Mochi Squad is open.", "Schreib „#bericht …“ per Telegram oder WhatsApp an deinen Koordinator. Die Routine startet, und der Rest deiner Nachricht geht als Teil des Auftrags mit. Funktioniert, solange Mochi Squad offen ist.")}</p>`;
       } else {
-        html += `<div class="t">${ic("link")}<span style="font:11.5px var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">mochisquad://run?routine=${r.id}&amp;key=…</span></div><p class="note">${tr("Open this link from Shortcuts, Raycast, a Stream Deck or a script to start the routine. Mochi Squad opens if it is closed.", "Öffne diesen Link aus Kurzbefehlen, Raycast, einem Stream Deck oder einem Skript, um die Routine zu starten. Mochi Squad öffnet sich, wenn es zu ist.")}</p>`;
+        html += `<div class="t">${ic("link")}<span style="font:11.5px var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">mochisquad://run?routine=${r.id}&amp;key=…</span></div><p class="dnote">${tr("Open this link from Shortcuts, Raycast, a Stream Deck or a script to start the routine. Mochi Squad opens if it is closed.", "Öffne diesen Link aus Kurzbefehlen, Raycast, einem Stream Deck oder einem Skript, um die Routine zu starten. Mochi Squad öffnet sich, wenn es zu ist.")}</p>`;
       }
       html += `</div>
         <label class="check"><input type="checkbox" data-rf="quiet"${v.quiet ? " checked" : ""}><span>${tr("Only tell me when there is something new", "Nur melden, wenn es etwas Neues gibt")}<small>${tr("The agent compares with its last run; quiet runs leave no message.", "Der Agent vergleicht mit seinem letzten Lauf; stille Läufe hinterlassen keine Nachricht.")}</small></span></label>
@@ -522,7 +523,7 @@
         <div class="pills"><button type="button" class="pillb primary press" data-act="r-save"${(isNew ? ready : changed && ready) ? "" : " disabled"}>${isNew ? tr("Create routine", "Routine anlegen") : tr("Save", "Speichern")}</button>${isNew ? `<button type="button" class="pillb press" data-act="r-discard">${tr("Discard", "Verwerfen")}</button>` : ""}</div>`;
       if (!isNew) {
         html += `<div class="runs"><h4>${tr("Run log", "Ablaufprotokoll")}</h4>` + (r.runs.length ? r.runs.map((run) => `<div class="run${run.fresh ? " fresh" : ""}"><div class="h"><span>${run.label || runDate(run[0], run[1])}</span><span>${run[2] === "quiet" ? tr("nothing new", "nichts Neues") : tr("done", "fertig")}</span></div>${run[3] ? `<p>${esc(run[3])}</p>` : ""}</div>`).join("")
-          : `<p class="note" style="font-size:12.5px;margin-top:6px">${tr("No run yet. “Test run” starts the routine right away.", "Noch kein Lauf. „Testlauf“ startet die Routine sofort.")}</p>`) + "</div>";
+          : `<p class="dnote" style="font-size:12.5px;margin-top:6px">${tr("No run yet. “Test run” starts the routine right away.", "Noch kein Lauf. „Testlauf“ startet die Routine sofort.")}</p>`) + "</div>";
       }
     }
     if (!draft) html += `<button type="button" class="dashed press" data-act="r-new">${ic("plus")}${tr("New routine", "Neue Routine")}</button>`;
@@ -583,17 +584,20 @@
     }
   }
   function place(el, anchor, side) {
-    const w = root.getBoundingClientRect(), b = anchor.getBoundingClientRect();
-    if (side === "right") { el.style.left = b.right - w.left + 10 + "px"; el.style.top = ""; el.style.bottom = Math.max(10, w.bottom - b.bottom - 10) + "px"; }
-    else { el.style.left = Math.max(8, b.left - w.left) + "px"; el.style.top = b.bottom - w.top + 6 + "px"; el.style.bottom = ""; }
+    // Measured on screen, placed in the window's own (unscaled) points.
+    const w = root.getBoundingClientRect(), b = anchor.getBoundingClientRect(), k = scale();
+    if (side === "right") { el.style.left = (b.right - w.left) / k + 10 + "px"; el.style.top = ""; el.style.bottom = Math.max(10, (w.bottom - b.bottom) / k - 10) + "px"; }
+    else { el.style.left = Math.max(8, (b.left - w.left) / k) + "px"; el.style.top = (b.bottom - w.top) / k + 6 + "px"; el.style.bottom = ""; }
   }
   function openUsage(anchor) {
     const open = usagePop.hidden;
     closeAll(false);
     if (!open) return;
+    // closeAll redraws the rail: measure the gauge's new copy.
+    if (!document.contains(anchor)) anchor = [...root.querySelectorAll('[data-act="usage"]')].find((el) => el.offsetParent) || anchor;
     opener = anchor;
     const bar = (label, v, resets) => `<div class="w"><div class="r">${label}<b>${v} %</b></div><div class="bar5"><i style="width:${v}%"></i></div><small>${resets}</small></div>`;
-    usagePop.innerHTML = `<div><h3>${tr("Plan usage", "Abo-Verbrauch")}</h3><p class="note" style="font-size:12px">${tr("What your agents used of your subscriptions. You get a warning at 80 % and 95 %.", "Was deine Agenten von deinen Abos verbraucht haben. Bei 80 % und 95 % bekommst du eine Warnung.")}</p></div>
+    usagePop.innerHTML = `<div><h3>${tr("Plan usage", "Abo-Verbrauch")}</h3><p class="dnote" style="font-size:12px">${tr("What your agents used of your subscriptions. You get a warning at 80 % and 95 %.", "Was deine Agenten von deinen Abos verbraucht haben. Bei 80 % und 95 % bekommst du eine Warnung.")}</p></div>
       <div class="plan"><div class="h"><b>Claude · Max</b><small>${tr("as of 2 minutes ago", "Stand vor 2 Minuten")}</small></div>${bar(tr("5 hours", "5 Stunden"), 34, tr("Starts over in 2 hours", "Beginnt neu in 2 Stunden"))}${bar(tr("Week", "Woche"), 21, tr("Starts over on Thursday", "Beginnt neu am Donnerstag"))}</div>
       <div class="plan"><div class="h"><b>ChatGPT · Plus</b><small>${tr("as of 6 minutes ago", "Stand vor 6 Minuten")}</small></div>${bar(tr("5 hours", "5 Stunden"), 12, tr("Starts over in 4 hours", "Beginnt neu in 4 Stunden"))}${bar(tr("Week", "Woche"), 9, tr("Starts over on Monday", "Beginnt neu am Montag"))}</div>
       <p class="tiny">${tr("Claude plans report their numbers during chats and routine runs. A plan that has not reported yet shows none here.", "Claude-Abos melden ihre Zahlen in Chats und bei Routinen. Ein Abo, das noch nichts gemeldet hat, erscheint hier nicht.")}</p>`;
@@ -883,7 +887,14 @@
     if (current() === otto && S.console) drawConsole();
   }, still ? 20000 : 9000);
   setTimeout(showNotification, still ? 2500 : 5000);
-  addEventListener("resize", () => { if (!phone()) { root.classList.remove("in-chat"); scrim.hidden = true; } else root.classList.toggle("in-chat", S.inChat); });
+  // The window keeps the app's native 1480 × 936 points and is scaled to the page as a whole.
+  const stage = root.parentElement;
+  function scale() { return phone() ? 1 : Math.min(1, stage.clientWidth / 1480); }
+  function fit() { stage.style.setProperty("--s", scale().toFixed(4)); }
+  fit();
+  chips.addEventListener("scroll", () => chips.classList.toggle("at-end", chips.scrollLeft + chips.clientWidth >= chips.scrollWidth - 4), { passive: true });
+  addEventListener("resize", () => {
+    fit(); if (!phone()) { root.classList.remove("in-chat"); scrim.hidden = true; } else root.classList.toggle("in-chat", S.inChat); });
 
   drawAll();
 })();

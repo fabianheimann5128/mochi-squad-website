@@ -7,7 +7,7 @@
   --d-rule: rgba(245,245,245,.06); --d-edge: rgba(245,245,245,.10); --d-primary: #f5f5f5; --d-on-primary: #121212;
   --d-accent: #4d9bff; --d-success: #00ba69; --d-working: #0e9f5a; --d-warning: #e28600; --d-danger: #ff6463;
 }
-.demo-main { max-width: 1480px; margin: 0 auto; padding: 18px clamp(16px, 2.4vw, 32px) 0; }
+.demo-main { max-width: 1544px; margin: 0 auto; padding: 18px clamp(16px, 2.4vw, 32px) 0; }
 .demo-label { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0 0 14px; font: 500 11.5px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--faint); text-align: center; }
 .demo-label i { width: 6px; height: 6px; border-radius: 50%; background: var(--d-success); flex: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -21,11 +21,15 @@
 .demo-noscript { padding: 40px 20px; text-align: center; color: var(--dim); border: 1px solid var(--edge); border-radius: 18px; }
 
 /* ---------- the window ---------- */
-.win { position: relative; display: flex; height: clamp(600px, calc(100svh - 190px), 880px); border-radius: 14px; overflow: hidden; isolation: isolate;
+/* The window keeps the app's native size (the default window of 1480 × 936 pt, as in docs/screenshot.png) and is scaled
+   as a whole to the page, like an interactive screenshot: every size inside is the app's own. */
+.win-stage { position: relative; width: 100%; height: calc(936px * var(--s, 1)); }
+.win { position: absolute; left: 0; top: 0; display: flex; width: 1480px; height: 936px; transform: scale(var(--s, 1)); transform-origin: 0 0; border-radius: 12px; overflow: hidden; isolation: isolate;
   background: var(--d-canvas); color: var(--d-text); font: 400 13px/1.35 var(--body); -webkit-font-smoothing: antialiased; text-align: left;
   border: 1px solid rgba(255,255,255,.13); box-shadow: 0 0 0 .5px #000, 0 40px 120px -30px rgba(0,0,0,.9), 0 20px 60px -30px rgba(47,107,255,.25); }
-.win button, .win input, .win textarea, .win select { font: inherit; color: inherit; }
-.win button { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+/* resets without weight, so every component's own padding and background win */
+:where(.win) :where(button, input, textarea, select) { font: inherit; color: inherit; }
+:where(.win) :where(button) { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
 .win :focus-visible { outline: 2px solid var(--d-accent); outline-offset: 2px; }
 .win svg.i { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; display: block; }
 .press { transition: transform .22s cubic-bezier(.3,1.6,.5,1), opacity .15s; }
@@ -48,7 +52,7 @@
 .gauge span { position: absolute; inset: 0; display: grid; place-items: center; font: 600 11px var(--body); color: var(--d-text); font-variant-numeric: tabular-nums; }
 
 /* chat list */
-.side-d { width: clamp(250px, 22%, 340px); flex: none; display: flex; flex-direction: column; background: var(--d-canvas); border-right: 1px solid var(--d-rule); min-height: 0; }
+.side-d { width: 326px; flex: none; display: flex; flex-direction: column; background: var(--d-canvas); border-right: 1px solid var(--d-rule); min-height: 0; }
 .side-d[hidden] { display: none; }
 .side-head { display: flex; align-items: center; gap: 2px; height: 52px; padding: 0 10px 0 16px; flex: none; }
 .squad-btn { display: flex; align-items: center; gap: 5px; font-size: 13.5px; font-weight: 600; min-width: 0; }
@@ -163,7 +167,9 @@
 
 /* composer */
 .compose { max-width: 960px; width: 100%; margin: 0 auto; padding: 6px 24px 24px; flex: none; }
-.dchips { display: flex; gap: 6px; overflow-x: auto; padding: 0 4px 8px; scrollbar-width: none; }
+.dchips { display: flex; gap: 6px; overflow-x: auto; padding: 0 28px 8px 4px; scrollbar-width: none; scroll-padding-inline: 4px;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
+.dchips.at-end { -webkit-mask-image: none; mask-image: none; }
 .dchips::-webkit-scrollbar { display: none; }
 .dchip { display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 99px; background: var(--d-card); box-shadow: inset 0 0 0 1px var(--d-edge); font-size: 13px; font-weight: 500; white-space: nowrap; flex: none; }
 .dchip.av-chip { padding-left: 6px; }
@@ -182,7 +188,7 @@
 .hint { font-size: 12.5px; color: var(--d-dim); padding: 0 20px 6px; }
 
 /* right panel */
-.panel { width: clamp(300px, 25%, 400px); flex: none; display: flex; flex-direction: column; background: var(--d-canvas); border-left: 1px solid var(--d-rule); min-height: 0; }
+.panel { width: 370px; flex: none; display: flex; flex-direction: column; background: var(--d-canvas); border-left: 1px solid var(--d-rule); min-height: 0; }
 .panel[hidden] { display: none; }
 .ptabs { display: flex; align-items: center; gap: 4px; height: 60px; padding: 0 14px; flex: none; }
 .ptabs [role="tab"] { height: 28px; padding: 0 11px; border-radius: 99px; font-size: 12.5px; color: var(--d-dim); }
@@ -216,8 +222,8 @@
 .fact > span:first-child { color: var(--d-dim); }
 .fact > :last-child { margin-left: auto; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 62%; }
 .fact.mono > :last-child { font: 12px var(--mono); }
-.note { font-size: 11.5px; color: var(--d-dim); line-height: 1.45; }
-.note.warn { color: var(--d-warning); }
+.dnote { font-size: 11.5px; color: var(--d-dim); line-height: 1.45; }
+.dnote.warn { color: var(--d-warning); }
 .sel { appearance: none; -webkit-appearance: none; height: 24px; padding: 0 24px 0 10px; border-radius: 7px; border: 0; background: var(--d-pill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f5f5f5' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 9l4-4 4 4M8 15l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 7px center / 10px;
   font-size: 12.5px; color: var(--d-text); cursor: pointer; box-shadow: 0 .5px 1px rgba(0,0,0,.4), inset 0 .5px 0 rgba(255,255,255,.12); }
 .sel.selbig { height: 32px; padding: 0 30px 0 12px; border-radius: 99px; background-color: var(--d-card); box-shadow: inset 0 0 0 1px var(--d-edge); font-weight: 500; font-size: 13px; background-position: right 11px center; }
@@ -333,16 +339,11 @@
 .scrim { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.5); }
 
 /* panel as an overlay on narrower windows */
-@media (max-width: 1240px) and (min-width: 800px) {
-  .panel { position: absolute; right: 0; top: 0; bottom: 0; z-index: 20; width: 340px; box-shadow: -20px 0 60px rgba(0,0,0,.6); }
-  .pill-title { max-width: calc(100% - 220px); }
-}
-@media (max-width: 1000px) and (min-width: 800px) { .chead .picker { display: none; } }
-
 /* phones: the list first, then the chat; the panel is a sheet */
-@media (max-width: 799px) {
+@media (max-width: 899px) {
   .demo-main { padding-top: 14px; }
-  .win { height: calc(100svh - 150px); min-height: 540px; max-height: 760px; border-radius: 22px; isolation: auto; }
+  .win-stage { height: auto; }
+  .win { position: relative; width: auto; transform: none; height: calc(100svh - 150px); min-height: 540px; max-height: 760px; border-radius: 22px; isolation: auto; }
   .lights, .rail-d, .strip { display: none !important; }
   .side-d { width: 100%; border-right: 0; }
   .side-d[hidden] { display: flex; }

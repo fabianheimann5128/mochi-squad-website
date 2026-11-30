@@ -5,9 +5,17 @@
   <link rel="self" type="application/atom+xml" href="https://mochi-squad.com/de/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://mochi-squad.com/de/blog/"/>
   <id>https://mochi-squad.com/de/blog/</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author><name>Fabian Heimann</name><uri>https://github.com/fabianheimann5128</uri></author>
   <icon>https://mochi-squad.com/favicon.svg</icon>
+  <entry>
+    <title>LangChain oder Mochi Squad? Baukasten oder fertige Mac-App</title>
+    <link rel="alternate" type="text/html" href="https://mochi-squad.com/de/blog/langchain-oder-mochi-squad/"/>
+    <id>https://mochi-squad.com/de/blog/langchain-oder-mochi-squad/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>LangChain ist ein quelloffener Baukasten (MIT-Lizenz) für Python und JavaScript, mit dem Entwicklerinnen und Entwickler eigene KI-Agenten und Anwendungen programmieren, mit fast jedem Modellanbieter. Mochi Squad ist eine fertige, kostenlose Mac-App, in der du mehreren KI-Agenten im Chat schreibst, ohne eine Zeile Code und mit dem Claude- oder ChatGPT-Abo, das du schon hast. Wer ein eigenes Produkt baut, ist bei LangChain richtig. Wer Agenten einfach benutzen will, ist mit Mochi Squad schneller am Ziel.</summary>
+  </entry>
   <entry>
     <title>Claude Code ohne Terminal nutzen: alle Wege im Vergleich</title>
     <link rel="alternate" type="text/html" href="https://mochi-squad.com/de/blog/claude-code-ohne-terminal/"/>

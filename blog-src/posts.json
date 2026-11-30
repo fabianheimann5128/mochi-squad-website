@@ -4,5 +4,7 @@
   {"id": "agents-small-business", "en": "ai-agents-small-business", "de": "ki-agenten-kleine-unternehmen",
    "docs": ["agents", "team-chat", "coordinator", "routines"]},
   {"id": "agents-gdpr", "en": "ai-agents-gdpr", "de": "ki-agenten-dsgvo",
-   "docs": ["data", "security", "access-levels", "work-and-license", "subscriptions"]}
+   "docs": ["data", "security", "access-levels", "work-and-license", "subscriptions"]},
+  {"id": "langchain-vs-mochi", "en": "langchain-vs-mochi-squad", "de": "langchain-oder-mochi-squad",
+   "docs": ["compare", "coordinator", "routines", "pricing"]}
 ]

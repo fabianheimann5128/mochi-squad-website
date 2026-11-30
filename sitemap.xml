@@ -29,6 +29,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/demo/"/>
   </url>
   <url>
+    <loc>https://mochi-squad.com/blog/langchain-vs-mochi-squad/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/langchain-vs-mochi-squad/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/blog/langchain-oder-mochi-squad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/blog/langchain-vs-mochi-squad/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/de/blog/langchain-oder-mochi-squad/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/langchain-vs-mochi-squad/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/blog/langchain-oder-mochi-squad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/blog/langchain-vs-mochi-squad/"/>
+  </url>
+  <url>
     <loc>https://mochi-squad.com/blog/claude-code-without-terminal/</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/claude-code-without-terminal/"/>
@@ -72,28 +86,28 @@
   </url>
   <url>
     <loc>https://mochi-squad.com/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/blog/"/>
   </url>
   <url>
     <loc>https://mochi-squad.com/de/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/blog/"/>
   </url>
   <url>
     <loc>https://mochi-squad.com/blog/authors/fabian-heimann/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/authors/fabian-heimann/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/blog/autoren/fabian-heimann/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/blog/authors/fabian-heimann/"/>
   </url>
   <url>
     <loc>https://mochi-squad.com/de/blog/autoren/fabian-heimann/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/blog/authors/fabian-heimann/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/de/blog/autoren/fabian-heimann/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/blog/authors/fabian-heimann/"/>

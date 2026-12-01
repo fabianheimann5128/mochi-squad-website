@@ -1,7 +1,7 @@
 ---
 title: The coordinator and its tools
 summary: What the coordinator can see and do through its built-in tools, how it suggests settings and explains the app, and where its limits are.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Its tools
@@ -19,7 +19,7 @@ The coordinator talks to Mochi Squad through a small tool server on your Mac. It
 | `list_jobs` | Lists running sessions of all projects and their state. |
 | `list_chats` | Lists the saved chats of a project. |
 | `read_chat` | Reads the recent messages of a saved chat. |
-| `show_in_app` | Opens a place in the app while it explains it: Settings, Skills, Mochi Memory, Watchers, Connected services, Marketplace, Running tasks, the glossary or the tour. It changes nothing by itself. |
+| `show_in_app` | Opens a place in the app while it explains it: Settings, Skills, Mochi Memory, Watchers, Connected services, Marketplace, Running tasks, the documentation or the tour. It changes nothing by itself. |
 | `open_whiteboard` | Opens a new whiteboard beside the chat and draws on it while you talk. See [Whiteboard](whiteboard.md). |
 | `propose_setting` | Suggests a change of a setting as a card. See [Suggested settings](#suggested-settings). |
 | `propose_watcher` | Suggests a watcher as a card. See [Watchers](watchers.md). |

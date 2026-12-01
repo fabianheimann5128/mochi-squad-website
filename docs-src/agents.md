@@ -1,7 +1,7 @@
 ---
 title: Agents
 summary: Change what an agent is, what it does and which model it thinks with. Or remove it.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Edit an agent

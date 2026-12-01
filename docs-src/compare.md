@@ -1,7 +1,7 @@
 ---
 title: Compare
 summary: How Mochi Squad differs from other AI agent apps, side by side. Factual, with sources, as of 29 November 2026.
-app: 0.3.2
+app: 0.3.4
 ---
 
 Several apps give you AI agents that work for you. They differ mostly in **where the agents run**, **who pays for what** and **what an agent may do without asking**. Each page below compares one of them with Mochi Squad, including where the other app is ahead.

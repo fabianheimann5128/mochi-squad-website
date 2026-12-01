@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 summary: A board beside the chat on which the agent draws along while you talk, a conversation mode that sends each spoken sentence by itself, and files an agent made shown next to the chat.
-app: 0.3.2
+app: 0.3.4
 ---
 
 The whiteboard sits beside the chat, half and half. It shows either a **board** on which the agent draws (whiteboard mode) or a **file** an agent made.
@@ -47,7 +47,7 @@ Cards can be a **Box**, a **Sticky note**, a **Circle**, a **Decision** or a **L
 
 | Keys | What they do |
 |---|---|
-| <kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd> | Take back your last step / bring it again. What the agent drew is not on this list. |
+| <kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd> | Take back your own last step / bring it again. Only that step changes: what the agent drew meanwhile stays on the board. |
 | <kbd>⌘D</kbd> | Duplicate the chosen cards. |
 | <kbd>⌘C</kbd>, <kbd>⌘V</kbd> | Copy and paste cards. |
 | Arrow keys | Choose the next card in that direction. |

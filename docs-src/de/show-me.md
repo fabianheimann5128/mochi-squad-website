@@ -1,7 +1,7 @@
 ---
 title: Einmal vormachen
 summary: Mach eine Aufgabe einmal vor, während ein Agent zuschaut. Er schreibt sie als Skill auf, du prüfst jeden Schritt, und nach einem Probelauf kann er die Aufgabe allein erledigen, auch als Routine.
-app: 0.3.2
+app: 0.3.4
 ---
 
 Mit **Zeig's mir** machst du eine Aufgabe einmal so vor, wie du sie immer machst, während ein Agent zuschaut. Der Agent schreibt die Aufgabe danach als [Skill](skills.md) auf und kann sie dann allein erledigen.
@@ -26,7 +26,7 @@ Sind die Erlaubnisse erteilt, startet das Auge die Aufnahme sofort, ohne Karte.
 
 Oben am Bildschirm schwebt eine schmale Kapsel, über allen Apps und auf jedem Space; du kannst sie zur Seite ziehen. Sie zeigt den Mochi des Agenten mit *… schaut zu*, die Zahl der Schritte und den letzten Schritt, dazu drei Knöpfe:
 
-- **Pause** hält die Uhr, die Bilder und das Mikrofon an. Solange pausiert ist, wird nichts aufgenommen. **Weiter** macht weiter.
+- **Pause** hält die Uhr, die Bilder und das Mikrofon an. Solange pausiert ist, wird nichts aufgenommen. **Weiter** setzt beides fort: Das Diktat startet wieder, und was du vor der Pause gesagt hast, bleibt.
 - **Abbrechen und löschen** beendet, ohne etwas zu behalten.
 - **Fertig** beendet die Aufnahme und macht ein letztes Bild vom Fenster, in dem du gearbeitet hast.
 
@@ -41,6 +41,8 @@ Eine Aufnahme fasst bis zu 15 Minuten Vormachen (Pausen zählen nicht), 150 Bild
 - Was in einem Feld wie ein Schlüssel, Passwort oder Token aussieht, fällt ganz weg; Kartennummern und IBANs werden unkenntlich gemacht.
 - Der Text von Terminals und Code-Editoren.
 
+Jedes Bild, auch das letzte nach **Fertig**, wird direkt vor der Aufnahme geprüft. Ist ein Passwortfeld, eine Passwort-App, ein privates Browserfenster oder eine private Seite oder eine sichere Eingabe zu sehen, oder lässt sich das Fenster nicht sicher prüfen, fehlt das Bild, und die Liste der Schritte sagt, warum, zum Beispiel *Bild ausgelassen: ein Passwortfeld ist zu sehen* oder *Bild ausgelassen: das Fenster ließ sich nicht sicher prüfen*.
+
 Ein Moment in einem Passwortfeld, einer privaten App oder auf einer privaten Seite zählt als *privater Moment ausgelassen*; davon wird nichts behalten.
 
 ## Prüfen, bevor es rausgeht {#check-before-it-goes}
@@ -49,7 +51,7 @@ Nach **Fertig** zeigt der Chat des Agenten **Das hat … gesehen**: jedes Bild, 
 
 - **Bilder auf diesem Mac behalten**: anfangs aus; die Bilder werden dann gelöscht, sobald der Skill geschrieben ist.
 - **Verwerfen** wirft die Aufnahme weg.
-- **An … geben** schickt sie dem Agenten.
+- **An … geben** schickt sie dem Agenten. Erst jetzt werden Schrittliste und Bilder in einen eigenen Übergabe-Ordner in den Anhängen des Squads kopiert, nur für dich lesbar; scheitert die Übergabe, wird dieser Ordner sofort wieder entfernt (nach einem Beenden oder Absturz beim nächsten Start).
 
 Während der Agent liest, zeigt eine Karte, wie weit er ungefähr ist. Kommt sein Programm nicht in Gang oder antwortet er ohne Skill, den die App lesen kann, sagt die Karte das, mit **Nochmal senden**; **Nicht mehr warten** gibt auf.
 
@@ -63,13 +65,13 @@ Das Menü **…** der Karte hat:
 - **Genaue Schritte ändern**: Jeder Schritt hat dann **Schritt ändern** und **Schritt herausnehmen**, die den Skill sofort ändern. **Genaue Schritte ausblenden** klappt sie wieder ein.
 - **Skill verwerfen** entfernt ihn wieder.
 
-Mit **Stimmt nicht ganz** sagst du dem Agenten im Chat, was anders sein soll; sein korrigierter Skill ersetzt diesen.
+Mit **Stimmt nicht ganz** sagst du dem Agenten im Chat, was anders sein soll. Seine neue Fassung kommt als Vorschlag (*… schlägt eine geänderte Fassung vor*): Dein Skill bleibt, wie er ist, bis du auf **Neue Fassung übernehmen** klickst; **Aktuelle behalten** verwirft den Vorschlag. Ein Skill in einer späteren Chat-Antwort ersetzt nie von selbst einen gelernten Skill.
 
 Braucht ein Schritt den Bildschirm, sagt die Karte, dass der Agent ihn dir überlässt, oder du lässt ihn [den Computer bedienen](computer-use.md). Darf der Agent in diesem Squad nur anschauen, sagt die Karte, dass er zum Ablegen von Dateien das Recht zum Bearbeiten braucht (**Agent bearbeiten › Zugriff**, siehe [Zugriffsstufen](access-levels.md)).
 
 ## Probelauf und Routine {#trial-run-and-routine}
 
-1. **Mach's einmal, ich schaue zu** bittet den Agenten, die Aufgabe einmal mit seinem neuen Skill zu erledigen; jeden Schritt siehst du im Chat. Bevor er etwas bezahlt, abschickt, veröffentlicht oder löscht, fragt er.
+1. **Mach's einmal, ich schaue zu** bittet den Agenten, die Aufgabe einmal mit seinem neuen Skill zu erledigen; jeden Schritt siehst du im Chat. Der Probelauf läuft in einer frischen Sitzung, deren Rückfragen das Programm des Agenten erzwingt, egal was der Agent sonst darf, und nie mit Vollzugriff: Ein Claude-Agent fragt dich vor jeder Änderung, jedem Befehl, jeder Webseite oder Suche und jeder Aktion am Bildschirm; ein ChatGPT-Agent (Codex) fragt vor jedem Befehl und jeder Änderung (*ask for approval: untrusted*) und bedient im Probelauf den Bildschirm nicht, diese Schritte bleiben bei dir. Die Sitzung endet, wenn der Probelauf vorbei ist.
 2. Danach sagt die Karte *Der Probelauf hat geklappt. Jetzt kann es regelmäßig laufen.* oder *Der Probelauf hing* mit dem Grund. **Nochmal probieren** lässt ihn noch einmal laufen.
 3. Nach einem Probelauf, der geklappt hat, öffnet **Ab jetzt regelmäßig** das Routinen-Formular des Agenten mit ausgefülltem Auftrag. Siehe [Routinen](routines.md).
 

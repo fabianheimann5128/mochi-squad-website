@@ -1,7 +1,7 @@
 ---
 title: Anmelden
 summary: Verbinde Claude Code oder Codex mit deinem eigenen Claude- oder ChatGPT-Abo. Dein Passwort und deine Tokens bekommt Mochi Squad dabei nie zu sehen.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## So funktioniert es {#how-it-works}

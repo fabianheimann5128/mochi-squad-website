@@ -1,7 +1,7 @@
 ---
 title: Your first agent
 summary: Create an agent in six short questions. Each one gets a name, a job and a Mochi of its own.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Create the agent

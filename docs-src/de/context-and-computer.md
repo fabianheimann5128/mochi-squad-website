@@ -1,7 +1,7 @@
 ---
 title: Aktivität und Bibliothek
 summary: Die Spalte rechts neben einem Chat zeigt, was ein Agent gerade tut, wie er eingestellt ist, seine Routinen und jede Datei, die er gemacht hat.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Die rechte Spalte öffnen {#open-the-right-column}
@@ -30,7 +30,7 @@ Unter den Einstellungen stehen die [Routinen](routines.md) des Agenten: Du legst
 
 ## Bibliothek {#library}
 
-Die **Bibliothek** listet jede Datei, die der Agent im Ordner des Squads angelegt oder geändert hat, die neueste zuerst, mit ihrem Ordner und wann sie sich geändert hat. Ein Klick öffnet die Datei mit ihrer üblichen App; mit einem Rechtsklick gibt es **Öffnen** und **Im Finder zeigen**. Die Liste wird neu gelesen, sobald der Agent einen Schritt beendet.
+Die **Bibliothek** listet jede Datei, die der Agent im Ordner des Squads angelegt oder geändert hat, die neueste zuerst, mit ihrem Ordner und wann sie sich geändert hat. Ein Klick öffnet die Datei mit ihrer üblichen App; mit einem Rechtsklick gibt es **Öffnen** und **Im Finder zeigen**. Die Liste wird neu gelesen, sobald der Agent einen Schritt beendet. Sie zeigt höchstens die neuesten 200 Dateien. Dateien, die ein Befehl oder Skript gemacht hat, können fehlen, weil die Bibliothek die Dateien in den eigenen Dateischritten des Agenten findet; eine Zeile unter der Liste sagt das.
 
 Solange der Agent noch nichts gemacht hat, steht dort *Dateien, die … anlegt oder ändert, erscheinen hier.*
 

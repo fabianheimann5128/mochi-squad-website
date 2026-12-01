@@ -1,7 +1,7 @@
 ---
 title: Settings
 summary: Every setting, in the order the Settings page shows them: General, Plans & programs, Phone & messengers, This Mac and Data.
-app: 0.3.2
+app: 0.3.4
 ---
 
 Open Settings with the gear at the bottom of the bar on the left (**Settings: language, subscriptions, messengers**). Settings open as a page of their own, in place of the chat list and the chat. On the left you choose one of five parts; the setting itself is on the right. Switches and choices apply at once; what you type is kept when you change to another part or leave the page. The **×** at the top right (**Close the settings**), <kbd>esc</kbd> or the Mochi in the bar on the left takes you back to your chats.
@@ -17,7 +17,7 @@ Where a row has a short explanation with more behind it, the info note beside it
 | **Language › App** | **English** or **Deutsch** for the interface. Until you choose, the app follows your Mac: German for any German, English for everything else. Agents answer in whatever language you write to them. |
 | **Language › Dictation** | The language you speak into the microphone: **Like the app**, **Deutsch** or **English**. See [Dictation](dictation-and-attachments.md#recognition). |
 | **Language › Allow Apple's servers** | Off by default. Only when this Mac cannot recognise the language itself: then the recording and the names of your agents and squads go to Apple's speech recognition. Off, dictation stays on the Mac or tells you why it cannot start. |
-| **Help › Tour** | **Show again** starts the tour. |
+| **Help › Tour** | **Show again** closes the settings and starts the tour in your coordinator's chat. |
 
 ## Plans & programs {#plans-and-programs}
 

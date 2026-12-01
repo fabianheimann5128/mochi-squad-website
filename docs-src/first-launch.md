@@ -1,7 +1,7 @@
 ---
 title: First launch
 summary: The first time you open Mochi Squad, it sets itself up in three short steps. Here is what each one asks.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Started from the disk image?
@@ -81,9 +81,9 @@ At the bottom:
 
 - A round button with a **1** when a new version of Mochi Squad is out. See [Updates](updates.md).
 - The plan gauge. See [Plan usage](plan-usage.md).
-- **Help** (the speech bubble with a question mark): **What's new?**, **Glossary & docs** (a page with two views: **Simply explained** says every word of Mochi Squad in one or two plain sentences, sorted into groups, and **Read more** next to a word opens its page in **Documentation**, these docs inside the app; <kbd>⌘F</kbd> searches), **Show the tour again**, **Suggest a feature** and **Report a bug**. See [Feedback](feedback.md).
+- **Help** (the speech bubble with a question mark): **What's new?**, **Documentation** (one page that explains every part of the app: an overview with cards, the topics on the left, and a page per topic with **How it works**, **Good to know** and **In detail**; <kbd>⌘F</kbd> searches), **Show the tour again**, **Suggest a feature** and **Report a bug**. See [Feedback](feedback.md).
 - The gear: [Settings](settings.md).
 
-The tour points at your coordinator, the **+** for new agents, the tools and the settings, then your coordinator asks what you are working on. **Skip tour** ends it early; **Show the tour again** (also in Settings under **General**) starts it anew.
+The tour points at your coordinator, the **+** for new agents, the tools and the settings, then your coordinator asks what you are working on. **Skip tour** ends it early; **Show the tour again** (also in Settings under **General**) starts it anew. Before it starts, the tour closes any open page and goes back to your coordinator's chat.
 
 Next: [Meet your coordinator](meet-the-coordinator.md) or [create your first agent](first-agent.md).

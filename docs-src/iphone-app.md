@@ -1,7 +1,7 @@
 ---
 title: iPhone app
 summary: Write or talk to your coordinator from your iPhone, answer your agents' questions and see your squad at a glance. The app is not in the App Store; you build it yourself with Xcode.
-app: 0.3.2
+app: 0.3.4
 ---
 
 > [!NOTE]

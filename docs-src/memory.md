@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Your agents keep what they learn in a vault of linked Markdown notes. You read and change every note on the memory page, and every change can be taken back.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## How it works
@@ -43,6 +43,8 @@ A squad's **overview note** is the one its agents read first. Its first line say
 
 Click a note in the folder tree on the left to open it. Above the tree are **New note**, **New folder** and **Fold all**; new things go into the folder of the open note. Right-click a note or folder for **New note here**, **New folder here**, **Rename**, **Show in Finder** and **Move to Trash**. Drag a note or folder onto a folder to move it there, or onto the empty space below the tree to move it to the top level. Other files in the vault open in their own app.
 
+Before it renames, moves or deletes anything in the tree, the app saves the open note. If that fails, it stops and says so (*The open note could not be saved first, so nothing was moved.*).
+
 The open note shows:
 
 - at the top, **Back** and **Forward**, the folders it lies in, *Saving …* while a change is being written, and the clock for [earlier versions](#version-history);
@@ -51,7 +53,7 @@ The open note shows:
 - its text, written and shown in one place: headings grow, bold and italic show as such, code is set apart and `%%comments%%` stay quiet. The Markdown marks stay visible but faint, so what you see is what is saved;
 - **Linked from** at its foot: every note that links here, one click away.
 
-A note saves itself a moment after you stop typing. When an agent or Obsidian changes the note while you have nothing unsaved, the new text comes in by itself. Notes larger than 512 KB are listed but cannot be opened here, and at most 5,000 files are shown.
+A note saves itself a moment after you stop typing. When an agent or Obsidian changes the note while you have nothing unsaved, the new text comes in by itself. If the note changed outside while you were typing (or went away), nothing is overwritten: the note shows the other version, and your text is saved as a note of its own next to it, named like *Plan (conflict 2026-12-01 14.05)* (at the top of the vault if the note's folder is gone). A notice says so, with **Open** to go to your text. Opening a note and leaving it again never rewrites it. Notes larger than 512 KB are listed but cannot be opened here, and at most 5,000 files are shown.
 
 ## Links {#links}
 
@@ -59,7 +61,7 @@ Write `[[Note name]]` to link to another note. A click on a link opens that note
 
 Type `[[` and the names of your notes appear and follow each letter you type. Choose one with Return or Tab to close the link; if you type on or press Esc, the text stays as you typed it.
 
-When you rename a note, every link to it changes too, in every note, keeping its heading and text. Links inside code are left alone.
+When you rename or move a note, every link to it changes too, in every note, keeping its heading and text. A link that meant another note of the same name keeps meaning that note, and a link written with a path (`[[Folder/Note]]`) gets the new path. Links inside code are left alone.
 
 ## Tags {#tags}
 
@@ -67,7 +69,7 @@ Write `#tag` in a note. Tags are coloured, and a click on one searches for every
 
 ## Properties {#properties}
 
-Properties are the lines between `---` at the very top of a note, for example `type: daily`. The note shows them as rows of name and value. **Add property** adds one, and the **×** beside a row removes it.
+Properties are the lines between `---` at the very top of a note, for example `type: daily`. The note shows them as rows of name and value. **Add property** adds one, and the **×** beside a row removes it. Properties the page cannot show as a row (lists or nested values, say) are kept as they are when you save.
 
 ## Daily notes {#daily-notes}
 
@@ -83,6 +85,10 @@ Properties are the lines between `---` at the very top of a note, for example `t
 - **Missing notes** shows links to notes that are not written yet, as grey dots.
 - **Arrange again** lays the net out anew.
 
+The net is worked out in the background, so the page stays responsive with thousands of notes, and it stands still once it has settled. With **Reduce motion** switched on in macOS, the net does not drift into place: each colour group is laid out at once as a disc of its own, the discs side by side on a ring.
+
+With keyboard navigation switched on in macOS, the net can take the focus: the arrow keys go to the next dot in that direction and light it, Return or Space opens the note, Esc lets go. VoiceOver reads every dot with its name, folder and number of links, and opens the note on request.
+
 ## Search and keys {#search-and-keys}
 
 | Keys | What they do |
@@ -91,13 +97,13 @@ Properties are the lines between `---` at the very top of a note, for example `t
 | <kbd>⌘F</kbd> | Puts the cursor into **Search notes**. |
 | <kbd>⇧⌘N</kbd> | A new note in the folder of the open note. <kbd>⌘N</kbd> stays *new agent*. |
 
-**Search notes** looks for all the words you type, first in note names, then in their text, and shows at most 50 notes with the line that matched.
+**Search notes** looks for all the words you type, first in note names, then in their text, and shows at most 50 notes with the line that matched. The results update about 150 ms after you stop typing.
 
 ## Version history {#version-history}
 
 Before a note changes, whoever changes it (an agent, Obsidian or you), the app keeps the version before. It keeps at most one version a minute per note, so typing does not fill the list, and the newest 30 per note.
 
-Click the clock at the top right of a note to see them by date and time. Click one to put it back. What the note held until then is kept as a version first, so that step can be undone as well. The versions lie on your Mac in the app's data folder (`memory-history`), not in the vault.
+Click the clock at the top right of a note to see them by date and time. Click one to put it back. What the note held until then is kept as a version first, so that step can be undone as well; if that cannot be kept, nothing is put back (*The current version could not be kept first, so nothing was put back.*). The versions follow a note when it is moved or renamed, in the app or outside it (in Obsidian or by an agent). The versions lie on your Mac in the app's data folder (`memory-history`), not in the vault.
 
 > [!NOTE]
 > The versions are kept while Mochi Squad is open. A change made while the app was closed is noted from the next look, without the version before it.
@@ -138,7 +144,7 @@ Besides the vault itself, the lines that agents and you saved as facts (bullets 
 
 The memory is shared by every agent of every squad and never keeps passwords, keys or tokens:
 
-- A new line in a note that looks like a password, key or token is taken out within seconds, also when an agent or Obsidian wrote it. It is replaced by *‹Mochi removed a line here that looked like a password or key.›*, and the memory page says once in which note that happened. The version before stays under **Earlier versions** on your Mac.
+- A new line in a note that looks like a password, key or token is taken out within seconds (the app notices a change in the vault within about 1 to 1.5 seconds), also when an agent or Obsidian wrote it, and also in a note that appears later, such as a new note an agent made. Notes that were already there when the app started are only noted at that first look, not changed. It is replaced by *‹Mochi removed a line here that looked like a password or key.›*, and the memory page says once in which note that happened. The version before stays under **Earlier versions** on your Mac.
 - A fact that looks like one is refused when it is saved through the app.
 - A line like that which was already in a note stays there, is marked **not given to agents** in the list of facts and never goes into a briefing.
 
@@ -170,6 +176,8 @@ Drop PDFs, Word files, RTF, ODT, text, Markdown or CSV files into the window, or
 ### The folder {#the-folder}
 
 The footer shows where the memory is saved. **Change folder …** moves it to another folder. Only Mochi notes and the documents move; your other files stay where they are. If something cannot be moved, it stays in the old folder and the window says which.
+
+A folder that is, contains or lies inside a protected area is refused: *This folder cannot hold Mochi Memory: it is, contains or lies inside a protected area (keys and passwords, program settings, app data). Choose another folder.*
 
 ### Connect to Obsidian {#connect-to-obsidian}
 

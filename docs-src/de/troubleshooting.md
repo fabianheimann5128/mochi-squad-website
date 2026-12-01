@@ -1,7 +1,7 @@
 ---
 title: Hilfe bei Problemen
 summary: Was du tun kannst, wenn etwas nicht klappt. Am schnellsten findest du dein Problem über die Meldung, die du siehst.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Anmelden {#signing-in}

@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 summary: Eine Tafel neben dem Chat, auf der der Agent mitzeichnet, während ihr redet, ein Gesprächsmodus, der jeden gesprochenen Satz von selbst schickt, und Dateien eines Agenten direkt neben dem Chat.
-app: 0.3.2
+app: 0.3.4
 ---
 
 Das Whiteboard steht neben dem Chat, halb und halb. Es zeigt entweder eine **Tafel**, auf der der Agent zeichnet (Whiteboard-Modus), oder eine **Datei**, die ein Agent gemacht hat.
@@ -47,7 +47,7 @@ Karten können ein **Kasten**, ein **Zettel**, ein **Kreis**, eine **Entscheidun
 
 | Tasten | Was sie tun |
 |---|---|
-| <kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd> | Deinen letzten Schritt zurücknehmen / wiederholen. Was der Agent gezeichnet hat, steht nicht auf dieser Liste. |
+| <kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd> | Deinen eigenen letzten Schritt zurücknehmen / wiederholen. Nur dieser Schritt ändert sich: Was der Agent inzwischen gezeichnet hat, bleibt auf der Tafel. |
 | <kbd>⌘D</kbd> | Die gewählten Karten duplizieren. |
 | <kbd>⌘C</kbd>, <kbd>⌘V</kbd> | Karten kopieren und einfügen. |
 | Pfeiltasten | Die nächste Karte in diese Richtung wählen. |

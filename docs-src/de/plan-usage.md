@@ -1,7 +1,7 @@
 ---
 title: Abo-Verbrauch
 summary: Sieh nach, wie viel deine Agenten von deinen Claude- und ChatGPT-Abos verbraucht haben, und lass dich warnen, bevor dich ein Limit überrascht.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Die Anzeige {#the-gauge}

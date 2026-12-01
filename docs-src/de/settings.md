@@ -1,7 +1,7 @@
 ---
 title: Einstellungen
 summary: Alle Einstellungen in der Reihenfolge, in der die Einstellungsseite sie zeigt: Allgemein, Abos & Programme, Handy & Messenger, Dieser Mac und Daten.
-app: 0.3.2
+app: 0.3.4
 ---
 
 Die Einstellungen öffnest du mit dem Zahnrad unten in der Leiste links (**Einstellungen: Sprache, Abos, Messenger**). Sie öffnen sich als eigene Seite, anstelle von Chatliste und Chat. Links wählst du einen von fünf Teilen, rechts steht die Einstellung selbst. Schalter und Auswahlen wirken sofort; was du tippst, wird übernommen, wenn du zu einem anderen Teil wechselst oder die Seite verlässt. Das **×** oben rechts (**Einstellungen schließen**), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.
@@ -17,7 +17,7 @@ Hat eine Zeile eine kurze Erklärung mit mehr dahinter, findest du die Einzelhei
 | **Sprache › App** | **English** oder **Deutsch** für die Oberfläche. Solange du nichts wählst, richtet sich die App nach deinem Mac: Deutsch bei jedem Deutsch, sonst Englisch. Die Agenten antworten in der Sprache, in der du ihnen schreibst. |
 | **Sprache › Diktat** | Die Sprache, in der du ins Mikrofon sprichst: **Wie die App**, **Deutsch** oder **English**. Siehe [Diktieren](dictation-and-attachments.md#recognition). |
 | **Sprache › Apples Server erlauben** | Anfangs aus. Nur wenn dieser Mac die Sprache nicht selbst erkennt: Dann gehen die Aufnahme und die Namen deiner Agenten und Squads an Apples Spracherkennung. Aus bleibt das Diktat auf dem Mac oder sagt dir, warum es nicht starten kann. |
-| **Hilfe › Tour** | **Noch einmal zeigen** startet die Tour. |
+| **Hilfe › Tour** | **Noch einmal zeigen** schließt die Einstellungen und startet die Tour im Chat deines Koordinators. |
 
 ## Abos & Programme {#plans-and-programs}
 

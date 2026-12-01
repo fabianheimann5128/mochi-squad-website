@@ -1,7 +1,7 @@
 ---
 title: Der Koordinator und seine Werkzeuge
 summary: Was der Koordinator mit seinen eingebauten Werkzeugen sehen und tun kann, wie er Einstellungen vorschlägt und die App erklärt, und wo seine Grenzen liegen.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Seine Werkzeuge {#its-tools}
@@ -19,7 +19,7 @@ Der Koordinator spricht über einen kleinen Tool-Server auf deinem Mac mit Mochi
 | `list_jobs` | Listet die laufenden Sitzungen aller Projekte und ihren Zustand auf. |
 | `list_chats` | Listet die gespeicherten Chats eines Projekts auf. |
 | `read_chat` | Liest die letzten Nachrichten eines gespeicherten Chats. |
-| `show_in_app` | Öffnet eine Stelle in der App, während er sie erklärt: Einstellungen, Skills, Mochi Memory, Beobachter, Verbundene Dienste, Marketplace, Laufende Aufgaben, das Glossar oder die Tour. Es ändert selbst nichts. |
+| `show_in_app` | Öffnet eine Stelle in der App, während er sie erklärt: Einstellungen, Skills, Mochi Memory, Beobachter, Verbundene Dienste, Marketplace, Laufende Aufgaben, die Dokumentation oder die Tour. Es ändert selbst nichts. |
 | `open_whiteboard` | Öffnet neben dem Chat ein neues Whiteboard und zeichnet darauf, während ihr redet. Mehr dazu unter [Whiteboard](whiteboard.md). |
 | `propose_setting` | Schlägt eine Änderung an einer Einstellung als Karte vor. Mehr dazu unter [Vorgeschlagene Einstellungen](#suggested-settings). |
 | `propose_watcher` | Schlägt einen Beobachter als Karte vor. Mehr dazu unter [Beobachter](watchers.md). |

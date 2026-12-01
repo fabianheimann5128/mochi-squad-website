@@ -1,7 +1,7 @@
 ---
 title: Der erste Start
 summary: Wenn du Mochi Squad zum ersten Mal öffnest, richtet sich die App in drei kurzen Schritten ein. Hier erfährst du, was dich bei jedem Schritt erwartet.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Vom Disk-Image gestartet? {#started-from-the-disk-image}
@@ -81,9 +81,9 @@ Unten:
 
 - Ein runder Knopf mit einer **1**, wenn eine neue Version von Mochi Squad da ist. Mehr dazu unter [Updates](updates.md).
 - Die Abo-Anzeige. Mehr dazu unter [Abo-Verbrauch](plan-usage.md).
-- **Hilfe** (die Sprechblase mit Fragezeichen): **Was ist neu?**, **Glossar & Doku** (eine Seite mit zwei Ansichten: **Einfach erklärt** sagt jeden Begriff von Mochi Squad in ein, zwei einfachen Sätzen, nach Gruppen sortiert, und **Mehr lesen** neben einem Begriff öffnet seine Seite unter **Dokumentation**, dieser Doku in der App; <kbd>⌘F</kbd> sucht), **Tour noch einmal zeigen**, **Funktion vorschlagen** und **Fehler melden**. Mehr dazu unter [Feedback](feedback.md).
+- **Hilfe** (die Sprechblase mit Fragezeichen): **Was ist neu?**, **Dokumentation** (eine Seite, die jeden Teil der App erklärt: eine Übersicht mit Karten, links die Themen und je Thema eine Seite mit **So geht's**, **Gut zu wissen** und **Im Detail**; <kbd>⌘F</kbd> sucht), **Tour noch einmal zeigen**, **Funktion vorschlagen** und **Fehler melden**. Mehr dazu unter [Feedback](feedback.md).
 - Das Zahnrad: die [Einstellungen](settings.md).
 
-Die Tour zeigt dir deinen Koordinator, das **+** für neue Agenten, die Werkzeuge und die Einstellungen, danach fragt dich dein Koordinator, woran du arbeitest. **Tour überspringen** beendet sie vorher; **Tour noch einmal zeigen** (auch in den Einstellungen unter **Allgemein**) startet sie neu.
+Die Tour zeigt dir deinen Koordinator, das **+** für neue Agenten, die Werkzeuge und die Einstellungen, danach fragt dich dein Koordinator, woran du arbeitest. **Tour überspringen** beendet sie vorher; **Tour noch einmal zeigen** (auch in den Einstellungen unter **Allgemein**) startet sie neu. Bevor sie beginnt, schließt die Tour offene Seiten und geht zurück zum Chat deines Koordinators.
 
 Als Nächstes kannst du [deinen Koordinator kennenlernen](meet-the-coordinator.md) oder [deinen ersten Agenten anlegen](first-agent.md).

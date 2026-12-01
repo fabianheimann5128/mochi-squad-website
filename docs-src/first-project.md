@@ -1,7 +1,7 @@
 ---
 title: Squads
 summary: A squad is a folder with its own coordinator and agents. Add more, switch between them, or remove one.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## What a squad is {#what-a-project-is}

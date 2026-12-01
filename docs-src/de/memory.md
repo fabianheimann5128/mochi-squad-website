@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Deine Agenten halten fest, was sie lernen, in einem Notizordner aus verlinkten Markdown-Notizen. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## So funktioniert es {#how-it-works}
@@ -43,6 +43,8 @@ Die **Übersichtsnotiz** eines Squads lesen seine Agenten zuerst. Ihre erste Zei
 
 Klick links im Ordnerbaum auf eine Notiz, um sie zu öffnen. Über dem Baum stehen **Neue Notiz**, **Neuer Ordner** und **Alles einklappen**; Neues landet im Ordner der offenen Notiz. Ein Rechtsklick auf eine Notiz oder einen Ordner bietet **Neue Notiz hier**, **Neuer Ordner hier**, **Umbenennen**, **Im Finder zeigen** und **In den Papierkorb**. Zieh eine Notiz oder einen Ordner auf einen Ordner, um sie dorthin zu verschieben, oder auf die freie Fläche unter dem Baum, um sie auf die oberste Ebene zu legen. Andere Dateien im Notizordner öffnen sich in ihrer eigenen App.
 
+Bevor im Baum etwas umbenannt, verschoben oder gelöscht wird, speichert die App die offene Notiz. Klappt das nicht, hört sie auf und sagt es (*Die offene Notiz ließ sich nicht zuerst speichern, deshalb wurde nichts verschoben.*).
+
 Die offene Notiz zeigt:
 
 - oben **Zurück** und **Vorwärts**, die Ordner, in denen sie liegt, *Speichert …*, solange eine Änderung geschrieben wird, und die Uhr für [frühere Versionen](#version-history);
@@ -51,7 +53,7 @@ Die offene Notiz zeigt:
 - ihren Text, geschrieben und angezeigt an einer Stelle: Überschriften werden größer, Fett und Kursiv erscheinen so, Code ist abgesetzt und `%%Kommentare%%` bleiben leise. Die Markdown-Zeichen bleiben sichtbar, aber blass, sodass du siehst, was gespeichert wird;
 - **Verlinkt von** an ihrem Ende: jede Notiz, die hierher verlinkt, einen Klick entfernt.
 
-Eine Notiz speichert sich kurz nachdem du aufhörst zu tippen. Ändert ein Agent oder Obsidian die Notiz, während bei dir nichts ungespeichert ist, kommt der neue Text von selbst herein. Notizen über 512 KB werden aufgelistet, lassen sich hier aber nicht öffnen, und es werden höchstens 5.000 Dateien gezeigt.
+Eine Notiz speichert sich kurz nachdem du aufhörst zu tippen. Ändert ein Agent oder Obsidian die Notiz, während bei dir nichts ungespeichert ist, kommt der neue Text von selbst herein. Hat sich die Notiz draußen geändert, während du getippt hast (oder ist sie verschwunden), wird nichts überschrieben: Die Notiz zeigt die andere Fassung, und dein Text wird als eigene Notiz daneben gespeichert, benannt etwa *Plan (Konflikt 2026-12-01 14.05)* (ganz oben im Notizordner, wenn der Ordner der Notiz fehlt). Ein Hinweis sagt das, mit **Öffnen**, um zu deinem Text zu gehen. Eine Notiz zu öffnen und wieder zu verlassen schreibt sie nie neu. Notizen über 512 KB werden aufgelistet, lassen sich hier aber nicht öffnen, und es werden höchstens 5.000 Dateien gezeigt.
 
 ## Links {#links}
 
@@ -59,7 +61,7 @@ Schreib `[[Name der Notiz]]`, um auf eine andere Notiz zu verlinken. Ein Klick a
 
 Tipp `[[`, und die Namen deiner Notizen erscheinen und folgen jedem Buchstaben, den du tippst. Wähl einen mit Return oder Tab, um den Link zu schließen; tippst du weiter oder drückst Esc, bleibt der Text, wie du ihn getippt hast.
 
-Benennst du eine Notiz um, ändert sich jeder Link auf sie mit, in jeder Notiz, mit Überschrift und Text. Links in Code bleiben unberührt.
+Benennst du eine Notiz um oder verschiebst sie, ändert sich jeder Link auf sie mit, in jeder Notiz, mit Überschrift und Text. Ein Link, der eine andere Notiz gleichen Namens meinte, meint weiter diese, und ein Link mit Pfad (`[[Ordner/Notiz]]`) bekommt den neuen Pfad. Links in Code bleiben unberührt.
 
 ## Schlagwörter {#tags}
 
@@ -67,7 +69,7 @@ Schreib `#schlagwort` in eine Notiz. Schlagwörter sind farbig, und ein Klick da
 
 ## Eigenschaften {#properties}
 
-Eigenschaften sind die Zeilen zwischen `---` ganz oben in einer Notiz, zum Beispiel `type: tagesnotiz`. Die Notiz zeigt sie als Zeilen mit Name und Wert. **Eigenschaft hinzufügen** fügt eine hinzu, und das **×** neben einer Zeile entfernt sie.
+Eigenschaften sind die Zeilen zwischen `---` ganz oben in einer Notiz, zum Beispiel `type: tagesnotiz`. Die Notiz zeigt sie als Zeilen mit Name und Wert. **Eigenschaft hinzufügen** fügt eine hinzu, und das **×** neben einer Zeile entfernt sie. Eigenschaften, die die Seite nicht als Zeile zeigen kann (Listen oder verschachtelte Werte etwa), bleiben beim Speichern, wie sie sind.
 
 ## Tagesnotizen {#daily-notes}
 
@@ -83,6 +85,10 @@ Eigenschaften sind die Zeilen zwischen `---` ganz oben in einer Notiz, zum Beisp
 - **Fehlende Notizen** zeigt Links auf Notizen, die noch nicht geschrieben sind, als graue Punkte.
 - **Neu ordnen** legt das Netz neu aus.
 
+Das Netz wird im Hintergrund berechnet, sodass die Seite auch mit Tausenden Notizen flüssig bleibt, und es steht still, sobald es sich gesetzt hat. Ist in macOS **Bewegung reduzieren** an, schwebt das Netz nicht an seinen Platz: Jede Farbgruppe wird sofort als eigene Scheibe gelegt, die Scheiben nebeneinander auf einem Ring.
+
+Ist in macOS die Tastaturnavigation an, kann das Netz den Fokus bekommen: Die Pfeiltasten gehen zum nächsten Punkt in diese Richtung und heben ihn hervor, Return oder Leertaste öffnet die Notiz, Esc lässt los. VoiceOver liest jeden Punkt mit Name, Ordner und Zahl der Links vor und öffnet auf Wunsch die Notiz.
+
 ## Suche und Tasten {#search-and-keys}
 
 | Tasten | Was sie tun |
@@ -91,13 +97,13 @@ Eigenschaften sind die Zeilen zwischen `---` ganz oben in einer Notiz, zum Beisp
 | <kbd>⌘F</kbd> | Setzt den Cursor in **Notizen durchsuchen**. |
 | <kbd>⇧⌘N</kbd> | Eine neue Notiz im Ordner der offenen Notiz. <kbd>⌘N</kbd> bleibt *neuer Agent*. |
 
-**Notizen durchsuchen** sucht nach allen Wörtern, die du tippst, zuerst in den Namen der Notizen, dann in ihrem Text, und zeigt höchstens 50 Notizen mit der passenden Zeile.
+**Notizen durchsuchen** sucht nach allen Wörtern, die du tippst, zuerst in den Namen der Notizen, dann in ihrem Text, und zeigt höchstens 50 Notizen mit der passenden Zeile. Die Treffer erneuern sich etwa 150 ms, nachdem du aufhörst zu tippen.
 
 ## Frühere Versionen {#version-history}
 
 Bevor sich eine Notiz ändert, egal wer sie ändert (ein Agent, Obsidian oder du), bewahrt die App die Version davor auf. Sie bewahrt höchstens eine Version pro Minute und Notiz auf, damit Tippen die Liste nicht füllt, und die neuesten 30 pro Notiz.
 
-Klick oben rechts in einer Notiz auf die Uhr, um sie nach Datum und Uhrzeit zu sehen. Ein Klick auf eine Version holt sie zurück. Was die Notiz bis dahin enthielt, wird zuerst als Version aufbewahrt, sodass sich auch dieser Schritt rückgängig machen lässt. Die Versionen liegen auf deinem Mac im Datenordner der App (`memory-history`), nicht im Notizordner.
+Klick oben rechts in einer Notiz auf die Uhr, um sie nach Datum und Uhrzeit zu sehen. Ein Klick auf eine Version holt sie zurück. Was die Notiz bis dahin enthielt, wird zuerst als Version aufbewahrt, sodass sich auch dieser Schritt rückgängig machen lässt; geht das nicht, wird nichts zurückgeholt (*Die aktuelle Fassung ließ sich nicht zuerst sichern, deshalb wurde nichts zurückgeholt.*). Die Versionen ziehen mit, wenn eine Notiz verschoben oder umbenannt wird, in der App oder draußen (in Obsidian oder durch einen Agenten). Die Versionen liegen auf deinem Mac im Datenordner der App (`memory-history`), nicht im Notizordner.
 
 > [!NOTE]
 > Versionen werden aufbewahrt, solange Mochi Squad offen ist. Eine Änderung, die bei geschlossener App passiert ist, wird ab dem nächsten Blick vermerkt, ohne die Version davor.
@@ -138,7 +144,7 @@ Neben dem Notizordner selbst kommen die Zeilen, die Agenten und du als Einträge
 
 Das Gedächtnis teilen sich alle Agenten aller Squads, und es behält nie Passwörter, Schlüssel oder Tokens:
 
-- Eine neue Zeile in einer Notiz, die wie ein Passwort, ein Schlüssel oder ein Token aussieht, wird innerhalb von Sekunden entfernt, auch wenn ein Agent oder Obsidian sie geschrieben hat. An ihrer Stelle steht *‹Mochi hat hier eine Zeile entfernt, die wie ein Passwort oder Schlüssel aussah.›*, und die Gedächtnis-Seite sagt einmal, in welcher Notiz das passiert ist. Die Version davor bleibt unter **Frühere Versionen** auf deinem Mac.
+- Eine neue Zeile in einer Notiz, die wie ein Passwort, ein Schlüssel oder ein Token aussieht, wird innerhalb von Sekunden entfernt (eine Änderung im Notizordner bemerkt die App nach etwa ein bis anderthalb Sekunden), auch wenn ein Agent oder Obsidian sie geschrieben hat, und auch in einer Notiz, die später dazukommt, etwa einer neuen Notiz eines Agenten. Notizen, die beim Start der App schon da waren, werden bei diesem ersten Blick nur vermerkt, nicht geändert. An ihrer Stelle steht *‹Mochi hat hier eine Zeile entfernt, die wie ein Passwort oder Schlüssel aussah.›*, und die Gedächtnis-Seite sagt einmal, in welcher Notiz das passiert ist. Die Version davor bleibt unter **Frühere Versionen** auf deinem Mac.
 - Ein Eintrag, der so aussieht, wird abgelehnt, wenn er über die App gespeichert werden soll.
 - Eine solche Zeile, die schon in einer Notiz stand, bleibt dort, wird in der Liste der Einträge mit **geht nicht an Agenten** markiert und kommt nie in ein Briefing.
 
@@ -170,6 +176,8 @@ Zieh PDFs, Word-Dateien, RTF, ODT, Text, Markdown oder CSV in das Fenster oder k
 ### Der Ordner {#the-folder}
 
 Unten steht, wo das Gedächtnis gespeichert ist. **Ordner ändern …** verschiebt es in einen anderen Ordner. Es ziehen nur die Mochi-Notizen und die Unterlagen um, deine übrigen Dateien bleiben, wo sie sind. Lässt sich etwas nicht verschieben, bleibt es im alten Ordner, und das Fenster sagt, was.
+
+Ein Ordner, der ein geschützter Bereich ist, einen enthält oder in einem liegt, wird abgelehnt: *Dieser Ordner geht nicht für Mochi Memory: Er ist, enthält oder liegt in einem geschützten Bereich (Schlüssel und Passwörter, Programmeinstellungen, App-Daten). Wähle einen anderen Ordner.*
 
 ### Mit Obsidian verbinden {#connect-to-obsidian}
 

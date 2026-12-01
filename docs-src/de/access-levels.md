@@ -1,14 +1,14 @@
 ---
 title: Zugriffsstufen und geschützter Arbeitsbereich
 summary: Für jeden Agenten legst du fest, was er anfassen darf. Zwei der Stufen laufen in einem geschützten Arbeitsbereich (der Sandbox von Claude Code oder Codex), Vollzugriff schaltest du nur bewusst ein.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Die drei Stufen {#the-three-levels}
 
 | Stufe | Was der Agent darf |
 |---|---|
-| **Nur anschauen** | Schaut sich die Dateien im Squad-Ordner an, ändert aber nichts. Fragt dich im Chat, wenn mehr nötig ist. Mit dieser Stufe startet ein leerer neuer Agent. |
+| **Nur anschauen** | Liest Dateien, aber nie in geschützten Bereichen, und ändert nichts. Fragt dich im Chat, wenn mehr nötig ist. Mit dieser Stufe startet ein leerer neuer Agent. |
 | **Im Squad-Ordner arbeiten** | Legt Dateien im Squad-Ordner an und ändert sie, liest ohne Rückfrage Downloads, Dokumente und Schreibtisch und nutzt das Web. Alles andere auf deinem Mac bleibt geschützt. Die App markiert diese Stufe mit *Empfohlen*. |
 | **Vollzugriff** | Kein geschützter Arbeitsbereich und keine Rückfragen: Er kann jede Datei und jedes Programm auf diesem Mac lesen, ändern und löschen. |
 

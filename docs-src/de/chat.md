@@ -1,7 +1,7 @@
 ---
 title: Chat und Programmausgabe
 summary: Sprich mit einem Agenten, sieh dir die Dateien an, die er nennt, beantworte seine Fragen mit einem Klick und schau dir das echte Programm hinter dem Chat an, wann immer du willst.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Einem Agenten schreiben {#write-to-an-agent}

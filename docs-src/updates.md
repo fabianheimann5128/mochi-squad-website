@@ -1,7 +1,7 @@
 ---
 title: Updates
 summary: Mochi Squad updates itself. You can also check for a new version by hand.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Automatic updates

@@ -1,7 +1,7 @@
 ---
 title: Dictation and attachments
 summary: Speak a message instead of typing it, and send images or files along.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Dictate

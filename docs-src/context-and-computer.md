@@ -1,7 +1,7 @@
 ---
 title: Activity and Library
 summary: The column on the right of a chat shows what an agent is doing right now, how it is set up, its routines, and every file it made.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Open the right column
@@ -30,7 +30,7 @@ Below the settings are the agent's [routines](routines.md): create one, change i
 
 ## Library {#library}
 
-The **Library** lists every file the agent created or changed in the squad's folder, newest first, with its folder and when it changed. A click opens the file with its usual app; right-click for **Open** and **Show in Finder**. The list is read again whenever the agent finishes a step.
+The **Library** lists every file the agent created or changed in the squad's folder, newest first, with its folder and when it changed. A click opens the file with its usual app; right-click for **Open** and **Show in Finder**. The list is read again whenever the agent finishes a step. It shows at most the newest 200 files. Files a command or script made may be missing, since the library finds the files in the agent's own file steps; a line under the list says so.
 
 As long as the agent has made nothing, it says *Files … creates or changes show up here.*
 

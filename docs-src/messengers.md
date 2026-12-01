@@ -1,7 +1,7 @@
 ---
 title: Telegram and WhatsApp
 summary: Write to your coordinator from your phone. It knows what every agent is doing, hands out work and answers in the messenger.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## How it works

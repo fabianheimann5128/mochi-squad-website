@@ -1,15 +1,15 @@
 ---
 title: What's new
-summary: The new features of the next version of Mochi Squad and of 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The next version is listed first.
-app: 0.3.2
+summary: The new features of Mochi Squad 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
+app: 0.3.4
 ---
 
-Version 0.3.2 is the signed [download](install.md) and the source code on `main`. These docs also describe the next version, which is not a download yet: its new features are listed first.
+Version 0.3.4 is the current signed [download](install.md) and the source code on `main`. Its new features are listed first.
 
-## New in the next version {#new-in-next}
+## New in 0.3.4 {#new-in-034}
 
-- **Pages in one look**: settings, memory, marketplace, running tasks and the glossary are pages of their own; the Mochi in the bar on the left takes you back to your chats: [The icon bar](first-launch.md#the-icon-bar), [Settings](settings.md).
-- **Glossary and docs in the app**: **Help › Glossary & docs** with **Simply explained** and **Documentation**: [The icon bar](first-launch.md#the-icon-bar).
+- **Pages in one look**: settings, memory, marketplace, running tasks and the documentation are pages of their own; the Mochi in the bar on the left takes you back to your chats: [The icon bar](first-launch.md#the-icon-bar), [Settings](settings.md).
+- **Documentation in the app**: **Help › Documentation** opens one page that explains every part of the app: [The icon bar](first-launch.md#the-icon-bar).
 - **Memory as a vault**: folders, `[[links]]`, properties, the net, daily notes, <kbd>⌘O</kbd>, agents that write the notes themselves, earlier versions and a secrets guard: [Mochi Memory](memory.md).
 - **Activity and Library** in the right column, with every file an agent made: [Activity and Library](context-and-computer.md).
 - **Whiteboard mode** and **conversation mode**: [Whiteboard](whiteboard.md).
@@ -21,7 +21,9 @@ Version 0.3.2 is the signed [download](install.md) and the source code on `main`
 - **Voice messages, photos and files** from Telegram, WhatsApp and the iPhone app: [Telegram and WhatsApp](messengers.md#voice-photos-files), [iPhone app](iphone-app.md#photos-scans-files).
 - **Plainer words**: **Running tasks**, **Connected services**, **Program output**, and the rights **Look only**, **Work in its folder** and **Full access**: [Access levels](access-levels.md), [Chat](chat.md#running-tasks).
 
-The full list is in the [changelog](changelog.md#next-version).
+- **Checked again**: conflict notes in memory, pictures left out in Show me, a trial run that really asks, ⌘Z on the whiteboard for your own steps only: [Mochi Memory](memory.md#notes), [Show me once](show-me.md#what-is-never-recorded), [Whiteboard](whiteboard.md).
+
+The full list is in the [changelog](changelog.md#034).
 
 ## New in 0.3.2 {#new-in-032}
 

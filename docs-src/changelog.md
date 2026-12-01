@@ -1,21 +1,29 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.3.2
+app: 0.3.4
 ---
 
-## Next version {#next-version}
+## 0.3.4
 
-Overview with links: [New in the next version](in-development.md#new-in-next).
+The current download, and the source code on `main`. Overview with links: [What's new in 0.3.4](in-development.md#new-in-034).
 
+- **Checked again.** An independent review found more problems in this version. They are fixed.
+  - **Memory:** your typing never overwrites a change from Obsidian or an agent. A conflict is kept as its own note.
+  - **Memory:** opening a note never changes it. Moving or renaming keeps links and earlier versions.
+  - **Memory:** new notes are checked for passwords too. A protected folder can't become the memory folder.
+  - **Memory:** the net and the search stay fast with thousands of notes, and the net works with the keyboard and VoiceOver.
+  - **Whiteboard:** ⌘Z takes back only your own step and keeps what the agent drew.
+  - **Show me:** a picture with a password field or a private window is left out. The trial run really asks before every step.
+  - **Show me:** a later answer never replaces a learned skill. "Go on" after a pause keeps listening.
+  - **Easier to read:** blue buttons and badges have stronger contrast. The tour first closes open pages.
 - **Pages in one look.** Settings, memory, marketplace and running tasks now look the same.
   - Each one is a calm page of its own, not a pop-up.
   - The Mochi in the left bar always takes you back to your chats.
   - Settings are sorted like on the Mac: General, Plans & programs, Phone & messengers, This Mac, Data.
-- **Glossary and docs in the app.** The help menu opens a page with two views.
-  - "Simply explained" says every word in one or two plain sentences.
-  - "Documentation" is the full documentation, the same as on mochi-squad.com.
-  - "Read more" next to a word opens its page in the documentation.
+- **Documentation in the app.** The help menu opens a page that explains every part of Mochi Squad.
+  - Each word has its own short page: what it is, how it works, what is good to know.
+  - Topics on the left, an overview with cards, and a search.
 - **A library for every agent.** Each agent shows every file it made.
   - You find it next to "Activity".
   - A click opens the file.
@@ -83,7 +91,7 @@ Overview with links: [New in the next version](in-development.md#new-in-next).
 
 ## 0.3.2
 
-The current download, and the source code on `main`. Overview with links: [What's new in 0.3.2](in-development.md#new-in-032).
+Overview with links: [What's new in 0.3.2](in-development.md#new-in-032).
 
 - **Out-of-date Claude Code or Codex.** If a program is too old for an agent's model, the chat no longer shows the raw API error but a card that says so in plain words ("Claude Code is out of date (2.1.131). This model needs at least 2.1.280.") with "Update now". The update runs only after your click, as you, without admin rights, with the program's own updater (`claude update`; for Codex brew or npm, or the ChatGPT app it came with), and the agent's session then starts again by itself. If the update does not work, you can choose another model the installed version can run, or copy the official install command. Settings and the first setup show the installed versions and offer the same update before the first agent starts.
 - **Move to the Applications folder.** Started from the disk image, from Downloads or from a place macOS moved it to, Mochi Squad offers once to move itself into the Applications folder (or into Applications in your home folder when that needs no admin rights), so that updates work. An older copy goes to the Trash, the disk image is ejected, and your data stays where it is.

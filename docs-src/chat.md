@@ -1,7 +1,7 @@
 ---
 title: Chat and program output
 summary: Talk to an agent, see the files it names, answer its questions with a click, and look at the real program behind the chat when you want to.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Write to an agent

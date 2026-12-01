@@ -1,7 +1,7 @@
 ---
 title: Plan usage
 summary: See how much of your Claude and ChatGPT plans your agents used, and get a warning before a limit surprises you.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## The gauge

@@ -1,7 +1,7 @@
 ---
 title: Lange Chats aufräumen
 summary: Lange Chats werden langsamer und verbrauchen mehr von deinem Abo. Mit einem Klick oder einem Wort im Chat fasst du das Gespräch zusammen und machst in einem frischen Chat weiter.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Zusammenfassen und frisch weitermachen {#summarise-and-start-fresh}

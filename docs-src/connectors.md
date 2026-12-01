@@ -1,7 +1,7 @@
 ---
 title: Connected services
 summary: Connected services (connectors, MCP servers) are services your agents may use. You see and add them in Mochi Squad; they live in Claude Code or Codex.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Open the list

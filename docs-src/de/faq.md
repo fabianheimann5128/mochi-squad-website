@@ -1,7 +1,7 @@
 ---
 title: Häufige Fragen
 summary: Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Kostet Mochi Squad etwas? {#does-mochi-squad-cost-anything}
@@ -44,7 +44,7 @@ Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änd
 
 | Version | Wo du sie bekommst |
 |---|---|
-| 0.3.2 | Der signierte [Download](install.md) und der Quellcode auf `main` |
+| 0.3.4 | Der signierte [Download](install.md) und der Quellcode auf `main` |
 
 Die iPhone-App steckt nicht im Download. Siehe die nächste Frage.
 

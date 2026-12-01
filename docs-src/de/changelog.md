@@ -1,21 +1,29 @@
 ---
 title: Was ist neu
 summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
-app: 0.3.2
+app: 0.3.4
 ---
 
-## Nächste Version {#next-version}
+## 0.3.4 {#034}
 
-Übersicht mit Links: [Neu in der nächsten Version](in-development.md#new-in-next).
+Der aktuelle Download und der Quellcode auf `main`. Überblick mit Links: [Neu in 0.3.4](in-development.md#new-in-034).
 
+- **Noch einmal geprüft.** Eine unabhängige Prüfung hat weitere Probleme in dieser Version gefunden. Sie sind behoben.
+  - **Gedächtnis:** Dein Tippen überschreibt nie eine Änderung aus Obsidian oder von einem Agenten. Ein Konflikt bleibt als eigene Notiz erhalten.
+  - **Gedächtnis:** Eine Notiz zu öffnen ändert sie nie. Verschieben und Umbenennen behalten Links und frühere Versionen.
+  - **Gedächtnis:** Auch neue Notizen werden auf Passwörter geprüft. Ein geschützter Ordner kann nicht zum Gedächtnis werden.
+  - **Gedächtnis:** Netz und Suche bleiben auch mit Tausenden Notizen schnell, und das Netz geht mit Tastatur und VoiceOver.
+  - **Whiteboard:** ⌘Z nimmt nur deinen eigenen Schritt zurück und behält, was der Agent gezeichnet hat.
+  - **Zeig's mir:** Ein Bild mit Passwortfeld oder privatem Fenster wird ausgelassen. Der Probelauf fragt wirklich vor jedem Schritt.
+  - **Zeig's mir:** Eine spätere Antwort ersetzt nie einen gelernten Skill. „Weiter“ nach einer Pause hört wieder zu.
+  - **Besser lesbar:** Blaue Knöpfe und Zahlen haben mehr Kontrast. Die Tour schließt zuerst offene Seiten.
 - **Seiten in einem Stil.** Einstellungen, Gedächtnis, Marketplace und laufende Aufgaben sehen jetzt gleich aus.
   - Jede ist eine ruhige eigene Seite, kein Pop-up.
   - Der Mochi in der linken Leiste bringt dich immer zurück zu deinen Chats.
   - Die Einstellungen sind sortiert wie am Mac: Allgemein, Abos & Programme, Handy & Messenger, Dieser Mac, Daten.
-- **Glossar und Doku in der App.** Das Hilfe-Menü öffnet eine Seite mit zwei Ansichten.
-  - „Einfach erklärt“ sagt jeden Begriff in ein, zwei einfachen Sätzen.
-  - „Dokumentation“ ist die ganze Dokumentation, genau wie auf mochi-squad.com.
-  - „Mehr lesen“ neben einem Begriff öffnet seine Seite in der Doku.
+- **Dokumentation in der App.** Das Hilfe-Menü öffnet eine Seite, die jeden Teil von Mochi Squad erklärt.
+  - Jeder Begriff hat eine kurze eigene Seite: was er ist, wie er geht, was gut zu wissen ist.
+  - Links die Themen, dazu eine Übersicht mit Karten und eine Suche.
 - **Eine Bibliothek für jeden Agenten.** Jeder Agent zeigt alle Dateien, die er gemacht hat.
   - Du findest sie neben „Aktivität“.
   - Ein Klick öffnet die Datei.
@@ -84,7 +92,7 @@ app: 0.3.2
 
 ## 0.3.2 {#032}
 
-Der aktuelle Download und der Quellcode auf `main`. Überblick mit Links: [Neu in 0.3.2](in-development.md#new-in-032).
+Überblick mit Links: [Neu in 0.3.2](in-development.md#new-in-032).
 
 - **Veraltetes Claude Code oder Codex.** Ist ein Programm zu alt für das Modell eines Agenten, zeigt der Chat nicht mehr den rohen API-Fehler, sondern eine Karte in einfachen Worten („Claude Code ist veraltet (2.1.131). Für dieses Modell braucht es mindestens 2.1.280.“) mit „Jetzt aktualisieren“. Das Update läuft erst nach deinem Klick, als du, ohne Admin-Rechte, mit dem eigenen Updater des Programms (`claude update`; bei Codex brew oder npm oder die ChatGPT-App, mit der es kam), danach startet die Sitzung des Agenten von selbst neu. Klappt das Update nicht, wählst du ein Modell, das die installierte Version kann, oder kopierst den offiziellen Installationsbefehl. Einstellungen und Ersteinrichtung zeigen die installierten Versionen und bieten dasselbe Update an, bevor der erste Agent startet.
 - **In den Programme-Ordner verschieben.** Vom Disk-Image, aus „Downloads“ oder von einem Ort gestartet, an den macOS sie verlegt hat, bietet Mochi Squad einmal an, sich in den Programme-Ordner zu verschieben (oder in „Programme“ in deinem Benutzerordner, wenn es sonst Admin-Rechte bräuchte), damit Updates funktionieren. Eine ältere Kopie kommt in den Papierkorb, das Disk-Image wird ausgeworfen, deine Daten bleiben, wo sie sind.

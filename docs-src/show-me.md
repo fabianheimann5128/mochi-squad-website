@@ -1,7 +1,7 @@
 ---
 title: Show me once
 summary: Do a task once while an agent watches. It writes the task down as a skill, you check every step, and after a trial run it can do the task alone, also as a routine.
-app: 0.3.2
+app: 0.3.4
 ---
 
 With **Show me** you do a task once, the way you always do it, while an agent watches. The agent then writes the task down as a [skill](skills.md) and can do it alone afterwards.
@@ -26,7 +26,7 @@ Once the permissions are granted, the eye starts the recording at once, without 
 
 A slim capsule floats at the top of the screen, above every app and on every Space; you can drag it aside. It shows the agent's Mochi with *… is watching*, the number of steps and the latest step, and three buttons:
 
-- **Pause** stops the clock, the pictures and the microphone. Nothing is recorded while paused. **Go on** continues.
+- **Pause** stops the clock, the pictures and the microphone. Nothing is recorded while paused. **Go on** continues both: dictation starts again, and what you said before the pause stays.
 - **Cancel and delete** ends without keeping anything.
 - **Done** ends the recording and takes a last picture of the window you worked in.
 
@@ -41,6 +41,8 @@ A recording takes up to 15 minutes of showing (pauses do not count), 150 picture
 - What looks like a key, password or token in a field is left out entirely; card numbers and IBANs are masked.
 - The text of terminals and code editors.
 
+Every picture, the last one after **Done** included, is checked right before it is taken. If a password field, a password app, a private browser window or page or secure input is in view, or the window cannot be checked safely, the picture is left out and the list of steps says why, for example *Picture left out: a password field is visible* or *Picture left out: the window could not be checked safely*.
+
 A moment in a password field, a private app or a private page is counted as a *private moment left out*; nothing of it is kept.
 
 ## Check before it goes {#check-before-it-goes}
@@ -49,7 +51,7 @@ After **Done**, the agent's chat shows **This is what … saw**: every picture, 
 
 - **Keep pictures on this Mac**: off by default; the pictures are then deleted once the skill is written.
 - **Discard** throws the recording away.
-- **Give to …** sends it to the agent.
+- **Give to …** sends it to the agent. Only now are the step list and the pictures copied into a hand-over folder of their own in the squad's attachments, readable by you only; if the hand-over fails, that folder is removed again at once (after a quit or crash, at the next start).
 
 While the agent reads, a card shows an estimate of how far it is. If its program does not get going, or it answers without a skill the app can read, the card says so with **Send again**; **Stop waiting** gives up.
 
@@ -63,13 +65,13 @@ The **…** menu of the card has:
 - **Change the detailed steps**: each step then has **Change step** and **Take step out**, which change the skill at once. **Hide the detailed steps** folds them away.
 - **Discard skill** removes it again.
 
-**Not quite** lets you tell the agent in the chat what to change; its corrected skill replaces this one.
+**Not quite** lets you tell the agent in the chat what to change. Its new version comes as a suggestion (*… suggests a changed version*): your skill stays as it is until you click **Use the new version**; **Keep the current one** drops the suggestion. A skill in a later chat answer never replaces a learned skill on its own.
 
 If a step needs the screen, the card says the agent leaves it to you, or you let it [operate the computer](computer-use.md). If the agent may only look in this squad, the card says that it needs the right to change files to file things away (**Edit agent › Access**, see [Access levels](access-levels.md)).
 
 ## Trial run and routine {#trial-run-and-routine}
 
-1. **Do it once, I'll watch** asks the agent to do the task once with its new skill; you see every step in the chat. It asks before it pays, sends, publishes or deletes anything.
+1. **Do it once, I'll watch** asks the agent to do the task once with its new skill; you see every step in the chat. The trial runs in a fresh session whose approvals the agent's program enforces, whatever the agent may do otherwise, and never with full access: a Claude agent asks you before every change, every command, every web page or search and every screen action; a ChatGPT agent (Codex) asks before every command and change (*ask for approval: untrusted*) and does not operate the screen in the trial, so those steps stay with you. The session ends when the trial run is over.
 2. The card then says *The trial run worked. Now it can run regularly.*, or *The trial run got stuck* with the reason. **Try again** runs it once more.
 3. After a trial run that worked, **From now on, regularly** opens the agent's routine form with the task filled in. See [Routines](routines.md).
 

@@ -1,7 +1,7 @@
 ---
 title: Operating the computer
 summary: Let an agent take over screen, mouse and keyboard, or your browser. Off by default, on for one agent at a time.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## Switch it on

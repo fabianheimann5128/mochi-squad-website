@@ -1,14 +1,14 @@
 ---
 title: Access levels and the protected work area
 summary: Decide per agent what it may touch. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.
-app: 0.3.2
+app: 0.3.4
 ---
 
 ## The three levels
 
 | Level | What the agent may do |
 |---|---|
-| **Look only** | Looks at the files in the squad's folder but changes nothing. Asks you in the chat when it needs more. A blank new agent starts here. |
+| **Look only** | Reads files, but never in protected areas, and changes nothing. Asks you in the chat when it needs more. A blank new agent starts here. |
 | **Work in its folder** | Creates and changes files in the squad's folder, reads your Downloads, Documents and Desktop and uses the web without asking. Everything else on your Mac stays protected. The app marks it *Recommended*. |
 | **Full access** | No protected work area and no confirmations: it can read, change and delete every file and app on this Mac. |
 

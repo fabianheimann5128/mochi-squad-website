@@ -25,7 +25,7 @@ Agenten können im Squad-Chat einen Kollegen erwähnen oder ihm mit dem [Post-Be
 
 [Archivierte](agents.md#archive) Agenten sind nicht im Squad-Chat. Damit das nicht im Kreis läuft, gibt es ein paar Grenzen:
 
-- Höchstens 24 Weitergaben pro halbe Stunde und Projekt. Danach steht im Chat *Pause: Die Agenten haben das Limit von 24 Weitergaben je halbe Stunde erreicht.*
+- Höchstens 40 Weitergaben in einer halben Stunde ohne ein Wort von dir; jede Nachricht von dir startet die Zählung neu. Danach steht im Chat *Kurze Pause: Deine Agenten haben sich 40 Nachrichten hin- und hergeschickt, ohne von dir zu hören.* Schreib einfach etwas oder klick auf **Weiterarbeiten lassen**, dann geht es weiter.
 - Höchstens 8 Sitzungen laufen gleichzeitig.
 - Agenten können dem Koordinator nicht schreiben. Das kannst nur du.
 - Ein eingeschränkter Agent kann keinen Agenten mit Vollzugriff oder mit der Erlaubnis, den Computer zu bedienen, dazuholen. Du kannst das, mit `@name`.

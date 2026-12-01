@@ -25,7 +25,7 @@ Agents can mention a colleague in the squad chat, or send one a message with the
 
 [Archived](agents.md#archive) agents are not in the squad chat. Some limits keep this from running in circles:
 
-- At most 24 relays per half hour and project. Then the chat says *Pause: the agents reached the limit of 24 relays per half hour.*
+- At most 40 hand-overs within half an hour without a word from you; every message of yours starts the count over. Then the chat says *Short break: your agents passed 40 messages among themselves without hearing from you.* Write anything, or click **Let them go on**, and they continue.
 - At most 8 sessions run at the same time.
 - Agents cannot write to the coordinator. Only you can.
 - A restricted agent cannot bring in an agent with full access or computer use. You can, with `@name`.

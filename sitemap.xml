@@ -631,6 +631,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/settings/"/>
   </url>
   <url>
+    <loc>https://mochi-squad.com/docs/show-me/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/show-me/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/show-me/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/show-me/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/de/show-me/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/show-me/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/show-me/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/show-me/"/>
+  </url>
+  <url>
     <loc>https://mochi-squad.com/docs/sign-in/</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/sign-in/"/>
@@ -741,6 +755,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/updates/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/updates/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/updates/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/watchers/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/watchers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/watchers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/watchers/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/de/watchers/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/watchers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/watchers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/watchers/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/whiteboard/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/whiteboard/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/whiteboard/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/whiteboard/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/de/whiteboard/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/whiteboard/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/whiteboard/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/whiteboard/"/>
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/work-and-license/</loc>

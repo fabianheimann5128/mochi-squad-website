@@ -418,7 +418,10 @@ def article_page(p, posts):
         crumb_ld(items)]}
     body, sources = split_sources(lang, p["html"])
     body = faq_accordion(mark_wide_tables(with_inline_cta(lang, body)))
-    related = "".join(post_card(o) for o in posts[lang] if o["id"] != p["id"])
+    # Two more articles: the next two in the list, wrapping round, so every article is linked from two others.
+    here = next(i for i, o in enumerate(posts[lang]) if o["id"] == p["id"])
+    others = (posts[lang][here + 1:] + posts[lang][:here])[:2]
+    related = "".join(post_card(o) for o in others)
     docs = "".join(f'<li><a href="{D.LANGS[lang]["base"]}{s}/">{esc(doc_title(s, lang))}</a></li>' for s in p["docs"][:3])
     meta_line = (f'<p class="post-meta">{mochi_slot("meta-m", AUTHOR_MASCOT)}{t["by"]} <a href="{t["author"]}" rel="author">{AUTHOR["name"]}</a>'
                  f' · {t["published"]} <time datetime="{published}">{fmt_date(published, lang)}</time>'

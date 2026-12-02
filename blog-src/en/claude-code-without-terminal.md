@@ -90,7 +90,7 @@ What makes it different is the structure. Instead of separate sessions, you crea
 4. **Create an agent.** Click **+** and answer six short questions: name, job, task, behaviour, provider and model, and permissions.
 5. **Give it a first task.** Open the agent's chat and write, for example: "Introduce yourself and tell me what you can help with."
 
-The full walkthrough is in [create your first agent](/docs/first-agent/). When you're ready, you can [download Mochi Squad for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). The signed download is version 0.3.2, the version the docs describe.
+The full walkthrough is in [create your first agent](/docs/first-agent/). When you're ready, you can [download Mochi Squad for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). The signed download is always the newest version, the one the docs describe.
 
 ## Security: what can an agent do on your Mac?
 

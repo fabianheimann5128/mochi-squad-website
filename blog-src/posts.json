@@ -1,4 +1,10 @@
 [
+  {"id": "openclaw-alternatives", "en": "openclaw-alternatives", "de": "openclaw-alternative",
+   "docs": ["compare-openclaw", "compare", "access-levels", "security"]},
+  {"id": "claude-code-phone", "en": "claude-code-from-phone", "de": "claude-code-vom-handy",
+   "docs": ["messengers", "iphone-app", "keep-awake", "routines"]},
+  {"id": "claude-code-vs-codex", "en": "claude-code-vs-codex", "de": "claude-code-oder-codex",
+   "docs": ["pricing", "chatgpt-plans", "subscriptions", "first-agent"]},
   {"id": "claude-code-terminal", "en": "claude-code-without-terminal", "de": "claude-code-ohne-terminal",
    "docs": ["install", "first-launch", "first-agent", "compare"]},
   {"id": "agents-small-business", "en": "ai-agents-small-business", "de": "ki-agenten-kleine-unternehmen",

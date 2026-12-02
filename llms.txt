@@ -17,6 +17,9 @@ Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
 - [Compare with other apps](https://mochi-squad.com/docs/compare/)
 
 ## Blog
+- [OpenClaw Alternatives: 7 Personal AI Agents Compared](https://mochi-squad.com/blog/openclaw-alternatives/)
+- [Claude Code From Your Phone: Every Way Compared](https://mochi-squad.com/blog/claude-code-from-phone/)
+- [Claude Code vs Codex: Which One if You Don't Code?](https://mochi-squad.com/blog/claude-code-vs-codex/)
 - [LangChain vs Mochi Squad: Developer Toolkit or Ready-Made Mac App?](https://mochi-squad.com/blog/langchain-vs-mochi-squad/)
 - [Claude Code without the terminal: every option compared](https://mochi-squad.com/blog/claude-code-without-terminal/)
 - [AI Agents for Small Business: 10 Jobs a Squad Can Do Today](https://mochi-squad.com/blog/ai-agents-small-business/)

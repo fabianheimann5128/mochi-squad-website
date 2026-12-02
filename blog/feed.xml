@@ -5,9 +5,33 @@
   <link rel="self" type="application/atom+xml" href="https://mochi-squad.com/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://mochi-squad.com/blog/"/>
   <id>https://mochi-squad.com/blog/</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author><name>Fabian Heimann</name><uri>https://github.com/fabianheimann5128</uri></author>
   <icon>https://mochi-squad.com/favicon.svg</icon>
+  <entry>
+    <title>OpenClaw Alternatives: 7 Personal AI Agents Compared</title>
+    <link rel="alternate" type="text/html" href="https://mochi-squad.com/blog/openclaw-alternatives/"/>
+    <id>https://mochi-squad.com/blog/openclaw-alternatives/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>The closest open-source alternatives to OpenClaw are Hermes Agent and NanoClaw; both also run on your own machine and are reached through messengers. If you would rather not run anything yourself, Claude Cowork, Grok Bot and Muse work in the maker&#x27;s cloud. If you want several agents on the Claude or ChatGPT plan you already pay for, OpenBot and Mochi Squad run Claude Code and Codex as a team. Mochi Squad is the one that starts every new agent in a sandbox and is installed like a normal Mac app. OpenClaw itself remains the best choice for the widest range of messengers, models and platforms.</summary>
+  </entry>
+  <entry>
+    <title>Claude Code From Your Phone: Every Way Compared</title>
+    <link rel="alternate" type="text/html" href="https://mochi-squad.com/blog/claude-code-from-phone/"/>
+    <id>https://mochi-squad.com/blog/claude-code-from-phone/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Yes, you can use Claude Code from your phone, in three official ways. Remote Control steers a session that runs on your own computer from the Claude app. Cloud sessions run on Anthropic&#x27;s servers and keep going with your laptop closed, but work on a copy of a GitHub repository. Channels let you write to a running session through Telegram, Discord or iMessage. OpenAI offers the same two models for Codex in the ChatGPT app. Mochi Squad, a free Mac app, adds a fourth route: you write to a coordinator over Telegram or WhatsApp, and it hands the work to your agents.</summary>
+  </entry>
+  <entry>
+    <title>Claude Code vs Codex: Which One if You Don&#x27;t Code?</title>
+    <link rel="alternate" type="text/html" href="https://mochi-squad.com/blog/claude-code-vs-codex/"/>
+    <id>https://mochi-squad.com/blog/claude-code-vs-codex/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Both are AI agents that work in a folder on your computer, and both can be used without a terminal and without programming. They cost the same to start: $20 a month, as part of Claude Pro or ChatGPT Plus. The practical differences are elsewhere. Codex runs in a sandbox by default, with no network access and writing only in its folder, and ChatGPT&#x27;s free plan includes a limited version. Claude Code asks before it acts or lets a checker decide, needs a paid plan, and has its sandbox off until you switch it on. If you already pay for one of the two chats, start with the agent that comes with it. And you don&#x27;t have to choose for good: an app like Mochi Squad runs both side by side.</summary>
+  </entry>
   <entry>
     <title>LangChain vs Mochi Squad: Developer Toolkit or Ready-Made Mac App?</title>
     <link rel="alternate" type="text/html" href="https://mochi-squad.com/blog/langchain-vs-mochi-squad/"/>

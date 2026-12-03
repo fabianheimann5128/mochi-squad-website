@@ -1,7 +1,7 @@
 ---
 title: Helfer
 summary: Für größere Arbeit startet dein Mochi von selbst Helfer. Du kannst ihnen zusehen und reinschauen, verwalten musst du sie nie.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Was ein Helfer ist {#what-a-helper-is}
@@ -28,10 +28,11 @@ Der Mochi oben in der Symbolleiste (<kbd>⌘1</kbd>) führt aus dem Chat eines H
 
 ## Was ein Helfer darf {#rights}
 
-Ein Helfer hat die Rechte deines Mochi und nie mehr.
+Ein Helfer arbeitet in deinem Ordner, im geschützten Arbeitsbereich. Vollzugriff bekommt er nur, wenn dein Mochi ihn hat.
 
-- Mit **Im Squad-Ordner arbeiten** legen Helfer Dateien in deinem Ordner an und ändern sie, im geschützten Arbeitsbereich.
+- Helfer legen Dateien in deinem Ordner an und ändern sie, wie ein Agent mit **Im Squad-Ordner arbeiten**.
 - Hast du deinem Mochi **Vollzugriff** gegeben, haben ihn auch seine Helfer und arbeiten ohne Rückfragen.
+- Steht dein Mochi auf **Nur anschauen**, können seine Helfer trotzdem Dateien in deinem Ordner anlegen und ändern. **Nur anschauen** begrenzt, was dein Mochi selbst tut, nicht die Helfer, die er startet.
 - Den Computer bedienen Helfer nie. Dieser Schalter wird nicht weitergegeben.
 
 > [!WARNING]

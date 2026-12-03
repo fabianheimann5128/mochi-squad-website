@@ -33,7 +33,7 @@ import build_docs as D
 ROOT = D.ROOT
 SRC = ROOT / "blog-src"
 SITE, DMG, REPO = D.SITE, D.DMG, D.REPO
-APP_VERSION = "0.4.0"  # the signed download behind DMG
+APP_VERSION = "0.4.1"  # the signed download behind DMG
 AUTHOR = {"name": "Fabian Heimann", "github": "https://github.com/fabianheimann5128", "slug": "fabian-heimann"}
 PERSON_ID = f"{SITE}/blog/authors/{AUTHOR['slug']}/#person"
 
@@ -47,17 +47,17 @@ T = {
         "toc": "In this article", "crumbs": "Breadcrumb",
         "cta_inline": "Mochi Squad is free and open source.", "cta_inline_link": "Download for Mac",
         "cta_title": "Try Mochi Squad",
-        "cta_text": "Free and open source under Apache-2.0, for macOS 14 or later. Your agents run on your own Claude or ChatGPT plan.",
-        "cta_dmg": "Download DMG", "cta_first": "Create your first agent",
+        "cta_text": "Free and open source under Apache-2.0, for macOS 14 or later. Mochi works on your own Claude or ChatGPT plan.",
+        "cta_dmg": "Download DMG", "cta_first": "Your first task",
         "about": "About the author", "role": "builds Mochi Squad",
-        "bio": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app that runs Claude Code and Codex as named agents. The code is public on GitHub.",
+        "bio": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app whose assistant, Mochi, gets work done with Claude Code and Codex. The code is public on GitHub.",
         "author_page": "Author page", "related": "More articles", "in_docs": "In the docs",
         "index_title": "Blog", "blog_name": "Mochi Squad Blog",
         "index_desc": "Articles on working with AI agents on the Mac: comparisons, jobs for a small business and data protection, from the maker of Mochi Squad.",
         "articles": "Articles", "repo": "Mochi Squad on GitHub",
         "read": "Read", "hero_h1": ("Working with AI agents,", "explained."),
         "author_desc": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app for AI agents with Claude Code and Codex.",
-        "author_text": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app that runs the official Claude Code and Codex as named agents on your own plan. The source code is public under the Apache-2.0 licence.",
+        "author_text": "Fabian Heimann builds Mochi Squad, a free, open-source Mac app whose assistant, Mochi, gets work done with the official Claude Code and Codex on your own plan. The source code is public under the Apache-2.0 licence.",
         "foot": "Blog", "switch": ("DE", "Deutsch"), "legal": "Legal notice", "privacy": "Privacy",
         "legal_url": "/impressum.html", "privacy_url": "/datenschutz.html",
         "og_alt": "The title of the article on black, with the Mochi symbol and mochi-squad.com",
@@ -72,17 +72,17 @@ T = {
         "toc": "In diesem Artikel", "crumbs": "Navigationspfad",
         "cta_inline": "Mochi Squad ist kostenlos und Open Source.", "cta_inline_link": "Für Mac herunterladen",
         "cta_title": "Mochi Squad ausprobieren",
-        "cta_text": "Kostenlos und Open Source unter Apache-2.0, für macOS 14 oder neuer. Deine Agenten laufen mit deinem eigenen Claude- oder ChatGPT-Abo.",
-        "cta_dmg": "DMG herunterladen", "cta_first": "Ersten Agenten anlegen",
+        "cta_text": "Kostenlos und Open Source unter Apache-2.0, für macOS 14 oder neuer. Mochi arbeitet mit deinem eigenen Claude- oder ChatGPT-Abo.",
+        "cta_dmg": "DMG herunterladen", "cta_first": "Deine erste Aufgabe",
         "about": "Über den Autor", "role": "entwickelt Mochi Squad",
-        "bio": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für den Mac, die Claude Code und Codex als benannte Agenten startet. Der Code ist öffentlich auf GitHub.",
+        "bio": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für den Mac, deren Assistent Mochi die Arbeit mit Claude Code und Codex erledigt. Der Code ist öffentlich auf GitHub.",
         "author_page": "Autorenseite", "related": "Weitere Artikel", "in_docs": "In der Doku",
         "index_title": "Blog", "blog_name": "Mochi Squad Blog",
         "index_desc": "Artikel über die Arbeit mit KI-Agenten auf dem Mac: Vergleiche, Aufgaben im kleinen Unternehmen und Datenschutz, vom Entwickler von Mochi Squad.",
         "articles": "Artikel", "repo": "Mochi Squad auf GitHub",
         "read": "Weiterlesen", "hero_h1": ("Arbeiten mit KI-Agenten,", "erklärt."),
         "author_desc": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für KI-Agenten mit Claude Code und Codex auf dem Mac.",
-        "author_text": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für den Mac, die das offizielle Claude Code und Codex als benannte Agenten mit deinem eigenen Abo startet. Der Quellcode ist öffentlich, unter der Lizenz Apache-2.0.",
+        "author_text": "Fabian Heimann entwickelt Mochi Squad, eine kostenlose Open-Source-App für den Mac, deren Assistent Mochi die Arbeit mit dem offiziellen Claude Code und Codex über dein eigenes Abo erledigt. Der Quellcode ist öffentlich, unter der Lizenz Apache-2.0.",
         "foot": "Blog", "switch": ("EN", "English"), "legal": "Impressum", "privacy": "Datenschutz",
         "legal_url": "/de/impressum.html", "privacy_url": "/de/datenschutz.html",
         "og_alt": "Der Titel des Artikels auf Schwarz, mit dem Mochi-Symbol und mochi-squad.com",
@@ -223,7 +223,7 @@ def head(lang, title, desc, path, alt_path, og_image, og_alt, og_type="website",
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <link rel="canonical" href="{canonical}">{alternates}
 <link rel="alternate" type="application/atom+xml" title="{t['blog_name']}" href="{t['feed']}">
 <meta property="og:type" content="{og_type}">
@@ -243,7 +243,7 @@ def head(lang, title, desc, path, alt_path, og_image, og_alt, og_type="website",
 <meta name="twitter:image:alt" content="{esc(og_alt)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/docs.css">
 <script src="/docs.js" defer></script>
 <link rel="stylesheet" href="/blog.css">
@@ -712,7 +712,7 @@ Sitemap: {SITE}/sitemap.xml
 
 
 def llms(posts):
-    docs = [("install", "Install", "download and first launch"), ("first-agent", "Your first agent", ""),
+    docs = [("install", "Install", "download and first launch"), ("first-agent", "Your first task", ""),
             ("access-levels", "Access levels and the sandbox", ""), ("routines", "Routines", "scheduled runs"),
             ("messengers", "Telegram and WhatsApp", ""), ("data", "Where your data is", ""), ("security", "Security model", ""),
             ("work-and-license", "Using it at work and the licence", ""), ("subscriptions", "Is this allowed with my subscription?", ""),
@@ -723,7 +723,7 @@ def llms(posts):
     blog_lines = "\n".join(f"- [{p['meta']['title']}]({SITE}{p['url']})" for p in posts["en"])
     return f"""# Mochi Squad
 
-> Free, open-source (Apache-2.0) Mac app that turns the official Claude Code and Codex CLIs into a squad of named AI agents you chat with – no terminal, no API keys, runs on your own Claude or ChatGPT plan. No own server; macOS 14+.
+> Free, open-source (Apache-2.0) Mac app with one assistant, Mochi, that does the work with the official Claude Code and Codex CLIs. You chat with Mochi, and it brings in helpers for bigger jobs – no terminal, no API keys, runs on your own Claude or ChatGPT plan. No own server; macOS 14+.
 
 Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
 

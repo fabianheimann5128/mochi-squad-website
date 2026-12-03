@@ -1,7 +1,7 @@
 ---
 title: Lange Chats aufräumen
 summary: Lange Chats werden langsamer und verbrauchen mehr von deinem Abo. Der Chat deines Mochi fasst sich selbst zusammen; bei anderen Chats reicht ein Klick oder ein Wort im Chat.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Der Chat deines Mochi fasst sich selbst zusammen {#mochi}

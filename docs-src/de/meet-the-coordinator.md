@@ -1,7 +1,7 @@
 ---
 title: Dein Mochi
 summary: Dein Mochi ist der eine Assistent, mit dem du alles besprichst. Kleines erledigt er selbst, für Größeres holt er sich Helfer, und er merkt sich, was wichtig ist.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Wofür er da ist {#what-it-is-for}
@@ -32,7 +32,7 @@ Helfer und Agenten können deinem Mochi von sich aus nichts schreiben. Der Beric
 
 ## Verbundene Dienste {#connected-services}
 
-Dienste, die du verbunden hast, etwa ein Kalender oder E-Mail, gehören nicht zu den eigenen Werkzeugen deines Mochi. Ein Helfer hat sie. Braucht eine Arbeit deinen Kalender, startet dein Mochi also einen Helfer genau dafür. Mehr dazu unter [Konnektoren](connectors.md).
+Dienste, die du verbunden hast, etwa ein Kalender oder E-Mail, gehören nicht zu den eigenen Werkzeugen deines Mochi. Ein Helfer hat sie. Braucht eine Arbeit deinen Kalender, startet dein Mochi also einen Helfer genau dafür. Mehr dazu unter [Verbundene Dienste](connectors.md).
 
 ## Ihn anpassen {#change-it}
 

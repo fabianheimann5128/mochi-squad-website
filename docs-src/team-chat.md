@@ -1,7 +1,7 @@
 ---
 title: Squad chat and @mentions
 summary: For permanent agents: write to all of them in one place. A mention decides who answers. With only your Mochi and its helpers you do not need it.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Open the squad chat {#open-the-team-chat}
@@ -34,7 +34,7 @@ Agents can mention a colleague in the squad chat, or send one a message with the
 
 ## Good to know
 
-- A very long message is cut: agents receive its first 8,000 characters. Put longer material into a file in the project.
+- A very long message is cut: agents receive its first 8,000 characters. Put longer material into a file in the squad's folder.
 - Who wrote a line is tracked by the agent itself, not by its name, so renaming an agent moves no lines.
 - Attachments go in an agent's own chat. See [Dictation and attachments](dictation-and-attachments.md).
 - A watcher your Mochi proposes shows up as a card in the squad chat too, with **Start** and **No**. See [Watchers](watchers.md).

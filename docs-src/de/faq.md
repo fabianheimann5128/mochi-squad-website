@@ -1,7 +1,7 @@
 ---
 title: Häufige Fragen
 summary: Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Kostet Mochi Squad etwas? {#does-mochi-squad-cost-anything}
@@ -30,7 +30,7 @@ Nein, denn Mochi Squad betreibt keinen eigenen Server, und deine Dateien liegen 
 
 ## Kann er auf meinem Mac etwas kaputt machen? {#can-agents-break-things-on-my-mac}
 
-Mit **Nur anschauen** und **Im Squad-Ordner arbeiten** arbeiten dein Mochi und seine Helfer in einem geschützten Arbeitsbereich, der Sandbox von Claude Code oder Codex. Dort können sie nichts außerhalb des Projekts schreiben und deine Zugangsdaten nicht lesen. Mit **Vollzugriff** dürfen sie dagegen alles, was auch dein Benutzerkonto darf, und Helfer haben die Rechte deines Mochi. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+Mit **Nur anschauen** und **Im Squad-Ordner arbeiten** arbeiten dein Mochi und seine Helfer in einem geschützten Arbeitsbereich, der Sandbox von Claude Code oder Codex. Dort können sie nichts außerhalb des Squad-Ordners schreiben und deine Zugangsdaten nicht lesen. Mit **Vollzugriff** darf dein Mochi dagegen alles, was auch dein Benutzerkonto darf, und die Helfer, die er startet, dürfen es dann auch. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 
 ## Muss ich Agenten anlegen? {#how-many-agents-can-i-have}
 
@@ -48,7 +48,7 @@ Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änd
 
 | Version | Wo du sie bekommst |
 |---|---|
-| 0.4.0 | Der signierte [Download](install.md) und der Quellcode auf `main` |
+| 0.4.1 | Der signierte [Download](install.md) und der Quellcode auf `main` |
 
 Die iPhone-App steckt nicht im Download. Siehe die nächste Frage.
 
@@ -58,7 +58,7 @@ Ja, aber nicht im App Store. Du baust sie selbst mit Xcode aus dem Quellcode und
 
 ## Läuft es unter Windows oder Linux? {#does-it-work-on-windows-or-linux}
 
-Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer.
+Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer. Eine Version für Windows oder Linux ist nicht angekündigt.
 
 ## Welche Sprachen spricht es? {#which-languages-does-it-speak}
 

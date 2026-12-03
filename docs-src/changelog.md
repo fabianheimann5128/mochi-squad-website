@@ -1,22 +1,30 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.4.0
+app: 0.4.1
 ---
+
+## 0.4.1
+
+The current download. Overview with links: [What's new in 0.4.1](in-development.md#new-in-041).
+
+- **Website Studio, new.** The skill now builds websites the way a top studio does: facts and copy, then two or three directions, each with a lead figure in 3D and a short scene. You choose; only then is the page built, the scene first. At the end Mochi puts the site next to award-winning sites and judges it honestly. A handbook of colour, type, space, motion and 3D, and analyses of about 40 award sites, come with the skill.
+- **Website preview.** Mochi and its helpers see a website they build the way you would: screenshots at phone, tablet and desktop width, frames of a slow scroll and a check report. You can open the address in your browser.
+- **For now one skill in the marketplace:** the Website Studio. More follow once they reach its level.
 
 ## 0.4.0
 
-The current download. Overview with links: [What's new in 0.4.0](in-development.md#new-in-040).
+Overview with links: [What's new in 0.4.0](in-development.md#new-in-040).
 
 - **One Mochi.** You talk to one assistant about everything. It does small things itself and starts helpers for the bigger ones, with the model that fits. You are told the result; you never have to pick an agent.
 - **One chat.** The chat list is gone. The bar on the left is all the navigation there is. Helpers, earlier chats and your folders are under Tools ▸ Helpers and chats.
 - **Skills instead of squads.** The marketplace now teaches your Mochi a skill with one click: no folder to choose, no agents to set up. Mochi then tells you what it can do and asks what it needs.
 - **Getting to know you.** After the tour, Mochi asks what you work on, looks around with your OK, and keeps what you confirmed in Mochi Memory.
 - **Helpers in view.** While helpers work, each shows as a line under the chat. Their reports are folded lines you can open.
-- **Fewer questions.** Helpers have the rights of your Mochi. If your Mochi has full access, its helpers do not ask either. A question from a helper appears in Mochi's chat.
+- **Fewer questions.** Helpers work in the squad's folder, in the protected work area. If your Mochi has full access, its helpers have it too and do not ask either. A question from a helper appears in Mochi's chat.
 - **A chat that never fills up.** Your Mochi's chat sums itself up when it gets long.
 - **Fixed:** on a Mac where Claude Code had never run, the first chat could wait for ever on Claude Code's colour question.
-- **Your agents stay.** Agents you set up before are still there as permanent helpers.
+- **Your agents stay.** Agents you set up before are still there as permanent agents.
 
 ## 0.3.4
 

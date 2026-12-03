@@ -1,7 +1,7 @@
 ---
 title: iPhone app
 summary: Write or talk to your Mochi from your iPhone, answer questions that need your OK and see your Mochi and its helpers at a glance. The app is not in the App Store; you build it yourself with Xcode.
-app: 0.4.0
+app: 0.4.1
 ---
 
 > [!NOTE]
@@ -49,12 +49,12 @@ The code and the link both contain your pairing key. Keep them private. Settings
 
 - **Same Wi-Fi.** A copy you build yourself has no iCloud connection, so the phone reaches the Mac only in the same local network. The Mac says *This build reaches the phone only in the same Wi-Fi.*
 - **Encrypted.** Messages between phone and Mac are encrypted end to end, and no Mochi Squad server is involved.
-- **Mac on.** Mochi Squad must be open on the Mac and the Mac awake. See [Keeping the Mac awake](keep-awake.md).
+- **Mac on.** Mochi Squad must be open on the Mac and the Mac awake. See [Keeping the Mac awake](keep-awake.md). While the app is closed, nothing is delivered or answered; the phone keeps sending a message by itself for up to 30 minutes (see [What the receipts mean](#receipts)).
 
 ## Photos, scans and files {#photos-scans-files}
 
 - **Send:** the **+** next to the message field offers **Take a photo**, **Choose photos**, **Scan a document** (made into a PDF; only where the iPhone can scan) and **Choose a file**. Up to six go with one message, each up to 25 MB. The camera is asked for only when you choose it.
-- **Where a task stands:** under your message the phone shows *Sent*, *Arrived*, *Working* or *Needs you*.
+- **Where a task stands:** under your message the phone shows *Sent*, *On your Mac*, *Working …* or *Needs you*.
 - **Get files from an answer:** a file the answer names shows with **Get it**. Once it is on the phone, **Open** shows it and the share button passes it on.
 
 ## What the receipts mean {#receipts}
@@ -63,7 +63,7 @@ Under your messages the iPhone shows what really happened:
 
 - **Delivered** means the Mac has saved the message on its disk. It confirms only after that and keeps the message until it is handled. Without that confirmation the phone sends the message again by itself for up to 30 minutes; after that it shows it as not delivered, and you can send it again.
 - **Read** means the history of your Mochi's program holds exactly this message (for a keyword such as `#report`: the routine has started). Without that proof the message stays *Delivered*.
-- **Not passed on · again** means the Mac has the message but could not hand it on, for example because no session took it, the routine did not start, or it was too old after a restart of the Mac. *Again* sends it as a new message. A message once handed to a program is never handed on a second time by itself, also not after a restart.
+- **Not passed on · send again** means the Mac has the message but could not hand it on, for example because no session took it, the routine did not start, or it was too old after a restart of the Mac. A tap sends it as a new message. A message once handed to a program is never handed on a second time by itself, also not after a restart.
 
 ## Questions and tasks on the phone
 

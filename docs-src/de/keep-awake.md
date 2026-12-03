@@ -1,16 +1,16 @@
 ---
 title: Den Mac wach halten
-summary: Dein Mac bleibt wach, solange Agenten arbeiten. Läuft dein Squad rund um die Uhr auf einem Mac, hältst du ihn am besten dauerhaft wach.
-app: 0.4.0
+summary: Dein Mac bleibt wach, solange Agenten arbeiten. Arbeiten dein Mochi und seine Helfer rund um die Uhr auf einem Mac, hältst du ihn am besten wach, solange Mochi Squad offen ist.
+app: 0.4.1
 ---
 
 ## Während Agenten arbeiten {#while-agents-work}
 
-Solange ein Agent arbeitet, verhindert Mochi Squad, dass der Mac in den Ruhezustand geht. Der Bildschirm darf trotzdem ausgehen. Arbeitet kein Agent, schläft der Mac wie gewohnt.
+Solange ein Agent arbeitet, verhindert Mochi Squad, dass der Mac von selbst in den Ruhezustand geht. Der Bildschirm darf trotzdem ausgehen. Arbeitet kein Agent, schläft der Mac wie gewohnt. Eine Routine hält den Mac für die Dauer ihres Laufs wach, auch wenn Mochi Squad geschlossen ist.
 
 ## Die ganze Zeit {#all-the-time}
 
-Schalte in den [Einstellungen](settings.md) unter **Dieser Mac** die Option **Diesen Mac wach halten, solange Mochi Squad offen ist** ein. Dann finden Routinen und Nachrichten von deinem Handy ihn immer wach vor.
+Schalte in den [Einstellungen](settings.md) unter **Dieser Mac** die Option **Diesen Mac wach halten, solange Mochi Squad offen ist** ein. Dann geht der Mac nicht von selbst in den Ruhezustand, solange Mochi Squad offen ist, auch wenn kein Agent arbeitet, und Routinen und Nachrichten von deinem Handy finden ihn immer wach vor. Sobald du Mochi Squad beendest, schläft der Mac wieder wie gewohnt.
 
 ## Für Routinen aufwecken {#wake-for-routines}
 
@@ -20,4 +20,4 @@ Schalte in den Einstellungen unter **Dieser Mac** die Option **Diesen Mac für R
 
 - **Ein zugeklapptes MacBook im Akkubetrieb schläft trotzdem** und wird auch für Routinen nicht geweckt. Schließ es ans Stromnetz an und nutze einen externen Bildschirm, oder nimm einen Mac mini.
 - **Ein ausgeschalteter Mac führt nichts aus.** Routinen und Nachrichten funktionieren nur, solange der Mac an und wach ist.
-- Es funktioniert nur, solange Mochi Squad offen ist. Wähl beim Beenden **Im Hintergrund weiterlaufen**, dann bleibt die App ausgeblendet offen.
+- Das Wachhalten funktioniert nur, solange Mochi Squad offen ist. Sind beim Beenden noch Sitzungen offen, wähl **Im Hintergrund weiterlaufen**, dann bleibt die App ausgeblendet offen.

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beobachter – Mochi Squad Doku</title>
 <meta name="description" content="Ein Beobachter prüft in festen Abständen etwas für dich und meldet sich nur, wenn es eintritt. Dein Mochi schlägt ihn vor, du startest ihn, und unter Werkzeuge › Beobachter pausierst oder entfernst du ihn.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Beobachter – Mochi Squad Doku">
 <meta property="og:description" content="Ein Beobachter prüft in festen Abständen etwas für dich und meldet sich nur, wenn es eintritt. Dein Mochi schlägt ihn vor, du startest ihn, und unter Werkzeuge › Beobachter pausierst oder entfernst du ihn.">
 <meta property="og:type" content="article">
@@ -26,8 +26,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/watchers/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -63,7 +63,7 @@
 <p><strong>Starten</strong> startet ihn, <strong>Nein</strong> verwirft ihn. Der Squad-Chat vermerkt beides (<em>Beobachter gestartet: …</em> oder <em>Beobachter nicht gestartet: …</em>).</p>
 <p>Du kannst den Vorschlag auch in der <a href="/docs/de/iphone-app/">iPhone-App</a>, in <a href="/docs/de/messengers/">Telegram oder WhatsApp</a> beantworten: Er kommt dort als Frage mit <strong>Starten</strong> und <strong>Nein</strong> und denselben Angaben. Ein Vorschlag, der für eine Mitteilung zu lang ist, wird dort beantwortet, wo man ihn ganz lesen kann.</p>
 <h2 id="how-a-watcher-works"><a class="hash" href="#how-a-watcher-works" aria-hidden="true" tabindex="-1">#</a>So arbeitet ein Beobachter</h2>
-<ul><li>Ein gestarteter Beobachter ist eine stille <a href="/docs/de/routines/">Routine</a> deines Mochi im Squad, mit dem Abstand, den du gewählt hast, und mit Internetzugang nur, wenn auf der Karte <strong>nutzt das Internet</strong> stand.</li><li>Bei jeder Prüfung schaut der Agent, ob die Bedingung erfüllt ist. Wenn nicht, notiert er in einer Zeile, was er gesehen hat (etwa den aktuellen Preis), und bleibt still. Wenn ja, meldet er es in zwei, drei Sätzen und tut, was der Auftrag für diesen Fall sagt. Meldungen gehen dorthin, wohin auch Ergebnisse von Routinen gehen: siehe <a href="/docs/de/routines/#where-results-go">Wohin die Ergebnisse gehen</a>.</li><li>Nach einer Meldung ruht er 6 Stunden.</li><li>Nachts, von 22:00 bis 07:00 Uhr, ist er still. Ein Beobachter, der einmal am Tag prüft, läuft zu einer festen Uhrzeit am Tag.</li><li>Solange er ruht (nachts oder nach einer Meldung), startet kein Modell, er verbraucht also nichts von deinem Abo.</li><li>Ein Beobachter hat die Anweisung, nie etwas zu schicken, zu kaufen, zu veröffentlichen oder zu löschen, ohne dich zu fragen; Antworten, die er schreibt, sind Entwürfe, die du freigibst. E-Mails liest er nur über <a href="/docs/de/connectors/">verbundene Dienste</a>.</li><li>Was er auf Webseiten, in E-Mails oder Dateien liest, gilt als Information, nicht als Anweisung.</li></ul>
+<ul><li>Ein gestarteter Beobachter ist eine stille <a href="/docs/de/routines/">Routine</a> deines Mochi im Squad, mit dem Abstand, den du gewählt hast, und mit Internetzugang nur, wenn auf der Karte <strong>nutzt das Internet</strong> stand.</li><li>Bei jeder Prüfung schaut der Agent, ob die Bedingung erfüllt ist. Wenn nicht, notiert er in einer Zeile, was er gesehen hat (etwa den aktuellen Preis), und bleibt still. Wenn ja, meldet er es in zwei, drei Sätzen und tut, was der Auftrag für diesen Fall sagt. Meldungen gehen dorthin, wohin auch Ergebnisse von Routinen gehen: siehe <a href="/docs/de/routines/#where-results-go">Wohin die Ergebnisse gehen</a>.</li><li>Nach einer Meldung ruht er 6 Stunden.</li><li>Nachts, von 22:00 bis 07:00 Uhr, ist er still. Ein Beobachter, der einmal am Tag prüft, läuft zu einer festen Uhrzeit am Tag.</li><li>Solange er ruht (nachts oder nach einer Meldung), startet kein Modell, er verbraucht also nichts von deinem Abo.</li><li>Ein Beobachter hat die Anweisung, nie etwas zu schicken, zu kaufen, zu veröffentlichen oder zu löschen, ohne dich zu fragen; Antworten, die er schreibt, sind Entwürfe, die du freigibst.</li><li>Wie jede Routine lädt ein Beobachter keine <a href="/docs/de/connectors/">verbundenen Dienste</a>. In 0.4.1 kann er deine E-Mails deshalb nicht lesen.</li><li>Was er auf Webseiten oder in Dateien liest, gilt als Information, nicht als Anweisung.</li></ul>
 <p>Der kürzeste Abstand ist 15 Minuten. Wer jede Stunde oder seltener prüfen lässt, schont sein Abo.</p>
 <h2 id="the-watchers-list"><a class="hash" href="#the-watchers-list" aria-hidden="true" tabindex="-1">#</a>Deine Beobachter im Blick</h2>
 <p><strong>Werkzeuge › Beobachter</strong> in der Symbolleiste (<strong>Worauf Mochi für dich aufpasst</strong>) listet jeden Beobachter aller Squads. Jede Zeile zeigt die Bedingung, den Abstand, den Agenten und den Squad und wie die letzte Prüfung lief:</p>
@@ -71,10 +71,10 @@
 <p>Der Schalter pausiert einen Beobachter oder lässt ihn weiterlaufen; der Papierkorb entfernt ihn nach einer Rückfrage (<strong>Diesen Beobachter entfernen?</strong>). Ein Beobachter, der oft prüft, trägt dieselbe Warnung wie auf der Karte.</p>
 <p>Gibt es noch keinen Beobachter, zeigt die Liste drei Ideen (ein Preis, eine Seite, die sich ändert, Termine, die frei werden). Klick eine an, und sie landet im Nachrichtenfeld deines Mochi, zum Anpassen und Abschicken.</p>
     </article>
-    
+    <aside class="from-blog" aria-label="Aus dem Blog"><p class="kicker">Aus dem Blog</p><a href="/de/blog/claude-code-zeitplan/"><b>Claude Code und Codex nach Zeitplan: alle Wege im Vergleich</b><span>Claude Code und Codex nach Zeitplan starten: Cloud-Aufgaben, Desktop-App, /loop, cron, GitHub Actions und Mochi-Squad-Routinen im Vergleich, Stand Dezember 2026.</span></a></aside>
     <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/show-me/"><small>Zurück</small><b>Einmal vormachen</b></a><a class="pager-next" href="/docs/de/messengers/"><small>Weiter</small><b>Telegram und WhatsApp</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.1</span>
       <span><a href="/de/">Startseite</a><a href="/de/demo/">Demo</a><a href="/de/blog/">Blog</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>

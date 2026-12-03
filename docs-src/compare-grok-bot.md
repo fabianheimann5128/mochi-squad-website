@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and Grok Bot
 summary: A factual comparison with Grok Bot, the agent service of xAI that runs on a cloud computer. As of 29 November 2026.
-app: 0.4.0
+app: 0.4.1
 ---
 
 Grok Bot gives you always-on agents ("Bots") that work on a cloud computer assigned to you. You install the Grok Bot app and sign in with a Cursor account. With an X subscription, its usage comes from a weekly pool shared with Grok and Cursor and then from prepaid credit; on older Cursor plans, usage beyond the weekly limit is billed by Cursor. Statements about Grok Bot come from its [getting started guide](https://docs.x.ai/grok-bot/get-started), its [FAQ](https://docs.x.ai/grok-bot/faq.md), its page on [approvals, security and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy.md) and the [X Subscription announcement](https://x.ai/news/x-subscription), as of **29 November 2026**.
@@ -28,7 +28,7 @@ Grok Bot gives you always-on agents ("Bots") that work on a cloud computer assig
 
 - **Your files stay on your Mac.** Your Mochi and its helpers work in your real project folders, not on a copy in someone else's cloud.
 - **You choose the model,** per agent, and use the plan you already pay for.
-- **You decide what it may do.** A new Mochi works in a sandbox, and its helpers never get more rights than it has. See [Access levels](access-levels.md).
+- **You decide what it may do.** A new Mochi works in a sandbox, and so do its helpers; they get full access only if you give it to your Mochi. See [Access levels](access-levels.md).
 - **Free and open,** at work too. See [Using Mochi Squad at work](work-and-license.md).
 
 > [!NOTE]

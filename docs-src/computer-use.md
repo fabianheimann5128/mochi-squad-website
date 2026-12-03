@@ -1,7 +1,7 @@
 ---
 title: Operating the computer
 summary: Let an agent take over screen, mouse and keyboard, or your browser. Off by default, on for one agent at a time.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Switch it on
@@ -15,8 +15,8 @@ In the settings of your Mochi or of a permanent agent (a click on the name at th
 
 ## The first time with Claude
 
-- Claude Code keeps its desktop control off until it is enabled once per project. Mochi Squad does that for you before the first such session, in a short session of its own that sends nothing to the model. With the [program output](chat.md#the-console) switched on, it says *Switching on desktop control for this project*.
-- macOS asks once to allow Mochi Squad under **Accessibility** and **Screen Recording** in System Settings › Privacy & Security.
+- Claude Code keeps its desktop control off until it is enabled once for the squad's folder. Mochi Squad does that for you before the first such session, in a short session of its own that sends nothing to the model. It takes a few seconds, once.
+- macOS asks once to allow Mochi Squad under **Accessibility** and **Screen Recording** in System Settings › Privacy & Security. From macOS 15 on, macOS lists the second one as **Screen & System Audio Recording**.
 - Chrome is opened for you if it is installed. If the extension does not connect the first time, quit and reopen Chrome once.
 
 ## The first time with Codex

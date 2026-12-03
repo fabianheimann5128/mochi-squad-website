@@ -1,7 +1,7 @@
 ---
 title: Telegram und WhatsApp
 summary: Schreib deinem Mochi vom Handy aus. Er erledigt die Arbeit auf deinem Mac, holt sich bei Bedarf Helfer und antwortet dir im Messenger.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## So funktioniert es {#how-it-works}
@@ -14,7 +14,7 @@ Beide richtest du in den [Einstellungen](settings.md) unter **Handy & Messenger*
 - Hast du mehrere Squads, wählst du unter **Squad-Chat von** aus, welcher gemeint ist.
 - Außer Text kannst du Sprachnachrichten, Fotos und Dateien schicken. Mehr dazu unter [Sprachnachrichten, Fotos und Dateien](#voice-photos-files).
 
-Für beide muss Mochi Squad auf deinem Mac geöffnet sein, und der Mac darf nicht schlafen.
+Für beide muss Mochi Squad auf deinem Mac geöffnet sein, und der Mac darf nicht schlafen. Solange die App geschlossen ist, wird nichts beantwortet. Eine Routine, die in dieser Zeit fertig wurde, meldet sich beim nächsten Start auf deinem Handy (siehe [Wohin die Ergebnisse gehen](routines.md#where-results-go)). Eine WhatsApp-Nachricht, die du in dieser Zeit geschrieben hast, wird später nicht mehr weitergegeben; schreib sie noch einmal.
 
 ## Sprachnachrichten, Fotos und Dateien {#voice-photos-files}
 
@@ -37,7 +37,7 @@ Für Telegram brauchst du einen Bot, den du selbst anlegst. Das ist die offiziel
 5. Drück im Chat mit deinem Bot auf **Start**.
 6. Das Fenster zeigt jetzt dein Konto. Klick auf **Ja, verknüpfen**.
 
-Ab jetzt kann nur dieses Konto deinem Squad schreiben. Nachrichten von allen anderen werden ignoriert.
+Ab jetzt erreicht nur dieses Konto deinen Mochi. Nachrichten von allen anderen und aus Gruppen werden ignoriert und bekommen keine Antwort.
 
 Der Token liegt im Schlüsselbund deines Macs. Mochi Squad fragt selbst bei Telegram nach neuen Nachrichten; es gibt keinen Server und keine öffentliche Adresse.
 

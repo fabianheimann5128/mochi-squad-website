@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mochi Memory – Mochi Squad Doku</title>
 <meta name="description" content="Dein Mochi hält fest, was er über dich und deine Projekte lernt, in einem Notizordner aus verlinkten Markdown-Notizen, und seine Helfer lesen mit. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Mochi Memory – Mochi Squad Doku">
 <meta property="og:description" content="Dein Mochi hält fest, was er über dich und deine Projekte lernt, in einem Notizordner aus verlinkten Markdown-Notizen, und seine Helfer lesen mit. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.">
 <meta property="og:type" content="article">
@@ -26,8 +26,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/memory/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -56,14 +56,14 @@
       <h1>Mochi Memory</h1>
       <p class="lead">Dein Mochi hält fest, was er über dich und deine Projekte lernt, in einem Notizordner aus verlinkten Markdown-Notizen, und seine Helfer lesen mit. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.</p>
       <h2 id="how-it-works"><a class="hash" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>So funktioniert es</h2>
-<ol class="steps"><li>Ein Agent erfährt etwas, während er mit dir arbeitet, zum Beispiel wie du deine Antworten am liebsten hast, eine Entscheidung im Projekt oder die Schritte einer Aufgabe, die wiederkommt.</li><li>Er schreibt das in eine Notiz des Notizordners oder bittet die App, es zu speichern, je nach seinen Rechten (siehe <a href="#what-agents-may-do">Was Agenten dürfen</a>).</li><li>Ab seinem nächsten Start findet es jeder Agent des Squads.</li></ol>
+<ol class="steps"><li>Ein Agent erfährt etwas, während er mit dir arbeitet, zum Beispiel wie du deine Antworten am liebsten hast, eine Entscheidung im Projekt oder die Schritte einer Aufgabe, die wiederkommt.</li><li>Er schreibt das in eine Notiz des Notizordners oder bittet die App, es zu speichern, je nach seinen Rechten (siehe <a href="#what-agents-may-do">Was Agenten dürfen</a>).</li><li>Ab seinem nächsten Start findet es jeder Agent. Das Gedächtnis ist ein Notizordner für alle deine Squads; ein Agent beginnt bei der Übersichtsnotiz seines eigenen Squads und der Notiz über dich.</li></ol>
 <p>Der Notizordner (Vault) ist ein Ordner mit einfachen Markdown-Notizen, in <code>~/Mochi Memory</code>, wenn du keinen anderen Ordner gewählt hast. Notizen verlinken einander mit <code>[[Links]]</code> und können oben Eigenschaften tragen: dasselbe Format, das Obsidian liest, sodass beide den Ordner nebeneinander öffnen können.</p>
 <h2 id="open-the-memory"><a class="hash" href="#open-the-memory" aria-hidden="true" tabindex="-1">#</a>Das Gedächtnis öffnen</h2>
 <p>Klick in der Leiste links auf <strong>Werkzeuge</strong> und wähl <strong>Mochi Memory</strong>. Das Gedächtnis öffnet sich als eigene Seite, anstelle des Chats. Das <strong>×</strong> oben rechts (<strong>Gedächtnis schließen</strong>), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.</p>
 <p>Oben auf der Seite:</p>
 <ul><li><strong>Dateien</strong> und <strong>Netz</strong> wechseln zwischen den Ordnern mit der offenen Notiz und dem <a href="#the-net">Netz</a>.</li><li><strong>Heute</strong> öffnet die <a href="#daily-notes">Tagesnotiz</a> von heute.</li><li><strong>Notizen durchsuchen</strong> findet Notizen nach Name und Text.</li><li><strong>…</strong> enthält <strong>Im Finder zeigen</strong>, <strong>In Obsidian öffnen</strong> (wenn Obsidian installiert ist) und <strong>Ordner &amp; Obsidian …</strong> (siehe <a href="#notes-on-your-mac-and-obsidian">Ordner, Obsidian und die Liste der Einträge</a>).</li></ul>
 <h2 id="vault-folders"><a class="hash" href="#vault-folders" aria-hidden="true" tabindex="-1">#</a>Die Ordner des Notizordners</h2>
-<p>Die App legt den Notizordner mit diesen Ordnern an und erstellt sie, wenn sie fehlen:</p>
+<p>Die App legt den Notizordner mit diesen Ordnern an und erstellt sie, wenn sie fehlen. Ihre Namen und der Name des Unterlagen-Ordners <code>Unterlagen</code> sind in jeder Sprache deutsch: Die App legt sie so an, egal welche Sprache du gewählt hast.</p>
 <div class="table"><table><thead><tr><th>Ordner</th><th>Was darin liegt</th></tr></thead><tbody><tr><td><code>00 Eingang</code></td><td>Ein Eingang.</td></tr><tr><td><code>01 Tagesnotizen</code></td><td>Die <a href="#daily-notes">Tagesnotizen</a>, ein Ordner pro Monat: <code>01 Tagesnotizen/2026-12/2026-12-01.md</code>.</td></tr><tr><td><code>02 Squads</code></td><td>Ein Ordner pro Squad, mit seiner Übersichtsnotiz: <code>02 Squads/&lt;Squad&gt;/&lt;Squad&gt;.md</code>.</td></tr><tr><td><code>03 Abläufe</code></td><td>Notizen mit den Schritten wiederkehrender Aufgaben.</td></tr><tr><td><code>09 Archiv</code></td><td>Notizen, die nicht mehr zählen. Agenten lassen das Archiv aus.</td></tr></tbody></table></div>
 <p>Die Notiz über dich liegt auf der obersten Ebene. Sie heißt <em>Über mich</em> (<em>About me</em> in einem Notizordner, der mit englischer Oberfläche oder einer früheren Version angelegt wurde).</p>
 <p>Die <strong>Übersichtsnotiz</strong> eines Squads lesen seine Agenten zuerst. Ihre erste Zeile sagt das und verlinkt die Notiz über dich. Verlinke dort jede Notiz des Squads. Squad-Notizen früherer Versionen, die auf der obersten Ebene lagen, ziehen von selbst in den Ordner ihres Squads um. Überschrieben wird nichts: Eine Notiz, deren Platz belegt ist, bleibt, wo sie ist.</p>
@@ -120,7 +120,7 @@
 <ul><li>Um etwas hinzuzufügen, schreib in das Feld und klick auf <strong>Merken</strong> (oder drück Return). Ein Eintrag ist ein kurzer Satz mit bis zu 400 Zeichen.</li><li><strong>…</strong> neben einer Zeile: Mit <strong>Korrigieren</strong> bearbeitest du sie, dann <strong>Sichern</strong>; wer sie ursprünglich gespeichert hat und wann, bleibt erhalten. <strong>Vergessen</strong> löscht die Zeile sofort, ohne nachzufragen.</li><li><strong>Bestätigen</strong> erscheint neben einem Eintrag, den ein Agent gespeichert hat. Bestätigte Einträge erreichen jeden Agenten, auch solche mit mehr Rechten und bei Einträgen über dich die Agenten anderer Squads.</li></ul>
 <p>In der Notiz ist jeder Eintrag eine Zeile wie <code>- text · author · 2026-11-27</code>, gefolgt von einem Kommentar, den Obsidian in seiner Leseansicht ausblendet.</p>
 <h3 id="documents"><a class="hash" href="#documents" aria-hidden="true" tabindex="-1">#</a>Unterlagen</h3>
-<p>Zieh PDFs, Word-Dateien, RTF, ODT, Text, Markdown oder CSV in das Fenster oder klick auf <strong>Unterlagen</strong> und wähl sie aus (bis zu 50 MB pro Datei), für dich oder für den gewählten Squad. Die App behält ihren Text als Notizen im Ordner <code>Unterlagen</code> des Notizordners, und jeder Agent des Squads bekommt ihn ab seinem nächsten Start. Ein langes Dokument wird auf seinen Anfang gekürzt (etwa 12.000 Zeichen pro Dokument); Zeilen, die wie Geheimnisse aussehen, bleiben draußen. Ein Doppelklick auf ein Dokument öffnet den gespeicherten Text; der Papierkorb entfernt es.</p>
+<p>Zieh PDFs, Word-Dateien, RTF, ODT, Text, Markdown oder CSV in das Fenster oder klick auf <strong>Unterlagen</strong> und wähl sie aus (bis zu 50 MB pro Datei), für dich oder für den gewählten Squad. Die App behält ihren Text als Notizen im Ordner <code>Unterlagen</code> des Notizordners. Eine Unterlage für dich bekommt jeder Agent in jedem Squad, eine Unterlage für einen Squad bekommen die Agenten dieses Squads, jeweils ab ihrem nächsten Start. Ein langes Dokument wird auf seinen Anfang gekürzt (etwa 12.000 Zeichen pro Dokument); Zeilen, die wie Geheimnisse aussehen, bleiben draußen. Ein Doppelklick auf ein Dokument öffnet den gespeicherten Text; der Papierkorb entfernt es.</p>
 <h3 id="the-folder"><a class="hash" href="#the-folder" aria-hidden="true" tabindex="-1">#</a>Der Ordner</h3>
 <p>Unten steht, wo das Gedächtnis gespeichert ist. <strong>Ordner ändern …</strong> verschiebt es in einen anderen Ordner. Es ziehen nur die Mochi-Notizen und die Unterlagen um, deine übrigen Dateien bleiben, wo sie sind. Lässt sich etwas nicht verschieben, bleibt es im alten Ordner, und das Fenster sagt, was.</p>
 <p>Ein Ordner, der ein geschützter Bereich ist, einen enthält oder in einem liegt, wird abgelehnt: <em>Dieser Ordner geht nicht für Mochi Memory: Er ist, enthält oder liegt in einem geschützten Bereich (Schlüssel und Passwörter, Programmeinstellungen, App-Daten). Wähle einen anderen Ordner.</em></p>
@@ -130,10 +130,10 @@
 <ul><li><strong>Aus:</strong> Agenten ohne Vollzugriff können den Notizordner weder lesen noch ändern.</li><li><strong>An:</strong> Sie können ihn lesen, aber nie ändern.</li><li>Eine Änderung gilt für jeden Agenten ab seinem nächsten Start. Einen Agenten mit Vollzugriff schränkt der Schalter nicht ein.</li><li>Ein Squad, dessen Ordner im Notizordner liegt, kann ihn immer lesen; das Fenster warnt davor.</li></ul>
 <p>Was das für die Gedächtnis-Notizen selbst bedeutet, steht unter <a href="#what-agents-may-do">Was Agenten dürfen</a>.</p>
     </article>
-    
+    <aside class="from-blog" aria-label="Aus dem Blog"><p class="kicker">Aus dem Blog</p><a href="/de/blog/ki-assistent-gedaechtnis/"><b>KI-Assistent mit Gedächtnis: Claude, ChatGPT und Mochi</b><span>KI-Assistent mit Gedächtnis: was Claude, ChatGPT, Claude Code (CLAUDE.md), Codex (AGENTS.md) und Mochi Memory behalten, wo es liegt und wie du es löschst.</span></a></aside>
     <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/routines/"><small>Zurück</small><b>Routinen</b></a><a class="pager-next" href="/docs/de/whiteboard/"><small>Weiter</small><b>Whiteboard</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.1</span>
       <span><a href="/de/">Startseite</a><a href="/de/demo/">Demo</a><a href="/de/blog/">Blog</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>

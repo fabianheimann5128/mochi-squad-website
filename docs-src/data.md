@@ -1,14 +1,14 @@
 ---
 title: Where your data is
 summary: Mochi Squad keeps everything on your Mac and runs no server of its own. Here is what is stored where, what leaves your Mac, and how to reset.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## What leaves your Mac
 
 - **Your tasks and the files your Mochi and its helpers read** go to Anthropic or OpenAI, through Claude Code or Codex, exactly as when you use those programs directly.
 - **Dictation** on macOS 26 and newer is recognised on the Mac itself (Apple's SpeechAnalyzer); the audio stays on the Mac. On macOS 14 and 15, and for languages SpeechAnalyzer does not offer, the older recogniser also runs on the Mac. The audio goes to Apple's servers only if you switch on **Allow Apple's servers** in [Settings](settings.md). The recogniser gets the names of your squad's agents and squads and a few fixed terms, nothing else. See [Dictation](dictation-and-attachments.md#recognition).
-- **Messengers**, if you connect them: what you write and what your squad answers there travels through Telegram or WhatsApp. Voice messages you send there are turned into text on your Mac.
+- **Messengers**, if you connect them: what you write and what your Mochi answers there travels through Telegram or WhatsApp. Voice messages you send there are turned into text on your Mac.
 - **Show me once**, if you use it: the pictures and steps you keep go to the agent's AI (Anthropic or OpenAI) after you have seen each one. See [Show me once](show-me.md).
 
 - **The iPhone app**, if you pair it: the iPhone talks to your Mac directly in the same Wi-Fi, end-to-end encrypted, with no Mochi Squad server in between. A copy you build yourself has no iCloud connection, so it works only in the same network. The iPhone keeps the recent conversation, the squad overview and your answers' receipts on the device. See [iPhone app](iphone-app.md).
@@ -20,7 +20,7 @@ app: 0.4.0
 |---|---|
 | Settings, agents, routines, squad chat | `~/Library/Application Support/Mochi Squad/` |
 | Chat histories of the agents | with Claude Code (`~/.claude`) or Codex (`~/.codex`) |
-| Sign-in and histories of **extra** Claude and ChatGPT plans | `~/Library/Application Support/Mochi Squad/accounts/` |
+| Histories of **extra** Claude and ChatGPT plans, and the sign-in of extra ChatGPT plans | `~/Library/Application Support/Mochi Squad/accounts/` (Claude Code keeps the sign-in of an extra Claude plan in your keychain itself) |
 | Sign-in of your main subscriptions | in the respective program; Mochi Squad stores no credentials of them |
 | Mochi Memory | `~/Mochi Memory/` or the folder you chose, as Markdown notes |
 | Earlier versions of the memory notes | `~/Library/Application Support/Mochi Squad/memory-history/` |
@@ -28,7 +28,7 @@ app: 0.4.0
 | Skills you added | `~/Library/Application Support/Mochi Squad/skills/`, with a copy for the agents in `~/Library/Caches/dev.mochisquad.app/skills/` |
 | Telegram bot token | in your macOS keychain |
 | WhatsApp session | `~/Library/Application Support/Mochi Squad/messengers/` |
-| Files you attach to a message | in the project, under `.mochi-squad/attachments` |
+| Files you attach to a message | in the squad's folder, under `.mochi-squad/attachments` |
 | Schedules of the routines | `~/Library/LaunchAgents/dev.mochisquad.app.routine.*.plist` |
 
 In [Settings](settings.md) under **Data**, **Show in Finder** next to **Your data** opens the first folder. Every file is listed in [Files the app writes](files.md).
@@ -40,6 +40,6 @@ In [Settings](settings.md) under **Data**, **Show in Finder** next to **Your dat
 3. Delete the folder `~/Library/Application Support/Mochi Squad`.
 4. If you created routines, delete the files `~/Library/LaunchAgents/dev.mochisquad.app.routine.*.plist`.
 
-This removes settings, agents, routines and the squad chat. It also removes the sign-ins **and chat histories of extra ChatGPT plans** and the WhatsApp session, because they live in that folder.
+This removes settings, agents, routines and the squad chat. It also removes the **chat histories of extra Claude and ChatGPT plans**, the sign-ins of extra ChatGPT plans and the WhatsApp session, because they live in that folder.
 
-What stays: the histories of your main Claude and ChatGPT sign-ins, the files you attached in your projects, the whiteboards in your squad folders, and your Mochi Memory notes (their earlier versions are deleted with the folder).
+What stays: the histories of your main Claude and ChatGPT sign-ins, the files you attached in your squads' folders, the whiteboards in your squad folders, and your Mochi Memory notes (their earlier versions are deleted with the folder).

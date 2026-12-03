@@ -1,21 +1,24 @@
 ---
 title: Marketplace
 summary: Bring deinem Mochi mit einem Klick eine Art von Arbeit bei. Ein Skill aus dem Marketplace braucht keinen Ordner und legt keine Agenten an.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Was du dort findest {#what-you-find-there}
 
 Klick in der Symbolleiste auf **Skills**. Der Marketplace ist eine eigene Seite mit Skills, die das Mochi-Squad-Projekt geschrieben und geprüft hat. Jeder Skill beschreibt, wie eine Art von Arbeit gemacht wird, als Schritte eines kleinen Teams.
 
-Im Moment gibt es vier:
+Vorerst gibt es einen, das **Website-Studio**. Weitere folgen, sobald sie sein Niveau erreichen.
 
 | Skill | Wofür er da ist |
 |---|---|
-| **Website-Studio** | Eine Webseite von der Idee bis zu getesteten Seiten: Aufbau und Texte, Design, Code, Test. |
-| **YouTube Automation** | Ein Video vom Thema bis fertig zum Hochladen: Recherche, Skript, Schnitt, Titel und Thumbnails, Vorbereitung des Uploads. |
-| **Reels-Studio** | Kurzvideos: Hooks, Schnitt, Captions und ein Posting-Plan. |
-| **Recherche-Desk** | Eine Frage rein, ein geprüftes Dossier raus: Quellen, Faktencheck, Zusammenfassung. |
+| **Website-Studio** | Eine Webseite, gebaut wie von einem Top-Studio: erst Fakten und Texte, dann zwei oder drei Richtungen, jede mit einem Hauptdarsteller in 3D und einer kurzen Szene. Du wählst, erst dann wird gebaut, die Szene zuerst. Am Ende legt dein Mochi die Seite neben ausgezeichnete Seiten und urteilt ehrlich. |
+
+Ein Handbuch zu Farbe, Schrift, Raum, Bewegung und 3D sowie Analysen von rund 40 Award-Seiten kommen mit dem Skill.
+
+### Webseiten-Vorschau {#website-preview}
+
+Dein Mochi und seine Helfer sehen eine Webseite, die sie bauen, wie du sie sehen würdest: Bildschirmfotos bei Handy, Tablet und Desktop, Bildfolgen beim langsamen Scrollen und ein Prüfbericht. Die Adresse kannst du in deinem Browser öffnen.
 
 Jeder Skill ist kostenlos. Mit dem Feld oben suchst du, mit den Kategorien filterst du.
 
@@ -38,5 +41,5 @@ Einen Skill zu lernen ändert keine Rechte und führt von selbst nichts aus.
 
 - Der Katalog kommt nur aus dem Mochi-Squad-Repository auf GitHub. Niemand sonst kann dort veröffentlichen.
 - Ohne dein Ja im Chat wird nichts veröffentlicht, hochgeladen oder gekauft. Das steht in jedem Skill.
-- Helfer, die einem Skill folgen, haben die Rechte deines Mochi. Mit Vollzugriff folgen sie ihm ohne geschützten Arbeitsbereich. Mehr dazu unter [Helfer](helpers.md#rights).
+- Helfer, die einem Skill folgen, arbeiten in deinem Ordner, im geschützten Arbeitsbereich. Hat dein Mochi Vollzugriff, haben sie ihn auch und folgen dem Skill ohne geschützten Arbeitsbereich. Mehr dazu unter [Helfer](helpers.md#rights).
 - Einen eigenen Skill mit demselben Namen überschreibt ein Skill aus dem Marketplace nie.

@@ -1,10 +1,20 @@
 ---
 title: Neu in Mochi Squad
-summary: Was in Mochi Squad 0.4.0 neu ist, und die neuen Funktionen von 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
-app: 0.4.0
+summary: Was in Mochi Squad 0.4.1 und 0.4.0 neu ist, und die neuen Funktionen von 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
+app: 0.4.1
 ---
 
-Version 0.4.0 ist der aktuelle signierte [Download](install.md). Was sie bringt, steht zuerst.
+Version 0.4.1 ist der aktuelle signierte [Download](install.md). Was sie bringt, steht zuerst.
+
+## Neu in 0.4.1 {#new-in-041}
+
+Im signierten Download seit dem 3. Dezember 2026.
+
+- **Website-Studio, neu**: Der Skill baut eine Webseite wie ein Top-Studio und lässt dich zwischen zwei oder drei Richtungen wählen, bevor gebaut wird: [Marketplace](marketplace.md#what-you-find-there).
+- **Webseiten-Vorschau**: Dein Mochi und seine Helfer sehen eine Seite, die sie bauen, wie du sie sehen würdest, bei Handy, Tablet und Desktop: [Marketplace](marketplace.md#website-preview).
+- **Vorerst ein Skill**: Im Marketplace liegt das Website-Studio; weitere folgen, sobald sie sein Niveau erreichen: [Marketplace](marketplace.md).
+
+Die ganze Liste steht im [Changelog](changelog.md#041).
 
 ## Neu in 0.4.0 {#new-in-040}
 
@@ -15,7 +25,7 @@ Im signierten Download seit dem 3. Dezember 2026.
 - **Skills statt Squads**: Im Marketplace bringst du deinem Mochi mit einem Klick einen Skill bei: [Marketplace](marketplace.md).
 - **Kennenlernen**: Nach der Tour fragt dein Mochi, woran du arbeitest, und merkt sich im Mochi Memory, was du bestätigt hast: [Die Tour](first-launch.md#the-tour).
 - **Helfer im Blick**: Zeilen unter dem Chat, solange sie arbeiten, und eingeklappte Berichte: [Chat](chat.md#helpers).
-- **Weniger Fragen**: Helfer haben die Rechte deines Mochi, und die Frage eines Helfers erscheint im Chat deines Mochi: [Zugriffsstufen](access-levels.md).
+- **Weniger Fragen**: Helfer arbeiten ohne Rückfrage im Ordner und haben Vollzugriff, wenn dein Mochi ihn hat, und die Frage eines Helfers erscheint im Chat deines Mochi: [Zugriffsstufen](access-levels.md).
 - **Ein Chat, der nie voll wird**: Der Chat deines Mochi fasst sich selbst zusammen: [Aufräumen](tidy-up.md#mochi).
 - **Deine Agenten bleiben** als [feste Agenten](agents.md).
 - **Kein Schalter für die Programmausgabe**: Der Chat reicht: [Chat](chat.md#the-console).

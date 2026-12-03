@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad und OpenBot
 summary: Ein sachlicher Vergleich mit OpenBot von Synthetify Labs, einer weiteren App, in der mehrere CLI-Agenten für dich arbeiten. Hier steht, worin sich die beiden unterscheiden und wo OpenBot vorne liegt. Stand 29. November 2026.
-app: 0.4.0
+app: 0.4.1
 ---
 
 Auch OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/openbot)) lässt Codex und Claude Code als Gruppe dauerhafter Agenten laufen, und zwar mit den Abos, die du schon hast. Wenn du dich zwischen den beiden entscheiden willst, helfen dir die folgenden Unterschiede. Alle Angaben zu OpenBot stammen aus der README, der [Lizenzdatei](https://github.com/nightly-labs/openbot/blob/main/LICENSE) und der [Preisseite](https://openbot.run/pricing) des Projekts, Stand **29. November 2026**. Dort ändert sich oft etwas, schau also am besten selbst noch einmal nach.
@@ -24,14 +24,14 @@ Auch OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/
 
 Der Fairness halber:
 
-- **Mehr Plattformen.** Für Windows, Linux, Android und den Browser gibt es Mochi Squad noch nicht.
+- **Mehr Plattformen.** Für Windows, Linux, Android und den Browser gibt es Mochi Squad nicht, und angekündigt ist dafür nichts.
 - **Mehr Agent-Programme.** Mochi Squad unterstützt nur Claude Code und Codex.
 - **Server, die ständig laufen.** OpenBot läuft auch auf einem Heimserver oder in Docker. Bei Mochi Squad muss dein Mac wach sein (siehe [Wach halten](keep-awake.md)).
 
 ## Was bei Mochi Squad anders ist {#where-mochi-squad-is-different}
 
 - **Dauerhaft kostenlos, auch für die Arbeit.** Mehr dazu unter [Mochi Squad bei der Arbeit](work-and-license.md).
-- **Von Haus aus abgesichert.** Ein neuer Mochi arbeitet in der Sandbox von Claude Code oder Codex, und seine Helfer bekommen nie mehr Rechte als er. Über Vollzugriff entscheidest du. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+- **Von Haus aus abgesichert.** Ein neuer Mochi arbeitet in der Sandbox von Claude Code oder Codex, und seine Helfer auch. Über Vollzugriff entscheidest du; Helfer bekommen ihn nur, wenn dein Mochi ihn hat. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 - **Schlank.** Mochi Squad ist eine native Mac-App und bringt keine eigene Browser-Engine mit.
 - **Bestätigte Zustellung** ([iPhone-App](iphone-app.md#receipts)). Der Mac bestätigt jede Nachricht von deinem Handy erst, wenn sie auf seiner Festplatte gespeichert ist, und hebt sie auf, bis sie erledigt ist; „Gelesen“ erscheint erst, wenn der Verlauf deines Mochi die Nachricht enthält. Kommt keine Bestätigung, schickt das Handy sie bis zu 30 Minuten lang erneut und zeigt sie danach als nicht zugestellt an, damit du sie noch einmal senden kannst.
 

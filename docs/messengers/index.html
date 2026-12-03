@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Telegram and WhatsApp – Mochi Squad docs</title>
 <meta name="description" content="Write to your Mochi from your phone. It does the work on your Mac, gets helpers when needed and answers in the messenger.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Telegram and WhatsApp – Mochi Squad docs">
 <meta property="og:description" content="Write to your Mochi from your phone. It does the work on your Mac, gets helpers when needed and answers in the messenger.">
 <meta property="og:type" content="article">
@@ -25,8 +25,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/messengers/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -57,7 +57,7 @@
       <h2 id="how-it-works"><a class="hash" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>How it works</h2>
 <p>Both are set up in <a href="/docs/settings/">Settings</a> under <strong>Phone &amp; messengers</strong>, next to the <a href="/docs/iphone-app/">iPhone app</a>. A messenger connects your phone with the squad chat of one squad. You talk to your Mochi only; it starts helpers and reaches your agents for you. The result comes back to your phone, also when a helper did the work.</p>
 <ul><li>Only your Mochi's answers and the app's notices go back to your phone. What helpers and agents write stays in the app.</li><li>Answers follow you for 30 minutes after your last message from the phone.</li><li>Routine results, plan warnings and <a href="/docs/routines/#keyword">keyword starts</a> also reach your phone.</li><li>With more than one squad, choose which one under <strong>Squad chat of</strong>.</li><li>Besides text, you can send voice messages, photos and files. See <a href="#voice-photos-files">Voice messages, photos and files</a>.</li></ul>
-<p>Both need Mochi Squad open on your Mac, and the Mac awake.</p>
+<p>Both need Mochi Squad open on your Mac, and the Mac awake. While the app is closed, nothing is answered. A routine that finished meanwhile reports to your phone at the next launch (see <a href="/docs/routines/#where-results-go">Where results go</a>). A WhatsApp message you wrote meanwhile is not passed on afterwards; write it again.</p>
 <h2 id="voice-photos-files"><a class="hash" href="#voice-photos-files" aria-hidden="true" tabindex="-1">#</a>Voice messages, photos and files</h2>
 <ul><li><strong>Voice messages</strong> are turned into text on your Mac and go to your Mochi like a written message.</li><li><strong>Photos and files</strong> you send are copied into the squad's attachments, where its agents can read them. Telegram takes files up to 20 MB, WhatsApp up to 25 MB.</li><li><strong>Files from an answer:</strong> when your Mochi's answer names files from the squad's folder, Telegram offers them as buttons (<em>Want the file on your phone?</em>); on WhatsApp you reply <em>file</em> to get them. An offer counts once and for at most 12 hours, and only for the file as it was when offered.</li></ul>
 <h2 id="questions"><a class="hash" href="#questions" aria-hidden="true" tabindex="-1">#</a>Questions on the phone</h2>
@@ -65,7 +65,7 @@
 <h2 id="telegram"><a class="hash" href="#telegram" aria-hidden="true" tabindex="-1">#</a>Telegram</h2>
 <p>Telegram uses a bot you create yourself. This is Telegram's official bot interface.</p>
 <ol class="steps"><li>In Settings, click <strong>Set up</strong> next to Telegram.</li><li>Click <strong>Open BotFather</strong> and send <code>/newbot</code> there. Pick any name for your bot.</li><li>BotFather answers with a token. Paste it into <strong>Bot token</strong>; the whole reply works too. Click <strong>Connect</strong>.</li><li>Scan the code with your phone, or open the link on this Mac. The link is valid for 15 minutes.</li><li>Press <strong>Start</strong> in the chat with your bot.</li><li>The window shows your account. Click <strong>Yes, link it</strong>.</li></ol>
-<p>From now on only this account can write to your squad. Messages from anyone else are ignored.</p>
+<p>From now on only this account reaches your Mochi. Messages from anyone else, and from groups, are ignored and get no answer.</p>
 <p>The token is kept in your Mac's keychain. Mochi Squad asks Telegram for new messages itself; there is no server and no public address.</p>
 <p>To remove it: <strong>Manage</strong> › <strong>Remove Telegram</strong>. The token is deleted from the keychain. The bot itself stays at Telegram; you can delete it in BotFather.</p>
 <h2 id="whatsapp"><a class="hash" href="#whatsapp" aria-hidden="true" tabindex="-1">#</a>WhatsApp</h2>
@@ -81,7 +81,7 @@
     <aside class="from-blog" aria-label="From the blog"><p class="kicker">From the blog</p><a href="/blog/claude-code-from-phone/"><b>Claude Code From Your Phone: Every Way Compared</b><span>How to use Claude Code from your phone: Remote Control, cloud sessions, Telegram channels, Codex remote access and Mochi Squad compared, as of December 2026.</span></a></aside>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/watchers/"><small>Previous</small><b>Watchers</b></a><a class="pager-next" href="/docs/iphone-app/"><small>Next</small><b>iPhone app</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.1</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

@@ -1,7 +1,7 @@
 ---
 title: Einstellungen
 summary: Alle Einstellungen in der Reihenfolge, in der die Einstellungsseite sie zeigt: Allgemein, Abos & Programme, Handy & Messenger, Dieser Mac und Daten.
-app: 0.4.0
+app: 0.4.1
 ---
 
 Die Einstellungen öffnest du mit dem Zahnrad unten in der Leiste links (**Einstellungen: Sprache, Abos, Messenger**). Sie öffnen sich als eigene Seite, anstelle des Chats. Links wählst du einen von fünf Teilen, rechts steht die Einstellung selbst. Schalter und Auswahlen wirken sofort; was du tippst, wird übernommen, wenn du zu einem anderen Teil wechselst oder die Seite verlässt. Das **×** oben rechts (**Einstellungen schließen**), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.
@@ -23,13 +23,13 @@ Hat eine Zeile eine kurze Erklärung mit mehr dahinter, findest du die Einzelhei
 
 | Einstellung | Was sie bewirkt |
 |---|---|
-| **Agent-Programme** | Claude Code und Codex: ob sie installiert sind, ob du angemeldet bist und welche Version installiert ist, mit **Installieren**, **Anmelden** oder **Anleitung**. Mehr dazu unter [Agent-Programme](#agent-programs) und [Anmelden](sign-in.md). |
+| **Agent-Programme** | Claude Code und Codex: ob sie installiert sind, ob du angemeldet bist und welche Version installiert ist, mit **Installieren** oder **Anmelden**. Mehr dazu unter [Agent-Programme](#agent-programs) und [Anmelden](sign-in.md). |
 | **Weitere Abos** | Zusätzliche Claude- und ChatGPT-Abos, jedes mit eigener Anmeldung. Schreib einen Namen in **Name, z. B. Arbeit** und klick auf **Abo hinzufügen**, dann auf **Anmelden**. Der Papierkorb entfernt ein Abo nach einer Rückfrage: Seine Anmeldung und alle Chat-Verläufe dieses Abos werden von diesem Mac gelöscht, und Agenten, die es nutzen, arbeiten danach mit dem Haupt-Abo. Beim Agenten wählst du, mit welchem Abo er arbeitet. Mehr dazu unter [Mehrere Abos](chatgpt-plans.md). |
 | **Wenn ein Abo am Limit ist › Dann** | **Fragen**, **Selbst wechseln** oder **Warten**. Mehr dazu unter [Wenn ein Abo aufgebraucht ist](chatgpt-plans.md#go-on-when-a-plan-is-used-up). |
 
 ### Agent-Programme {#agent-programs}
 
-Jedes Programm hat eine Zeile mit seinem Zustand und, sobald es installiert ist, seiner Version, zum Beispiel *mit deinem Claude-Abo angemeldet · 2.1.332*. Ein Programm, das mit einem API-Schlüssel angemeldet ist, sagt das: *mit API-Schlüssel angemeldet (Abrechnung nach Verbrauch, nicht über dein Abo)*. Fehlt ein Programm, steht dort *noch nicht installiert · ein Klick* mit **Installieren**; das startet den offiziellen Installer ohne Admin-Passwort, und die Anmeldung folgt gleich danach.
+Jedes Programm hat eine Zeile mit seinem Zustand und, sobald es installiert ist, seiner Version, zum Beispiel *mit deinem Claude-Abo angemeldet · 2.1.332*. Ein Programm, das mit einem API-Schlüssel angemeldet ist, sagt das: *mit API-Schlüssel angemeldet (Abrechnung nach Verbrauch, nicht über dein Abo)*. Fehlt ein Programm, steht dort *noch nicht installiert · ein Klick* mit **Installieren**; das startet den offiziellen Installer ohne Admin-Passwort, und die Anmeldung folgt gleich danach. Klappt der Installer nicht, öffnet **Anleitung öffnen** in seinem Fenster die Seite, auf der du das Programm installieren kannst.
 
 Ist die installierte Version zu alt für eines der genutzten Modelle, erscheint unter der Zeile eine Karte: *Claude Code ist veraltet (…). Für dieses Modell braucht es mindestens …* mit **Jetzt aktualisieren**. Das Update läuft erst nach deinem Klick, und nach einem erfolgreichen Update startet die App die Sitzungen der Agenten neu. Mehr dazu und was hilft, wenn es nicht klappt: [Claude Code / Codex ist veraltet](troubleshooting.md#client-out-of-date).
 
@@ -65,7 +65,7 @@ Manches stellst du dort ein, wo du es benutzt, und nicht auf dieser Seite:
 - **Ordner (Squads)**: im Menü oben in **Werkzeuge › Helfer und Chats**. Mehr dazu unter [Ordner](first-project.md).
 - **Dein Mochi und feste Agenten**: mit einem Klick auf den Namen oben im Chat, und Modell, Rechte und Bildschirm im Tab **Aktivität** der rechten Spalte. Mehr dazu unter [Feste Agenten](agents.md). Helfer haben keine Einstellungen.
 - **Ordner für Mochi Memory und Obsidian**: **…** › **Ordner & Obsidian …** auf der Gedächtnis-Seite. Mehr dazu unter [Mochi Memory](memory.md#notes-on-your-mac-and-obsidian).
-- **Skills**: **Werkzeuge › Skills**. Mehr dazu unter [Skills](skills.md).
+- **Skills**: **Werkzeuge › Gelernte Skills**. Mehr dazu unter [Skills](skills.md).
 - **Verbundene Dienste**: **Werkzeuge › Verbundene Dienste**. Mehr dazu unter [Verbundene Dienste](connectors.md).
 - **Beobachter**: **Werkzeuge › Beobachter**. Mehr dazu unter [Beobachter](watchers.md).
 - **Updates**: **Nach Updates suchen …** im App-Menü. Mehr dazu unter [Updates](updates.md).

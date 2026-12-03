@@ -1,7 +1,7 @@
 ---
 title: iPhone-App
 summary: Schreib oder sprich vom iPhone aus mit deinem Mochi, beantworte Fragen, die dein OK brauchen, und sieh deinen Mochi und seine Helfer auf einen Blick. Die App gibt es nicht im App Store; du baust sie selbst mit Xcode.
-app: 0.4.0
+app: 0.4.1
 ---
 
 > [!NOTE]
@@ -49,12 +49,12 @@ Code und Link enthalten beide deinen Kopplungsschlüssel. Behalte sie für dich.
 
 - **Im selben WLAN.** Eine selbst gebaute Kopie hat keine iCloud-Verbindung. Das Handy erreicht den Mac deshalb nur im selben lokalen Netzwerk. Der Mac sagt dazu *Diese Version erreicht das Handy nur im selben WLAN.*
 - **Verschlüsselt.** Nachrichten zwischen Handy und Mac sind Ende-zu-Ende-verschlüsselt, und kein Server von Mochi Squad ist beteiligt.
-- **Mac an.** Mochi Squad muss auf dem Mac offen und der Mac wach sein. Mehr dazu unter [Den Mac wach halten](keep-awake.md).
+- **Mac an.** Mochi Squad muss auf dem Mac offen und der Mac wach sein. Mehr dazu unter [Den Mac wach halten](keep-awake.md). Solange die App geschlossen ist, wird nichts zugestellt oder beantwortet; das Handy schickt eine Nachricht bis zu 30 Minuten lang von selbst erneut (siehe [Was die Belege bedeuten](#receipts)).
 
 ## Fotos, Scans und Dateien {#photos-scans-files}
 
 - **Schicken:** Das **+** neben dem Nachrichtenfeld bietet **Foto aufnehmen**, **Fotos auswählen**, **Dokument scannen** (wird zu einem PDF; nur wo das iPhone scannen kann) und **Datei auswählen**. Bis zu sechs gehen mit einer Nachricht mit, jede bis 25 MB. Nach der Kamera wird erst gefragt, wenn du sie wählst.
-- **Wo ein Auftrag steht:** Unter deiner Nachricht zeigt das Handy *Gesendet*, *Angekommen*, *Arbeitet* oder *Braucht dich*.
+- **Wo ein Auftrag steht:** Unter deiner Nachricht zeigt das Handy *Gesendet*, *Auf dem Mac*, *Arbeitet …* oder *Braucht dich*.
 - **Dateien aus einer Antwort holen:** Eine Datei, die die Antwort nennt, erscheint mit **Holen**. Ist sie auf dem Handy, zeigt **Öffnen** sie an, und der Teilen-Knopf gibt sie weiter.
 
 ## Was die Belege bedeuten {#receipts}
@@ -63,7 +63,7 @@ Unter deinen Nachrichten zeigt das iPhone, was wirklich passiert ist:
 
 - **Zugestellt** heißt: Der Mac hat die Nachricht auf seiner Festplatte gespeichert. Erst dann bestätigt er sie, und er hebt sie auf, bis sie erledigt ist. Kommt keine Bestätigung, schickt das Handy die Nachricht bis zu 30 Minuten lang von selbst erneut; danach zeigt es sie als nicht zugestellt an, und du kannst sie noch einmal senden.
 - **Gelesen** heißt: Der Verlauf des Programms deines Mochi enthält genau diese Nachricht (bei einem Stichwort wie `#report`: Die Routine ist gestartet). Ohne diesen Beleg bleibt die Nachricht *Zugestellt*.
-- **Nicht weitergegeben · nochmal** heißt: Der Mac hat die Nachricht, konnte sie aber nicht übergeben, zum Beispiel weil keine Sitzung sie angenommen hat, die Routine nicht gestartet ist oder sie nach einem Neustart des Mac zu alt war. *Nochmal* schickt sie als neue Nachricht. Eine Nachricht, die einmal an ein Programm übergeben wurde, wird nie von selbst ein zweites Mal übergeben, auch nicht nach einem Neustart.
+- **Nicht weitergegeben · nochmal** heißt: Der Mac hat die Nachricht, konnte sie aber nicht übergeben, zum Beispiel weil keine Sitzung sie angenommen hat, die Routine nicht gestartet ist oder sie nach einem Neustart des Mac zu alt war. Ein Tipp darauf schickt sie als neue Nachricht. Eine Nachricht, die einmal an ein Programm übergeben wurde, wird nie von selbst ein zweites Mal übergeben, auch nicht nach einem Neustart.
 
 ## Fragen und Aufgaben auf dem Handy {#questions-and-tasks-on-the-phone}
 

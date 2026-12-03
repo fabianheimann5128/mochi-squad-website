@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Demo – Mochi Squad im Browser ausprobieren</title>
-<meta name="description" content="Klick dich im Browser durch Mochi Squad: ein Beispiel-Squad aus KI-Agenten mit Chats, Squad-Chat, Routinen, Abo-Verbrauch und dem Computer jedes Agenten. Ohne Download, ohne Anmeldung.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="Klick dich im Browser durch Mochi Squad: ein Chat mit deinem Mochi, Helfer bei der Arbeit, der Skill-Marketplace, Routinen, Mochi Memory und Abo-Verbrauch, alles mit Beispieldaten. Ohne Download, ohne Anmeldung.">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Demo – Mochi Squad im Browser ausprobieren">
-<meta property="og:description" content="Klick dich im Browser durch Mochi Squad: ein Beispiel-Squad aus KI-Agenten mit Chats, Squad-Chat, Routinen, Abo-Verbrauch und dem Computer jedes Agenten. Ohne Download, ohne Anmeldung.">
+<meta property="og:description" content="Klick dich im Browser durch Mochi Squad: ein Chat mit deinem Mochi, Helfer bei der Arbeit, der Skill-Marketplace, Routinen, Mochi Memory und Abo-Verbrauch, alles mit Beispieldaten. Ohne Download, ohne Anmeldung.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mochi-squad.com/de/demo/">
 <meta property="og:locale" content="de_DE">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Demo – Mochi Squad im Browser ausprobieren">
-<meta name="twitter:description" content="Klick dich im Browser durch Mochi Squad: ein Beispiel-Squad aus KI-Agenten mit Chats, Squad-Chat, Routinen, Abo-Verbrauch und dem Computer jedes Agenten. Ohne Download, ohne Anmeldung.">
+<meta name="twitter:description" content="Klick dich im Browser durch Mochi Squad: ein Chat mit deinem Mochi, Helfer bei der Arbeit, der Skill-Marketplace, Routinen, Mochi Memory und Abo-Verbrauch, alles mit Beispieldaten. Ohne Download, ohne Anmeldung.">
 <meta name="twitter:image" content="https://mochi-squad.com/og-image.png">
 <meta name="twitter:image:alt" content="Das Logo von Mochi Squad: drei runde Mochis über dem Schriftzug mochi squad, auf Schwarz">
 <link rel="canonical" href="https://mochi-squad.com/de/demo/">
@@ -27,11 +27,11 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/demo/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
-<link rel="stylesheet" href="/demo/demo.css?v=d0ab36d586">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
+<link rel="stylesheet" href="/demo/demo.css?v=6f564750f7">
 <script>/* narrow screens start in the stacked layout; demo.js also stacks screens too short for the window */if (innerWidth < 900) document.documentElement.classList.add("stacked");</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Demo – Mochi Squad im Browser ausprobieren", "description": "Klick dich im Browser durch Mochi Squad: ein Beispiel-Squad aus KI-Agenten mit Chats, Squad-Chat, Routinen, Abo-Verbrauch und dem Computer jedes Agenten. Ohne Download, ohne Anmeldung.", "url": "https://mochi-squad.com/de/demo/", "inLanguage": "de", "isPartOf": {"@id": "https://mochi-squad.com/#website"}, "about": {"@id": "https://mochi-squad.com/#app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Demo – Mochi Squad im Browser ausprobieren", "description": "Klick dich im Browser durch Mochi Squad: ein Chat mit deinem Mochi, Helfer bei der Arbeit, der Skill-Marketplace, Routinen, Mochi Memory und Abo-Verbrauch, alles mit Beispieldaten. Ohne Download, ohne Anmeldung.", "url": "https://mochi-squad.com/de/demo/", "inLanguage": "de", "isPartOf": {"@id": "https://mochi-squad.com/#website"}, "about": {"@id": "https://mochi-squad.com/#app"}}</script>
 </head>
 <body class="docs-page demo-page">
 <a class="skip" href="#content">Zum Inhalt springen</a>
@@ -48,7 +48,7 @@
   <noscript><p class="demo-noscript">Die Demo braucht JavaScript. Wie Mochi Squad funktioniert, steht in der Doku. <a href="/docs/de/">Doku</a></p></noscript>
   <div class="win-stage"><div class="win" id="demo" role="application" aria-label="Fenster von Mochi Squad mit Beispieldaten"></div></div>
   <div class="demo-after">
-    <p>Dein eigener Squad arbeitet in deinen echten Ordnern, mit dem Claude- oder ChatGPT-Abo, das du schon hast.</p>
+    <p>Dein eigener Mochi arbeitet in deinen echten Ordnern, mit dem Claude- oder ChatGPT-Abo, das du schon hast.</p>
     <a class="btn btn-light" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg"><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Für Mac herunterladen</a>
     <a class="demo-first" href="https://github.com/fabianheimann5128/mochi-squad">Auf GitHub ansehen →</a>
   </div>
@@ -58,6 +58,6 @@
   </footer>
 </main>
 <script src="/mochi.js?v=8c09a9621c"></script>
-<script src="/demo/demo.js?v=6898375363"></script>
+<script src="/demo/demo.js?v=3abe894e8f"></script>
 </body>
 </html>

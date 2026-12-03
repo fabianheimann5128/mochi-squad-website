@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mehrere Abos – Mochi Squad Doku</title>
 <meta name="description" content="Füg ein zweites oder drittes Claude- oder ChatGPT-Abo hinzu, wähl pro Agent, mit welchem er arbeitet, und leg fest, was passiert, wenn ein Abo aufgebraucht ist.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Mehrere Abos – Mochi Squad Doku">
 <meta property="og:description" content="Füg ein zweites oder drittes Claude- oder ChatGPT-Abo hinzu, wähl pro Agent, mit welchem er arbeitet, und leg fest, was passiert, wenn ein Abo aufgebraucht ist.">
 <meta property="og:type" content="article">
@@ -26,8 +26,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/chatgpt-plans/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -68,12 +68,12 @@
 <ul><li><strong>Welches Abo:</strong> zuerst ein anderes Abo desselben Programms (dann behält der Agent sein Modell), danach das jeweils andere Programm, Claude oder ChatGPT. Infrage kommen nur Abos, bei denen du angemeldet bist und die nach dem zuletzt bekannten Stand unter 95 % liegen.</li><li><strong>Der Chat geht weiter</strong> mit der offenen Aufgabe; die eigenen Einstellungen des Agenten bleiben, wie sie sind.</li><li><strong>Deine Inhalte gehen an das andere Abo.</strong> Um die Zusammenfassung zu schreiben, bekommt das übernehmende Abo den jüngsten Teil des Gesprächs im Wortlaut, bis zu etwa 60.000 Zeichen, einmal, beim Wechsel. Gehört dieses Abo zum anderen Anbieter, gehen deine Inhalte an OpenAI statt an Anthropic oder umgekehrt, und zwar unter dem Konto dieses Abos, das auch ein privates sein kann. Die Zusammenfassung hat höchstens 6.000 Zeichen (ein Chat, der zu kurz zum Zusammenfassen ist, geht unverändert mit); der alte Chat bleibt auf deinem Mac lesbar, aber was die Zusammenfassung weglässt, kennt der Agent nicht mehr.</li><li><strong>Die Karte sagt es.</strong> Vor einem Wechsel, der gefragt wird, nennt eine Karte im Chat das Abo, seine Firma und das Modell und sagt, dass der Chat im Wortlaut dorthin geht.</li><li><strong>Du entscheidest.</strong> In den Einstellungen unter <strong>Abos &amp; Programme</strong> wählst du bei <strong>Wenn ein Abo am Limit ist</strong>: <strong>Fragen</strong> (voreingestellt), <strong>Selbst wechseln</strong> oder <strong>Warten</strong> (der Agent pausiert, bis sein eigenes Abo wieder von vorn beginnt, und nichts geht an ein anderes Abo). <strong>Selbst wechseln</strong> wechselt ohne Klick nur zu einem anderen Abo desselben Programms, und nur, wenn die Verbrauchszahlen dieses Programms das Limit bestätigen; eine Zeile auf dem Bildschirm allein reicht nicht. Ein Wechsel zum anderen Programm und damit zu einer anderen Firma wird immer vorher gefragt. Das Häkchen „Ab jetzt ohne Nachfrage …“ gibt es nur bei einem Wechsel innerhalb eines Programms, und es gilt für alle Squads. Für vertrauliche Arbeit, oder wenn Firmen- und Privatabos nebeneinander angemeldet sind, wählst du besser <strong>Warten</strong> oder <strong>Fragen</strong>.</li><li><strong>Zurück von selbst.</strong> Sobald sein eigenes Abo wieder von vorn beginnt, wechselt der Agent auf dieselbe Weise zurück, sofern er nicht gerade mitten in einer Antwort steckt: Der Chat, den er inzwischen geschrieben hat, geht zum Zusammenfassen an sein eigenes Abo. Bis dahin steht im Chat, mit welchem Abo er arbeitet, und daneben <strong>Jetzt zurück</strong>. Ein gestoppter Agent kehrt ohne Lauf zurück; sein nächster Start läuft mit dem eigenen Abo in einem neuen Chat.</li><li><strong>Entfernte Abos.</strong> Entfernst du ein Abo, enden alle Wechsel dorthin; der Agent fällt nie still auf deine Hauptanmeldung zurück.</li></ul>
 <p>Routinen bleiben immer beim eigenen Abo des Agenten, unbeaufsichtigt geht also nichts an ein anderes Abo. Wissen weitergeben fasst mit dem Abo zusammen, das den Chat geschrieben hat. Die Frage erscheint nur auf dem Mac.</p>
 <h2 id="good-to-know"><a class="hash" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Gut zu wissen</h2>
-<ul><li>Jedes weitere Abo bewahrt seine Anmeldung und seine Verläufe in einem eigenen Ordner unter <code>~/Library/Application Support/Mochi Squad/accounts/</code> auf. Kein Agent kann ihn lesen.</li><li>Nutze nur Abos, die dir gehören. Mehr dazu unter <a href="/docs/de/subscriptions/">Dein Abo</a>.</li></ul>
+<ul><li>Jedes weitere Abo bewahrt seine Verläufe in einem eigenen Ordner unter <code>~/Library/Application Support/Mochi Squad/accounts/</code> auf, ein weiteres ChatGPT-Abo auch seine Anmeldung. Die Anmeldung eines weiteren Claude-Abos bewahrt Claude Code selbst in deinem Schlüsselbund auf. Kein Agent kann den Ordner lesen.</li><li>Nutze nur Abos, die dir gehören. Mehr dazu unter <a href="/docs/de/subscriptions/">Dein Abo</a>.</li></ul>
     </article>
     <aside class="from-blog" aria-label="Aus dem Blog"><p class="kicker">Aus dem Blog</p><a href="/de/blog/claude-code-oder-codex/"><b>Claude Code vs Codex: Was passt, wenn du nicht programmierst?</b><span>Claude Code vs Codex für alle, die nicht programmieren: Abos, Preise, Limits, Sicherheit ab Werk und Alltagsfunktionen im Vergleich, Stand Dezember 2026.</span></a></aside>
     <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/tidy-up/"><small>Zurück</small><b>Lange Chats aufräumen</b></a><a class="pager-next" href="/docs/de/keep-awake/"><small>Weiter</small><b>Den Mac wach halten</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.1</span>
       <span><a href="/de/">Startseite</a><a href="/de/demo/">Demo</a><a href="/de/blog/">Blog</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>

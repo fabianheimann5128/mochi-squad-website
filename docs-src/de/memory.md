@@ -1,14 +1,14 @@
 ---
 title: Mochi Memory
 summary: Dein Mochi hält fest, was er über dich und deine Projekte lernt, in einem Notizordner aus verlinkten Markdown-Notizen, und seine Helfer lesen mit. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## So funktioniert es {#how-it-works}
 
 1. Ein Agent erfährt etwas, während er mit dir arbeitet, zum Beispiel wie du deine Antworten am liebsten hast, eine Entscheidung im Projekt oder die Schritte einer Aufgabe, die wiederkommt.
 2. Er schreibt das in eine Notiz des Notizordners oder bittet die App, es zu speichern, je nach seinen Rechten (siehe [Was Agenten dürfen](#what-agents-may-do)).
-3. Ab seinem nächsten Start findet es jeder Agent des Squads.
+3. Ab seinem nächsten Start findet es jeder Agent. Das Gedächtnis ist ein Notizordner für alle deine Squads; ein Agent beginnt bei der Übersichtsnotiz seines eigenen Squads und der Notiz über dich.
 
 Der Notizordner (Vault) ist ein Ordner mit einfachen Markdown-Notizen, in `~/Mochi Memory`, wenn du keinen anderen Ordner gewählt hast. Notizen verlinken einander mit `[[Links]]` und können oben Eigenschaften tragen: dasselbe Format, das Obsidian liest, sodass beide den Ordner nebeneinander öffnen können.
 
@@ -25,7 +25,7 @@ Oben auf der Seite:
 
 ## Die Ordner des Notizordners {#vault-folders}
 
-Die App legt den Notizordner mit diesen Ordnern an und erstellt sie, wenn sie fehlen:
+Die App legt den Notizordner mit diesen Ordnern an und erstellt sie, wenn sie fehlen. Ihre Namen und der Name des Unterlagen-Ordners `Unterlagen` sind in jeder Sprache deutsch: Die App legt sie so an, egal welche Sprache du gewählt hast.
 
 | Ordner | Was darin liegt |
 |---|---|
@@ -171,7 +171,7 @@ In der Notiz ist jeder Eintrag eine Zeile wie `- text · author · 2026-11-27`, 
 
 ### Unterlagen {#documents}
 
-Zieh PDFs, Word-Dateien, RTF, ODT, Text, Markdown oder CSV in das Fenster oder klick auf **Unterlagen** und wähl sie aus (bis zu 50 MB pro Datei), für dich oder für den gewählten Squad. Die App behält ihren Text als Notizen im Ordner `Unterlagen` des Notizordners, und jeder Agent des Squads bekommt ihn ab seinem nächsten Start. Ein langes Dokument wird auf seinen Anfang gekürzt (etwa 12.000 Zeichen pro Dokument); Zeilen, die wie Geheimnisse aussehen, bleiben draußen. Ein Doppelklick auf ein Dokument öffnet den gespeicherten Text; der Papierkorb entfernt es.
+Zieh PDFs, Word-Dateien, RTF, ODT, Text, Markdown oder CSV in das Fenster oder klick auf **Unterlagen** und wähl sie aus (bis zu 50 MB pro Datei), für dich oder für den gewählten Squad. Die App behält ihren Text als Notizen im Ordner `Unterlagen` des Notizordners. Eine Unterlage für dich bekommt jeder Agent in jedem Squad, eine Unterlage für einen Squad bekommen die Agenten dieses Squads, jeweils ab ihrem nächsten Start. Ein langes Dokument wird auf seinen Anfang gekürzt (etwa 12.000 Zeichen pro Dokument); Zeilen, die wie Geheimnisse aussehen, bleiben draußen. Ein Doppelklick auf ein Dokument öffnet den gespeicherten Text; der Papierkorb entfernt es.
 
 ### Der Ordner {#the-folder}
 

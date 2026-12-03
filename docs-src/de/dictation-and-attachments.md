@@ -1,7 +1,7 @@
 ---
 title: Diktieren und Anhänge
 summary: Sprich eine Nachricht ein, statt sie zu tippen, und schick Bilder oder Dateien mit.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Diktieren {#dictate}
@@ -36,9 +36,9 @@ Anhänge funktionieren im eigenen Chat eines Agenten.
 
 ## Wo die Anhänge landen {#where-attachments-go}
 
-Angehängte Dateien werden ins Projekt kopiert, nach `.mochi-squad/attachments`, und bleiben dort. Jeder Agent des Projekts kann sie lesen.
+Angehängte Dateien werden in den Ordner des Squads kopiert, nach `.mochi-squad/attachments`, und bleiben dort. Jeder Agent des Squads kann sie lesen.
 
 - Eine Datei darf bis zu 100 MB groß sein. Ordner werden nicht angehängt.
-- In einem Projekt, das nur gelesen werden darf, kannst du keine Dateien anhängen. Deinen Text kannst du trotzdem schicken.
+- Kann Mochi Squad nicht in den Ordner des Squads schreiben, kannst du keine Dateien anhängen. Deinen Text kannst du trotzdem schicken.
 - Lässt sich eine von mehreren Dateien nicht anhängen, wird keine angehängt.
 - Im Chat öffnet ein Klick ein Bild. Andere Dateien werden im Finder gezeigt und nie ausgeführt.

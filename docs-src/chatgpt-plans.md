@@ -1,7 +1,7 @@
 ---
 title: Several plans
 summary: Add a second or third Claude or ChatGPT plan, choose per agent which one it works with, and decide what happens when a plan is used up.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Add a plan
@@ -38,5 +38,5 @@ Routines always stay on the agent's own plan, so nothing unattended goes to anot
 
 ## Good to know
 
-- Each extra plan keeps its sign-in and histories in its own folder under `~/Library/Application Support/Mochi Squad/accounts/`. No agent can read it.
+- Each extra plan keeps its histories in its own folder under `~/Library/Application Support/Mochi Squad/accounts/`, and an extra ChatGPT plan its sign-in too. Claude Code keeps the sign-in of an extra Claude plan in your keychain itself. No agent can read the folder.
 - Use plans that are yours. See [Your subscription](subscriptions.md).

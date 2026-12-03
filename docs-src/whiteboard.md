@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 summary: A board beside the chat on which the agent draws along while you talk, a conversation mode that sends each spoken sentence by itself, and files an agent made shown next to the chat.
-app: 0.4.0
+app: 0.4.1
 ---
 
 The whiteboard sits beside the chat, half and half. It shows either a **board** on which the agent draws (whiteboard mode) or a **file** an agent made.

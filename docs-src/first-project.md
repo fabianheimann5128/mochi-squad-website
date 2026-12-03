@@ -1,7 +1,7 @@
 ---
 title: Folders
 summary: Your Mochi works in a folder, which the app calls a squad. Add more, switch between them, or remove one.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## What a squad is {#what-a-project-is}

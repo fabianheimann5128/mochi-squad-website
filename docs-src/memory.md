@@ -1,14 +1,14 @@
 ---
 title: Mochi Memory
 summary: Your Mochi keeps what it learns about you and your projects in a vault of linked Markdown notes, and its helpers read along. You read and change every note on the memory page, and every change can be taken back.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## How it works
 
 1. An agent learns something while it works with you, for example how you like your answers, a decision in the project or the steps of a task that comes back.
 2. It writes that into a note of the vault, or asks the app to save it, depending on its rights (see [What agents may do](#what-agents-may-do)).
-3. Every agent of the squad finds it from its next start.
+3. Every agent finds it from its next start. The memory is one vault for all your squads; an agent starts from the overview note of its own squad and the note about you.
 
 The vault is a folder of plain Markdown notes, in `~/Mochi Memory` unless you chose another folder. Notes link to each other with `[[links]]` and can carry properties at the top: the same format Obsidian reads, so both can open the folder side by side.
 
@@ -25,7 +25,7 @@ At the top of the page:
 
 ## The vault's folders {#vault-folders}
 
-The app lays out the vault with these folders and creates them when they are missing:
+The app lays out the vault with these folders and creates them when they are missing. Their names, and the name of the documents folder `Unterlagen`, are German in every language: the app creates them this way whichever language you chose.
 
 | Folder | What is in it |
 |---|---|
@@ -171,7 +171,7 @@ In the note, each fact is a line like `- text · author · 2026-11-27`, followed
 
 ### Documents {#documents}
 
-Drop PDFs, Word files, RTF, ODT, text, Markdown or CSV files into the window, or click **Documents** and choose them (up to 50 MB each), for you or for the selected squad. The app keeps their text as notes in the folder `Unterlagen` of the vault, and every agent of the squad gets it from its next start. A long document is shortened to its first part (about 12,000 characters per document); lines that look like secrets are left out. Double-click a document to open the kept text; the bin removes it.
+Drop PDFs, Word files, RTF, ODT, text, Markdown or CSV files into the window, or click **Documents** and choose them (up to 50 MB each), for you or for the selected squad. The app keeps their text as notes in the folder `Unterlagen` of the vault. A document for you goes to every agent in every squad, a document for a squad to the agents of that squad, each from its next start. A long document is shortened to its first part (about 12,000 characters per document); lines that look like secrets are left out. Double-click a document to open the kept text; the bin removes it.
 
 ### The folder {#the-folder}
 

@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and OpenBot
 summary: A factual comparison with OpenBot by Synthetify Labs, another app for running several CLI agents. Where each is different, and where OpenBot is ahead. As of 29 November 2026.
-app: 0.4.0
+app: 0.4.1
 ---
 
 OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/openbot)) also runs Codex and Claude Code as a group of persistent agents with your existing plans. If you are choosing between the two, these are the differences. All statements about OpenBot come from its own README, [license file](https://github.com/nightly-labs/openbot/blob/main/LICENSE) and [pricing page](https://openbot.run/pricing) as of **29 November 2026**; it changes often, so check there.
@@ -24,16 +24,16 @@ OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/openb
 
 To be fair about it:
 
-- **More platforms.** Windows, Linux, Android and the browser are not there yet in Mochi Squad.
+- **More platforms.** Mochi Squad has no version for Windows, Linux, Android or the browser, and none is announced.
 - **More agent programs.** Mochi Squad runs Claude Code and Codex only.
 - **Always-on servers.** OpenBot can run on a home server or in Docker. Mochi Squad needs your Mac awake (see [Keep awake](keep-awake.md)).
 
 ## Where Mochi Squad is different
 
 - **Free for work, for good.** See [Using Mochi Squad at work](work-and-license.md).
-- **Safe by default.** A new Mochi works in the sandbox of Claude Code or Codex, and its helpers never get more rights than it has. Full access is a choice you make. See [Access levels](access-levels.md).
+- **Safe by default.** A new Mochi works in the sandbox of Claude Code or Codex, and so do its helpers. Full access is a choice you make; helpers get it only when your Mochi has it. See [Access levels](access-levels.md).
 - **Light.** A native Mac app instead of a browser engine.
-- **Confirmed delivery** ([iPhone app](iphone-app.md#receipts)). The Mac confirms each message from your phone only once it is saved on its disk, and keeps it until it is handled; "Read" appears only when the coordinator's history holds the message. Without a confirmation the phone sends again for up to 30 minutes, then marks the message as not delivered so you can send it again.
+- **Confirmed delivery** ([iPhone app](iphone-app.md#receipts)). The Mac confirms each message from your phone only once it is saved on its disk, and keeps it until it is handled; "Read" appears only when your Mochi's history holds the message. Without a confirmation the phone sends again for up to 30 minutes, then marks the message as not delivered so you can send it again.
 
 ## Moving over
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Häufige Fragen – Mochi Squad Doku</title>
 <meta name="description" content="Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Häufige Fragen – Mochi Squad Doku">
 <meta property="og:description" content="Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.">
 <meta property="og:type" content="article">
@@ -26,8 +26,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/faq/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -68,7 +68,7 @@
 <h2 id="does-mochi-squad-see-my-data"><a class="hash" href="#does-mochi-squad-see-my-data" aria-hidden="true" tabindex="-1">#</a>Sieht Mochi Squad meine Daten?</h2>
 <p>Nein, denn Mochi Squad betreibt keinen eigenen Server, und deine Dateien liegen auf deinem Mac. Was dein Mochi und seine Helfer lesen und schreiben, geht über die Programme von Anthropic oder OpenAI an diese Anbieter, genauso wie wenn du die Programme direkt nutzt. Messenger und Diktat kommen als eigene Wege dazu, wenn du sie nutzt. Mehr dazu unter <a href="/docs/de/data/">Wo deine Daten liegen</a>.</p>
 <h2 id="can-agents-break-things-on-my-mac"><a class="hash" href="#can-agents-break-things-on-my-mac" aria-hidden="true" tabindex="-1">#</a>Kann er auf meinem Mac etwas kaputt machen?</h2>
-<p>Mit <strong>Nur anschauen</strong> und <strong>Im Squad-Ordner arbeiten</strong> arbeiten dein Mochi und seine Helfer in einem geschützten Arbeitsbereich, der Sandbox von Claude Code oder Codex. Dort können sie nichts außerhalb des Projekts schreiben und deine Zugangsdaten nicht lesen. Mit <strong>Vollzugriff</strong> dürfen sie dagegen alles, was auch dein Benutzerkonto darf, und Helfer haben die Rechte deines Mochi. Mehr dazu unter <a href="/docs/de/access-levels/">Zugriffsstufen</a>.</p>
+<p>Mit <strong>Nur anschauen</strong> und <strong>Im Squad-Ordner arbeiten</strong> arbeiten dein Mochi und seine Helfer in einem geschützten Arbeitsbereich, der Sandbox von Claude Code oder Codex. Dort können sie nichts außerhalb des Squad-Ordners schreiben und deine Zugangsdaten nicht lesen. Mit <strong>Vollzugriff</strong> darf dein Mochi dagegen alles, was auch dein Benutzerkonto darf, und die Helfer, die er startet, dürfen es dann auch. Mehr dazu unter <a href="/docs/de/access-levels/">Zugriffsstufen</a>.</p>
 <h2 id="how-many-agents-can-i-have"><a class="hash" href="#how-many-agents-can-i-have" aria-hidden="true" tabindex="-1">#</a>Muss ich Agenten anlegen?</h2>
 <p>Nein. Du sprichst mit einem Mochi, und er startet von selbst <a href="/docs/de/helpers/">Helfer</a>, wenn Arbeit sie braucht, höchstens vier gleichzeitig. Wenn du einen Agenten mit festem Namen und Job willst, kannst du weiterhin <a href="/docs/de/agents/">feste Agenten</a> anlegen. Gleichzeitig laufen höchstens 8 Sitzungen.</p>
 <h2 id="what-happened-to-my-agents"><a class="hash" href="#what-happened-to-my-agents" aria-hidden="true" tabindex="-1">#</a>Was ist mit meinen Agenten passiert?</h2>
@@ -76,12 +76,12 @@
 <h2 id="do-routines-run-when-the-app-is-closed"><a class="hash" href="#do-routines-run-when-the-app-is-closed" aria-hidden="true" tabindex="-1">#</a>Laufen Routinen, wenn die App geschlossen ist?</h2>
 <p>Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änderung im Ordner starten, laufen auch dann. Routinen mit Stichwort brauchen die geöffnete App, aber ein Start-Link öffnet sie für dich. In jedem Fall muss dein Mac wach sein. Mehr dazu unter <a href="/docs/de/routines/">Routinen</a>.</p>
 <h2 id="which-version-is-the-download"><a class="hash" href="#which-version-is-the-download" aria-hidden="true" tabindex="-1">#</a>Welche Version ist der Download?</h2>
-<div class="table"><table><thead><tr><th>Version</th><th>Wo du sie bekommst</th></tr></thead><tbody><tr><td>0.4.0</td><td>Der signierte <a href="/docs/de/install/">Download</a> und der Quellcode auf <code>main</code></td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Version</th><th>Wo du sie bekommst</th></tr></thead><tbody><tr><td>0.4.1</td><td>Der signierte <a href="/docs/de/install/">Download</a> und der Quellcode auf <code>main</code></td></tr></tbody></table></div>
 <p>Die iPhone-App steckt nicht im Download. Siehe die nächste Frage.</p>
 <h2 id="is-there-an-iphone-app"><a class="hash" href="#is-there-an-iphone-app" aria-hidden="true" tabindex="-1">#</a>Gibt es eine iPhone-App?</h2>
 <p>Ja, aber nicht im App Store. Du baust sie selbst mit Xcode aus dem Quellcode und lässt sie im iOS-Simulator oder auf deinem eigenen iPhone laufen. Eine selbst gebaute Kopie erreicht den Mac nur im selben WLAN. Mehr dazu unter <a href="/docs/de/iphone-app/">iPhone-App</a>. Telegram und WhatsApp funktionieren, ohne dass du etwas baust: siehe <a href="/docs/de/messengers/">Telegram und WhatsApp</a>.</p>
 <h2 id="does-it-work-on-windows-or-linux"><a class="hash" href="#does-it-work-on-windows-or-linux" aria-hidden="true" tabindex="-1">#</a>Läuft es unter Windows oder Linux?</h2>
-<p>Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer.</p>
+<p>Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer. Eine Version für Windows oder Linux ist nicht angekündigt.</p>
 <h2 id="which-languages-does-it-speak"><a class="hash" href="#which-languages-does-it-speak" aria-hidden="true" tabindex="-1">#</a>Welche Sprachen spricht es?</h2>
 <p>Die Oberfläche gibt es auf Deutsch und Englisch; solange du keine Sprache wählst, richtet sie sich nach deinem Mac. Dein Mochi antwortet in der Sprache, in der du ihm schreibst.</p>
 <h2 id="can-i-use-it-without-internet"><a class="hash" href="#can-i-use-it-without-internet" aria-hidden="true" tabindex="-1">#</a>Kann ich es ohne Internet nutzen?</h2>
@@ -96,7 +96,7 @@
     
     <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/files/"><small>Zurück</small><b>Dateien, die die App anlegt</b></a><a class="pager-next" href="/docs/de/pricing/"><small>Weiter</small><b>Was es kostet</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.1</span>
       <span><a href="/de/">Startseite</a><a href="/de/demo/">Demo</a><a href="/de/blog/">Blog</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>

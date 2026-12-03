@@ -5,16 +5,16 @@ slug: claude-code-vs-codex
 lang: en
 translation: claude-code-oder-codex
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 keywords: claude code vs codex, claude code vs codex pricing, claude code vs codex usage limits, claude code vs codex which is better, claude code for non coders, codex for non developers
 mascot: FFAF38,crown,wink,none
 ---
 
 # Claude Code vs Codex: which one if you don't code?
 
-**In short:** Both are AI agents that work in a folder on your computer, and both can be used without a terminal and without programming. They cost the same to start: $20 a month, as part of Claude Pro or ChatGPT Plus. The practical differences are elsewhere. Codex runs in a sandbox by default, with no network access and writing only in its folder, and ChatGPT's free plan includes a limited version. Claude Code asks before it acts or lets a checker decide, needs a paid plan, and has its sandbox off until you switch it on. If you already pay for one of the two chats, start with the agent that comes with it. And you don't have to choose for good: an app like Mochi Squad runs both side by side.
+**In short:** Both are AI agents that work in a folder on your computer, and both can be used without a terminal and without programming. They cost the same to start: $20 a month, as part of Claude Pro or ChatGPT Plus. The practical differences are elsewhere. Codex runs in a sandbox by default, with no network access and writing only in its folder, and ChatGPT's free plan includes a limited version. Claude Code asks before it acts or lets a checker decide, needs a paid plan, and has its sandbox off until you switch it on. If you already pay for one of the two chats, start with the agent that comes with it. And you don't have to choose for good: an app like Mochi Squad can run both side by side.
 
-*Disclosure: we build Mochi Squad, which runs both programs. Every statement about Claude Code and Codex was checked against Anthropic's and OpenAI's official pages on 2 December 2026; the links are listed under "Sources" at the end. We do not rank which model is "smarter": that changes with every release, and nobody can check it for you better than you can with your own task.*
+*Disclosure: we build Mochi Squad, which runs both programs. Every statement about Claude Code and Codex was checked against Anthropic's and OpenAI's official pages on 2 December 2026; the links are listed under "Sources" at the end. Statements about Mochi Squad refer to version 0.4.1. We do not rank which model is "smarter": that changes with every release, and nobody can check it for you better than you can with your own task.*
 
 ## Two "coding" tools that aren't only for coders
 
@@ -110,18 +110,18 @@ Whichever you choose, look at this setting once before you give an agent real do
 - **Your work is mostly documents and research:** look at Cowork or ChatGPT Work first.
 - **You hit the limits often:** a bigger plan helps, and so does a second plan from the other provider, because then you have two allowances.
 
-## Why not both? Claude Code and Codex in one squad
+## Why not both? Claude Code and Codex in one app
 
-Mochi Squad is a free, open-source Mac app (Apache-2.0, macOS 14 or later) that runs the official Claude Code and Codex as named agents in one window. You don't decide between the two once and for all; you decide per agent.
+Mochi Squad is a free, open-source Mac app (Apache-2.0, macOS 14 or later) that runs the official Claude Code and Codex in one window. You talk to one assistant there, [your Mochi](/docs/meet-the-coordinator/), and you don't decide between the two programs once and for all.
 
-- **Each agent is Claude Code or Codex,** with its own model, on your own plan. One plan is enough to start. See [What it costs](/docs/pricing/).
-- **They work together.** A coordinator hands out tasks, and agents of both kinds talk in the same squad chat. For example, one agent writes and another, from the other provider, reviews.
-- **The same safety level for both.** A new agent starts with **Look only** or **Work in its folder**, and both levels run in the sandbox of the program underneath, Claude Code's included. See [Access levels](/docs/access-levels/).
+- **Your Mochi and its helpers are Claude Code or Codex,** on your own plan. A new Mochi runs with Claude Code if you are signed in there, otherwise with Codex, and you can change its provider and model in its settings. One plan is enough to start. See [What it costs](/docs/pricing/).
+- **Helpers get a model that fits.** Small things your Mochi does itself. For bigger work it starts [helpers](/docs/helpers/), one per part and each on a model that fits, and Claude and ChatGPT models both work. If you want a fixed pairing, for example one agent that writes and another, from the other provider, that reviews, you can set up [permanent agents](/docs/agents/) and choose the provider for each.
+- **The same safety level for both.** A new Mochi starts with **Work in its folder**, and its helpers work in the same folder and get full access only when your Mochi has it. That level and **Look only** run in the sandbox of the program underneath, Claude Code's included. See [Access levels](/docs/access-levels/).
 - **When one plan is used up,** an agent can continue on another plan of yours. A switch to the other provider is always asked first, because your conversation then goes to another company. See [Several plans](/docs/chatgpt-plans/).
 
-Mochi Squad uses no API keys and never bills you; you sign in to the official programs yourself. Whether that is allowed with your plan is covered under [Is this allowed with my subscription?](/docs/subscriptions/). The current version is always the signed [download for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg), and [Your first agent](/docs/first-agent/) takes a few minutes.
+Mochi Squad uses no API keys and never bills you; you sign in to the official programs yourself. Whether that is allowed with your plan is covered under [Is this allowed with my subscription?](/docs/subscriptions/). The current version is always the signed [download for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg), and [Your first task](/docs/first-agent/) shows how to start.
 
-**When Mochi Squad is not the right pick:** if you use Windows or Linux (planned, not available yet), if you need tasks to run while your computer is off, or if one agent in the maker's own app is all you want. Then the desktop apps from Anthropic and OpenAI are the simpler choice.
+**When Mochi Squad is not the right pick:** if you use Windows or Linux (planned, not available yet), if you need tasks to run while your computer is off, or if you use only one of the two and its maker's own app is all you want. Then the desktop apps from Anthropic and OpenAI are the simpler choice.
 
 ## Frequently asked questions
 
@@ -147,7 +147,7 @@ Neither provider publishes fixed numbers for the $20 plans. Both count in five-h
 
 ### Can I use Claude Code and Codex at the same time?
 
-Yes, if you have both plans. You can run the two desktop apps next to each other, or put agents of both kinds into one squad with Mochi Squad.
+Yes, if you have both plans. You can run the two desktop apps next to each other, or use Mochi Squad, where your Mochi runs on one of the two and can start helpers on models from both.
 
 ### Is my data used for training?
 

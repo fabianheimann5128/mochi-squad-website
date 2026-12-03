@@ -1,7 +1,7 @@
 ---
 title: Einen Fehler melden oder eine Funktion vorschlagen
 summary: Sag uns, was nicht funktioniert oder was dir fehlt. Was als Nächstes gebaut wird, entscheiden die Menschen, die Mochi Squad nutzen.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Aus der App {#from-the-app}

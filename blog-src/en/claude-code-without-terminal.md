@@ -5,16 +5,16 @@ slug: claude-code-without-terminal
 lang: en
 translation: claude-code-ohne-terminal
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 keywords: claude code without terminal, claude code gui, claude code desktop app, codex gui mac, best claude code gui
 mascot: 2A92FE,antenna,shiny,none
 ---
 
 # How to use Claude Code without the terminal: every option compared
 
-**In short:** Yes, you can use Claude Code without the terminal. The official route is the Claude desktop app and its Code tab (macOS, Windows, Linux in beta, paid plan required), and Anthropic offers Cowork for work that isn't coding. Beyond that there is Codex in OpenAI's ChatGPT desktop app, open-source GUIs such as opcode and CloudCLI, and Mochi Squad, a free Mac app that runs Claude Code and Codex side by side as named agents.
+**In short:** Yes, you can use Claude Code without the terminal. The official route is the Claude desktop app and its Code tab (macOS, Windows, Linux in beta, paid plan required), and Anthropic offers Cowork for work that isn't coding. Beyond that there is Codex in OpenAI's ChatGPT desktop app, open-source GUIs such as opcode and CloudCLI, and Mochi Squad, a free Mac app in which you talk to one assistant that runs on Claude Code or Codex and starts its own helpers.
 
-*Disclosure: We build Mochi Squad. Every statement about other products was checked against their official pages on 29 November 2026; the links are listed under "Sources" at the end.*
+*Disclosure: We build Mochi Squad. Every statement about other products was checked against their official pages on 29 November 2026; the links are listed under "Sources" at the end. Statements about Mochi Squad refer to version 0.4.1.*
 
 ## Why use Claude Code without the terminal?
 
@@ -31,7 +31,7 @@ If you are searching for "Claude Code GUI", you probably want to know whether th
 | **Codex in the ChatGPT desktop app** | OpenAI | macOS, Windows, Linux | ChatGPT plan with Codex | Codex | yes, projects in parallel | local (computer on, app running) | proprietary |
 | **opcode** | open source | macOS, Windows, Linux | free, plus your plan | Claude Code | per the project, yes | depends on version | AGPL-3.0 |
 | **CloudCLI** | open source | browser, desktop, mobile | free, plus your plan | Claude Code, Codex, Cursor CLI and others | several projects and sessions | depends on version | AGPL-3.0 |
-| **Mochi Squad** | open source | macOS 14 or later | free, including for companies, plus your plan | Claude Code and Codex | yes, named agents with a coordinator | routines, even with the app closed (Mac awake) | Apache-2.0 |
+| **Mochi Squad** | open source | macOS 14 or later | free, including for companies, plus your plan | Claude Code and Codex | yes, one assistant that starts helpers on its own | routines, even with the app closed (Mac awake) | Apache-2.0 |
 
 Everything above is as of 29 November 2026. These products change quickly.
 
@@ -68,9 +68,9 @@ Both are free, but both expect you to install things with a command.
 
 Mochi Squad is a free, open-source Mac app (Apache-2.0, macOS 14 or later). It starts the official, unmodified Claude Code and Codex on your own Claude or ChatGPT plan. You don't need API keys, and Mochi runs no server of its own.
 
-What makes it different is the structure. Instead of separate sessions, you create **agents**: helpers with a name and a job, such as a researcher or a writer. Each agent is either Claude Code or Codex, with its own model. Every squad has one **coordinator** that hands out work. In the **squad chat** you address one agent with @name, or everyone with @all. **Routines** run at fixed times, every few hours or when a folder changes, through the macOS scheduler, even while the app is closed; the Mac has to be awake. You can message your coordinator from your phone through Telegram or WhatsApp (the WhatsApp link is unofficial). There are also skills, Mochi Memory and a plan-usage gauge.
+What makes it different is the structure. Instead of separate sessions, you talk to one assistant, **your Mochi**. It does small things itself, and for bigger work it starts **helpers** on its own, one per part and each on a model that fits; Claude and ChatGPT models both work. You don't create, choose or write to them, and your Mochi checks their reports and tells you the result. If you want an agent with a fixed name and job that stays, you can set up **permanent agents** and address one of them in the **squad chat** with @name, or everyone with @all. **Routines** run at fixed times, every few hours or when a folder changes, through the macOS scheduler, even while the app is closed; the Mac has to be awake. You can message your Mochi from your phone through Telegram or WhatsApp (the WhatsApp link is unofficial). There are also skills your Mochi learns from a marketplace, Mochi Memory and a plan-usage gauge.
 
-**To be upfront:** you use Mochi itself without the terminal, but Claude Code or Codex has to be installed on your Mac. On first launch Mochi shows whether it is, and opens the official install guide if not. For both programs the standard install is a single line you paste into the terminal once, and Anthropic has a beginner's terminal guide for exactly that. After that, you don't need the terminal again.
+**To be upfront:** you use Mochi itself without the terminal, but Claude Code or Codex has to be installed on your Mac. On first launch Mochi shows whether it is. If a program is missing, **Install** runs its official installer with one click, without an admin password. If the installer does not work, **Open the guide** opens the official install page; the standard install there is a single line you paste into the terminal once, and Anthropic has a beginner's terminal guide for exactly that. After that, you don't need the terminal again.
 
 ## Which option is right for you?
 
@@ -78,31 +78,31 @@ What makes it different is the structure. Instead of separate sessions, you crea
 - **You do office work and want tasks to run while your computer is off:** Cowork and its cloud tasks.
 - **You live in ChatGPT:** Codex in the ChatGPT desktop app.
 - **You want a free interface and don't mind a command-line install:** opcode or CloudCLI.
-- **You have both plans, or you want several named agents that talk to each other:** Mochi Squad. Claude Code and Codex agents share one squad chat.
+- **You have both plans, or you want one assistant that splits bigger jobs among helpers on its own:** Mochi Squad. Its helpers can run on Claude and ChatGPT models.
 
 **When Mochi is not the right choice:** if you are on Windows or Linux (planned, not available yet), if tasks need to run while your Mac is asleep or off, or if you want the tight Git and pull-request workflow that Claude Code Desktop offers.
 
-## Step by step: your first agent in Mochi Squad
+## Step by step: your first task in Mochi Squad
 
 1. **Download and install.** Open the disk image and drag Mochi Squad into Applications. The details are in [installing Mochi Squad](/docs/install/).
-2. **First launch.** Pick a language and names, and Mochi creates a project folder. If Apple's command line tools are missing, one click installs them; see [the first launch](/docs/first-launch/).
+2. **First launch.** Pick a language, enter your first name and choose a folder; Mochi suggests one and creates it for you. If Apple's command line tools are missing, one click starts their installer; see [the first launch](/docs/first-launch/).
 3. **Sign in with your plan.** Claude Code and Codex each show whether they are installed and signed in. You sign in in your browser, directly with the provider, and Mochi never sees your password. More in [signing in with your Claude or ChatGPT plan](/docs/sign-in/).
-4. **Create an agent.** Click **+** and answer six short questions: name, job, task, behaviour, provider and model, and permissions.
-5. **Give it a first task.** Open the agent's chat and write, for example: "Introduce yourself and tell me what you can help with."
+4. **Meet your Mochi.** The main window opens with one chat. There is no agent to create: [your Mochi](/docs/meet-the-coordinator/) is there from the first start. After a short tour it writes first and asks what you do and what you are working on.
+5. **Give it a first task.** Type what you need in plain words, for example: "Summarise the PDF in my Downloads folder in five points." Small things your Mochi does itself. For bigger work it starts [helpers](/docs/helpers/), which show as lines under the chat while they work.
 
-The full walkthrough is in [create your first agent](/docs/first-agent/). When you're ready, you can [download Mochi Squad for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). The signed download is always the newest version, the one the docs describe.
+The full walkthrough is in [your first task](/docs/first-agent/). When you're ready, you can [download Mochi Squad for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg). The signed download is always the newest version, the one the docs describe.
 
 ## Security: what can an agent do on your Mac?
 
-Without terminal experience, the biggest worry is usually: will the agent delete something by accident? In Mochi Squad you decide that for each agent:
+Without terminal experience, the biggest worry is usually: will the agent delete something by accident? In Mochi Squad you decide that for your Mochi. Its helpers work in the same folder and get full access only when your Mochi has it:
 
 | Level | What the agent may do |
 |---|---|
-| **Read only** | Reads in the project and asks you in the chat when it needs more. A blank new agent starts here. |
-| **Edit in the folder** | Works in a sandbox and can write only inside the project folder. |
+| **Look only** | Reads files and changes nothing. Asks you in the chat when it needs more. |
+| **Work in its folder** | Creates and changes files in its folder; everything else on your Mac stays protected. A new Mochi starts here. |
 | **Full access** | No sandbox and no prompts. Only if you switch it on deliberately. |
 
-A sandbox is a sealed-off area a program can't break out of. Mochi uses the sandbox built into Claude Code and Codex and locks away, among other things, your credentials such as SSH keys and the keychain. Templates like "Developer" start with edit rights, "Reviewer" with read only. Full access and computer use are both opt-in. The details are in [access levels and the sandbox](/docs/access-levels/).
+A sandbox is a sealed-off area a program can't break out of. For the first two levels Mochi uses the sandbox built into Claude Code and Codex and locks away, among other things, your credentials such as SSH keys and the keychain. If you set up a permanent agent, a blank one starts with **Look only**; templates like "Developer" start with **Work in its folder**, "Reviewer" with **Look only**. Full access and computer use are both opt-in, and helpers never operate the computer. The details are in [access levels and the sandbox](/docs/access-levels/).
 
 For companies: whatever an agent reads goes to Anthropic or OpenAI through their official programs. If you use Telegram or WhatsApp, Telegram or Meta receive those messages too. What that means for data protection is covered in [AI agents and the GDPR](/blog/ai-agents-gdpr/). For ideas on where to start at work, see [AI agents for small businesses](/blog/ai-agents-small-business/).
 
@@ -122,11 +122,11 @@ No, not even for companies, and there is no per-seat fee. You only pay for the C
 
 ### Can I use Claude and ChatGPT together?
 
-In Mochi Squad, yes: each agent is either Claude Code or Codex, and both work in the same squad chat. One plan is enough to start. CloudCLI also supports more than one agent program.
+In Mochi Squad, yes: your Mochi runs on Claude Code or Codex, and the helpers it starts can use Claude and ChatGPT models. One plan is enough to start. CloudCLI also supports more than one agent program.
 
 ### Will the agent change my files without asking?
 
-That depends on the level you choose. A blank new agent in Mochi Squad can only read. With "Edit in the folder" it writes without asking, but only inside the project folder. Claude Code Desktop also has permission modes, from asking before every edit to working without prompts.
+That depends on the level you choose. A new Mochi in Mochi Squad starts with "Work in its folder": it writes without asking, but only inside its folder. With "Look only" it changes nothing. Claude Code Desktop also has permission modes, from asking before every edit to working without prompts.
 
 ### Is Mochi Squad available for Windows or Linux?
 

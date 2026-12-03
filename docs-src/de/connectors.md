@@ -1,7 +1,7 @@
 ---
 title: Verbundene Dienste
 summary: Verbundene Dienste (Konnektoren, MCP-Server) sind Dienste, die dein Mochi und seine Helfer nutzen dürfen. Du siehst und ergänzt sie in Mochi Squad, eingerichtet sind sie aber in Claude Code oder Codex.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Die Liste öffnen {#open-the-list}
@@ -21,7 +21,7 @@ Diese Dienste werden im jeweiligen Programm selbst eingerichtet. Sie gelten desh
 - **Claude-Agenten** können deine Dienste aus Claude Code im Chat nutzen. Ihre Werkzeuge fragen nach, bevor sie laufen.
 - **Codex-Agenten** bekommen deine Dienste aus Codex nur mit Vollzugriff.
 - **Dein Mochi** nutzt nur die eigenen Werkzeuge von Mochi Squad. Arbeit, die einen verbundenen Dienst braucht, geht an einen [Helfer](helpers.md), der sie hat.
-- **Routinen** laden keine verbundenen Dienste.
+- **Routinen** laden keine verbundenen Dienste. Das gilt auch für [Beobachter](watchers.md), die als Routinen laufen.
 
 > [!WARNING]
 > Verbundene Dienste laufen außerhalb des geschützten Arbeitsbereichs. Füg also nur Dienste hinzu, denen du vertraust.

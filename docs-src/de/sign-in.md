@@ -1,7 +1,7 @@
 ---
 title: Anmelden
 summary: Verbinde Claude Code oder Codex mit deinem eigenen Claude- oder ChatGPT-Abo. Dein Passwort und deine Tokens bekommt Mochi Squad dabei nie zu sehen.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## So funktioniert es {#how-it-works}
@@ -17,7 +17,7 @@ Mochi Squad startet auf deinem Mac die offiziellen Programme Claude Code und Cod
 
 Sobald die Anmeldung geklappt hat, schließt sich das Fenster von allein. **Programmausgabe zeigen** zeigt, was das Programm selbst schreibt; mit **Schließen** brichst du ab.
 
-Fehlt ein Programm, steht in seiner Zeile *noch nicht installiert · ein Klick*: **Installieren** führt den offiziellen Installer des Programms in einem kleinen Fenster aus, ohne Admin-Passwort, und **Weiter zur Anmeldung** folgt, sobald er fertig ist. Wo das nicht geht, öffnet **Anleitung** die Installationsseite.
+Fehlt ein Programm, steht in seiner Zeile *noch nicht installiert · ein Klick*: **Installieren** führt den offiziellen Installer des Programms in einem kleinen Fenster aus, ohne Admin-Passwort, und **Weiter zur Anmeldung** folgt, sobald er fertig ist. Klappt der Installer nicht, öffnet **Anleitung öffnen** in diesem Fenster die Installationsseite.
 
 ## Installierte Versionen {#installed-versions}
 

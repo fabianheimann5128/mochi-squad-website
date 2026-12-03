@@ -5,16 +5,16 @@ slug: openclaw-alternative
 lang: de
 translation: openclaw-alternatives
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 keywords: openclaw alternative, openclaw alternativen, openclaw vs claude code, openclaw vs claude cowork, openclaw vs hermes, openclaw installieren, persönlicher ki-agent, ki-agent mac
 mascot: FF3E51,bear,focused,none
 ---
 
 # OpenClaw-Alternative: 7 KI-Agenten im Vergleich
 
-**Kurzantwort:** Die nächsten quelloffenen Alternativen zu OpenClaw sind Hermes Agent und NanoClaw; beide laufen ebenfalls auf dem eigenen Rechner und werden über Messenger angesprochen. Wer nichts selbst betreiben will, nimmt Claude Cowork, Grok Bot oder Muse, die in der Cloud des Herstellers arbeiten. Wer mehrere Agenten mit dem Claude- oder ChatGPT-Abo nutzen will, das er ohnehin bezahlt, findet in OpenBot und Mochi Squad zwei Apps, die Claude Code und Codex als Team starten. Mochi Squad ist darunter die App, die jeden neuen Agenten in einer Sandbox startet und wie ein normales Mac-Programm installiert wird. OpenClaw selbst bleibt die beste Wahl, wenn es um die größte Auswahl an Messengern, Modellen und Plattformen geht.
+**Kurzantwort:** Die nächsten quelloffenen Alternativen zu OpenClaw sind Hermes Agent und NanoClaw; beide laufen ebenfalls auf dem eigenen Rechner und werden über Messenger angesprochen. Wer nichts selbst betreiben will, nimmt Claude Cowork, Grok Bot oder Muse, die in der Cloud des Herstellers arbeiten. Wer mit dem Claude- oder ChatGPT-Abo arbeiten will, das er ohnehin bezahlt, findet in OpenBot und Mochi Squad zwei Apps, die Claude Code und Codex starten: OpenBot als Gruppe von Agenten, Mochi Squad als einen Assistenten, der sich selbst Helfer holt. Mochi Squad ist darunter die App, die ihren Assistenten in einer Sandbox startet und wie ein normales Mac-Programm installiert wird. OpenClaw selbst bleibt die beste Wahl, wenn es um die größte Auswahl an Messengern, Modellen und Plattformen geht.
 
-*Offenlegung: Wir entwickeln Mochi Squad. Die Angaben zu OpenClaw, Hermes Agent, NanoClaw und Claude Cowork haben wir am 2. Dezember 2026 auf deren offiziellen Seiten geprüft, die zu Grok Bot, Muse und OpenBot am 29. November 2026. Die Links stehen unten unter „Quellen“.*
+*Offenlegung: Wir entwickeln Mochi Squad. Die Angaben zu OpenClaw, Hermes Agent, NanoClaw und Claude Cowork haben wir am 2. Dezember 2026 auf deren offiziellen Seiten geprüft, die zu Grok Bot, Muse und OpenBot am 29. November 2026. Die Links stehen unten unter „Quellen“. Die Angaben zu Mochi Squad beziehen sich auf Version 0.4.1.*
 
 ## Was OpenClaw ist und warum Leute nach Alternativen suchen
 
@@ -40,7 +40,7 @@ Das sind weniger Fehler als eine Entscheidung im Entwurf: größtmögliche Freih
 | **Grok Bot** | ein Cloud-Rechner des Herstellers | wird für dich gewählt; in X Premium (30 Dollar im Monat) und höher | die meisten Aktionen laufen nach einer automatischen Prüfung von selbst | Apps für Desktop und Handy | proprietär |
 | **Muse** | eine virtuelle Maschine bei Meta | Metas Modell; Gratis-Stufe, Bezahltarife | fragt vor heiklen Aktionen | Handy, Web, Mac-App, WhatsApp | proprietär |
 | **OpenBot** | dein Rechner oder ein Server | Codex, Claude Code und weitere, mit deinen Abos | Vollzugriff ohne Rückfrage, nach einmaliger Zustimmung | Apps für Desktop, Handy und Browser | nicht kommerziell |
-| **Mochi Squad** | dein Mac | Claude Code und Codex, mit deinem eigenen Abo | Sandbox: nur anschauen oder im Squad-Ordner arbeiten | Mac-App; Telegram und WhatsApp | Apache-2.0 |
+| **Mochi Squad** | dein Mac | Claude Code und Codex, mit deinem eigenen Abo | Sandbox: der Assistent und seine Helfer arbeiten in seinem Ordner | Mac-App; Telegram und WhatsApp | Apache-2.0 |
 
 Die Produkte ändern sich schnell; schau vor einer Entscheidung auf die verlinkten Seiten.
 
@@ -86,16 +86,16 @@ Zwei Dinge solltest du wissen. Seit August 2026 ist die Lizenz nicht kommerziell
 
 **Gut für:** private Projekte auf vielen Geräten, wenn Vollzugriff als Voreinstellung für dich passt.
 
-### Mochi Squad: ein Squad mit deinem Abo, ab Werk in der Sandbox
+### Mochi Squad: ein Assistent mit deinem Abo, ab Werk in der Sandbox
 
-Mochi Squad ist eine kostenlose, quelloffene Mac-App (Apache-2.0, macOS 14 oder neuer). Sie startet das offizielle, unveränderte Claude Code und Codex als Squad aus benannten Agenten und bezieht bei jedem der vier Punkte oben eine andere Position:
+Mochi Squad ist eine kostenlose, quelloffene Mac-App (Apache-2.0, macOS 14 oder neuer). Sie startet das offizielle, unveränderte Claude Code und Codex, und seit Version 0.4.0 sprichst du dort mit einem einzigen Assistenten, [deinem Mochi](/docs/de/meet-the-coordinator/). Kleines erledigt er selbst, und für größere Aufgaben startet er von selbst [Helfer](/docs/de/helpers/). Bei jedem der vier Punkte oben bezieht die App eine andere Position:
 
-- **Ab Werk sicher.** Ein leerer neuer Agent darf nur anschauen. Mit **Im Squad-Ordner arbeiten** schreibt er im Ordner des Squads und sonst nirgends. Beide Stufen laufen in der Sandbox von Claude Code oder Codex, die auch deine Zugangsdaten wegsperrt. **Vollzugriff** gibt es, aber du schaltest ihn je Agent bewusst ein. Siehe [Zugriffsstufen](/docs/de/access-levels/).
-- **Installiert wie ein Programm.** Du lädst ein signiertes Disk-Image und ziehst die App in den Programme-Ordner. Agenten legst du an, indem du ein paar Fragen beantwortest oder den Koordinator im Chat darum bittest.
-- **Dein Abo, von dir angemeldet.** Jeder Agent ist Claude Code oder Codex, angemeldet mit deinem eigenen Claude- oder ChatGPT-Konto im offiziellen Programm. Mochi Squad sieht die Anmeldung nie, nutzt keine API-Schlüssel und stellt dir nie etwas in Rechnung. Was die Anbieter dazu sagen, steht unter [Ist das mit meinem Abo erlaubt?](/docs/de/subscriptions/).
-- **Ein Team, das du siehst.** Ein Koordinator verteilt die Arbeit, die Agenten sprechen in einem gemeinsamen Squad-Chat, und eine Live-Ansicht zeigt, was jeder gerade tut. Routinen laufen zu festen Zeiten oder wenn sich ein Ordner ändert.
+- **Ab Werk sicher.** Ein neuer Mochi startet mit **Im Squad-Ordner arbeiten**: Er legt Dateien in seinem Ordner an und ändert sie, und sonst schreibt er nirgends. Diese Stufe und die strengere Stufe **Nur anschauen** laufen in der Sandbox von Claude Code oder Codex, die auch deine Zugangsdaten wegsperrt. Helfer arbeiten im selben Ordner. **Vollzugriff** gibt es, aber du schaltest ihn selbst und bewusst ein, und er gilt dann auch für die Helfer. Siehe [Zugriffsstufen](/docs/de/access-levels/).
+- **Installiert wie ein Programm.** Du lädst ein signiertes Disk-Image und ziehst die App in den Programme-Ordner. Agenten musst du nicht einrichten: Dein Mochi ist vom ersten Start an da.
+- **Dein Abo, von dir angemeldet.** Dein Mochi und seine Helfer sind Claude Code oder Codex, angemeldet mit deinem eigenen Claude- oder ChatGPT-Konto im offiziellen Programm. Mochi Squad sieht die Anmeldung nie, nutzt keine API-Schlüssel und stellt dir nie etwas in Rechnung. Was die Anbieter dazu sagen, steht unter [Ist das mit meinem Abo erlaubt?](/docs/de/subscriptions/).
+- **Helfer, die du siehst.** Solange Helfer arbeiten, steht jeder als Zeile unter dem Chat, mit Namen, Rolle und dem, was er gerade tut, und dein Mochi prüft ihre Berichte, bevor er dir das Ergebnis sagt. Routinen laufen zu festen Zeiten oder wenn sich ein Ordner ändert. Wer Agenten mit festem Namen, Job und eigenem Zeitplan will, kann weiterhin [feste Agenten](/docs/de/agents/) anlegen.
 
-Vom Handy schreibst du dem Koordinator über [Telegram oder WhatsApp](/docs/de/messengers/). Einen eigenen Server betreibt Mochi Squad nicht.
+Vom Handy schreibst du deinem Mochi über [Telegram oder WhatsApp](/docs/de/messengers/). Einen eigenen Server betreibt Mochi Squad nicht.
 
 ## Wo OpenClaw weiter die bessere Wahl ist
 
@@ -116,16 +116,16 @@ Ist einer dieser Punkte für dich entscheidend, bleib bei OpenClaw und nimm dir 
 - **Du willst nichts betreiben oder warten:** Claude Cowork, oder Muse, wo es verfügbar ist.
 - **Du willst Agenten, die arbeiten, während alle deine Geräte aus sind:** Cowork, Grok Bot oder Muse.
 - **Du willst ein Team aus Coding-Agenten unter Windows, Linux und Android:** OpenBot, für private Zwecke.
-- **Du hast einen Mac und ein Claude- oder ChatGPT-Abo und willst Agenten, die von der ersten Minute an in der Sandbox laufen:** Mochi Squad.
+- **Du hast einen Mac und ein Claude- oder ChatGPT-Abo und willst einen Assistenten, der von der ersten Minute an in der Sandbox läuft:** Mochi Squad.
 
 ## Von OpenClaw zu Mochi Squad wechseln
 
 Einen Import gibt es nicht, und du brauchst auch keinen. Deine Anmeldungen bei Claude Code und Codex bleiben, wo sie sind.
 
 1. **App installieren.** Siehe [Herunterladen und installieren](/docs/de/install/). Die aktuelle Version gibt es immer als signierten [Download für den Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg).
-2. **Ordner wählen** für deinen Squad. Ein vorhandener Projektordner geht auch.
-3. **Agenten anlegen** mit Name, Job und Zugriffsstufe, wie unter [Dein erster Agent](/docs/de/first-agent/) beschrieben.
-4. **Notizen mitnehmen.** Das Gedächtnis von OpenClaw besteht aus einfachen Markdown-Dateien. Was wichtig ist, kopierst du in den Squad-Ordner, wo deine Agenten es lesen können.
+2. **Ordner wählen**, in dem dein Mochi arbeitet. Ein vorhandener Projektordner geht auch.
+3. **Deinem Mochi einen ersten Auftrag geben**, wie unter [Dein erster Auftrag](/docs/de/first-agent/) beschrieben. Agenten legst du dafür nicht an. Hattest du in OpenClaw mehrere Agenten mit festen Rollen, kannst du sie als [feste Agenten](/docs/de/agents/) einrichten.
+4. **Notizen mitnehmen.** Das Gedächtnis von OpenClaw besteht aus einfachen Markdown-Dateien. Was wichtig ist, kopierst du in diesen Ordner, wo dein Mochi und seine Helfer es lesen können.
 5. **Telegram verbinden**, wenn du vom Handy schreiben willst.
 
 ## Häufige Fragen
@@ -140,7 +140,7 @@ Die Software ja, unter MIT-Lizenz und ohne Bezahltarif. Du bezahlst das Modell: 
 
 ### Was ist der Unterschied zwischen OpenClaw und Claude Code?
 
-Claude Code ist Anthropics Agenten-Programm, das in einem Ordner auf deinem Rechner arbeitet. OpenClaw ist ein Gateway, das Messenger mit KI-Modellen und Agenten verbindet, unter anderem mit der Anmeldung von Claude Code. Viele nutzen beides. Mochi Squad steht auf der Seite von Claude Code: Es gibt dem offiziellen Programm ein App-Fenster, ein Team und eine Sandbox.
+Claude Code ist Anthropics Agenten-Programm, das in einem Ordner auf deinem Rechner arbeitet. OpenClaw ist ein Gateway, das Messenger mit KI-Modellen und Agenten verbindet, unter anderem mit der Anmeldung von Claude Code. Viele nutzen beides. Mochi Squad steht auf der Seite von Claude Code: Es gibt dem offiziellen Programm ein App-Fenster, Helfer und eine Sandbox.
 
 ### Was ist der Unterschied zwischen OpenClaw und Claude Cowork?
 

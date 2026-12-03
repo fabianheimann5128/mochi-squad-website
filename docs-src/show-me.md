@@ -1,7 +1,7 @@
 ---
 title: Show me once
 summary: Do a task once while an agent watches. It writes the task down as a skill, you check every step, and after a trial run it can do the task alone, also as a routine.
-app: 0.4.0
+app: 0.4.1
 ---
 
 With **Show me** you do a task once, the way you always do it, while an agent watches. The agent then writes the task down as a [skill](skills.md) and can do it alone afterwards.
@@ -67,7 +67,7 @@ The **…** menu of the card has:
 
 **Not quite** lets you tell the agent in the chat what to change. Its new version comes as a suggestion (*… suggests a changed version*): your skill stays as it is until you click **Use the new version**; **Keep the current one** drops the suggestion. A skill in a later chat answer never replaces a learned skill on its own.
 
-If a step needs the screen, the card says the agent leaves it to you, or you let it [operate the computer](computer-use.md). If the agent may only look in this squad, the card says that it needs the right to change files to file things away (**Edit agent › Access**, see [Access levels](access-levels.md)).
+If a step needs the screen, the card says the agent leaves it to you, or you let it [operate the computer](computer-use.md). If the agent may only look in this squad, the card says that it needs the right to change files to file things away (**Edit agent › Rights**, see [Access levels](access-levels.md)).
 
 ## Trial run and routine {#trial-run-and-routine}
 

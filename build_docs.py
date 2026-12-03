@@ -367,7 +367,7 @@ def page_html(slug, page, parts, pages, order):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(full_title)}</title>
 <meta name="description" content="{html.escape(meta['summary'])}">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="{html.escape(full_title)}">
 <meta property="og:description" content="{html.escape(meta['summary'])}">
 <meta property="og:type" content="article">
@@ -384,7 +384,7 @@ def page_html(slug, page, parts, pages, order):
 <link rel="canonical" href="{SITE}{url_of(slug)}">{hreflang}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/docs.css">
 <script src="/docs.js" defer></script>
 </head>

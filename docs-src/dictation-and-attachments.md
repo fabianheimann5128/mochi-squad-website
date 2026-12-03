@@ -1,7 +1,7 @@
 ---
 title: Dictation and attachments
 summary: Speak a message instead of typing it, and send images or files along.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Dictate
@@ -36,9 +36,9 @@ Attachments work in an agent's own chat.
 
 ## Where attachments go
 
-Attached files are copied into the project, under `.mochi-squad/attachments`, and stay there. Every agent of the project can read them.
+Attached files are copied into the squad's folder, under `.mochi-squad/attachments`, and stay there. Every agent of the squad can read them.
 
 - A file may be up to 100 MB. Folders are not attached.
-- In a read-only project, files cannot be attached. Your text can still be sent.
+- If Mochi Squad cannot write into the squad's folder, files cannot be attached. Your text can still be sent.
 - If one of several files cannot be attached, none is.
 - In the chat, a click opens an image. Other files are shown in Finder and never run.

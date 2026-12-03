@@ -5,16 +5,16 @@ slug: claude-code-oder-codex
 lang: de
 translation: claude-code-vs-codex
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 keywords: claude code vs codex, claude code oder codex, codex vs claude code, claude code kosten, claude code vs codex limits, claude code für nicht-programmierer, chatgpt codex abo
 mascot: FFAF38,crown,wink,none
 ---
 
 # Claude Code vs Codex: Was passt, wenn du nicht programmierst?
 
-**Kurzantwort:** Beide sind KI-Agenten, die in einem Ordner auf deinem Rechner arbeiten, und beide lassen sich ohne Terminal und ohne Programmierkenntnisse nutzen. Der Einstieg kostet gleich viel: 20 Dollar im Monat, als Teil von Claude Pro oder ChatGPT Plus. Die Unterschiede im Alltag liegen woanders. Codex läuft ab Werk in einer Sandbox, ohne Netzzugriff und mit Schreibrechten nur im eigenen Ordner, und im Gratis-Tarif von ChatGPT steckt eine eingeschränkte Version. Claude Code fragt vor dem Handeln nach oder lässt einen Prüfer entscheiden, braucht ein bezahltes Abo, und seine Sandbox ist aus, bis du sie einschaltest. Wer schon einen der beiden Chats bezahlt, fängt mit dem Agenten an, der dazugehört. Für immer festlegen musst du dich nicht: Eine App wie Mochi Squad startet beide nebeneinander.
+**Kurzantwort:** Beide sind KI-Agenten, die in einem Ordner auf deinem Rechner arbeiten, und beide lassen sich ohne Terminal und ohne Programmierkenntnisse nutzen. Der Einstieg kostet gleich viel: 20 Dollar im Monat, als Teil von Claude Pro oder ChatGPT Plus. Die Unterschiede im Alltag liegen woanders. Codex läuft ab Werk in einer Sandbox, ohne Netzzugriff und mit Schreibrechten nur im eigenen Ordner, und im Gratis-Tarif von ChatGPT steckt eine eingeschränkte Version. Claude Code fragt vor dem Handeln nach oder lässt einen Prüfer entscheiden, braucht ein bezahltes Abo, und seine Sandbox ist aus, bis du sie einschaltest. Wer schon einen der beiden Chats bezahlt, fängt mit dem Agenten an, der dazugehört. Für immer festlegen musst du dich nicht: Eine App wie Mochi Squad kann beide nebeneinander starten.
 
-*Offenlegung: Wir entwickeln Mochi Squad, das beide Programme startet. Alle Angaben zu Claude Code und Codex haben wir am 2. Dezember 2026 auf den offiziellen Seiten von Anthropic und OpenAI geprüft; die Links stehen unten unter „Quellen“. Welches Modell „klüger“ ist, bewerten wir nicht: Das ändert sich mit jeder neuen Version, und niemand kann es für dich besser prüfen als du selbst mit deiner eigenen Aufgabe.*
+*Offenlegung: Wir entwickeln Mochi Squad, das beide Programme startet. Alle Angaben zu Claude Code und Codex haben wir am 2. Dezember 2026 auf den offiziellen Seiten von Anthropic und OpenAI geprüft; die Links stehen unten unter „Quellen“. Die Angaben zu Mochi Squad beziehen sich auf Version 0.4.1. Welches Modell „klüger“ ist, bewerten wir nicht: Das ändert sich mit jeder neuen Version, und niemand kann es für dich besser prüfen als du selbst mit deiner eigenen Aufgabe.*
 
 ## Zwei „Coding“-Werkzeuge, die nicht nur für Programmierer sind
 
@@ -110,18 +110,18 @@ Schau dir diese Einstellung einmal an, bevor du einem Agenten echte Unterlagen g
 - **Deine Arbeit besteht vor allem aus Dokumenten und Recherche:** Schau dir zuerst Cowork oder ChatGPT Work an.
 - **Du stößt oft an die Limits:** Ein größeres Abo hilft, und ebenso ein zweites Abo beim anderen Anbieter, weil du dann zwei Kontingente hast.
 
-## Warum nicht beide? Claude Code und Codex in einem Squad
+## Warum nicht beide? Claude Code und Codex in einer App
 
-Mochi Squad ist eine kostenlose, quelloffene Mac-App (Apache-2.0, macOS 14 oder neuer), die das offizielle Claude Code und Codex als benannte Agenten in einem Fenster startet. Du entscheidest dich nicht ein für alle Mal zwischen den beiden, sondern je Agent.
+Mochi Squad ist eine kostenlose, quelloffene Mac-App (Apache-2.0, macOS 14 oder neuer), die das offizielle Claude Code und Codex in einem Fenster startet. Du sprichst dort mit einem einzigen Assistenten, [deinem Mochi](/docs/de/meet-the-coordinator/), und musst dich nicht ein für alle Mal zwischen den beiden Programmen entscheiden.
 
-- **Jeder Agent ist Claude Code oder Codex,** mit eigenem Modell und deinem eigenen Abo. Ein Abo reicht für den Anfang. Siehe [Was es kostet](/docs/de/pricing/).
-- **Sie arbeiten zusammen.** Ein Koordinator verteilt die Aufgaben, und Agenten beider Arten sprechen im selben Squad-Chat. Zum Beispiel schreibt ein Agent, und ein anderer vom anderen Anbieter prüft.
-- **Dieselbe Sicherheitsstufe für beide.** Ein neuer Agent startet mit **Nur anschauen** oder **Im Squad-Ordner arbeiten**, und beide Stufen laufen in der Sandbox des jeweiligen Programms, auch bei Claude Code. Siehe [Zugriffsstufen](/docs/de/access-levels/).
+- **Dein Mochi und seine Helfer sind Claude Code oder Codex,** mit deinem eigenen Abo. Ein neuer Mochi nutzt Claude Code, wenn du dort angemeldet bist, sonst Codex, und Anbieter und Modell kannst du in seinen Einstellungen ändern. Ein Abo reicht für den Anfang. Siehe [Was es kostet](/docs/de/pricing/).
+- **Helfer bekommen ein passendes Modell.** Kleines erledigt dein Mochi selbst. Für größere Arbeit startet er [Helfer](/docs/de/helpers/), einen für jeden Teil und jeden mit einem passenden Modell, und Modelle von Claude und ChatGPT gehen beide. Willst du eine feste Besetzung, zum Beispiel einen Agenten, der schreibt, und einen vom anderen Anbieter, der prüft, legst du [feste Agenten](/docs/de/agents/) an und wählst für jeden den Anbieter.
+- **Dieselbe Sicherheitsstufe für beide.** Ein neuer Mochi startet mit **Im Squad-Ordner arbeiten**, und seine Helfer arbeiten im selben Ordner und bekommen Vollzugriff nur, wenn dein Mochi ihn hat. Diese Stufe und **Nur anschauen** laufen in der Sandbox des jeweiligen Programms, auch bei Claude Code. Siehe [Zugriffsstufen](/docs/de/access-levels/).
 - **Wenn ein Abo aufgebraucht ist,** kann ein Agent mit einem anderen deiner Abos weitermachen. Vor einem Wechsel zum anderen Anbieter wird immer gefragt, weil dein Gespräch dann an eine andere Firma geht. Siehe [Mehrere Abos](/docs/de/chatgpt-plans/).
 
-Mochi Squad nutzt keine API-Schlüssel und stellt dir nie etwas in Rechnung; du meldest dich selbst in den offiziellen Programmen an. Ob das mit deinem Abo erlaubt ist, steht unter [Ist das mit meinem Abo erlaubt?](/docs/de/subscriptions/). Die aktuelle Version gibt es immer als signierten [Download für den Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg), und [Dein erster Agent](/docs/de/first-agent/) dauert ein paar Minuten.
+Mochi Squad nutzt keine API-Schlüssel und stellt dir nie etwas in Rechnung; du meldest dich selbst in den offiziellen Programmen an. Ob das mit deinem Abo erlaubt ist, steht unter [Ist das mit meinem Abo erlaubt?](/docs/de/subscriptions/). Die aktuelle Version gibt es immer als signierten [Download für den Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg), und unter [Dein erster Auftrag](/docs/de/first-agent/) steht, wie du anfängst.
 
-**Wann Mochi Squad nicht passt:** wenn du Windows oder Linux nutzt (geplant, aber noch nicht verfügbar), wenn Aufgaben laufen sollen, während dein Rechner aus ist, oder wenn dir ein einzelner Agent in der App des Herstellers reicht. Dann sind die Desktop-Apps von Anthropic und OpenAI die einfachere Wahl.
+**Wann Mochi Squad nicht passt:** wenn du Windows oder Linux nutzt (geplant, aber noch nicht verfügbar), wenn Aufgaben laufen sollen, während dein Rechner aus ist, oder wenn du nur eins der beiden nutzt und dir die App des Herstellers reicht. Dann sind die Desktop-Apps von Anthropic und OpenAI die einfachere Wahl.
 
 ## Häufige Fragen
 
@@ -147,7 +147,7 @@ Keiner der Anbieter veröffentlicht feste Zahlen für die 20-Dollar-Abos. Beide 
 
 ### Kann ich Claude Code und Codex gleichzeitig nutzen?
 
-Ja, wenn du beide Abos hast. Du kannst die beiden Desktop-Apps nebeneinander laufen lassen oder Agenten beider Arten mit Mochi Squad in einen Squad setzen.
+Ja, wenn du beide Abos hast. Du kannst die beiden Desktop-Apps nebeneinander laufen lassen oder Mochi Squad nutzen: Dort läuft dein Mochi mit einem der beiden und kann Helfer mit Modellen von beiden starten.
 
 ### Werden meine Daten zum Training verwendet?
 

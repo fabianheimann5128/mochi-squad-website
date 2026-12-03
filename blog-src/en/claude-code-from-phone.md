@@ -5,16 +5,16 @@ slug: claude-code-from-phone
 lang: en
 translation: claude-code-vom-handy
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 keywords: claude code from phone, control claude code from phone, claude code remote control, claude code telegram, claude code whatsapp, claude code iphone, codex from phone
 mascot: 1CC3B0,cap,happy,none
 ---
 
 # Claude Code from your phone: every way compared
 
-**In short:** Yes, you can use Claude Code from your phone, in three official ways. Remote Control steers a session that runs on your own computer from the Claude app. Cloud sessions run on Anthropic's servers and keep going with your laptop closed, but work on a copy of a GitHub repository. Channels let you write to a running session through Telegram, Discord or iMessage. OpenAI offers the same two models for Codex in the ChatGPT app. Mochi Squad, a free Mac app, adds a fourth route: you write to a coordinator over Telegram or WhatsApp, and it hands the work to your agents.
+**In short:** Yes, you can use Claude Code from your phone, in three official ways. Remote Control steers a session that runs on your own computer from the Claude app. Cloud sessions run on Anthropic's servers and keep going with your laptop closed, but work on a copy of a GitHub repository. Channels let you write to a running session through Telegram, Discord or iMessage. OpenAI offers the same two models for Codex in the ChatGPT app. Mochi Squad, a free Mac app, adds a fourth route: you write to your Mochi, the one assistant in the app, over Telegram or WhatsApp, and it does the work on your Mac and starts helpers when a job needs them.
 
-*Disclosure: we build Mochi Squad. Every statement about Anthropic's and OpenAI's products was checked against their official pages on 2 December 2026; the links are listed under "Sources" at the end.*
+*Disclosure: we build Mochi Squad. Every statement about Anthropic's and OpenAI's products was checked against their official pages on 2 December 2026; the links are listed under "Sources" at the end. Statements about Mochi Squad refer to version 0.4.1.*
 
 ## What "from your phone" really means
 
@@ -35,7 +35,7 @@ Once you know which of the two you need, the choice gets easy.
 | **Claude Code channels** | your computer | yes, session open | yes, by message | yes | Bun, a bot token (Telegram, Discord); research preview |
 | **Codex remote access** | your Mac or PC | yes, app open | yes | yes | ChatGPT desktop app and mobile app |
 | **Codex Cloud** | OpenAI's cloud | no | yes | no | Plus, Pro, Business, Enterprise, Edu; not Free or Go |
-| **Mochi Squad** | your Mac | yes, app open | yes, to the coordinator | yes | Mac with macOS 14 or later; Telegram or WhatsApp |
+| **Mochi Squad** | your Mac | yes, app open | yes, to your Mochi | yes | Mac with macOS 14 or later; Telegram or WhatsApp |
 
 Everything above is as of 2 December 2026. These products change quickly.
 
@@ -75,13 +75,13 @@ OpenAI mirrors both models. **Codex Cloud** runs tasks on OpenAI-managed compute
 
 **Best for:** people who work with Codex and already have the ChatGPT app on both devices.
 
-### Mochi Squad: write to a coordinator in Telegram or WhatsApp
+### Mochi Squad: write to your Mochi in Telegram or WhatsApp
 
-Mochi Squad is a free, open-source Mac app (Apache-2.0, macOS 14 or later) that runs the official Claude Code and Codex as a squad of named agents on your own Claude or ChatGPT plan. From the phone you don't steer a single session. You write to the squad's **coordinator**, which knows what every agent is doing, hands out the work and answers you in the messenger.
+Mochi Squad is a free, open-source Mac app (Apache-2.0, macOS 14 or later) that runs the official Claude Code and Codex on your own Claude or ChatGPT plan. In the app you talk to one assistant, [your Mochi](/docs/meet-the-coordinator/). From the phone you don't steer a single session. You write to **your Mochi**, which does small things itself, starts [helpers](/docs/helpers/) for bigger work and answers you in the messenger, also when a helper did the work.
 
-- **Telegram** uses a bot you create yourself, through Telegram's official bot interface. Setup happens in the app's settings with a token and a QR code, without the terminal. Only your linked account can write to the squad.
+- **Telegram** uses a bot you create yourself, through Telegram's official bot interface. Setup happens in the app's settings with a token and a QR code, without the terminal. Only your linked account can write to your Mochi.
 - **WhatsApp** links your Mac as a device of your own account and uses only your *Message yourself* chat.
-- **Voice messages** are turned into text on your Mac. **Photos and files** land in the squad's attachments, and files an answer names can be sent back to your phone.
+- **Voice messages** are turned into text on your Mac. **Photos and files** you send are saved as attachments on your Mac, and files an answer names can be sent back to your phone.
 - **Questions with a clear yes or no** reach the messenger too: as **Allow** and **No** buttons on Telegram, as a numbered reply on WhatsApp.
 - **Routines** can start on a keyword such as `#report`, and their results arrive on the phone.
 
@@ -94,28 +94,28 @@ Mochi Squad runs no server. The Mac asks Telegram for new messages itself, so no
 - **You started a task at your desk and want to follow it on the go:** Remote Control for Claude Code, remote access for Codex.
 - **Your computer will be off:** Claude cloud sessions or Codex Cloud. Nothing else on this list works without a running machine.
 - **You live in the terminal and want Claude in Telegram or Discord:** channels.
-- **You don't want a terminal at all, or you want to hand a task to a whole team of agents:** Mochi Squad with Telegram.
+- **You don't want a terminal at all, or you want to hand over a bigger job that gets split among several helpers:** Mochi Squad with Telegram.
 - **You need the files on your computer, not a repository:** any of the local routes. Cloud sessions and Codex Cloud can't reach them.
 
 **When Mochi Squad is not the right pick:** if you use Windows or Linux (planned, not available yet), if tasks must run while your Mac is asleep or switched off, or if you want a polished phone app from the App Store today. In those cases the official apps from Anthropic and OpenAI are the better choice.
 
 ## Step by step: Telegram with Mochi Squad
 
-1. **Install Mochi Squad** and create your first agent. See [Install](/docs/install/) and [Your first agent](/docs/first-agent/).
+1. **Install Mochi Squad** and finish the first launch. Your Mochi is there from the first start, so you don't create an agent. See [Install](/docs/install/) and [First launch](/docs/first-launch/).
 2. **Open Settings › Phone & messengers** and click **Set up** next to Telegram.
 3. **Create your bot.** Click **Open BotFather**, send `/newbot` and pick any name. BotFather answers with a token.
 4. **Paste the token** into **Bot token** and click **Connect**. The token is stored in your Mac's keychain.
 5. **Scan the code** with your phone and press **Start** in the chat with your bot.
 6. **Confirm your account** in the window on the Mac with **Yes, link it**.
 
-From now on, a message to your bot is a message to your coordinator. For answers at any hour, turn on **Keep this Mac awake while Mochi Squad is open**, described under [Keeping the Mac awake](/docs/keep-awake/). The current version is always the signed [download for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg).
+From now on, a message to your bot is a message to your Mochi. For answers at any hour, turn on **Keep this Mac awake while Mochi Squad is open**, described under [Keeping the Mac awake](/docs/keep-awake/). The current version is always the signed [download for Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg).
 
 ## Security: your phone becomes a key
 
 Every route on this list turns your phone into a way of giving orders to an agent on a computer. That deserves a moment of thought.
 
 - **Lock the phone.** Whoever holds your unlocked phone, or controls your Telegram or WhatsApp account, can give tasks with everything the agent is allowed to do.
-- **Give the agent only the rights it needs.** In Mochi Squad you choose per agent between **Look only**, **Work in its folder** and **Full access**; the first two run in the sandbox of Claude Code or Codex. See [Access levels](/docs/access-levels/). In Remote Control, Anthropic does not let you pick the mode without any permission checks from the app.
+- **Give the agent only the rights it needs.** In Mochi Squad a message from your phone reaches your Mochi and nobody else, with the rights you gave it. You choose between **Look only**, **Work in its folder** and **Full access**; a new Mochi starts with **Work in its folder**, and the first two levels run in the sandbox of Claude Code or Codex. Helpers work in the same folder, and full access for your Mochi covers them too. See [Access levels](/docs/access-levels/). In Remote Control, Anthropic does not let you pick the mode without any permission checks from the app.
 - **Remember where messages travel.** With a messenger, your tasks and the answers also pass through Telegram or Meta. With Remote Control, the transcript is stored on Anthropic's servers while connected. What that means for a company is covered in [AI agents and GDPR](/blog/ai-agents-gdpr/).
 
 ## Frequently asked questions
@@ -126,7 +126,7 @@ Not a separate one. Claude Code sits in the **Code** tab of the regular Claude a
 
 ### Can I start a new Claude Code session from my phone?
 
-A cloud session, yes: pick a repository and send the task. For a session on your own computer, Remote Control is built around continuing one you started there; its server mode can create sessions on demand. With Mochi Squad, every message to the coordinator can become a new task for an agent.
+A cloud session, yes: pick a repository and send the task. For a session on your own computer, Remote Control is built around continuing one you started there; its server mode can create sessions on demand. With Mochi Squad, every message to your Mochi can be a new task: it does small things itself and starts helpers for bigger ones.
 
 ### Does my computer have to stay on?
 

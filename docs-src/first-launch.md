@@ -1,7 +1,7 @@
 ---
 title: First launch
 summary: The first time you open Mochi Squad, it sets itself up in two short steps. Here is what each one asks, and what you see afterwards.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Started from the disk image?
@@ -34,7 +34,7 @@ You see one row for **Claude Code** and one for **Codex**. Each row shows its st
 
 | State | What to do |
 |---|---|
-| not installed | Click **Guide** to open the install page of that program. |
+| not installed yet · one click | Click **Install**. The program's official installer runs in a small window, without an admin password, and the sign-in follows. If the installer does not work, **Open the guide** in that window opens the program's install page. |
 | installed · sign in with your … plan | Click **Sign in**. See [Signing in](sign-in.md). |
 | signed in | Nothing. It is ready. |
 
@@ -63,7 +63,7 @@ At the top:
 - **Skills**: the [marketplace](marketplace.md), where you teach your Mochi something new with one click.
 - **Running tasks**: a page with every open session, those waiting for you first, each with what it is doing, **Open chat** or **Answer**, and a button to stop it. A small number on the button counts the running sessions.
 - **Requests**: appears only while your Mochi waits for your word on full access for a permanent agent.
-- **Tools**: a small menu with **Mochi Memory** ([Mochi Memory](memory.md)), **Connected services** ([Connectors](connectors.md)), **Learned skills** ([Skills](skills.md)), **Watchers** ([Watchers](watchers.md)) and **Helpers and chats** ([Helpers](helpers.md#helpers-and-chats)).
+- **Tools**: a small menu with **Mochi Memory** ([Mochi Memory](memory.md)), **Connected services** ([Connected services](connectors.md)), **Learned skills** ([Skills](skills.md)), **Watchers** ([Watchers](watchers.md)) and **Helpers and chats** ([Helpers](helpers.md#helpers-and-chats)).
 
 Settings, Mochi Memory, the marketplace and running tasks open as pages that fill the window. The Mochi at the top of the bar always leads back to your chat.
 
@@ -83,7 +83,7 @@ After the tour your Mochi writes first. It asks what you do and what you are wor
 - It offers to look around so that you do not have to explain everything: your folder, Documents and Desktop, a website you name, or a connected service such as your calendar. It asks before each source and looks only at what you agreed to.
 - It then shows a short summary of what it understood. You confirm or correct it.
 - Only what you confirmed goes into [Mochi Memory](memory.md).
-- Last, it suggests one thing it could do for you right now, and at most two [skills](marketplace.md) that fit your work.
+- Last, it suggests one thing it could do for you right now, and a skill from the [marketplace](marketplace.md) if one fits your work. In 0.4.1 the marketplace has one skill, the Website Studio.
 
 A connected service is read by a [helper](helpers.md), not by your Mochi itself. See [Meet your Mochi](meet-the-coordinator.md#connected-services).
 

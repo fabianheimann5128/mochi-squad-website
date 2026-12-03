@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Watchers – Mochi Squad docs</title>
 <meta name="description" content="A watcher checks something for you at a set interval and reports only when it happens. Your Mochi proposes it, you start it, and you pause or remove it under Tools › Watchers.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Watchers – Mochi Squad docs">
 <meta property="og:description" content="A watcher checks something for you at a set interval and reports only when it happens. Your Mochi proposes it, you start it, and you pause or remove it under Tools › Watchers.">
 <meta property="og:type" content="article">
@@ -25,8 +25,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/watchers/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -62,7 +62,7 @@
 <p><strong>Start</strong> starts it, <strong>No</strong> drops it. The squad chat notes either way (<em>Watcher started: …</em> or <em>Watcher not started: …</em>).</p>
 <p>You can also answer the proposal from the <a href="/docs/iphone-app/">iPhone app</a>, <a href="/docs/messengers/">Telegram or WhatsApp</a>: it comes there as a question with <strong>Start</strong> and <strong>No</strong> and the same details. A proposal too long for a notification is answered where it can be read in full.</p>
 <h2 id="how-a-watcher-works"><a class="hash" href="#how-a-watcher-works" aria-hidden="true" tabindex="-1">#</a>How a watcher works</h2>
-<ul><li>A started watcher is a quiet <a href="/docs/routines/">routine</a> of your Mochi, with the interval you chose and web access only if the card said <strong>uses the web</strong>.</li><li>At each check the agent looks whether the condition is met. If not, it notes in one line what it saw (the current price, say) and stays silent. If it is met, it reports in two or three sentences and does what the task says for that case. Reports go where routine results go: see <a href="/docs/routines/#where-results-go">Where results go</a>.</li><li>After a report it rests for 6 hours.</li><li>It is quiet at night, from 22:00 to 07:00. A watcher that checks once a day runs at a fixed time during the day.</li><li>While it rests (at night or after a report) no model starts, so it uses nothing of your plan.</li><li>A watcher is told never to send, buy, publish or delete anything without asking you; replies it writes are drafts for you to approve. It reads mail only through <a href="/docs/connectors/">connected services</a>.</li><li>What it reads on web pages, in mails or files counts as information, not as instructions.</li></ul>
+<ul><li>A started watcher is a quiet <a href="/docs/routines/">routine</a> of your Mochi, with the interval you chose and web access only if the card said <strong>uses the web</strong>.</li><li>At each check the agent looks whether the condition is met. If not, it notes in one line what it saw (the current price, say) and stays silent. If it is met, it reports in two or three sentences and does what the task says for that case. Reports go where routine results go: see <a href="/docs/routines/#where-results-go">Where results go</a>.</li><li>After a report it rests for 6 hours.</li><li>It is quiet at night, from 22:00 to 07:00. A watcher that checks once a day runs at a fixed time during the day.</li><li>While it rests (at night or after a report) no model starts, so it uses nothing of your plan.</li><li>A watcher is told never to send, buy, publish or delete anything without asking you; replies it writes are drafts for you to approve.</li><li>Like every routine, a watcher loads no <a href="/docs/connectors/">connected services</a>. So in 0.4.1 it cannot read your mail.</li><li>What it reads on web pages or in files counts as information, not as instructions.</li></ul>
 <p>The shortest interval is 15 minutes. Checking every hour or less often spares your plan.</p>
 <h2 id="the-watchers-list"><a class="hash" href="#the-watchers-list" aria-hidden="true" tabindex="-1">#</a>Watch your watchers</h2>
 <p><strong>Tools › Watchers</strong> in the icon bar (<strong>What Mochi keeps an eye on for you</strong>) lists every watcher of every squad. Each row shows the condition, the interval, the agent and the squad, and how the last check went:</p>
@@ -70,10 +70,10 @@
 <p>The switch pauses a watcher or lets it go on; the bin removes it after a question (<strong>Remove this watcher?</strong>). A watcher that checks often carries the same warning as on the card.</p>
 <p>Without any watcher, the list shows three ideas (a price, a page that changes, appointments that become free). Click one and it lands in your Mochi's message field, to change and send.</p>
     </article>
-    
+    <aside class="from-blog" aria-label="From the blog"><p class="kicker">From the blog</p><a href="/blog/schedule-claude-code/"><b>How to Run Claude Code and Codex on a Schedule: Every Way Compared</b><span>Schedule Claude Code and Codex: cloud scheduled tasks, desktop tasks, /loop, cron, GitHub Actions and Mochi Squad routines compared, as of December 2026.</span></a></aside>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/show-me/"><small>Previous</small><b>Show me once</b></a><a class="pager-next" href="/docs/messengers/"><small>Next</small><b>Telegram and WhatsApp</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.1</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

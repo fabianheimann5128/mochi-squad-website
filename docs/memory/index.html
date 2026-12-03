@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mochi Memory – Mochi Squad docs</title>
 <meta name="description" content="Your Mochi keeps what it learns about you and your projects in a vault of linked Markdown notes, and its helpers read along. You read and change every note on the memory page, and every change can be taken back.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Mochi Memory – Mochi Squad docs">
 <meta property="og:description" content="Your Mochi keeps what it learns about you and your projects in a vault of linked Markdown notes, and its helpers read along. You read and change every note on the memory page, and every change can be taken back.">
 <meta property="og:type" content="article">
@@ -25,8 +25,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/memory/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -55,14 +55,14 @@
       <h1>Mochi Memory</h1>
       <p class="lead">Your Mochi keeps what it learns about you and your projects in a vault of linked Markdown notes, and its helpers read along. You read and change every note on the memory page, and every change can be taken back.</p>
       <h2 id="how-it-works"><a class="hash" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>How it works</h2>
-<ol class="steps"><li>An agent learns something while it works with you, for example how you like your answers, a decision in the project or the steps of a task that comes back.</li><li>It writes that into a note of the vault, or asks the app to save it, depending on its rights (see <a href="#what-agents-may-do">What agents may do</a>).</li><li>Every agent of the squad finds it from its next start.</li></ol>
+<ol class="steps"><li>An agent learns something while it works with you, for example how you like your answers, a decision in the project or the steps of a task that comes back.</li><li>It writes that into a note of the vault, or asks the app to save it, depending on its rights (see <a href="#what-agents-may-do">What agents may do</a>).</li><li>Every agent finds it from its next start. The memory is one vault for all your squads; an agent starts from the overview note of its own squad and the note about you.</li></ol>
 <p>The vault is a folder of plain Markdown notes, in <code>~/Mochi Memory</code> unless you chose another folder. Notes link to each other with <code>[[links]]</code> and can carry properties at the top: the same format Obsidian reads, so both can open the folder side by side.</p>
 <h2 id="open-the-memory"><a class="hash" href="#open-the-memory" aria-hidden="true" tabindex="-1">#</a>Open the memory</h2>
 <p>Click <strong>Tools</strong> in the bar on the left and choose <strong>Mochi Memory</strong>. The memory opens as a page of its own, in place of the chat. The <strong>×</strong> at the top right (<strong>Close the memory</strong>), <kbd>esc</kbd> or the Mochi in the bar on the left takes you back to your chats.</p>
 <p>At the top of the page:</p>
 <ul><li><strong>Files</strong> and <strong>Net</strong> switch between the folders with the open note and the <a href="#the-net">net</a>.</li><li><strong>Today</strong> opens today's <a href="#daily-notes">daily note</a>.</li><li><strong>Search notes</strong> finds notes by name and by text.</li><li><strong>…</strong> has <strong>Show in Finder</strong>, <strong>Open in Obsidian</strong> (when Obsidian is installed) and <strong>Folder &amp; Obsidian …</strong> (see <a href="#notes-on-your-mac-and-obsidian">Folder, Obsidian and the list of facts</a>).</li></ul>
 <h2 id="vault-folders"><a class="hash" href="#vault-folders" aria-hidden="true" tabindex="-1">#</a>The vault's folders</h2>
-<p>The app lays out the vault with these folders and creates them when they are missing:</p>
+<p>The app lays out the vault with these folders and creates them when they are missing. Their names, and the name of the documents folder <code>Unterlagen</code>, are German in every language: the app creates them this way whichever language you chose.</p>
 <div class="table"><table><thead><tr><th>Folder</th><th>What is in it</th></tr></thead><tbody><tr><td><code>00 Eingang</code></td><td>An inbox.</td></tr><tr><td><code>01 Tagesnotizen</code></td><td>The <a href="#daily-notes">daily notes</a>, one folder per month: <code>01 Tagesnotizen/2026-12/2026-12-01.md</code>.</td></tr><tr><td><code>02 Squads</code></td><td>One folder per squad, with its overview note: <code>02 Squads/&lt;Squad&gt;/&lt;Squad&gt;.md</code>.</td></tr><tr><td><code>03 Abläufe</code></td><td>Notes with the steps of recurring tasks.</td></tr><tr><td><code>09 Archiv</code></td><td>Notes that no longer count. Agents leave the archive out.</td></tr></tbody></table></div>
 <p>The note about you lies at the top level. It is called <em>About me</em> (<em>Über mich</em> in a vault made with the German interface).</p>
 <p>A squad's <strong>overview note</strong> is the one its agents read first. Its first line says so and links to the note about you. Link every note of the squad from there. Squad notes from earlier versions, which lay at the top level, move into their squad's folder by themselves. Nothing is overwritten: a note whose place is taken stays where it is.</p>
@@ -119,7 +119,7 @@
 <ul><li>To add one, type in the field and click <strong>Remember</strong> (or press Return). One entry is one short sentence of up to 400 characters.</li><li><strong>…</strong> next to a line: <strong>Correct</strong> lets you edit it, then <strong>Save</strong>; the original author and date stay. <strong>Forget</strong> deletes the line at once, without asking.</li><li><strong>Confirm</strong> appears next to a fact an agent saved. Confirmed facts reach every agent, also those with more rights and, for facts about you, agents of other squads.</li></ul>
 <p>In the note, each fact is a line like <code>- text · author · 2026-11-27</code>, followed by a comment Obsidian hides in its reading view.</p>
 <h3 id="documents"><a class="hash" href="#documents" aria-hidden="true" tabindex="-1">#</a>Documents</h3>
-<p>Drop PDFs, Word files, RTF, ODT, text, Markdown or CSV files into the window, or click <strong>Documents</strong> and choose them (up to 50 MB each), for you or for the selected squad. The app keeps their text as notes in the folder <code>Unterlagen</code> of the vault, and every agent of the squad gets it from its next start. A long document is shortened to its first part (about 12,000 characters per document); lines that look like secrets are left out. Double-click a document to open the kept text; the bin removes it.</p>
+<p>Drop PDFs, Word files, RTF, ODT, text, Markdown or CSV files into the window, or click <strong>Documents</strong> and choose them (up to 50 MB each), for you or for the selected squad. The app keeps their text as notes in the folder <code>Unterlagen</code> of the vault. A document for you goes to every agent in every squad, a document for a squad to the agents of that squad, each from its next start. A long document is shortened to its first part (about 12,000 characters per document); lines that look like secrets are left out. Double-click a document to open the kept text; the bin removes it.</p>
 <h3 id="the-folder"><a class="hash" href="#the-folder" aria-hidden="true" tabindex="-1">#</a>The folder</h3>
 <p>The footer shows where the memory is saved. <strong>Change folder …</strong> moves it to another folder. Only Mochi notes and the documents move; your other files stay where they are. If something cannot be moved, it stays in the old folder and the window says which.</p>
 <p>A folder that is, contains or lies inside a protected area is refused: <em>This folder cannot hold Mochi Memory: it is, contains or lies inside a protected area (keys and passwords, program settings, app data). Choose another folder.</em></p>
@@ -129,10 +129,10 @@
 <ul><li><strong>Off:</strong> agents that are not on full access can neither read nor change the vault.</li><li><strong>On:</strong> they can read it, never change it.</li><li>A change applies from each agent's next start. An agent with full access is not limited by the switch.</li><li>A squad whose folder lies inside the vault can always read it; the window warns about that.</li></ul>
 <p>What this means for the memory notes themselves is under <a href="#what-agents-may-do">What agents may do</a>.</p>
     </article>
-    
+    <aside class="from-blog" aria-label="From the blog"><p class="kicker">From the blog</p><a href="/blog/ai-assistant-memory/"><b>AI Assistant Memory: How Claude, ChatGPT and Mochi Remember</b><span>AI assistant memory explained: what Claude, ChatGPT, Claude Code (CLAUDE.md), Codex (AGENTS.md) and Mochi Memory keep, where it is stored and how you delete it.</span></a></aside>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/routines/"><small>Previous</small><b>Routines</b></a><a class="pager-next" href="/docs/whiteboard/"><small>Next</small><b>Whiteboard</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.1</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

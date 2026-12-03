@@ -1,22 +1,30 @@
 ---
 title: Was ist neu
 summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
-app: 0.4.0
+app: 0.4.1
 ---
+
+## 0.4.1 {#041}
+
+Der aktuelle Download. Überblick mit Links: [Neu in 0.4.1](in-development.md#new-in-041).
+
+- **Website-Studio, neu.** Der Skill baut Webseiten jetzt wie ein Top-Studio: Fakten und Texte, dann zwei oder drei Richtungen, jede mit einem Hauptdarsteller in 3D und einer kurzen Szene. Du wählst, erst dann wird gebaut, die Szene zuerst. Am Ende legt Mochi die Seite neben ausgezeichnete Seiten und urteilt ehrlich. Ein Handbuch zu Farbe, Schrift, Raum, Bewegung und 3D sowie Analysen von rund 40 Award-Seiten kommen mit dem Skill.
+- **Webseiten-Vorschau.** Mochi und seine Helfer sehen eine Webseite, die sie bauen, wie du sie sehen würdest: Bildschirmfotos bei Handy, Tablet und Desktop, Bildfolgen beim langsamen Scrollen und ein Prüfbericht. Die Adresse kannst du in deinem Browser öffnen.
+- **Vorerst ein Skill im Marketplace:** das Website-Studio. Weitere folgen, sobald sie sein Niveau erreichen.
 
 ## 0.4.0 {#040}
 
-Der aktuelle Download. Überblick mit Links: [Neu in 0.4.0](in-development.md#new-in-040).
+Überblick mit Links: [Neu in 0.4.0](in-development.md#new-in-040).
 
 - **Ein Mochi.** Du besprichst alles mit einem Assistenten. Kleines erledigt er selbst, für Größeres startet er Helfer mit dem passenden Modell. Du bekommst das Ergebnis und musst nie einen Agenten auswählen.
 - **Ein Chat.** Die Chatliste ist weg. Die Leiste links ist die ganze Navigation. Helfer, frühere Chats und deine Ordner findest du unter Werkzeuge ▸ Helfer und Chats.
 - **Skills statt Squads.** Im Marketplace bringst du deinem Mochi mit einem Klick einen Skill bei: kein Ordner, keine Agenten einzurichten. Danach sagt Mochi dir, was er jetzt kann, und fragt, was er braucht.
 - **Kennenlernen.** Nach der Tour fragt Mochi, woran du arbeitest, sieht sich mit deinem OK um und merkt sich im Mochi Memory, was du bestätigt hast.
 - **Helfer im Blick.** Solange Helfer arbeiten, steht jeder als Zeile unter dem Chat. Ihre Berichte sind eingeklappte Zeilen zum Aufklappen.
-- **Weniger Fragen.** Helfer haben die Rechte deines Mochi. Hat dein Mochi Vollzugriff, fragen auch seine Helfer nicht. Eine Frage eines Helfers erscheint in Mochis Chat.
+- **Weniger Fragen.** Helfer arbeiten im Ordner des Squads, im geschützten Arbeitsbereich. Hat dein Mochi Vollzugriff, haben ihn auch seine Helfer und fragen ebenfalls nicht. Eine Frage eines Helfers erscheint in Mochis Chat.
 - **Ein Chat, der nie voll wird.** Der Chat deines Mochi fasst sich selbst zusammen, wenn er lang wird.
 - **Behoben:** Auf einem Mac, auf dem Claude Code noch nie lief, konnte der erste Chat endlos an der Farbfrage von Claude Code hängen.
-- **Deine Agenten bleiben.** Agenten, die du schon angelegt hast, sind als feste Helfer weiter da.
+- **Deine Agenten bleiben.** Agenten, die du schon angelegt hast, sind als feste Agenten weiter da.
 
 ## 0.3.4 {#034}
 

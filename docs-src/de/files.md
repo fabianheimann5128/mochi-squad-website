@@ -1,7 +1,7 @@
 ---
 title: Dateien, die die App anlegt
 summary: Jede Datei und jeder Ordner, den Mochi Squad auf deinem Mac anlegt, falls du nachsehen, sichern oder aufräumen möchtest.
-app: 0.4.0
+app: 0.4.1
 ---
 
 Ordner legt die App so an, dass nur du sie lesen kannst. Einstellungsdateien schreibt sie in einem Schritt, damit nach einem Absturz nie eine halbe Datei übrig bleibt.
@@ -12,7 +12,7 @@ In `~/Library/Application Support/Mochi Squad/`:
 
 | Datei oder Ordner | Was darin steht |
 |---|---|
-| `settings.json` | Dein Name, der Name deines Mochi, Projekte, Sprache, weitere Abos, Messenger, Wachhalten, Gedächtnis-Ordner |
+| `settings.json` | Dein Name, der Name deines Mochi, die Ordner deiner Squads, Sprache, weitere Abos, Messenger, Wachhalten, Gedächtnis-Ordner |
 | `agents.json` | Dein Mochi, seine Helfer und deine festen Agenten. Eine beschädigte Datei wird als `agents.damaged-<time>.json` aufbewahrt. |
 | `routines.json` | Deine Routinen |
 | `routine-runs.jsonl` | Das Protokoll aller Routinen-Läufe |
@@ -24,7 +24,8 @@ In `~/Library/Application Support/Mochi Squad/`:
 | `messengers/whatsapp/` | Der WhatsApp-Helfer, seine Bibliothek und deine Sitzung |
 | `sessions/` | Was jede laufende Sitzung darf. Wird bei jedem Start geleert. |
 | `accounts/codex/<plan>/` | Anmeldung und Verläufe jedes weiteren ChatGPT-Abos |
-| `computer-use.json` | Projekte, in denen die Bedienung des Computers schon eingeschaltet ist |
+| `accounts/claude/<plan>/` | Verläufe jedes weiteren Claude-Abos. Seine Anmeldung bewahrt Claude Code in deinem Schlüsselbund auf. |
+| `computer-use.json` | Squad-Ordner, in denen die Bedienung des Computers schon eingeschaltet ist |
 | `limits-claude.json`, `limits-codex*.json` | Der zuletzt gemeldete Verbrauch jedes Abos |
 | `memory-history/` | Frühere Versionen deiner Notizen in Mochi Memory, die neuesten 30 pro Notiz |
 | `demos/` | Aufnahmen von [Einmal vormachen](show-me.md), bis sie gesendet oder verworfen sind, und die Bilder, die du behalten wolltest |
@@ -46,9 +47,9 @@ In `~/Library/Caches/dev.mochisquad.app/`:
 |---|---|
 | `~/Library/LaunchAgents/dev.mochisquad.app.routine.<id>.plist` | Ein Zeitplan pro Routine, die zu einer Uhrzeit, alle paar Stunden oder bei einer Änderung in einem Ordner läuft |
 | `~/Mochi Memory/` | Deine Notizen in Mochi Memory, sofern du keinen anderen Ordner gewählt hast |
-| `~/Mochi Squad/` | Das erste Projekt, falls du den Vorschlag übernommen hast |
-| `<project>/.mochi-squad/attachments/` | Dateien, die du an Nachrichten angehängt hast |
-| `<project>/Whiteboards/` | Die Whiteboards des Squads (`.board.json`) und die Bilder, die du davon gesichert hast |
+| `~/Mochi Squad/` | Der Ordner deines ersten Squads, falls du den Vorschlag übernommen hast |
+| `<Squad-Ordner>/.mochi-squad/attachments/` | Dateien, die du an Nachrichten angehängt hast |
+| `<Squad-Ordner>/Whiteboards/` | Die Whiteboards des Squads (`.board.json`) und die Bilder, die du davon gesichert hast |
 | Dein macOS-Schlüsselbund | Der Token deines Telegram-Bots |
 
 Claude Code und Codex schreiben ihre eigenen Chatverläufe nach `~/.claude` und `~/.codex`. Die gehören zu den Programmen, nicht zu Mochi Squad.

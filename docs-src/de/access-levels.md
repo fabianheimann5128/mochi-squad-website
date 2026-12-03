@@ -1,7 +1,7 @@
 ---
 title: Zugriffsstufen und geschützter Arbeitsbereich
-summary: Du legst fest, was dein Mochi anfassen darf; seine Helfer haben dieselben Rechte. Zwei der Stufen laufen in einem geschützten Arbeitsbereich (der Sandbox von Claude Code oder Codex), Vollzugriff schaltest du nur bewusst ein.
-app: 0.4.0
+summary: Du legst fest, was dein Mochi anfassen darf. Seine Helfer arbeiten im Ordner und bekommen Vollzugriff nur, wenn dein Mochi ihn hat. Zwei der Stufen laufen in einem geschützten Arbeitsbereich (der Sandbox von Claude Code oder Codex), Vollzugriff schaltest du nur bewusst ein.
+app: 0.4.1
 ---
 
 ## Die drei Stufen {#the-three-levels}
@@ -14,7 +14,7 @@ app: 0.4.0
 
 Ein Mochi, den du schon vor Version 0.4 hattest, behält seine Rechte.
 
-**Helfer haben die Rechte deines Mochi und nie mehr.** Hat dein Mochi Vollzugriff, haben ihn auch seine Helfer. Den Computer zu bedienen wird nie weitergegeben. Mehr dazu unter [Helfer](helpers.md#rights).
+**Helfer arbeiten im Ordner des Squads, im geschützten Arbeitsbereich.** Vollzugriff bekommen sie nur, wenn dein Mochi ihn hat; dann haben sie ihn auch. Ein Mochi, der auf **Nur anschauen** steht, startet trotzdem Helfer, die in seinem Ordner Dateien anlegen und ändern: **Nur anschauen** begrenzt, was dein Mochi selbst tut, nicht die Helfer, die er startet. Den Computer zu bedienen wird nie weitergegeben. Mehr dazu unter [Helfer](helpers.md#rights).
 
 Die Vorlagen im Assistenten für einen [festen Agenten](agents.md) bringen ihre eigene Stufe mit: **Entwickler**, **Researcher** und **Autor** starten mit **Im Squad-Ordner arbeiten**, **Reviewer** mit **Nur anschauen**. Das kannst du ändern, bevor du den Agenten anlegst.
 
@@ -60,7 +60,7 @@ Dein Mochi kann Vollzugriff beantragen, wenn er [einen festen Agenten für dich 
 
 ## Rechte zwischen Agenten {#rights-between-agents}
 
-Ein Helfer bekommt seine Rechte von deinem Mochi: das, was die laufende Sitzung deines Mochi wirklich hat, und nie mehr, als seine Einstellungen jetzt sagen. Ein Helfer, der noch mit mehr Rechten läuft, als dein Mochi inzwischen hat, bekommt keinen neuen Auftrag, bis er neu gestartet ist.
+Ob ein Helfer Vollzugriff bekommt, richtet sich nach deinem Mochi: nur, wenn die Einstellungen deines Mochi jetzt Vollzugriff sagen und seine laufende Sitzung ihn wirklich hat. In jedem anderen Fall arbeitet der Helfer im Ordner des Squads, auch wenn dein Mochi auf **Nur anschauen** steht. Ein Helfer, der noch mit mehr Rechten läuft, als dein Mochi jetzt weitergibt, bekommt keinen neuen Auftrag, bis er neu gestartet ist.
 
 Ein fester Agent mit Vollzugriff oder mit der Erlaubnis, den Computer zu bedienen, nimmt Aufträge nur von dir an oder von einem Kollegen, der dieselben Rechte hat. Ein eingeschränkter Agent kann ihm also keine Aufgabe geben, ihn nicht per Erwähnung in den Squad-Chat holen und ihm keine Agenten-Post schicken. Eine Antwort ist aber immer möglich, wenn der andere in der letzten halben Stunde geschrieben hat.
 

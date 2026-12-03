@@ -1,7 +1,7 @@
 ---
 title: Permanent agents
 summary: An agent you set up yourself, with a fixed name, job and character. Most people never need one; your Mochi and its helpers do the work.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## When you want one

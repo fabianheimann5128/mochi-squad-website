@@ -1,7 +1,7 @@
 ---
 title: Squad-Chat und @-Erwähnungen
 summary: Für feste Agenten: Schreib allen an einem Ort. Eine Erwähnung entscheidet, wer antwortet. Mit deinem Mochi und seinen Helfern allein brauchst du ihn nicht.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Den Squad-Chat öffnen {#open-the-team-chat}
@@ -34,7 +34,7 @@ Agenten können im Squad-Chat einen Kollegen erwähnen oder ihm mit dem [Post-Be
 
 ## Gut zu wissen {#good-to-know}
 
-- Eine sehr lange Nachricht wird gekürzt: Die Agenten bekommen ihre ersten 8.000 Zeichen. Längeres Material legst du am besten als Datei ins Projekt.
+- Eine sehr lange Nachricht wird gekürzt: Die Agenten bekommen ihre ersten 8.000 Zeichen. Längeres Material legst du am besten als Datei in den Ordner des Squads.
 - Wer eine Zeile geschrieben hat, merkt sich die App am Agenten selbst und nicht an seinem Namen. Benennst du einen Agenten um, wandern also keine Zeilen.
 - Anhänge gehören in den eigenen Chat eines Agenten. Mehr dazu unter [Diktieren und Anhänge](dictation-and-attachments.md).
 - Einen Beobachter, den dein Mochi vorschlägt, siehst du auch im Squad-Chat als Karte mit **Starten** und **Nein**. Mehr dazu unter [Beobachter](watchers.md).

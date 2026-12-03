@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The post command – Mochi Squad docs</title>
 <meta name="description" content="Agents talk to each other and save to Mochi Memory with a small command called post. You never need to type it, but this is what it does.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="The post command – Mochi Squad docs">
 <meta property="og:description" content="Agents talk to each other and save to Mochi Memory with a small command called post. You never need to type it, but this is what it does.">
 <meta property="og:type" content="article">
@@ -25,8 +25,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/post-command/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -58,19 +58,19 @@
 <div class="code"><pre><code>post list                            shows the agents that can be reached
 post send &lt;name&gt; &lt;message&gt;           delivers the message; the answer arrives as a new message in the own chat
 post remember [--about-me] &lt;fact&gt;    saves a lasting fact in Mochi Memory</code></pre></div>
-<ul><li><strong><code>post list</code></strong> lists the agents of the same project the sender may reach, with their jobs.</li><li><strong><code>post send</code></strong> delivers a message. If the receiving agent is busy, the message waits until it is free. If it has no session, one is started with the message. The answer arrives in the sender's chat as <em>Message from …</em>.</li><li><strong><code>post remember</code></strong> saves a line in the project's note. With <code>--about-me</code> it goes into the note about you. The author is the agent's name. See <a href="/docs/memory/">Mochi Memory</a>.</li></ul>
+<ul><li><strong><code>post list</code></strong> lists the agents of the same squad the sender may reach, with their jobs.</li><li><strong><code>post send</code></strong> delivers a message. If the receiving agent is busy, the message waits until it is free. If it has no session, one is started with the message. The answer arrives in the sender's chat as <em>Message from …</em>.</li><li><strong><code>post remember</code></strong> saves a line in the squad's overview note. With <code>--about-me</code> it goes into the note about you. The author is the agent's name. See <a href="/docs/memory/">Mochi Memory</a>.</li></ul>
 <p>Every agent's briefing explains the command. Agents run it on their own.</p>
 <h2 id="who-can-be-reached"><a class="hash" href="#who-can-be-reached" aria-hidden="true" tabindex="-1">#</a>Who can be reached</h2>
-<ul><li>Only agents in the same project.</li><li>Never your Mochi.</li><li>An agent with full access or computer use only from a colleague with the same rights. An answer to someone who wrote within the last 30 minutes always goes through.</li></ul>
+<ul><li>Only agents in the same squad.</li><li>Never your Mochi.</li><li>An agent with full access or computer use only from a colleague with the same rights. An answer to someone who wrote within the last 30 minutes always goes through.</li></ul>
 <h2 id="limits"><a class="hash" href="#limits" aria-hidden="true" tabindex="-1">#</a>Limits</h2>
-<div class="table"><table><thead><tr><th>Limit</th><th>Value</th></tr></thead><tbody><tr><td>Length of one message</td><td>12,000 characters. Longer content goes into a file; the agent sends its path.</td></tr><tr><td>Messages per project</td><td>24 per half hour, shared with the squad chat and your Mochi's tasks. <code>list</code> and <code>remember</code> do not count.</td></tr><tr><td>Waiting for a busy agent</td><td>up to 15 minutes, then the message goes in anyway. After 20 minutes without delivery you get a notice.</td></tr><tr><td>Length of a memory entry</td><td>400 characters, no secrets.</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Limit</th><th>Value</th></tr></thead><tbody><tr><td>Length of one message</td><td>12,000 characters. Longer content goes into a file; the agent sends its path.</td></tr><tr><td>Messages per squad</td><td>40 per half hour without a word from you, shared with the squad chat and your Mochi's tasks. Every message of yours starts the count over. <code>list</code> and <code>remember</code> do not count.</td></tr><tr><td>Waiting for a busy agent</td><td>up to 15 minutes, then the message goes in anyway. After 20 minutes without delivery you get a notice.</td></tr><tr><td>Length of a memory entry</td><td>400 characters, no secrets.</td></tr></tbody></table></div>
 <h2 id="how-it-works"><a class="hash" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>How it works</h2>
 <p>Each session has its own outbox. Only that session's sandbox may write into it, which settles who sent a message. The command itself lies where no sandbox can write. Details in <a href="/docs/security/">Security</a>.</p>
     </article>
     
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/data/"><small>Previous</small><b>Where your data is</b></a><a class="pager-next" href="/docs/start-links/"><small>Next</small><b>Start links</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.1</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

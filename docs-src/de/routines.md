@@ -1,7 +1,7 @@
 ---
 title: Routinen
 summary: Lass einen Agenten eine Aufgabe selbstständig erledigen: zu einer Uhrzeit, alle paar Stunden, wenn sich ein Ordner ändert, auf ein Stichwort vom Handy oder über einen Start-Link.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Eine Routine anlegen {#create-a-routine}
@@ -39,7 +39,7 @@ Schreib das Stichwort deinem Mochi aus der gekoppelten [iPhone-App](iphone-app.m
 
 - Ein Stichwort ist ein einzelnes Wort mit bis zu 32 Zeichen. Das `#` wird für dich ergänzt.
 - Jedes Stichwort gehört zu genau einer Routine. Zwei Routinen können sich keins teilen.
-- Es funktioniert für Routinen aus dem Projekt, mit dem dein Messenger verbunden ist.
+- Es funktioniert für Routinen aus dem Squad, mit dem dein Messenger verbunden ist.
 
 ### Über einen Start-Link {#with-a-start-link}
 
@@ -56,17 +56,18 @@ Die Routine bekommt einen Link wie `mochisquad://run?routine=…&key=…`. Klick
 ## Wohin die Ergebnisse gehen {#where-results-go}
 
 - Eine **Mitteilung auf dem Mac** mit dem Namen des Agenten und den letzten Zeilen seiner Antwort.
-- Eine **Nachricht aufs Handy**, wenn Telegram oder WhatsApp verbunden ist und die Routine zum Projekt des Messengers gehört.
+- Eine **Nachricht aufs Handy**, wenn die iPhone-App, Telegram oder WhatsApp verbunden ist und die Routine zu dem Squad gehört, mit dem dein Handy spricht.
 - Der **Chat des Agenten**: Jeder Lauf, der nicht still geblieben ist, erscheint dort.
 - Das **Ablaufprotokoll** unter dem Formular zeigt die letzten 10 Läufe: *fertig*, *nichts Neues*, *übersprungen* oder *Fehler*.
 
-Der Agent erfährt, dass du gerade nicht da bist. Deshalb stellt er keine Rückfragen und legt seine Ergebnisse als Dateien im Projekt ab.
+Der Agent erfährt, dass du gerade nicht da bist. Deshalb stellt er keine Rückfragen und legt seine Ergebnisse als Dateien im Ordner des Squads ab.
 
-Ergebnisse von Läufen, die fertig wurden, während die App geschlossen war, bekommst du beim nächsten Start: bis zu 5 aus dem letzten Tag.
+Die Ergebnisse stellt die App zu, dafür muss sie also offen sein. Ergebnisse von Läufen, die fertig wurden, während die App geschlossen war, bekommst du beim nächsten Start: bis zu 5 aus dem letzten Tag.
 
 ## Was eine Routine darf {#what-a-routine-may-do}
 
 - Sie läuft immer in der Sandbox, mit den Rechten des Agenten, aber nie mit Vollzugriff oder mit der Erlaubnis, den Computer zu bedienen.
+- Sie lädt keine [verbundenen Dienste](connectors.md).
 - Sie lädt keine Tool-Server oder Hooks, die ein Projekt mitbringt, weil niemand da ist, der die Vertrauensfrage beantworten könnte.
 - Sie nutzt das Modell und das Abo des Agenten so, wie sie gerade eingestellt sind. Änderst du den Agenten, zieht die Routine mit.
 - Dieselbe Routine läuft nie zweimal gleichzeitig. Ein zweiter Start wird *übersprungen*.

@@ -1,7 +1,7 @@
 ---
 title: Meet your Mochi
 summary: Your Mochi is the one assistant you talk to about everything. It does small things itself, gets helpers for the bigger ones and remembers what matters.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## What it is for
@@ -32,7 +32,7 @@ Helpers and agents cannot write to your Mochi on their own. A helper's report re
 
 ## Connected services {#connected-services}
 
-Services you connected, such as a calendar or e-mail, are not among your Mochi's own tools. A helper has them. So when work needs your calendar, your Mochi starts a helper for exactly that. See [Connectors](connectors.md).
+Services you connected, such as a calendar or e-mail, are not among your Mochi's own tools. A helper has them. So when work needs your calendar, your Mochi starts a helper for exactly that. See [Connected services](connectors.md).
 
 ## Change it
 

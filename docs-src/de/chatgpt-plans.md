@@ -1,7 +1,7 @@
 ---
 title: Mehrere Abos
 summary: Füg ein zweites oder drittes Claude- oder ChatGPT-Abo hinzu, wähl pro Agent, mit welchem er arbeitet, und leg fest, was passiert, wenn ein Abo aufgebraucht ist.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Ein Abo hinzufügen {#add-a-plan}
@@ -38,5 +38,5 @@ Routinen bleiben immer beim eigenen Abo des Agenten, unbeaufsichtigt geht also n
 
 ## Gut zu wissen {#good-to-know}
 
-- Jedes weitere Abo bewahrt seine Anmeldung und seine Verläufe in einem eigenen Ordner unter `~/Library/Application Support/Mochi Squad/accounts/` auf. Kein Agent kann ihn lesen.
+- Jedes weitere Abo bewahrt seine Verläufe in einem eigenen Ordner unter `~/Library/Application Support/Mochi Squad/accounts/` auf, ein weiteres ChatGPT-Abo auch seine Anmeldung. Die Anmeldung eines weiteren Claude-Abos bewahrt Claude Code selbst in deinem Schlüsselbund auf. Kein Agent kann den Ordner lesen.
 - Nutze nur Abos, die dir gehören. Mehr dazu unter [Dein Abo](subscriptions.md).

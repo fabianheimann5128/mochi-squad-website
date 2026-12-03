@@ -5,7 +5,7 @@ slug: ki-agenten-dsgvo
 lang: de
 translation: ai-agents-gdpr
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 keywords: ki-agenten dsgvo, claude dsgvo, chatgpt dsgvo unternehmen, avv chatgpt, ki datenschutz firma
 mascot: 00C972,sprout,oval,glasses
 ---
@@ -14,7 +14,7 @@ mascot: 00C972,sprout,oval,glasses
 
 **Kurzantwort:** Auch wenn ein KI-Agent auf deinem Mac läuft, gehen die Inhalte, die er liest, an den KI-Anbieter, also an Anthropic oder OpenAI. Ob der Einsatz zur DSGVO passt, entscheiden deshalb vor allem dein Vertrag mit diesem Anbieter, deine Rechtsgrundlage und deine eigenen Pflichten als verantwortliche Stelle, nicht die App auf dem Mac. Für Firmendaten kommen in der Regel nur die Business-Angebote infrage, weil die Anbieter nur dort einen Vertrag zur Auftragsverarbeitung (AVV) beschreiben.
 
-*Wir entwickeln Mochi Squad. Dieser Artikel ist keine Rechtsberatung. Er hilft dir, die richtigen Fragen zu stellen; beantworten sollte sie für deinen Fall deine Datenschutzbeauftragte, dein Datenschutzbeauftragter oder eine Anwältin bzw. ein Anwalt für Datenschutzrecht. Stand: 29.11.2026.*
+*Wir entwickeln Mochi Squad. Dieser Artikel ist keine Rechtsberatung. Er hilft dir, die richtigen Fragen zu stellen; beantworten sollte sie für deinen Fall deine Datenschutzbeauftragte, dein Datenschutzbeauftragter oder eine Anwältin bzw. ein Anwalt für Datenschutzrecht. Stand: 29.11.2026; die Angaben zu Mochi Squad beziehen sich auf Version 0.4.1.*
 
 ## Wohin fließen Daten bei einem lokalen Agenten?
 
@@ -32,23 +32,28 @@ Dein Mac
 
 Konkret, so wie es in [Wo deine Daten liegen](/docs/de/data/) steht:
 
-- **Aufträge und gelesene Dateien** gehen über Claude Code oder Codex an Anthropic oder OpenAI, genauso wie wenn du diese Programme direkt nutzt. Mochi Squad startet die offiziellen, unveränderten Programme und betreibt keinen eigenen Server.
-- **Messenger**, falls du sie verbindest: Was du dort schreibst und was dein Squad antwortet, läuft über Telegram oder WhatsApp. Damit sind Telegram oder Meta weitere Empfänger.
+- **Deine Aufträge und die Dateien, die dein Mochi und seine Helfer lesen,** gehen über Claude Code oder Codex an Anthropic oder OpenAI, genauso wie wenn du diese Programme direkt nutzt. Mochi Squad startet die offiziellen, unveränderten Programme und betreibt keinen eigenen Server.
+- **Messenger**, falls du sie verbindest: Was du dort schreibst und was dein Mochi antwortet, läuft über Telegram oder WhatsApp. Damit sind Telegram oder Meta weitere Empfänger.
+- **Weitere Wege, falls du sie nutzt:** Diktate werden auf dem Mac erkannt, und an Apples Server geht der Ton nur, wenn du in den Einstellungen **Apples Server erlauben** einschaltest. Läuft die Arbeit mit einem anderen deiner Abos weiter, wenn eines aufgebraucht ist, geht das jüngste Gespräch an die Firma hinter diesem Abo, unter dem Konto dieses Abos; vor einem Wechsel zum anderen Anbieter wirst du immer gefragt.
 
 Der Satz „Die Daten verlassen nie den Mac“ wäre also falsch. Richtig ist: Es gibt keinen zusätzlichen Zwischenhändler, aber den KI-Anbieter gibt es immer.
 
 ## Was liegt lokal auf dem Mac?
 
-Für dein Verzeichnis und für Löschanfragen hilft es zu wissen, was wo liegt. Laut [Dateien, die die App anlegt](/docs/de/files/) gilt in Version 0.3.2:
+Für dein Verzeichnis und für Löschanfragen hilft es zu wissen, was wo liegt. Laut [Wo deine Daten liegen](/docs/de/data/) und [Dateien, die die App anlegt](/docs/de/files/) gilt in Version 0.4.1:
 
 | Was | Wo |
 |---|---|
-| Einstellungen, Agenten, Routinen, Squad-Chat | `~/Library/Application Support/Mochi Squad/` |
-| Chatverläufe der Agenten | bei Claude Code (`~/.claude`) oder Codex (`~/.codex`) |
-| Mochi Memory | `~/Mochi Memory/` oder ein selbst gewählter Ordner |
+| Einstellungen, dein Mochi, Helfer und feste Agenten, Routinen, Squad-Chat | `~/Library/Application Support/Mochi Squad/` |
+| Chatverläufe | bei Claude Code (`~/.claude`) oder Codex (`~/.codex`) |
+| Anmeldung und Chatverläufe weiterer Claude- und ChatGPT-Abos | `~/Library/Application Support/Mochi Squad/accounts/` |
+| Mochi Memory | `~/Mochi Memory/` oder ein selbst gewählter Ordner, als Markdown-Notizen |
+| Frühere Versionen der Gedächtnis-Notizen | `~/Library/Application Support/Mochi Squad/memory-history/` |
 | Angehängte Dateien | im Projekt unter `.mochi-squad/attachments` |
 | Telegram-Bot-Token | im macOS-Schlüsselbund |
 | WhatsApp-Sitzung | `~/Library/Application Support/Mochi Squad/messengers/` |
+
+Bei Löschanfragen lohnt für [Mochi Memory](/docs/de/memory/) ein zweiter Blick: Dein Mochi und seine Helfer schreiben dort von sich aus Notizen, die App behält von jeder Notiz bis zu 30 frühere Versionen, und abschalten lässt sich das Gedächtnis nicht.
 
 Was beim Anbieter gespeichert wird und wie lange, regelt dessen Vertrag.
 
@@ -81,13 +86,15 @@ Diese Punkte solltest du durchgehen, bevor ein Agent personenbezogene Daten sieh
 
 ## Welche Stellschrauben bietet Mochi Squad?
 
-Eine App löst keine Rechtsfragen, kann aber begrenzen, was ein Agent sieht und tut. In Mochi Squad legst du das je Agent fest ([Zugriffsstufen und Sandbox](/docs/de/access-levels/)):
+Eine App löst keine Rechtsfragen, kann aber begrenzen, was ein Agent sieht und tut. In Mochi Squad legst du das für deinen Mochi fest, und ein fester Agent hat seine eigene Stufe ([Zugriffsstufen und geschützter Arbeitsbereich](/docs/de/access-levels/)):
 
-- **Nur lesen:** Der Agent liest im Projekt und fragt dich im Chat, wenn er mehr braucht. Mit dieser Stufe startet ein leerer neuer Agent.
-- **Im Ordner ändern**: Der Agent darf nur innerhalb des Projekts schreiben.
-- **Vollzugriff:** keine Sandbox, keine Rückfragen. Diese Stufe schaltest du nur bewusst ein, Routinen bekommen sie nie.
+- **Nur anschauen:** liest Dateien, ändert nichts und fragt dich im Chat, wenn mehr nötig ist. Mit dieser Stufe startet ein leerer neuer fester Agent.
+- **Im Squad-Ordner arbeiten:** darf nur innerhalb seines Ordners schreiben, liest außerdem ohne Rückfrage Downloads, Dokumente und Schreibtisch und nutzt das Internet. Mit dieser Stufe startet ein neuer Mochi.
+- **Vollzugriff:** kein geschützter Arbeitsbereich, keine Rückfragen. Diese Stufe schaltest du nur bewusst ein, Routinen bekommen sie nie.
 
-Bei den ersten beiden Stufen läuft der Agent in der Sandbox von Claude Code oder Codex, einer abgeschotteten Umgebung. Mochi Squad stellt sie so ein, dass er unter anderem deine Zugangsdaten, den Schlüsselbund, Browser- und Mail-Daten nicht lesen und keine lokalen Netzwerkdienste erreichen kann. Wichtig für den Datenschutz ist eine Grenze, die [das Sicherheitsmodell](/docs/de/security/) offen nennt: Jeder Agent liest den ganzen Projektordner. Der Ordner ist also deine eigentliche Datengrenze. Außerdem kann ein Agent, der fremde Webseiten oder Dateien liest, versteckten Anweisungen darin folgen („Prompt Injection“); die Rechte begrenzen den Schaden, verhindern das aber nicht.
+Helfer arbeiten im selben Ordner wie dein Mochi und bekommen Vollzugriff nur, wenn dein Mochi ihn hat. Ein Helfer kann also auch dann im Ordner schreiben, wenn dein Mochi selbst auf „Nur anschauen“ steht.
+
+Bei den ersten beiden Stufen läuft die Arbeit in der Sandbox von Claude Code oder Codex, einer abgeschotteten Umgebung, die die App geschützten Arbeitsbereich nennt. Mochi Squad stellt sie so ein, dass der Agent unter anderem deine Zugangsdaten, den Schlüsselbund, Browser- und Mail-Daten nicht lesen und keine lokalen Netzwerkdienste erreichen kann. Wichtig für den Datenschutz ist eine Grenze, die [das Sicherheitsmodell](/docs/de/security/) offen nennt: Jeder Agent liest den ganzen Projektordner. Dort hört das Lesen aber nicht auf. Mit **Im Squad-Ordner arbeiten** lesen die Datei-Werkzeuge auch Downloads, Dokumente und Schreibtisch, und Befehle können weitere Stellen auf dem Mac lesen, die nicht gesperrt sind. Der Ordner begrenzt also, was geändert werden kann, aber nicht verlässlich, was gelesen wird. Außerdem kann ein Agent, der fremde Webseiten oder Dateien liest, versteckten Anweisungen darin folgen („Prompt Injection“); die Rechte begrenzen den Schaden, verhindern das aber nicht.
 
 **Messenger bewusst einsetzen.** Telegram nutzt die offizielle Bot-Schnittstelle. Die WhatsApp-Anbindung läuft über eine inoffizielle Bibliothek, die die Bedingungen von WhatsApp nicht erlauben ([Telegram und WhatsApp](/docs/de/messengers/)). Für Kundendaten oder Mitarbeiterdaten ist das ein zusätzlicher Empfänger und ein zusätzliches Risiko. Nutze Messenger am besten nur für Aufträge ohne personenbezogene Inhalte.
 
@@ -99,13 +106,13 @@ Bei den ersten beiden Stufen läuft der Agent in der Sandbox von Claude Code ode
 - Daten, die vertraulich sind, weil du dich vertraglich oder beruflich zur Verschwiegenheit verpflichtet hast
 - Exporte ganzer Datenbanken, wenn der Agent nur einen kleinen Ausschnitt braucht
 
-Besser: ein eigener Projektordner pro Aufgabe, nur mit den nötigen Dateien.
+Besser: ein eigener Projektordner pro Aufgabe, nur mit den nötigen Dateien. Dieselbe Sorgfalt gilt für Downloads, Dokumente und Schreibtisch, die die übliche Stufe lesen darf.
 
 ## Wann Mochi Squad nicht die richtige Wahl ist
 
-Braucht deine Firma zentral verwaltete Konten und feste Regeln für alle Geräte, sind die Admin-Funktionen der Business-Angebote von Anthropic und OpenAI der wichtigere Baustein; Mochi Squad ist eine Mac-App, in der jede Person ihre Agenten selbst einrichtet. Windows und Linux werden noch nicht unterstützt. Und wenn Daten das Haus gar nicht verlassen dürfen, passt ein Cloud-Modell grundsätzlich nicht, egal mit welcher App.
+Braucht deine Firma zentral verwaltete Konten und feste Regeln für alle Geräte, sind die Admin-Funktionen der Business-Angebote von Anthropic und OpenAI der wichtigere Baustein; Mochi Squad ist eine Mac-App, in der jede Person mit ihrem eigenen Mochi arbeitet. Windows und Linux werden noch nicht unterstützt. Und wenn Daten das Haus gar nicht verlassen dürfen, passt ein Cloud-Modell grundsätzlich nicht, egal mit welcher App.
 
-Wenn das alles für dich passt: [Lies das Sicherheitsmodell](/docs/de/security/), [lade Mochi Squad herunter](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg) und [leg deinen ersten Agenten](/docs/de/first-agent/) zunächst mit „Nur lesen“ in einem Ordner ohne Personendaten an. Wie du überhaupt ohne Terminal startest, steht in [Claude Code ohne Terminal](/de/blog/claude-code-ohne-terminal/); welche Aufgaben sich für den Anfang eignen, in [KI-Agenten im kleinen Unternehmen](/de/blog/ki-agenten-kleine-unternehmen/).
+Wenn das alles für dich passt: [Lies das Sicherheitsmodell](/docs/de/security/), [lade Mochi Squad herunter](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg) und gib deinem Mochi [einen ersten Auftrag](/docs/de/first-agent/) in einem Ordner ohne Personendaten. Wie du überhaupt ohne Terminal startest, steht in [Claude Code ohne Terminal](/de/blog/claude-code-ohne-terminal/); welche Aufgaben sich für den Anfang eignen, in [KI-Agenten im kleinen Unternehmen](/de/blog/ki-agenten-kleine-unternehmen/).
 
 ## Häufige Fragen
 
@@ -115,7 +122,7 @@ Diese Frage lässt sich für eine Software allein nicht beantworten. Die DSGVO r
 
 ### Brauche ich einen AVV mit Mochi Squad?
 
-Mochi Squad betreibt keinen Server und bekommt die Inhalte deiner Agenten nicht zu sehen; die Daten gehen direkt über die offiziellen Programme an den KI-Anbieter. Den AVV brauchst du deshalb vor allem mit Anthropic oder OpenAI. Ob in deinem Fall noch etwas anderes nötig ist, klärst du am besten mit deiner oder deinem Datenschutzbeauftragten.
+Mochi Squad betreibt keinen Server und bekommt nicht zu sehen, woran dein Mochi und seine Helfer arbeiten; die Daten gehen direkt über die offiziellen Programme an den KI-Anbieter. Den AVV brauchst du deshalb vor allem mit Anthropic oder OpenAI. Ob in deinem Fall noch etwas anderes nötig ist, klärst du am besten mit deiner oder deinem Datenschutzbeauftragten.
 
 ### Werden meine Daten zum Training genutzt?
 
@@ -135,7 +142,7 @@ Wenn ein KI-Anbieter personenbezogene Daten erhält, gehört er als Empfänger i
 
 ## Quellen
 
-Alle abgerufen am 29.11.2026.
+Alle abgerufen am 29.11.2026; die Mochi-Squad-Doku am 03.12.2026, für Version 0.4.1.
 
 - Anthropic, Trainingsregeln für Consumer-Abos (Stand 16.03.2026): https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training
 - Anthropic, Trainingsregeln für kommerzielle Produkte (Stand 18.08.2026): https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training
@@ -146,4 +153,4 @@ Alle abgerufen am 29.11.2026.
 - EU-Kommission, KI-Verordnung, Art. 4, Art. 50 und Art. 113 (konsolidierte Fassung vom 27.07.2026): https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4 , https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 , https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113
 - EU-Kommission, Regulatory framework for AI (Stand 27.11.2026): https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 - DSGVO, Verordnung (EU) 2016/679: https://eur-lex.europa.eu/eli/reg/2016/679/oj
-- Mochi Squad Docs: https://mochi-squad.com/docs/de/data/ , https://mochi-squad.com/docs/de/files/ , https://mochi-squad.com/docs/de/security/ , https://mochi-squad.com/docs/de/access-levels/ , https://mochi-squad.com/docs/de/messengers/
+- Mochi Squad Docs: https://mochi-squad.com/docs/de/data/ , https://mochi-squad.com/docs/de/files/ , https://mochi-squad.com/docs/de/security/ , https://mochi-squad.com/docs/de/access-levels/ , https://mochi-squad.com/docs/de/memory/ , https://mochi-squad.com/docs/de/messengers/

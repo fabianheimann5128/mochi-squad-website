@@ -1,10 +1,20 @@
 ---
 title: What's new
-summary: What is new in Mochi Squad 0.4.0, and the new features of 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
-app: 0.4.0
+summary: What is new in Mochi Squad 0.4.1 and 0.4.0, and the new features of 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
+app: 0.4.1
 ---
 
-Version 0.4.0 is the current signed [download](install.md). What it brings is listed first.
+Version 0.4.1 is the current signed [download](install.md). What it brings is listed first.
+
+## New in 0.4.1 {#new-in-041}
+
+In the signed download since 3 December 2026.
+
+- **Website Studio, new**: the skill builds a website the way a top studio does, and lets you choose between two or three directions before the page is built: [Marketplace](marketplace.md#what-you-find-there).
+- **Website preview**: your Mochi and its helpers see a page they build the way you would, at phone, tablet and desktop width: [Marketplace](marketplace.md#website-preview).
+- **One skill for now**: the marketplace holds the Website Studio; more follow once they reach its level: [Marketplace](marketplace.md).
+
+The full list is in the [changelog](changelog.md#041).
 
 ## New in 0.4.0 {#new-in-040}
 
@@ -15,7 +25,7 @@ In the signed download since 3 December 2026.
 - **Skills instead of squads**: the marketplace teaches your Mochi a skill with one click: [Marketplace](marketplace.md).
 - **Getting to know you**: after the tour your Mochi asks what you work on and keeps what you confirmed in Mochi Memory: [The tour](first-launch.md#the-tour).
 - **Helpers in view**: lines under the chat while they work, folded reports: [Chat](chat.md#helpers).
-- **Fewer questions**: helpers have the rights of your Mochi, and a helper's question appears in your Mochi's chat: [Access levels](access-levels.md).
+- **Fewer questions**: helpers work in the folder without asking and have full access when your Mochi has it, and a helper's question appears in your Mochi's chat: [Access levels](access-levels.md).
 - **A chat that never fills up**: your Mochi's chat sums itself up: [Tidying up](tidy-up.md#mochi).
 - **Your agents stay** as [permanent agents](agents.md).
 - **No program output switch**: the chat is all you need: [Chat](chat.md#the-console).

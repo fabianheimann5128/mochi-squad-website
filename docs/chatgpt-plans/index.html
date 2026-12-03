@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Several plans – Mochi Squad docs</title>
 <meta name="description" content="Add a second or third Claude or ChatGPT plan, choose per agent which one it works with, and decide what happens when a plan is used up.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Several plans – Mochi Squad docs">
 <meta property="og:description" content="Add a second or third Claude or ChatGPT plan, choose per agent which one it works with, and decide what happens when a plan is used up.">
 <meta property="og:type" content="article">
@@ -25,8 +25,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/chatgpt-plans/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -67,12 +67,12 @@
 <ul><li><strong>Which plan:</strong> first another plan of the same program (the agent keeps its model), then the other program, Claude or ChatGPT. Only plans that are signed in and, by their last known usage, below 95 %.</li><li><strong>The chat goes on</strong> with the open task; the agent's own settings stay as they are.</li><li><strong>Your content goes to the other plan.</strong> To write the summary, the plan that takes over receives the newest part of the conversation word for word, up to about 60,000 characters, once, when the switch happens. If that plan belongs to the other provider, your content goes to OpenAI instead of Anthropic or the other way round, under the account of that plan, which may be a private one. The summary is at most 6,000 characters (a chat too short to summarise goes over as it is); the old chat stays readable on your Mac, but what the summary left out is no longer in the agent's context.</li><li><strong>The card says so.</strong> Before a switch that is asked, a card in the chat names the plan, its company and the model, and says that the chat goes there word for word.</li><li><strong>Your choice.</strong> In Settings › <strong>Plans &amp; programs</strong>, under <strong>When a plan reaches its limit</strong>: <strong>Ask me</strong> (the default), <strong>Switch on its own</strong> or <strong>Wait</strong> (the agent pauses until its own plan starts over, and nothing goes to another plan). <strong>Switch on its own</strong> switches without a click only to another plan of the same program, and only when that program's usage numbers confirm the limit; a line on the screen alone is not enough. A switch to the other program, and so to another company, is always asked first. The box "From now on … without asking" appears only for a switch within one program and applies to all squads. For confidential work, or when company and private plans are signed in side by side, choose <strong>Wait</strong> or <strong>Ask me</strong>.</li><li><strong>Back on its own.</strong> Once its own plan starts over, the agent switches back the same way, when it is not in the middle of an answer: the chat it wrote meanwhile goes to its own plan to be summarised. Until then the chat says which plan it is working with, with <strong>Back now</strong> beside it. An agent you stopped comes back without any run; its next start is on its own plan with a new chat.</li><li><strong>Removed plans.</strong> Removing a plan ends every switch to it; the agent never falls back to your main sign-in silently.</li></ul>
 <p>Routines always stay on the agent's own plan, so nothing unattended goes to another plan. Passing knowledge to a colleague is summarised with the plan that wrote the chat. The question appears on the Mac only.</p>
 <h2 id="good-to-know"><a class="hash" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
-<ul><li>Each extra plan keeps its sign-in and histories in its own folder under <code>~/Library/Application Support/Mochi Squad/accounts/</code>. No agent can read it.</li><li>Use plans that are yours. See <a href="/docs/subscriptions/">Your subscription</a>.</li></ul>
+<ul><li>Each extra plan keeps its histories in its own folder under <code>~/Library/Application Support/Mochi Squad/accounts/</code>, and an extra ChatGPT plan its sign-in too. Claude Code keeps the sign-in of an extra Claude plan in your keychain itself. No agent can read the folder.</li><li>Use plans that are yours. See <a href="/docs/subscriptions/">Your subscription</a>.</li></ul>
     </article>
     <aside class="from-blog" aria-label="From the blog"><p class="kicker">From the blog</p><a href="/blog/claude-code-vs-codex/"><b>Claude Code vs Codex: Which One if You Don&#x27;t Code?</b><span>Claude Code vs Codex for people who don&#x27;t program: plans, prices, usage limits, safety defaults and everyday features compared, as of December 2026.</span></a></aside>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/tidy-up/"><small>Previous</small><b>Tidying up long chats</b></a><a class="pager-next" href="/docs/keep-awake/"><small>Next</small><b>Keeping the Mac awake</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.1</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

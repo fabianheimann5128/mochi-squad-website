@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>First launch – Mochi Squad docs</title>
 <meta name="description" content="The first time you open Mochi Squad, it sets itself up in two short steps. Here is what each one asks, and what you see afterwards.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="First launch – Mochi Squad docs">
 <meta property="og:description" content="The first time you open Mochi Squad, it sets itself up in two short steps. Here is what each one asks, and what you see afterwards.">
 <meta property="og:type" content="article">
@@ -25,8 +25,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/first-launch/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -66,7 +66,7 @@
 <p>Click <strong>Continue</strong>.</p>
 <h2 id="step-3-sign-in-with-your-subscription"><a class="hash" href="#step-3-sign-in-with-your-subscription" aria-hidden="true" tabindex="-1">#</a>Step 2: sign in with your subscription</h2>
 <p>You see one row for <strong>Claude Code</strong> and one for <strong>Codex</strong>. Each row shows its state:</p>
-<div class="table"><table><thead><tr><th>State</th><th>What to do</th></tr></thead><tbody><tr><td>not installed</td><td>Click <strong>Guide</strong> to open the install page of that program.</td></tr><tr><td>installed · sign in with your … plan</td><td>Click <strong>Sign in</strong>. See <a href="/docs/sign-in/">Signing in</a>.</td></tr><tr><td>signed in</td><td>Nothing. It is ready.</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>State</th><th>What to do</th></tr></thead><tbody><tr><td>not installed yet · one click</td><td>Click <strong>Install</strong>. The program's official installer runs in a small window, without an admin password, and the sign-in follows. If the installer does not work, <strong>Open the guide</strong> in that window opens the program's install page.</td></tr><tr><td>installed · sign in with your … plan</td><td>Click <strong>Sign in</strong>. See <a href="/docs/sign-in/">Signing in</a>.</td></tr><tr><td>signed in</td><td>Nothing. It is ready.</td></tr></tbody></table></div>
 <p>Next to the state you see the installed version, for example <em>signed in · 2.1.332</em>. If that version is too old for the model your Mochi uses, a card under the row says so and offers <strong>Update now</strong>. See <a href="/docs/troubleshooting/#client-out-of-date">Claude Code or Codex is out of date</a>.</p>
 <p>One program is enough. While this step is open, Mochi Squad checks every few seconds, so a program you install or sign in to now shows up by itself. A line below says which program your Mochi will run with: Claude Code if you are signed in there, otherwise Codex.</p>
 <p>Click <strong>Let's go</strong>.</p>
@@ -77,21 +77,21 @@
 <h2 id="the-icon-bar"><a class="hash" href="#the-icon-bar" aria-hidden="true" tabindex="-1">#</a>The icon bar</h2>
 <p>The narrow bar on the far left holds round buttons. Hover over one to see what it does.</p>
 <p>At the top:</p>
-<ul><li><strong>Your Mochi</strong> (<kbd>⌘1</kbd>): one click takes you back to your chat, from any page and from a helper's chat.</li><li><strong>Skills</strong>: the <a href="/docs/marketplace/">marketplace</a>, where you teach your Mochi something new with one click.</li><li><strong>Running tasks</strong>: a page with every open session, those waiting for you first, each with what it is doing, <strong>Open chat</strong> or <strong>Answer</strong>, and a button to stop it. A small number on the button counts the running sessions.</li><li><strong>Requests</strong>: appears only while your Mochi waits for your word on full access for a permanent agent.</li><li><strong>Tools</strong>: a small menu with <strong>Mochi Memory</strong> (<a href="/docs/memory/">Mochi Memory</a>), <strong>Connected services</strong> (<a href="/docs/connectors/">Connectors</a>), <strong>Learned skills</strong> (<a href="/docs/skills/">Skills</a>), <strong>Watchers</strong> (<a href="/docs/watchers/">Watchers</a>) and <strong>Helpers and chats</strong> (<a href="/docs/helpers/#helpers-and-chats">Helpers</a>).</li></ul>
+<ul><li><strong>Your Mochi</strong> (<kbd>⌘1</kbd>): one click takes you back to your chat, from any page and from a helper's chat.</li><li><strong>Skills</strong>: the <a href="/docs/marketplace/">marketplace</a>, where you teach your Mochi something new with one click.</li><li><strong>Running tasks</strong>: a page with every open session, those waiting for you first, each with what it is doing, <strong>Open chat</strong> or <strong>Answer</strong>, and a button to stop it. A small number on the button counts the running sessions.</li><li><strong>Requests</strong>: appears only while your Mochi waits for your word on full access for a permanent agent.</li><li><strong>Tools</strong>: a small menu with <strong>Mochi Memory</strong> (<a href="/docs/memory/">Mochi Memory</a>), <strong>Connected services</strong> (<a href="/docs/connectors/">Connected services</a>), <strong>Learned skills</strong> (<a href="/docs/skills/">Skills</a>), <strong>Watchers</strong> (<a href="/docs/watchers/">Watchers</a>) and <strong>Helpers and chats</strong> (<a href="/docs/helpers/#helpers-and-chats">Helpers</a>).</li></ul>
 <p>Settings, Mochi Memory, the marketplace and running tasks open as pages that fill the window. The Mochi at the top of the bar always leads back to your chat.</p>
 <p>At the bottom:</p>
 <ul><li>A round button with a <strong>1</strong> when a new version of Mochi Squad is out. See <a href="/docs/updates/">Updates</a>.</li><li>The plan gauge. See <a href="/docs/plan-usage/">Plan usage</a>.</li><li><strong>Help</strong> (the speech bubble with a question mark): <strong>What's new?</strong>, <strong>Documentation</strong> (one page that explains every part of the app; <kbd>⌘F</kbd> searches), <strong>Show the tour again</strong>, <strong>Suggest a feature</strong> and <strong>Report a bug</strong>. See <a href="/docs/feedback/">Feedback</a>.</li><li>The gear: <a href="/docs/settings/">Settings</a>.</li></ul>
 <h2 id="the-tour"><a class="hash" href="#the-tour" aria-hidden="true" tabindex="-1">#</a>The tour and getting to know each other</h2>
 <p>A short tour points at your Mochi, the skills, the tools and the settings. <strong>Skip tour</strong> ends it early; <strong>Show the tour again</strong> (in the Help menu and in Settings under <strong>General</strong>) starts it anew.</p>
 <p>After the tour your Mochi writes first. It asks what you do and what you are working on, one question at a time.</p>
-<ul><li>It offers to look around so that you do not have to explain everything: your folder, Documents and Desktop, a website you name, or a connected service such as your calendar. It asks before each source and looks only at what you agreed to.</li><li>It then shows a short summary of what it understood. You confirm or correct it.</li><li>Only what you confirmed goes into <a href="/docs/memory/">Mochi Memory</a>.</li><li>Last, it suggests one thing it could do for you right now, and at most two <a href="/docs/marketplace/">skills</a> that fit your work.</li></ul>
+<ul><li>It offers to look around so that you do not have to explain everything: your folder, Documents and Desktop, a website you name, or a connected service such as your calendar. It asks before each source and looks only at what you agreed to.</li><li>It then shows a short summary of what it understood. You confirm or correct it.</li><li>Only what you confirmed goes into <a href="/docs/memory/">Mochi Memory</a>.</li><li>Last, it suggests one thing it could do for you right now, and a skill from the <a href="/docs/marketplace/">marketplace</a> if one fits your work. In 0.4.1 the marketplace has one skill, the Website Studio.</li></ul>
 <p>A connected service is read by a <a href="/docs/helpers/">helper</a>, not by your Mochi itself. See <a href="/docs/meet-the-coordinator/#connected-services">Meet your Mochi</a>.</p>
 <p>Next: <a href="/docs/meet-the-coordinator/">Meet your Mochi</a> or <a href="/docs/first-agent/">your first task</a>.</p>
     </article>
     <aside class="from-blog" aria-label="From the blog"><p class="kicker">From the blog</p><a href="/blog/claude-code-without-terminal/"><b>Claude Code without the terminal: every option compared</b><span>How to use Claude Code without the terminal: the Desktop app, Cowork, Codex, open-source GUIs and Mochi Squad compared honestly, as of November 2026.</span></a></aside>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/install/"><small>Previous</small><b>Download and install</b></a><a class="pager-next" href="/docs/sign-in/"><small>Next</small><b>Signing in</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.1</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

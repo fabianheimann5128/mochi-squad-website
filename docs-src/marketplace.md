@@ -1,21 +1,24 @@
 ---
 title: Marketplace
 summary: Teach your Mochi a kind of work with one click. A skill from the marketplace needs no folder and creates no agents.
-app: 0.4.0
+app: 0.4.1
 ---
 
-## What you find there
+## What you find there {#what-you-find-there}
 
 Click **Skills** in the icon bar. The marketplace is a page of its own with skills written and checked by the Mochi Squad project. Each skill describes how one kind of work is done, as the steps of a small team.
 
-At the moment there are four:
+For now there is one, the **Website Studio**. More follow once they reach its level.
 
 | Skill | What it is for |
 |---|---|
-| **Website Studio** | A website from idea to tested pages: structure and texts, design, code, test. |
-| **YouTube Automation** | A video from topic to upload-ready: research, script, edit, titles and thumbnails, upload preparation. |
-| **Reels Studio** | Short videos: hooks, cuts, captions and a posting plan. |
-| **Research Desk** | A question in, a checked dossier out: sources, fact check, summary. |
+| **Website Studio** | A website built the way a top studio builds one: facts and copy first, then two or three directions, each with a lead figure in 3D and a short scene. You choose; only then is the page built, the scene first. At the end your Mochi puts the site next to award-winning sites and judges it honestly. |
+
+A handbook of colour, type, space, motion and 3D, and analyses of about 40 award sites, come with the skill.
+
+### Website preview {#website-preview}
+
+Your Mochi and its helpers see a website they build the way you would: screenshots at phone, tablet and desktop width, frames of a slow scroll and a check report. You can open the address in your browser.
 
 Every skill is free. Search with the field at the top, or filter by category.
 
@@ -38,5 +41,5 @@ Learning a skill changes no rights and runs nothing by itself.
 
 - The catalog comes only from the Mochi Squad repository on GitHub. Nobody else can publish there.
 - Nothing is published, uploaded or bought without your yes in the chat. That is part of every skill.
-- Helpers that follow a skill have the rights of your Mochi. With full access they follow it without a protected work area. See [Helpers](helpers.md#rights).
+- Helpers that follow a skill work in your folder, in the protected work area. If your Mochi has full access, they have it too and follow the skill without a protected work area. See [Helpers](helpers.md#rights).
 - A skill of your own with the same name is never overwritten by a skill from the marketplace.

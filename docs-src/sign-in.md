@@ -1,7 +1,7 @@
 ---
 title: Signing in
 summary: Connect Claude Code or Codex to your own Claude or ChatGPT plan. Mochi Squad never sees your password or tokens.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## How it works
@@ -17,7 +17,7 @@ Mochi Squad starts the official Claude Code and Codex programs on your Mac. You 
 
 The window closes by itself once the sign-in worked. **Show program output** shows what the program itself writes; **Close** cancels.
 
-If a program is missing, its row says *not installed yet · one click*: **Install** runs the program's official installer in a small window, without an admin password, and **Continue to sign-in** follows once it is done. Where that is not possible, **Guide** opens the install page.
+If a program is missing, its row says *not installed yet · one click*: **Install** runs the program's official installer in a small window, without an admin password, and **Continue to sign-in** follows once it is done. If the installer does not work, **Open the guide** in that window opens the install page.
 
 ## Installed versions {#installed-versions}
 

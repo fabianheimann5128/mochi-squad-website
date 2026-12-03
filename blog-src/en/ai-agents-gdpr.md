@@ -5,7 +5,7 @@ slug: ai-agents-gdpr
 lang: en
 translation: ki-agenten-dsgvo
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 keywords: ai agents gdpr, is claude gdpr compliant, chatgpt gdpr business, local ai agent data privacy
 mascot: 00C972,sprout,oval,glasses
 ---
@@ -14,7 +14,7 @@ mascot: 00C972,sprout,oval,glasses
 
 **In short:** Even when an AI agent runs on your Mac, the content it reads is sent to the AI provider, Anthropic or OpenAI. Whether your use fits the GDPR therefore depends mainly on your contract with that provider, your legal basis and your own duties as the controller, not on the app on your Mac. For business data, the business plans are usually the only option, because those are the only plans for which the providers describe a data processing agreement (DPA).
 
-*We build Mochi Squad. This article is not legal advice. It helps you ask the right questions; for your own case, take them to your data protection officer or a lawyer who specialises in data protection. As of 29 November 2026.*
+*We build Mochi Squad. This article is not legal advice. It helps you ask the right questions; for your own case, take them to your data protection officer or a lawyer who specialises in data protection. As of 29 November 2026; statements about Mochi Squad refer to version 0.4.1.*
 
 ## Where does data go with a local agent?
 
@@ -32,23 +32,28 @@ Your Mac
 
 In detail, as described in [where your data is](/docs/data/):
 
-- **Your tasks and the files your agents read** go to Anthropic or OpenAI through Claude Code or Codex, exactly as when you use those programs directly. Mochi Squad starts the official, unmodified programs and runs no server of its own.
-- **Messengers**, if you connect them: what you write there and what your squad answers travels through Telegram or WhatsApp, which makes Telegram or Meta additional recipients.
+- **Your tasks and the files your Mochi and its helpers read** go to Anthropic or OpenAI through Claude Code or Codex, exactly as when you use those programs directly. Mochi Squad starts the official, unmodified programs and runs no server of its own.
+- **Messengers**, if you connect them: what you write there and what your Mochi answers travels through Telegram or WhatsApp, which makes Telegram or Meta additional recipients.
+- **Other paths, if you use them:** dictation is recognised on the Mac, and the audio goes to Apple's servers only if you switch on **Allow Apple's servers** in the settings. If work continues on another of your plans when one is used up, the latest conversation goes to the company behind that plan, under that plan's account; before a switch to the other provider you are always asked.
 
 So "your data never leaves your Mac" would be wrong. What is true: there is no extra middleman, but the AI provider is always involved.
 
 ## What is stored locally?
 
-For your records and for deletion requests, it helps to know what lives where. According to [files the app writes](/docs/files/), version 0.3.2 stores:
+For your records and for deletion requests, it helps to know what lives where. According to [where your data is](/docs/data/) and [files the app writes](/docs/files/), version 0.4.1 stores:
 
 | What | Where |
 |---|---|
-| Settings, agents, routines, squad chat | `~/Library/Application Support/Mochi Squad/` |
-| Agents' chat histories | with Claude Code (`~/.claude`) or Codex (`~/.codex`) |
-| Mochi Memory | `~/Mochi Memory/` or a folder you chose |
+| Settings, your Mochi, helpers and permanent agents, routines, squad chat | `~/Library/Application Support/Mochi Squad/` |
+| Chat histories | with Claude Code (`~/.claude`) or Codex (`~/.codex`) |
+| Sign-in and chat histories of extra Claude and ChatGPT plans | `~/Library/Application Support/Mochi Squad/accounts/` |
+| Mochi Memory | `~/Mochi Memory/` or a folder you chose, as Markdown notes |
+| Earlier versions of the memory notes | `~/Library/Application Support/Mochi Squad/memory-history/` |
 | Attached files | in the project, under `.mochi-squad/attachments` |
 | Telegram bot token | in your macOS keychain |
 | WhatsApp session | `~/Library/Application Support/Mochi Squad/messengers/` |
+
+[Mochi Memory](/docs/memory/) deserves a second look for deletion requests: your Mochi and its helpers write notes there on their own, the app keeps up to 30 earlier versions of each note, and there is no switch to turn the memory off.
 
 What the provider stores, and for how long, is governed by its own contract.
 
@@ -81,13 +86,15 @@ Go through these points before an agent sees personal data, meaning anything tha
 
 ## What controls does Mochi Squad give you?
 
-An app cannot settle legal questions, but it can limit what an agent sees and does. In Mochi Squad you set this per agent ([access levels and the sandbox](/docs/access-levels/)):
+An app cannot settle legal questions, but it can limit what an agent sees and does. In Mochi Squad you set this for your Mochi, and a permanent agent has a level of its own ([access levels and the protected work area](/docs/access-levels/)):
 
-- **Read only:** the agent reads in the project and asks you in the chat when it needs more. A blank new agent starts here.
-- **Edit in the folder**: the agent may only write inside the project.
-- **Full access:** no sandbox, no confirmations. You switch it on deliberately, and routines never get it.
+- **Look only:** reads files, changes nothing and asks you in the chat when it needs more. A blank new permanent agent starts here.
+- **Work in its folder:** may write only inside its folder, and also reads your Downloads, Documents and Desktop and uses the web without asking. A new Mochi starts here.
+- **Full access:** no protected work area, no confirmations. You switch it on deliberately, and routines never get it.
 
-With the first two levels, the agent runs in the sandbox of Claude Code or Codex, a walled-off environment. Mochi Squad sets it up so that the agent cannot read your credentials, the keychain or browser and mail data, among other places, and cannot reach local network services. One limit matters a lot for data protection, and [the security model](/docs/security/) states it plainly: every agent reads the whole project folder. The folder is your real data boundary. An agent that reads foreign web pages or files can also follow instructions hidden in them ("prompt injection"); its rights limit the damage but do not prevent it.
+Helpers work in the same folder as your Mochi and get full access only when your Mochi has it. So a helper can write in the folder even while your Mochi itself is on Look only.
+
+With the first two levels, the work runs in the sandbox of Claude Code or Codex, a walled-off environment that the app calls the protected work area. Mochi Squad sets it up so that the agent cannot read your credentials, the keychain or browser and mail data, among other places, and cannot reach local network services. One limit matters a lot for data protection, and [the security model](/docs/security/) states it plainly: every agent reads the whole project folder. Reading does not end there, though. With **Work in its folder** the file tools also read your Downloads, Documents and Desktop, and commands can read other places on the Mac that are not locked. So the folder limits what can be changed, and it is not a reliable limit on what can be read. An agent that reads foreign web pages or files can also follow instructions hidden in them ("prompt injection"); its rights limit the damage but do not prevent it.
 
 **Use messengers with care.** Telegram uses its official bot interface. The WhatsApp link runs through an unofficial library that WhatsApp's terms do not allow ([Telegram and WhatsApp](/docs/messengers/)). For customer or employee data, that is one more recipient and one more risk. Keep messenger tasks free of personal content.
 
@@ -99,13 +106,13 @@ With the first two levels, the agent runs in the sandbox of Claude Code or Codex
 - Anything you are bound to keep confidential by contract or professional duty
 - Full database exports when the agent only needs a small slice
 
-Better: one project folder per task, holding only the files that task needs.
+Better: one project folder per task, holding only the files that task needs. The same care applies to Downloads, Documents and Desktop, which the usual level may read.
 
 ## When Mochi Squad is not the right choice
 
-If your company needs centrally managed accounts and fixed rules for every device, the admin features of Anthropic's and OpenAI's business plans are the more important building block; Mochi Squad is a Mac app in which each person sets up their own agents. Windows and Linux are not supported yet. And if data must not leave the building at all, a cloud model does not fit, whatever app you use.
+If your company needs centrally managed accounts and fixed rules for every device, the admin features of Anthropic's and OpenAI's business plans are the more important building block; Mochi Squad is a Mac app in which each person works with their own Mochi. Windows and Linux are not supported yet. And if data must not leave the building at all, a cloud model does not fit, whatever app you use.
 
-If it does fit: [read the security model](/docs/security/), [download Mochi Squad](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg) and [create your first agent](/docs/first-agent/) with "Read only" in a folder without personal data. How to start without the terminal is in [Claude Code without the terminal](/blog/claude-code-without-terminal/); good first tasks are in [AI agents for small businesses](/blog/ai-agents-small-business/).
+If it does fit: [read the security model](/docs/security/), [download Mochi Squad](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg) and give your Mochi [a first task](/docs/first-agent/) in a folder without personal data. How to start without the terminal is in [Claude Code without the terminal](/blog/claude-code-without-terminal/); good first tasks are in [AI agents for small businesses](/blog/ai-agents-small-business/).
 
 ## FAQ
 
@@ -115,7 +122,7 @@ That question cannot be answered for a piece of software on its own. The GDPR ap
 
 ### Do I need a DPA with Mochi Squad?
 
-Mochi Squad runs no server and never sees what your agents work on; the data goes straight to the AI provider through the official programs. The DPA you need is therefore mainly with Anthropic or OpenAI. Whether your situation needs anything else is a question for your data protection officer.
+Mochi Squad runs no server and never sees what your Mochi and its helpers work on; the data goes straight to the AI provider through the official programs. The DPA you need is therefore mainly with Anthropic or OpenAI. Whether your situation needs anything else is a question for your data protection officer.
 
 ### Is Claude GDPR compliant? Is ChatGPT?
 
@@ -135,7 +142,7 @@ Probably not: it is unofficial, Meta is an additional recipient, and WhatsApp do
 
 ## Sources
 
-All checked on 29 November 2026.
+All checked on 29 November 2026; the Mochi Squad docs on 3 December 2026, for version 0.4.1.
 
 - Anthropic, training on consumer plans (updated 16 Mar 2026): https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training
 - Anthropic, training on commercial products (updated 18 Aug 2026): https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training
@@ -146,4 +153,4 @@ All checked on 29 November 2026.
 - European Commission, AI Act Art. 4, Art. 50 and Art. 113 (consolidated text as at 27 Jul 2026): https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4 , https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 , https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113
 - European Commission, Regulatory framework for AI (updated 27 Nov 2026): https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 - GDPR, Regulation (EU) 2016/679: https://eur-lex.europa.eu/eli/reg/2016/679/oj
-- Mochi Squad docs: https://mochi-squad.com/docs/data/ , https://mochi-squad.com/docs/files/ , https://mochi-squad.com/docs/security/ , https://mochi-squad.com/docs/access-levels/ , https://mochi-squad.com/docs/messengers/
+- Mochi Squad docs: https://mochi-squad.com/docs/data/ , https://mochi-squad.com/docs/files/ , https://mochi-squad.com/docs/security/ , https://mochi-squad.com/docs/access-levels/ , https://mochi-squad.com/docs/memory/ , https://mochi-squad.com/docs/messengers/

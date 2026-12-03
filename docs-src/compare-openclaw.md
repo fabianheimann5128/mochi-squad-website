@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and OpenClaw
 summary: A factual comparison with OpenClaw (formerly Clawdbot and Moltbot), the open-source personal agent you reach through messengers. As of 29 November 2026.
-app: 0.4.0
+app: 0.4.1
 ---
 
 OpenClaw, earlier called **Clawdbot** and then **Moltbot**, is a free, open-source personal agent that runs on your own hardware and that you reach through messengers. Statements about OpenClaw come from its [README](https://github.com/openclaw/openclaw) and its documentation on [several agents](https://docs.openclaw.ai/concepts/multi-agent) and the [Mac app](https://docs.openclaw.ai/platforms/mac/bun) as of **29 November 2026**.
@@ -27,7 +27,7 @@ OpenClaw, earlier called **Clawdbot** and then **Moltbot**, is a free, open-sour
 
 ## Where Mochi Squad is different
 
-- **Safe by default.** A new Mochi works in the sandbox of Claude Code or Codex, and its helpers never get more rights than it has. You turn on full access on purpose. See [Access levels](access-levels.md) and the [Security model](security.md).
+- **Safe by default.** A new Mochi works in the sandbox of Claude Code or Codex, and so do its helpers. You turn on full access on purpose; helpers get it only when your Mochi has it. See [Access levels](access-levels.md) and the [Security model](security.md).
 - **Helpers you can see.** Your Mochi starts helpers for bigger work, and each shows in the chat with what it is doing right now. See [Helpers](helpers.md).
 - **A signed Mac app** that updates itself after asking.
 - **The official clients.** Your Mochi and its helpers are the unmodified Claude Code and Codex, signed in with your own plan.

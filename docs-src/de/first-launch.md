@@ -1,7 +1,7 @@
 ---
 title: Der erste Start
 summary: Wenn du Mochi Squad zum ersten Mal öffnest, richtet sich die App in zwei kurzen Schritten ein. Hier erfährst du, was dich dabei erwartet und was du danach siehst.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Vom Disk-Image gestartet? {#started-from-the-disk-image}
@@ -34,7 +34,7 @@ Hier siehst du je eine Zeile für **Claude Code** und für **Codex**, und jede z
 
 | Zustand | Was du tun musst |
 |---|---|
-| nicht installiert | Klick auf **Anleitung**. Dann öffnet sich die Seite, auf der du das Programm installieren kannst. |
+| noch nicht installiert · ein Klick | Klick auf **Installieren**. Der offizielle Installer des Programms läuft in einem kleinen Fenster, ohne Admin-Passwort, und danach folgt die Anmeldung. Klappt der Installer nicht, öffnet **Anleitung öffnen** in diesem Fenster die Seite, auf der du das Programm installieren kannst. |
 | installiert · mit deinem …-Abo anmelden | Klick auf **Anmelden**. Wie das geht, steht unter [Anmelden](sign-in.md). |
 | angemeldet | Nichts, das Programm ist startklar. |
 
@@ -63,7 +63,7 @@ Oben:
 - **Skills**: der [Marketplace](marketplace.md), in dem du deinem Mochi mit einem Klick etwas Neues beibringst.
 - **Laufende Aufgaben**: eine Seite mit allen offenen Sitzungen, wer auf dich wartet zuerst, jeweils mit dem, was gerade passiert, **Chat öffnen** oder **Antworten** und einem Knopf zum Anhalten. Eine kleine Zahl am Knopf zählt die laufenden Sitzungen.
 - **Anfragen**: erscheint nur, solange dein Mochi auf dein Wort zum Vollzugriff für einen festen Agenten wartet.
-- **Werkzeuge**: ein kleines Menü mit **Mochi Memory** ([Mochi Memory](memory.md)), **Verbundene Dienste** ([Konnektoren](connectors.md)), **Gelernte Skills** ([Skills](skills.md)), **Beobachter** ([Beobachter](watchers.md)) und **Helfer und Chats** ([Helfer](helpers.md#helpers-and-chats)).
+- **Werkzeuge**: ein kleines Menü mit **Mochi Memory** ([Mochi Memory](memory.md)), **Verbundene Dienste** ([Verbundene Dienste](connectors.md)), **Gelernte Skills** ([Skills](skills.md)), **Beobachter** ([Beobachter](watchers.md)) und **Helfer und Chats** ([Helfer](helpers.md#helpers-and-chats)).
 
 Einstellungen, Mochi Memory, Marketplace und laufende Aufgaben öffnen sich als Seiten, die das ganze Fenster füllen. Der Mochi oben in der Leiste führt immer zurück in deinen Chat.
 
@@ -83,7 +83,7 @@ Nach der Tour schreibt dein Mochi zuerst. Er fragt, was du machst und woran du g
 - Er bietet an, sich umzusehen, damit du nicht alles erklären musst: in deinem Ordner, in Dokumente und auf dem Schreibtisch, auf einer Webseite, die du nennst, oder in einem verbundenen Dienst wie deinem Kalender. Er fragt vor jeder Quelle und sieht sich nur an, wozu du Ja gesagt hast.
 - Danach zeigt er dir kurz, was er verstanden hat. Du bestätigst oder korrigierst es.
 - Nur was du bestätigt hast, kommt ins [Mochi Memory](memory.md).
-- Zum Schluss schlägt er eine Sache vor, die er gleich für dich tun könnte, und höchstens zwei [Skills](marketplace.md), die zu deiner Arbeit passen.
+- Zum Schluss schlägt er eine Sache vor, die er gleich für dich tun könnte, und einen Skill aus dem [Marketplace](marketplace.md), wenn einer zu deiner Arbeit passt. In 0.4.1 gibt es im Marketplace einen Skill, das Website-Studio.
 
 Einen verbundenen Dienst liest ein [Helfer](helpers.md), nicht dein Mochi selbst. Mehr dazu unter [Dein Mochi](meet-the-coordinator.md#connected-services).
 

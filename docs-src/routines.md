@@ -1,7 +1,7 @@
 ---
 title: Routines
 summary: Let an agent do a task on its own: at a time, every few hours, when a folder changes, on a keyword from your phone or from a start link.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Create a routine
@@ -39,7 +39,7 @@ Write the keyword to your Mochi from the paired [iPhone app](iphone-app.md), [Te
 
 - A keyword is one word of up to 32 characters. The `#` is added for you.
 - Each keyword belongs to one routine. Two routines cannot share one.
-- It works for routines of the project your messenger is connected to.
+- It works for routines of the squad your messenger is connected to.
 
 ### With a start link
 
@@ -56,17 +56,18 @@ The routine gets a link like `mochisquad://run?routine=…&key=…`. Click **Cop
 ## Where results go
 
 - A **Mac notification** with the agent's name and the last lines of its answer.
-- A **message on your phone**, if Telegram or WhatsApp is connected and the routine belongs to the messenger's project.
+- A **message on your phone**, if the iPhone app, Telegram or WhatsApp is connected and the routine belongs to the squad your phone talks to.
 - The **agent's chat**: every run that was not silent appears there.
 - The **Run log** below the form shows the last 10 runs: *done*, *nothing new*, *skipped* or *error*.
 
-The agent is told that you are away. It does not ask questions and saves results as files in the project.
+The agent is told that you are away. It does not ask questions and saves results as files in the squad's folder.
 
-Results of runs that finished while the app was closed are delivered at the next launch: up to 5 from the past day.
+The app delivers the results, so it has to be open for that. Results of runs that finished while the app was closed are delivered at the next launch: up to 5 from the past day.
 
 ## What a routine may do
 
 - It always runs in the sandbox, with the agent's rights but never with full access or computer use.
+- It loads no [connected services](connectors.md).
 - It loads no tool servers or hooks that a project brings along, because nobody is there to answer the trust question.
 - It uses the agent's model and plan as they are now. Change the agent and the routine follows.
 - The same routine never runs twice at once. A second start is *skipped*.

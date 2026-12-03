@@ -1,7 +1,7 @@
 ---
 title: FAQ
 summary: Short answers to the questions people ask most.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Does Mochi Squad cost anything?
@@ -30,7 +30,7 @@ No. It runs no server of its own, and your files are stored on your Mac. What yo
 
 ## Can it break things on my Mac? {#can-agents-break-things-on-my-mac}
 
-With **Look only** and **Work in its folder** your Mochi and its helpers work in a protected work area, the sandbox of Claude Code or Codex: they cannot write outside the project or read your credentials. With **Full access** they can do anything your user account can, and helpers have the rights of your Mochi. See [Access levels](access-levels.md).
+With **Look only** and **Work in its folder** your Mochi and its helpers work in a protected work area, the sandbox of Claude Code or Codex: they cannot write outside the squad's folder or read your credentials. With **Full access** your Mochi can do anything your user account can, and so can the helpers it starts. See [Access levels](access-levels.md).
 
 ## Do I have to create agents? {#how-many-agents-can-i-have}
 
@@ -48,7 +48,7 @@ Routines at a time, every few hours or on a folder change do. Keyword routines n
 
 | Version | Where you get it |
 |---|---|
-| 0.4.0 | The signed [download](install.md), and the source code on `main` |
+| 0.4.1 | The signed [download](install.md), and the source code on `main` |
 
 The iPhone app is not part of the download. See the next question.
 
@@ -58,7 +58,7 @@ Yes, but not in the App Store. You build it yourself with Xcode from the source 
 
 ## Does it work on Windows or Linux?
 
-No. Mochi Squad is a Mac app for macOS 14 or newer.
+No. Mochi Squad is a Mac app for macOS 14 or newer. A version for Windows or Linux has not been announced.
 
 ## Which languages does it speak?
 

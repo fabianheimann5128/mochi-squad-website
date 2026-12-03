@@ -1,12 +1,12 @@
 # Mochi Squad
 
-> Free, open-source (Apache-2.0) Mac app that turns the official Claude Code and Codex CLIs into a squad of named AI agents you chat with – no terminal, no API keys, runs on your own Claude or ChatGPT plan. No own server; macOS 14+.
+> Free, open-source (Apache-2.0) Mac app with one assistant, Mochi, that does the work with the official Claude Code and Codex CLIs. You chat with Mochi, and it brings in helpers for bigger jobs – no terminal, no API keys, runs on your own Claude or ChatGPT plan. No own server; macOS 14+.
 
 Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
 
 ## Docs
 - [Install](https://mochi-squad.com/docs/install/): download and first launch
-- [Your first agent](https://mochi-squad.com/docs/first-agent/)
+- [Your first task](https://mochi-squad.com/docs/first-agent/)
 - [Access levels and the sandbox](https://mochi-squad.com/docs/access-levels/)
 - [Routines](https://mochi-squad.com/docs/routines/): scheduled runs
 - [Telegram and WhatsApp](https://mochi-squad.com/docs/messengers/)
@@ -17,12 +17,17 @@ Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
 - [Compare with other apps](https://mochi-squad.com/docs/compare/)
 
 ## Blog
+- [One AI Assistant or a Team of Agents: What Actually Works](https://mochi-squad.com/blog/one-ai-assistant-or-many-agents/)
+- [How to Run Claude Code and Codex on a Schedule: Every Way Compared](https://mochi-squad.com/blog/schedule-claude-code/)
+- [AI Assistant Memory: How Claude, ChatGPT and Mochi Remember](https://mochi-squad.com/blog/ai-assistant-memory/)
+- [Claude Skills Explained: What a Skill Is and How to Add One](https://mochi-squad.com/blog/claude-skills-explained/)
+- [AI Computer Use on a Mac: Let an Assistant Click and Type](https://mochi-squad.com/blog/ai-computer-use-mac/)
 - [OpenClaw Alternatives: 7 Personal AI Agents Compared](https://mochi-squad.com/blog/openclaw-alternatives/)
 - [Claude Code From Your Phone: Every Way Compared](https://mochi-squad.com/blog/claude-code-from-phone/)
 - [Claude Code vs Codex: Which One if You Don't Code?](https://mochi-squad.com/blog/claude-code-vs-codex/)
 - [LangChain vs Mochi Squad: Developer Toolkit or Ready-Made Mac App?](https://mochi-squad.com/blog/langchain-vs-mochi-squad/)
 - [Claude Code without the terminal: every option compared](https://mochi-squad.com/blog/claude-code-without-terminal/)
-- [AI Agents for Small Business: 10 Jobs a Squad Can Do Today](https://mochi-squad.com/blog/ai-agents-small-business/)
+- [AI Agents for Small Business: 10 Jobs They Can Do Today](https://mochi-squad.com/blog/ai-agents-small-business/)
 - [AI Agents and GDPR: A Checklist for Claude and ChatGPT](https://mochi-squad.com/blog/ai-agents-gdpr/)
 
 ## Deutsch

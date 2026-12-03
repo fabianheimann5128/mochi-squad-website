@@ -1,7 +1,7 @@
 ---
 title: Der Befehl post
 summary: Agenten schreiben einander und speichern in Mochi Memory mit einem kleinen Befehl namens post. Du musst ihn nie selbst eintippen, aber hier steht, was er tut.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Befehle {#commands}
@@ -12,15 +12,15 @@ post send <name> <message>           stellt die Nachricht zu; die Antwort kommt 
 post remember [--about-me] <fact>    speichert eine dauerhafte Tatsache in Mochi Memory
 ```
 
-- **`post list`** listet die Agenten desselben Projekts auf, die der Absender erreichen darf, jeweils mit ihrem Job.
+- **`post list`** listet die Agenten desselben Squads auf, die der Absender erreichen darf, jeweils mit ihrem Job.
 - **`post send`** stellt eine Nachricht zu. Ist der empfangende Agent beschäftigt, wartet die Nachricht, bis er frei ist. Hat er keine Sitzung, wird mit der Nachricht eine gestartet. Die Antwort kommt im Chat des Absenders als *Message from …* an.
-- **`post remember`** speichert eine Zeile in der Notiz des Projekts. Mit `--about-me` landet sie in der Notiz über dich. Als Verfasser steht der Name des Agenten dabei. Mehr dazu unter [Mochi Memory](memory.md).
+- **`post remember`** speichert eine Zeile in der Übersichtsnotiz des Squads. Mit `--about-me` landet sie in der Notiz über dich. Als Verfasser steht der Name des Agenten dabei. Mehr dazu unter [Mochi Memory](memory.md).
 
 Das Briefing jedes Agenten erklärt den Befehl, und die Agenten nutzen ihn von sich aus.
 
 ## Wer erreichbar ist {#who-can-be-reached}
 
-- Nur Agenten im selben Projekt.
+- Nur Agenten im selben Squad.
 - Nie dein Mochi.
 - Ein Agent mit Vollzugriff oder mit Computer-Bedienung nur von einem Kollegen mit denselben Rechten. Eine Antwort an jemanden, der in den letzten 30 Minuten geschrieben hat, geht aber immer durch.
 
@@ -29,7 +29,7 @@ Das Briefing jedes Agenten erklärt den Befehl, und die Agenten nutzen ihn von s
 | Grenze | Wert |
 |---|---|
 | Länge einer Nachricht | 12.000 Zeichen. Längere Inhalte kommen in eine Datei, und der Agent schickt ihren Pfad. |
-| Nachrichten pro Projekt | 24 pro halbe Stunde, gemeinsam mit dem Squad-Chat und den Aufträgen deines Mochi. `list` und `remember` zählen nicht mit. |
+| Nachrichten pro Squad | 40 pro halbe Stunde ohne ein Wort von dir, gemeinsam mit dem Squad-Chat und den Aufträgen deines Mochi. Jede Nachricht von dir startet die Zählung neu. `list` und `remember` zählen nicht mit. |
 | Warten auf einen beschäftigten Agenten | bis zu 15 Minuten, danach wird die Nachricht trotzdem zugestellt. Wurde sie nach 20 Minuten noch nicht zugestellt, bekommst du einen Hinweis. |
 | Länge eines Memory-Eintrags | 400 Zeichen, keine Geheimnisse. |
 

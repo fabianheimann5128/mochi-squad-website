@@ -1,7 +1,7 @@
 ---
 title: Hilfe bei Problemen
 summary: Was du tun kannst, wenn etwas nicht klappt. Am schnellsten findest du dein Problem über die Meldung, die du siehst.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Anmelden {#signing-in}
@@ -22,11 +22,11 @@ Das Programm des Agenten ist noch nicht angemeldet. Klick auf **Anmeldung zeigen
 
 Das Programm hat seine Anmeldung verloren, zum Beispiel weil sie abgelaufen ist oder du dich woanders abgemeldet hast. Öffne die [Einstellungen](settings.md): Unter **Agent-Programme** steht in der Zeile jetzt *installiert · mit deinem …-Abo anmelden*. Klick auf **Anmelden**.
 
-Bei einem zusätzlichen ChatGPT-Abo meldest du dich unter **Weitere Abos** neben diesem Abo neu an.
+Bei einem weiteren Claude- oder ChatGPT-Abo meldest du dich unter **Weitere Abos** neben diesem Abo neu an.
 
 ### „Claude Code ist auf diesem Mac nicht installiert“ {#claude-code-is-not-installed-on-this-mac}
 
-Installiere das Programm und starte die Sitzung neu. In den Einstellungen unter **Agent-Programme** führt **Installieren** den offiziellen Installer aus (siehe [Anmelden](sign-in.md)); wo das nicht geht, öffnet **Anleitung** die Installationsseite. Mochi Squad findet das Programm an den üblichen Orten, etwa in `~/.local/bin`, `/opt/homebrew/bin` und `/usr/local/bin`.
+Installiere das Programm und starte die Sitzung neu. In den Einstellungen unter **Agent-Programme** führt **Installieren** den offiziellen Installer aus (siehe [Anmelden](sign-in.md)); klappt der Installer nicht, öffnet **Anleitung öffnen** in seinem Fenster die Installationsseite. Mochi Squad findet das Programm an den üblichen Orten, etwa in `~/.local/bin`, `/opt/homebrew/bin` und `/usr/local/bin`.
 
 ## Eine Sitzung starten {#starting-a-session}
 
@@ -68,10 +68,10 @@ Warte ein paar Sekunden und schick die Nachricht noch einmal.
 
 Ein Agent in der Sandbox soll manche Dinge gar nicht können. Sagt dir ein Agent, dass er etwas nicht darf:
 
-- **Er kann keine Datei im Projekt ändern.** Seine Stufe ist **Nur anschauen**. Stell ihn auf **Im Squad-Ordner arbeiten** um. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+- **Er kann keine Datei im Ordner des Squads ändern.** Seine Stufe ist **Nur anschauen**. Stell ihn auf **Im Squad-Ordner arbeiten** um. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 - **`git init`, `git remote add` oder eine Änderung an `.git/config` scheitert.** Die Sandbox sperrt Git-Einstellungen und Hooks mit Absicht. Führ den Befehl selbst aus.
 - **Er kann keinen Entwicklungsserver starten und keine Tests ausführen, die einen Port öffnen.** Lokale Ports sind gesperrt. Starte den Server selbst oder gib dem Agenten dafür Vollzugriff.
-- **Er kann keine Datei außerhalb des Projekts lesen** oder in `~/.ssh`, `~/Library/Application Support` und ähnlichen Orten. So schützt die Sandbox deine Zugangsdaten.
+- **Er kann keine Datei außerhalb des Squad-Ordners lesen** oder in `~/.ssh`, `~/Library/Application Support` und ähnlichen Orten. So schützt die Sandbox deine Zugangsdaten.
 - **Das Programm fragt stattdessen dich.** Im Chat erscheint eine Karte. Klick auf **Erlauben** oder **Ablehnen**.
 
 Der Text der Ablehnung kommt von Claude Code oder Codex, nicht von Mochi Squad.
@@ -115,7 +115,7 @@ Ein Link mit falschem Schlüssel, eine pausierte Routine oder ein alter Link (na
 | *Der Link gilt 15 Minuten* ist vorbei | Klick auf **Abgelaufen: neuer Link**. |
 | *gerade nicht verbunden* | Klick auf **Verwalten** und dann auf **Neu verbinden**. |
 
-Nur das Konto, das du bestätigt hast, kann dem Bot schreiben. Nachrichten von anderen Konten und aus Gruppen werden ignoriert.
+Nur das Konto, das du bestätigt hast, erreicht über den Bot deinen Mochi. Nachrichten von anderen Konten und aus Gruppen werden ignoriert und bekommen keine Antwort.
 
 ### WhatsApp {#whatsapp}
 
@@ -130,8 +130,9 @@ Schreib nur im Chat *Nachricht an mich selbst*. Andere Chats werden mit Absicht 
 
 ### Keine Antwort auf dem Handy {#no-answer-on-the-phone}
 
-- Mochi Squad muss auf deinem Mac geöffnet sein, und der Mac muss wach sein.
-- Der Messenger spricht mit dem Squad-Chat eines einzigen Projekts. Prüf in den Einstellungen, was bei **Squad-Chat von** eingestellt ist.
+- Mochi Squad muss auf deinem Mac geöffnet sein, und der Mac muss wach sein. Solange die App geschlossen ist, wird nichts beantwortet.
+- Eine WhatsApp-Nachricht, die du geschrieben hast, während die App geschlossen war, wird später nicht mehr weitergegeben. Schreib sie noch einmal.
+- Der Messenger spricht mit dem Squad-Chat eines einzigen Squads. Prüf in den Einstellungen, was bei **Squad-Chat von** eingestellt ist.
 - Nach deiner letzten Nachricht vom Handy kommen die Antworten 30 Minuten lang auch dort an.
 - Text, Sprachnachrichten, Fotos und Dateien werden weitergegeben; auf alles andere kommt *Das kann ich hier nicht lesen. Schick Text, eine Sprachnachricht, ein Foto oder eine Datei.* Eine Datei über 20 MB bei Telegram oder 25 MB bei WhatsApp wird abgelehnt: Leg sie dann am Mac in den Squad-Ordner.
 
@@ -139,7 +140,7 @@ Schreib nur im Chat *Nachricht an mich selbst*. Andere Chats werden mit Absicht 
 
 ### Der Agent sieht den Bildschirm nicht oder kann nicht klicken {#the-agent-cannot-see-the-screen-or-click}
 
-macOS muss Mochi Squad in den Systemeinstellungen unter Datenschutz & Sicherheit bei **Bedienungshilfen** und **Bildschirmaufnahme** erlauben. Schalte beides ein und starte die Sitzung danach neu.
+macOS muss Mochi Squad in den Systemeinstellungen unter Datenschutz & Sicherheit bei **Bedienungshilfen** und **Bildschirmaufnahme** erlauben. Ab macOS 15 führt macOS den zweiten Eintrag als **Bildschirm- & Systemaudioaufnahme**. Schalte beides ein und starte die Sitzung danach neu.
 
 ### Chrome verbindet sich nicht {#chrome-does-not-connect}
 
@@ -147,7 +148,7 @@ In Google Chrome muss die Erweiterung Claude in Chrome installiert sein. Verbind
 
 ### „Desktop-Steuerung einschalten“ schlägt fehl {#switching-on-desktop-control-fails}
 
-Claude Code schaltet seine Desktop-Steuerung einmal pro Projekt ein. Fragt das Programm vorher, ob du dem Projektordner vertraust, hält der automatische Schritt an, denn diese Entscheidung liegt bei dir. Beantworte die Vertrauensfrage im Chat, beende dann die Sitzung und starte sie neu.
+Claude Code schaltet seine Desktop-Steuerung einmal für den Ordner des Squads ein. Fragt das Programm vorher, ob du diesem Ordner vertraust, hält der automatische Schritt an, denn diese Entscheidung liegt bei dir. Beantworte die Vertrauensfrage im Chat, beende dann die Sitzung und starte sie neu.
 
 ### Codex bedient den Computer nicht {#codex-does-not-operate-the-computer}
 
@@ -159,8 +160,8 @@ Die Computersteuerung von Codex kommt mit der ChatGPT-App für den Mac. Mochi Sq
 - *Das Sprachmodell für … wird einmalig geladen …*: Ab macOS 26 wird das Sprachmodell beim ersten Mal heruntergeladen. Warte, bis die Zeile verschwindet, und diktiere dann.
 - Das Diktat erkennt die falsche Sprache: Stell in den [Einstellungen](settings.md) **Diktat** auf die Sprache, die du sprichst.
 - *Dieser Mac kann diese Sprache gerade nicht selbst erkennen, darum startet das Diktat nicht.*: Der Mac hat für diese Sprache kein eigenes Sprachmodell. Schalte in den [Einstellungen](settings.md) **Apples Server erlauben** ein, wenn die Aufnahme und die Namen deines Mochi, seiner Helfer und deiner Squads an Apple gehen dürfen. Mehr dazu unter [Diktieren](dictation-and-attachments.md#recognition).
-- *… schreibgeschützt, deshalb lassen sich keine Dateien anhängen*: Die Stufe des Agenten erlaubt kein Schreiben im Projekt. Deinen Text kannst du trotzdem senden.
-- *… ist größer als 100 MB und wurde nicht angehängt*: Schick eine kleinere Datei oder leg sie selbst ins Projekt.
+- *Der Ordner des Squads ist schreibgeschützt, deshalb lassen sich keine Dateien anhängen*: Mochi Squad kann auf deinem Mac nicht in den Ordner des Squads schreiben und die Dateien deshalb nicht dorthin kopieren. Deinen Text kannst du trotzdem senden.
+- *… ist größer als 100 MB und wurde nicht angehängt*: Schick eine kleinere Datei oder leg sie selbst in den Ordner des Squads.
 
 ## Mochi Squad aktualisieren {#updating-mochi-squad}
 

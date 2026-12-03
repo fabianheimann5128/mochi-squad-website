@@ -1,14 +1,14 @@
 ---
 title: Wo deine Daten liegen
 summary: Mochi Squad speichert alles auf deinem Mac und betreibt keinen eigenen Server. Hier steht, was wo liegt, was deinen Mac verlässt und wie du alles zurücksetzt.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## Was deinen Mac verlässt {#what-leaves-your-mac}
 
 - **Deine Aufträge und die Dateien, die dein Mochi und seine Helfer lesen**, gehen über Claude Code oder Codex an Anthropic oder OpenAI, genauso wie wenn du diese Programme direkt nutzt.
 - **Diktate** werden ab macOS 26 auf dem Mac selbst erkannt (Apples SpeechAnalyzer); der Ton bleibt auf dem Mac. Unter macOS 14 und 15 und bei Sprachen, die der SpeechAnalyzer nicht anbietet, läuft auch die ältere Erkennung auf dem Mac. An Apples Server geht der Ton nur, wenn du in den [Einstellungen](settings.md) **Apples Server erlauben** einschaltest. Die Erkennung bekommt die Namen deiner Agenten und Squads und ein paar feste Begriffe, sonst nichts. Siehe [Diktieren](dictation-and-attachments.md#recognition).
-- **Messenger**, falls du sie verbindest: Was du dort schreibst und was dein Squad dort antwortet, läuft über Telegram oder WhatsApp. Sprachnachrichten, die du dort schickst, werden auf deinem Mac zu Text.
+- **Messenger**, falls du sie verbindest: Was du dort schreibst und was dein Mochi dort antwortet, läuft über Telegram oder WhatsApp. Sprachnachrichten, die du dort schickst, werden auf deinem Mac zu Text.
 - **Einmal vormachen**, falls du es nutzt: Die Bilder und Schritte, die du behältst, gehen an die KI des Agenten (Anthropic oder OpenAI), nachdem du jedes davon gesehen hast. Mehr dazu unter [Einmal vormachen](show-me.md).
 
 - **Die iPhone-App**, falls du sie koppelst: Im selben WLAN spricht das iPhone direkt mit deinem Mac, Ende-zu-Ende-verschlüsselt und ohne Server von Mochi Squad dazwischen. Eine selbst gebaute Kopie hat keine iCloud-Verbindung und funktioniert deshalb nur im selben Netz. Das iPhone speichert das letzte Gespräch, den Überblick über den Squad und die Belege zu deinen Antworten auf dem Gerät. Mehr dazu unter [iPhone-App](iphone-app.md).
@@ -20,7 +20,7 @@ app: 0.4.0
 |---|---|
 | Einstellungen, Agenten, Routinen, Squad-Chat | `~/Library/Application Support/Mochi Squad/` |
 | Chatverläufe der Agenten | bei Claude Code (`~/.claude`) oder Codex (`~/.codex`) |
-| Anmeldung und Verläufe **weiterer** ChatGPT-Abos | `~/Library/Application Support/Mochi Squad/accounts/` |
+| Verläufe **weiterer** Claude- und ChatGPT-Abos und die Anmeldung weiterer ChatGPT-Abos | `~/Library/Application Support/Mochi Squad/accounts/` (die Anmeldung eines weiteren Claude-Abos bewahrt Claude Code selbst in deinem Schlüsselbund auf) |
 | Anmeldung deiner Haupt-Abos | im jeweiligen Programm; Mochi Squad speichert davon keine Zugangsdaten |
 | Mochi Memory | `~/Mochi Memory/` oder der Ordner, den du gewählt hast, als Markdown-Notizen |
 | Frühere Versionen der Gedächtnis-Notizen | `~/Library/Application Support/Mochi Squad/memory-history/` |
@@ -28,7 +28,7 @@ app: 0.4.0
 | Skills, die du hinzugefügt hast | `~/Library/Application Support/Mochi Squad/skills/`, mit einer Kopie für die Agenten in `~/Library/Caches/dev.mochisquad.app/skills/` |
 | Telegram-Bot-Token | in deinem macOS-Schlüsselbund |
 | WhatsApp-Sitzung | `~/Library/Application Support/Mochi Squad/messengers/` |
-| Dateien, die du an eine Nachricht hängst | im Projekt, unter `.mochi-squad/attachments` |
+| Dateien, die du an eine Nachricht hängst | im Ordner des Squads, unter `.mochi-squad/attachments` |
 | Zeitpläne der Routinen | `~/Library/LaunchAgents/dev.mochisquad.app.routine.*.plist` |
 
 In den [Einstellungen](settings.md) unter **Daten** öffnet **Im Finder zeigen** neben **Deine Daten** den ersten Ordner. Jede einzelne Datei steht unter [Dateien, die die App schreibt](files.md).
@@ -40,6 +40,6 @@ In den [Einstellungen](settings.md) unter **Daten** öffnet **Im Finder zeigen**
 3. Lösch den Ordner `~/Library/Application Support/Mochi Squad`.
 4. Falls du Routinen angelegt hast, lösch auch die Dateien `~/Library/LaunchAgents/dev.mochisquad.app.routine.*.plist`.
 
-Damit sind Einstellungen, Agenten, Routinen und der Squad-Chat weg. Weil sie in diesem Ordner liegen, verschwinden auch die Anmeldungen **und Chatverläufe weiterer ChatGPT-Abos** sowie die WhatsApp-Sitzung.
+Damit sind Einstellungen, Agenten, Routinen und der Squad-Chat weg. Weil sie in diesem Ordner liegen, verschwinden auch die **Chatverläufe weiterer Claude- und ChatGPT-Abos**, die Anmeldungen weiterer ChatGPT-Abos und die WhatsApp-Sitzung.
 
-Erhalten bleiben die Verläufe deiner Haupt-Anmeldungen bei Claude und ChatGPT, die Dateien, die du in deinen Projekten angehängt hast, die Whiteboards in deinen Squad-Ordnern und deine Notizen in Mochi Memory (ihre früheren Versionen werden mit dem Ordner gelöscht).
+Erhalten bleiben die Verläufe deiner Haupt-Anmeldungen bei Claude und ChatGPT, die Dateien, die du in den Ordnern deiner Squads angehängt hast, die Whiteboards in deinen Squad-Ordnern und deine Notizen in Mochi Memory (ihre früheren Versionen werden mit dem Ordner gelöscht).

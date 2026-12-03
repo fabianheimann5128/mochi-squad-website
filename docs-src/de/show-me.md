@@ -1,7 +1,7 @@
 ---
 title: Einmal vormachen
 summary: Mach eine Aufgabe einmal vor, während ein Agent zuschaut. Er schreibt sie als Skill auf, du prüfst jeden Schritt, und nach einem Probelauf kann er die Aufgabe allein erledigen, auch als Routine.
-app: 0.4.0
+app: 0.4.1
 ---
 
 Mit **Zeig's mir** machst du eine Aufgabe einmal so vor, wie du sie immer machst, während ein Agent zuschaut. Der Agent schreibt die Aufgabe danach als [Skill](skills.md) auf und kann sie dann allein erledigen.
@@ -67,7 +67,7 @@ Das Menü **…** der Karte hat:
 
 Mit **Stimmt nicht ganz** sagst du dem Agenten im Chat, was anders sein soll. Seine neue Fassung kommt als Vorschlag (*… schlägt eine geänderte Fassung vor*): Dein Skill bleibt, wie er ist, bis du auf **Neue Fassung übernehmen** klickst; **Aktuelle behalten** verwirft den Vorschlag. Ein Skill in einer späteren Chat-Antwort ersetzt nie von selbst einen gelernten Skill.
 
-Braucht ein Schritt den Bildschirm, sagt die Karte, dass der Agent ihn dir überlässt, oder du lässt ihn [den Computer bedienen](computer-use.md). Darf der Agent in diesem Squad nur anschauen, sagt die Karte, dass er zum Ablegen von Dateien das Recht zum Bearbeiten braucht (**Agent bearbeiten › Zugriff**, siehe [Zugriffsstufen](access-levels.md)).
+Braucht ein Schritt den Bildschirm, sagt die Karte, dass der Agent ihn dir überlässt, oder du lässt ihn [den Computer bedienen](computer-use.md). Darf der Agent in diesem Squad nur anschauen, sagt die Karte, dass er zum Ablegen von Dateien das Recht zum Bearbeiten braucht (**Agent bearbeiten › Rechte**, siehe [Zugriffsstufen](access-levels.md)).
 
 ## Probelauf und Routine {#trial-run-and-routine}
 

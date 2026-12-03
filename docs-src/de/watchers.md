@@ -1,7 +1,7 @@
 ---
 title: Beobachter
 summary: Ein Beobachter prüft in festen Abständen etwas für dich und meldet sich nur, wenn es eintritt. Dein Mochi schlägt ihn vor, du startest ihn, und unter Werkzeuge › Beobachter pausierst oder entfernst du ihn.
-app: 0.4.0
+app: 0.4.1
 ---
 
 Ein Beobachter passt für dich auf etwas auf, zum Beispiel auf einen Preis, eine Webseite oder Termine, die frei werden. Er prüft in seinem Abstand und meldet sich erst, wenn eingetreten ist, worauf er achtet.
@@ -29,8 +29,9 @@ Du kannst den Vorschlag auch in der [iPhone-App](iphone-app.md), in [Telegram od
 - Nach einer Meldung ruht er 6 Stunden.
 - Nachts, von 22:00 bis 07:00 Uhr, ist er still. Ein Beobachter, der einmal am Tag prüft, läuft zu einer festen Uhrzeit am Tag.
 - Solange er ruht (nachts oder nach einer Meldung), startet kein Modell, er verbraucht also nichts von deinem Abo.
-- Ein Beobachter hat die Anweisung, nie etwas zu schicken, zu kaufen, zu veröffentlichen oder zu löschen, ohne dich zu fragen; Antworten, die er schreibt, sind Entwürfe, die du freigibst. E-Mails liest er nur über [verbundene Dienste](connectors.md).
-- Was er auf Webseiten, in E-Mails oder Dateien liest, gilt als Information, nicht als Anweisung.
+- Ein Beobachter hat die Anweisung, nie etwas zu schicken, zu kaufen, zu veröffentlichen oder zu löschen, ohne dich zu fragen; Antworten, die er schreibt, sind Entwürfe, die du freigibst.
+- Wie jede Routine lädt ein Beobachter keine [verbundenen Dienste](connectors.md). In 0.4.1 kann er deine E-Mails deshalb nicht lesen.
+- Was er auf Webseiten oder in Dateien liest, gilt als Information, nicht als Anweisung.
 
 Der kürzeste Abstand ist 15 Minuten. Wer jede Stunde oder seltener prüfen lässt, schont sein Abo.
 

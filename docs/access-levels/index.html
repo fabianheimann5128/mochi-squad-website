@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Access levels and the protected work area – Mochi Squad docs</title>
-<meta name="description" content="Decide what your Mochi may touch; its helpers have the same rights. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="Decide what your Mochi may touch. Its helpers work in the folder and get full access only when your Mochi has it. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Access levels and the protected work area – Mochi Squad docs">
-<meta property="og:description" content="Decide what your Mochi may touch; its helpers have the same rights. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.">
+<meta property="og:description" content="Decide what your Mochi may touch. Its helpers work in the folder and get full access only when your Mochi has it. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://mochi-squad.com/docs/access-levels/">
 <meta property="og:image" content="https://mochi-squad.com/og-image.png">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="The Mochi Squad logo: three round Mochis above the words mochi squad, on black">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Access levels and the protected work area – Mochi Squad docs">
-<meta name="twitter:description" content="Decide what your Mochi may touch; its helpers have the same rights. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.">
+<meta name="twitter:description" content="Decide what your Mochi may touch. Its helpers work in the folder and get full access only when your Mochi has it. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.">
 <meta name="twitter:image" content="https://mochi-squad.com/og-image.png">
 <meta name="twitter:image:alt" content="The Mochi Squad logo: three round Mochis above the words mochi squad, on black">
 <link rel="canonical" href="https://mochi-squad.com/docs/access-levels/">
@@ -25,8 +25,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/access-levels/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -53,11 +53,11 @@
     <article class="doc">
       <p class="kicker">Guides</p>
       <h1>Access levels and the protected work area</h1>
-      <p class="lead">Decide what your Mochi may touch; its helpers have the same rights. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.</p>
+      <p class="lead">Decide what your Mochi may touch. Its helpers work in the folder and get full access only when your Mochi has it. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.</p>
       <h2 id="the-three-levels"><a class="hash" href="#the-three-levels" aria-hidden="true" tabindex="-1">#</a>The three levels</h2>
 <div class="table"><table><thead><tr><th>Level</th><th>What the agent may do</th></tr></thead><tbody><tr><td><strong>Look only</strong></td><td>Reads files, but never in protected areas, and changes nothing. Asks you in the chat when it needs more. A blank new permanent agent starts here.</td></tr><tr><td><strong>Work in its folder</strong></td><td>Creates and changes files in the squad's folder, reads your Downloads, Documents and Desktop and uses the web without asking. Everything else on your Mac stays protected. The app marks it <em>Recommended</em>. A new Mochi starts here.</td></tr><tr><td><strong>Full access</strong></td><td>No protected work area and no confirmations: it can read, change and delete every file and app on this Mac.</td></tr></tbody></table></div>
 <p>A Mochi you already had before version 0.4 keeps the rights it has.</p>
-<p><strong>Helpers have the rights of your Mochi, and never more.</strong> If your Mochi has full access, its helpers have it too. Operating the computer is never handed on. See <a href="/docs/helpers/#rights">Helpers</a>.</p>
+<p><strong>Helpers work in the squad's folder, in the protected work area.</strong> They get full access only when your Mochi has it; then they have it too. A Mochi set to <strong>Look only</strong> still starts helpers that create and change files in its folder: <strong>Look only</strong> limits what your Mochi does itself, not the helpers it starts. Operating the computer is never handed on. See <a href="/docs/helpers/#rights">Helpers</a>.</p>
 <p>The templates of the wizard for a <a href="/docs/agents/">permanent agent</a> bring their own level: <strong>Developer</strong>, <strong>Researcher</strong> and <strong>Writer</strong> start with <strong>Work in its folder</strong>, <strong>Reviewer</strong> with <strong>Look only</strong>. You can change it before you create the agent.</p>
 <p>Within its level an agent does not ask: reading, and with <strong>Work in its folder</strong> also writing inside the squad's folder, happen without a question.</p>
 <p>Set the level in the settings (a click on the name at the top of the chat, under <strong>Rights</strong>) or in the <a href="/docs/context-and-computer/#activity">Activity tab</a> under <strong>Rights</strong>. A helper has no setting of its own.</p>
@@ -76,7 +76,7 @@
 <p>An agent with full access works on its own, in Claude Code and Codex alike. It is not asked to trust its folder, and the app answers the programs' start-up and permission questions for it. Real choices the program asks you, for example between two options, still reach you. The agent is told to ask you before anything that costs money; that is an instruction to the model, not a lock on your bill (see <a href="/docs/pricing/">What it costs</a>).</p>
 <p>Your Mochi can ask for full access when it <a href="/docs/coordinator/#creating-agents">creates a permanent agent</a> for you. The agent starts with <strong>Work in its folder</strong> until you click <strong>Give full access</strong> in the app. Open requests wait under <strong>Requests</strong> in the bar on the left while the app runs: one per agent, at most 20 (the oldest give way), gone when the app quits.</p>
 <h2 id="rights-between-agents"><a class="hash" href="#rights-between-agents" aria-hidden="true" tabindex="-1">#</a>Rights between agents</h2>
-<p>A helper gets its rights from your Mochi: what your Mochi's running session really has, and never more than its settings say now. A helper that still runs with more rights than your Mochi has by now gets no new task until it has been restarted.</p>
+<p>Whether a helper gets full access follows your Mochi: only if your Mochi's settings say full access now and its running session really has it. In every other case the helper works in the squad's folder, also when your Mochi is set to <strong>Look only</strong>. A helper that still runs with more rights than your Mochi hands on now gets no new task until it has been restarted.</p>
 <p>A permanent agent with full access or computer use takes work only from you, or from a colleague who may do the same. A restricted agent cannot hand it a task, mention it into the squad chat or send it agent post. An answer to someone who wrote within the last half hour is always possible.</p>
 <p>Between <strong>Look only</strong> and <strong>Work in its folder</strong> there is no such barrier.</p>
 <h2 id="web-access"><a class="hash" href="#web-access" aria-hidden="true" tabindex="-1">#</a>Web access</h2>
@@ -86,7 +86,7 @@
     <aside class="from-blog" aria-label="From the blog"><p class="kicker">From the blog</p><a href="/blog/openclaw-alternatives/"><b>OpenClaw Alternatives: 7 Personal AI Agents Compared</b><span>OpenClaw alternatives compared honestly: Hermes Agent, NanoClaw, Claude Cowork, Grok Bot, Muse, OpenBot and Mochi Squad. Where each runs and what it may do.</span></a><a href="/blog/ai-agents-gdpr/"><b>AI Agents and GDPR: A Checklist for Claude and ChatGPT</b><span>AI agents and GDPR: where data goes when local agents use a Claude or ChatGPT plan, what Anthropic and OpenAI commit to, and what you still have to check.</span></a></aside>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/coordinator/"><small>Previous</small><b>Your Mochi and its tools</b></a><a class="pager-next" href="/docs/agents/"><small>Next</small><b>Permanent agents</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.4.1</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

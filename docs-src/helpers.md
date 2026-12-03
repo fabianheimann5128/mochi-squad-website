@@ -1,7 +1,7 @@
 ---
 title: Helpers
 summary: Your Mochi starts helpers on its own for bigger work. You can watch them and look in, but you never have to manage them.
-app: 0.4.0
+app: 0.4.1
 ---
 
 ## What a helper is
@@ -28,10 +28,11 @@ The Mochi at the top of the icon bar (<kbd>⌘1</kbd>) always leads back from a 
 
 ## What a helper may do {#rights}
 
-A helper has the rights of your Mochi, and never more.
+A helper works in your folder, in the protected work area. It gets full access only when your Mochi has it.
 
-- With **Work in its folder**, helpers create and change files in your folder, in the protected work area.
+- Helpers create and change files in your folder, like an agent with **Work in its folder**.
 - If you gave your Mochi **Full access**, its helpers have full access too and work without asking.
+- If you set your Mochi to **Look only**, its helpers can still create and change files in your folder. **Look only** limits what your Mochi does itself, not the helpers it starts.
 - Helpers never operate the computer. That switch is not handed on.
 
 > [!WARNING]

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Telegram und WhatsApp – Mochi Squad Doku</title>
 <meta name="description" content="Schreib deinem Mochi vom Handy aus. Er erledigt die Arbeit auf deinem Mac, holt sich bei Bedarf Helfer und antwortet dir im Messenger.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f3efe7">
 <meta property="og:title" content="Telegram und WhatsApp – Mochi Squad Doku">
 <meta property="og:description" content="Schreib deinem Mochi vom Handy aus. Er erledigt die Arbeit auf deinem Mac, holt sich bei Bedarf Helfer und antwortet dir im Messenger.">
 <meta property="og:type" content="article">
@@ -26,8 +26,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/messengers/">
 <link rel="icon" href="/favicon.svg?v=fb5c140ac7" type="image/svg+xml">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=67edc15092">
-<link rel="stylesheet" href="/docs.css?v=36df358377">
+<link rel="stylesheet" href="/site.css?v=da50562fe0">
+<link rel="stylesheet" href="/docs.css?v=45a902b1ba">
 <script src="/docs.js?v=e7b47005ef" defer></script>
 </head>
 <body class="docs-page">
@@ -58,7 +58,7 @@
       <h2 id="how-it-works"><a class="hash" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>So funktioniert es</h2>
 <p>Beide richtest du in den <a href="/docs/de/settings/">Einstellungen</a> unter <strong>Handy &amp; Messenger</strong> ein, neben der <a href="/docs/de/iphone-app/">iPhone-App</a>. Ein Messenger verbindet dein Handy mit dem Squad-Chat eines Squads. Du sprichst dabei nur mit deinem Mochi; er startet Helfer und erreicht deine Agenten für dich. Das Ergebnis kommt aufs Handy zurück, auch wenn ein Helfer die Arbeit gemacht hat.</p>
 <ul><li>Auf dein Handy kommen nur die Antworten deines Mochi und die Hinweise der App. Was Helfer und Agenten schreiben, bleibt in der App.</li><li>Nach deiner letzten Nachricht vom Handy folgen dir die Antworten noch 30 Minuten lang dorthin.</li><li>Auch Ergebnisse von Routinen, Warnungen zu deinem Abo und <a href="/docs/de/routines/#keyword">Starts per Stichwort</a> landen auf deinem Handy.</li><li>Hast du mehrere Squads, wählst du unter <strong>Squad-Chat von</strong> aus, welcher gemeint ist.</li><li>Außer Text kannst du Sprachnachrichten, Fotos und Dateien schicken. Mehr dazu unter <a href="#voice-photos-files">Sprachnachrichten, Fotos und Dateien</a>.</li></ul>
-<p>Für beide muss Mochi Squad auf deinem Mac geöffnet sein, und der Mac darf nicht schlafen.</p>
+<p>Für beide muss Mochi Squad auf deinem Mac geöffnet sein, und der Mac darf nicht schlafen. Solange die App geschlossen ist, wird nichts beantwortet. Eine Routine, die in dieser Zeit fertig wurde, meldet sich beim nächsten Start auf deinem Handy (siehe <a href="/docs/de/routines/#where-results-go">Wohin die Ergebnisse gehen</a>). Eine WhatsApp-Nachricht, die du in dieser Zeit geschrieben hast, wird später nicht mehr weitergegeben; schreib sie noch einmal.</p>
 <h2 id="voice-photos-files"><a class="hash" href="#voice-photos-files" aria-hidden="true" tabindex="-1">#</a>Sprachnachrichten, Fotos und Dateien</h2>
 <ul><li><strong>Sprachnachrichten</strong> werden auf deinem Mac zu Text und gehen wie eine geschriebene Nachricht an deinen Mochi.</li><li><strong>Fotos und Dateien</strong>, die du schickst, landen in den Anhängen des Squads, wo seine Agenten sie lesen können. Telegram nimmt Dateien bis 20 MB, WhatsApp bis 25 MB.</li><li><strong>Dateien aus einer Antwort:</strong> Nennt die Antwort deines Mochi Dateien aus dem Squad-Ordner, bietet Telegram sie als Knöpfe an (<em>Willst du die Datei aufs Handy?</em>); bei WhatsApp antwortest du <em>Datei</em>, um sie zu bekommen. Ein Angebot gilt einmal und höchstens 12 Stunden, und nur für die Datei, wie sie beim Anbieten war.</li></ul>
 <h2 id="questions"><a class="hash" href="#questions" aria-hidden="true" tabindex="-1">#</a>Rückfragen auf dem Handy</h2>
@@ -66,7 +66,7 @@
 <h2 id="telegram"><a class="hash" href="#telegram" aria-hidden="true" tabindex="-1">#</a>Telegram</h2>
 <p>Für Telegram brauchst du einen Bot, den du selbst anlegst. Das ist die offizielle Bot-Schnittstelle von Telegram.</p>
 <ol class="steps"><li>Klick in den Einstellungen neben Telegram auf <strong>Einrichten</strong>.</li><li>Klick auf <strong>BotFather öffnen</strong> und schick dort <code>/newbot</code>. Den Namen deines Bots darfst du frei wählen.</li><li>BotFather antwortet dir mit einem Token. Füg ihn bei <strong>Bot-Token</strong> ein; die ganze Antwort funktioniert auch. Klick dann auf <strong>Verbinden</strong>.</li><li>Scanne den Code mit deinem Handy oder öffne den Link auf diesem Mac. Der Link gilt 15 Minuten.</li><li>Drück im Chat mit deinem Bot auf <strong>Start</strong>.</li><li>Das Fenster zeigt jetzt dein Konto. Klick auf <strong>Ja, verknüpfen</strong>.</li></ol>
-<p>Ab jetzt kann nur dieses Konto deinem Squad schreiben. Nachrichten von allen anderen werden ignoriert.</p>
+<p>Ab jetzt erreicht nur dieses Konto deinen Mochi. Nachrichten von allen anderen und aus Gruppen werden ignoriert und bekommen keine Antwort.</p>
 <p>Der Token liegt im Schlüsselbund deines Macs. Mochi Squad fragt selbst bei Telegram nach neuen Nachrichten; es gibt keinen Server und keine öffentliche Adresse.</p>
 <p>So entfernst du Telegram wieder: <strong>Verwalten</strong> › <strong>Telegram entfernen</strong>. Der Token wird dabei aus dem Schlüsselbund gelöscht. Der Bot selbst bleibt bei Telegram bestehen; löschen kannst du ihn im BotFather.</p>
 <h2 id="whatsapp"><a class="hash" href="#whatsapp" aria-hidden="true" tabindex="-1">#</a>WhatsApp</h2>
@@ -82,7 +82,7 @@
     <aside class="from-blog" aria-label="Aus dem Blog"><p class="kicker">Aus dem Blog</p><a href="/de/blog/claude-code-vom-handy/"><b>Claude Code vom Handy steuern: alle Wege im Vergleich</b><span>Claude Code vom Handy nutzen: Remote Control, Cloud-Sitzungen, Telegram-Channels, Codex-Fernzugriff und Mochi Squad im Vergleich, Stand Dezember 2026.</span></a></aside>
     <nav class="pager" aria-label="Vorherige und nächste Seite"><a class="pager-prev" href="/docs/de/watchers/"><small>Zurück</small><b>Beobachter</b></a><a class="pager-next" href="/docs/de/iphone-app/"><small>Weiter</small><b>iPhone-App</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Doku für Version 0.4.1</span>
       <span><a href="/de/">Startseite</a><a href="/de/demo/">Demo</a><a href="/de/blog/">Blog</a><a href="/docs/de/">Doku</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/de/impressum.html">Impressum</a><a href="/de/datenschutz.html">Datenschutz</a></span>
     </footer>
   </main>

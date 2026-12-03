@@ -1,7 +1,7 @@
 ---
 title: Access levels and the protected work area
-summary: Decide what your Mochi may touch; its helpers have the same rights. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.
-app: 0.4.0
+summary: Decide what your Mochi may touch. Its helpers work in the folder and get full access only when your Mochi has it. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.
+app: 0.4.1
 ---
 
 ## The three levels
@@ -14,7 +14,7 @@ app: 0.4.0
 
 A Mochi you already had before version 0.4 keeps the rights it has.
 
-**Helpers have the rights of your Mochi, and never more.** If your Mochi has full access, its helpers have it too. Operating the computer is never handed on. See [Helpers](helpers.md#rights).
+**Helpers work in the squad's folder, in the protected work area.** They get full access only when your Mochi has it; then they have it too. A Mochi set to **Look only** still starts helpers that create and change files in its folder: **Look only** limits what your Mochi does itself, not the helpers it starts. Operating the computer is never handed on. See [Helpers](helpers.md#rights).
 
 The templates of the wizard for a [permanent agent](agents.md) bring their own level: **Developer**, **Researcher** and **Writer** start with **Work in its folder**, **Reviewer** with **Look only**. You can change it before you create the agent.
 
@@ -59,7 +59,7 @@ Your Mochi can ask for full access when it [creates a permanent agent](coordinat
 
 ## Rights between agents
 
-A helper gets its rights from your Mochi: what your Mochi's running session really has, and never more than its settings say now. A helper that still runs with more rights than your Mochi has by now gets no new task until it has been restarted.
+Whether a helper gets full access follows your Mochi: only if your Mochi's settings say full access now and its running session really has it. In every other case the helper works in the squad's folder, also when your Mochi is set to **Look only**. A helper that still runs with more rights than your Mochi hands on now gets no new task until it has been restarted.
 
 A permanent agent with full access or computer use takes work only from you, or from a colleague who may do the same. A restricted agent cannot hand it a task, mention it into the squad chat or send it agent post. An answer to someone who wrote within the last half hour is always possible.
 

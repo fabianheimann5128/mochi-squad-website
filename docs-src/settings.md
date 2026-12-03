@@ -1,7 +1,7 @@
 ---
 title: Settings
 summary: Every setting, in the order the Settings page shows them: General, Plans & programs, Phone & messengers, This Mac and Data.
-app: 0.4.0
+app: 0.4.1
 ---
 
 Open Settings with the gear at the bottom of the bar on the left (**Settings: language, subscriptions, messengers**). Settings open as a page of their own, in place of the chat. On the left you choose one of five parts; the setting itself is on the right. Switches and choices apply at once; what you type is kept when you change to another part or leave the page. The **×** at the top right (**Close the settings**), <kbd>esc</kbd> or the Mochi in the bar on the left takes you back to your chats.
@@ -23,13 +23,13 @@ Where a row has a short explanation with more behind it, the info note beside it
 
 | Setting | What it does |
 |---|---|
-| **Agent programs** | Claude Code and Codex: installed or not, signed in or not, the installed version, with **Install**, **Sign in** or **Guide**. See [Agent programs](#agent-programs) and [Signing in](sign-in.md). |
+| **Agent programs** | Claude Code and Codex: installed or not, signed in or not, the installed version, with **Install** or **Sign in**. See [Agent programs](#agent-programs) and [Signing in](sign-in.md). |
 | **More plans** | Extra Claude and ChatGPT plans, each with its own sign-in. Type a name in **Name, e.g. Work** and click **Add plan**; then **Sign in**. The bin removes a plan after a question: its sign-in and all chat histories of this plan are deleted from this Mac, and agents that used it work with the main plan. You choose per agent which plan it works with. See [Several plans](chatgpt-plans.md). |
 | **When a plan reaches its limit › Then** | **Ask me**, **Switch on its own** or **Wait**. See [When a plan is used up](chatgpt-plans.md#go-on-when-a-plan-is-used-up). |
 
 ### Agent programs {#agent-programs}
 
-Each program has a row with its state and, once it is installed, its version, for example *signed in with your Claude plan · 2.1.332*. A program signed in with an API key says so: *signed in with an API key (billed per use, not your plan)*. A missing program shows *not installed yet · one click* with **Install**, which runs the official installer without an admin password; the sign-in follows right away.
+Each program has a row with its state and, once it is installed, its version, for example *signed in with your Claude plan · 2.1.332*. A program signed in with an API key says so: *signed in with an API key (billed per use, not your plan)*. A missing program shows *not installed yet · one click* with **Install**, which runs the official installer without an admin password; the sign-in follows right away. If the installer does not work, **Open the guide** in its window opens the program's install page.
 
 If the installed version is too old for one of the models in use, a card appears under the row: *Claude Code is out of date (…). This model needs at least …* with **Update now**. The update runs only when you click, and after a good update the app starts the agents' sessions again. More, and what to do when it does not work: [Claude Code or Codex is out of date](troubleshooting.md#client-out-of-date).
 
@@ -65,7 +65,7 @@ Some things are set where you use them, not on this page:
 - **Folders (squads)**: in the menu at the top of **Tools › Helpers and chats**. See [Folders](first-project.md).
 - **Your Mochi and permanent agents**: with a click on the name at the top of a chat, and model, rights and the screen in the **Activity** tab of the right column. See [Permanent agents](agents.md). Helpers have no settings.
 - **Mochi Memory folder and Obsidian**: **…** › **Folder & Obsidian …** on the memory page. See [Mochi Memory](memory.md#notes-on-your-mac-and-obsidian).
-- **Skills**: **Tools › Skills**. See [Skills](skills.md).
+- **Skills**: **Tools › Learned skills**. See [Skills](skills.md).
 - **Connected services**: **Tools › Connected services**. See [Connected services](connectors.md).
 - **Watchers**: **Tools › Watchers**. See [Watchers](watchers.md).
 - **Updates**: **Check for Updates…** in the app menu. See [Updates](updates.md).

@@ -1,20 +1,20 @@
 ---
 title: LangChain vs Mochi Squad: Developer Toolkit or Ready-Made Mac App?
-description: LangChain is a toolkit for developers, Mochi Squad a ready-made Mac app with AI agents in a chat. An honest comparison of what fits whom, as of November 2026.
+description: LangChain is a toolkit for developers, Mochi Squad a ready-made Mac app with one AI assistant in a chat. An honest comparison of what fits whom.
 slug: langchain-vs-mochi-squad
 lang: en
 translation: langchain-oder-mochi-squad
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-03
 keywords: langchain alternative, langchain vs, ai agents without coding, no-code ai agents, langgraph, langsmith fleet, ai agents mac
 mascot: 8B5CF6,headphones,shiny,none
 ---
 
 # LangChain vs Mochi Squad: developer toolkit or ready-made Mac app?
 
-**In short:** LangChain is an open-source toolkit (MIT licence) for Python and JavaScript that developers use to write their own AI agents and applications, with almost any model provider. Mochi Squad is a ready-made, free Mac app where you chat with several AI agents, without writing code and on the Claude or ChatGPT plan you already pay for. If you are building your own product, LangChain is the right tool. If you simply want to use agents, Mochi Squad gets you there faster.
+**In short:** LangChain is an open-source toolkit (MIT licence) for Python and JavaScript that developers use to write their own AI agents and applications, with almost any model provider. Mochi Squad is a ready-made, free Mac app where you talk to one AI assistant that starts its own helpers for bigger jobs, without writing code and on the Claude or ChatGPT plan you already pay for. If you are building your own product, LangChain is the right tool. If you simply want to use agents, Mochi Squad gets you there faster.
 
-*Disclosure: we build Mochi Squad. We checked every statement about LangChain on LangChain's official pages on 30 November 2026; the links are listed under "Sources" below.*
+*Disclosure: we build Mochi Squad. We checked every statement about LangChain on LangChain's official pages on 30 November 2026; the links are listed under "Sources" below. Statements about Mochi Squad refer to version 0.4.1.*
 
 ## Two tools for two different questions
 
@@ -46,19 +46,19 @@ So if you are looking for "AI agents without coding" and already live in Slack a
 
 ## What is Mochi Squad?
 
-Mochi Squad is a free, open-source app for the Mac (Apache-2.0, macOS 14 or later). It turns Claude Code and Codex, the official agent programs from Anthropic and OpenAI, into a **squad** of agents with names of their own. You write to them in a chat as you would to colleagues, with no terminal and no API keys. The agents run on your Claude or ChatGPT plan, which starts at around $20 a month. Mochi Squad itself costs nothing, at work too, with no per-seat fees.
+Mochi Squad is a free, open-source app for the Mac (Apache-2.0, macOS 14 or later). It puts Claude Code and Codex, the official agent programs from Anthropic and OpenAI, behind one assistant, **your Mochi**. You write to it in a chat as you would to a colleague, with no terminal and no API keys. It runs on your Claude or ChatGPT plan, which starts at around $20 a month. Mochi Squad itself costs nothing, at work too, with no per-seat fees.
 
-In practice it looks like this: you create agents with a name, a job, a character and a model, say a researcher, a writer and an agent for weekly reports. A **coordinator** keeps the overview and hands out work. In the **squad chat** you address one agent with `@name` or everyone with `@all`, and agents bring each other in as well. **Routines** run at fixed times, every few hours or when a folder changes, even when the app is closed; the Mac needs to be awake. For each agent you decide whether it may only read, edit in its folder or work with full access.
+In practice it looks like this: you tell your Mochi what you need. Small things it does itself. For bigger jobs it starts **helpers** on its own, one for each part and each on a model that fits, checks their reports and tells you the result. While helpers work, each shows as a line under the chat, and you never create, choose or write to them. If you want someone who stays, you can still set up a **permanent agent** with a name, a job, a character and a model of its own. **Routines** run at fixed times, every few hours or when a folder changes, even when the app is closed; the Mac needs to be awake. For your Mochi you decide whether it may only look, work in its folder or have full access. Helpers work in the same folder and get full access only when your Mochi has it.
 
-The agents work directly in folders on your Mac. Mochi Squad runs no server of its own. What the agents read does go through the official programs to Anthropic or OpenAI, as with any use of Claude or ChatGPT.
+Your Mochi and its helpers work directly in a folder on your Mac. Mochi Squad runs no server of its own. What they read does go through the official programs to Anthropic or OpenAI, as with any use of Claude or ChatGPT.
 
-**To be honest:** you use Mochi without the terminal, but Claude Code or Codex has to be installed once. Mochi checks this on first launch and shows you the official instructions. And Mochi Squad is Mac-only for now; Windows and Linux are planned but not available yet.
+**To be honest:** you use Mochi without the terminal, but Claude Code or Codex has to be installed once. Mochi checks this on first launch and shows you the official instructions. And Mochi Squad is Mac-only for now; there is no version for Windows or Linux yet.
 
 ## LangChain vs Mochi Squad at a glance
 
 | | LangChain (with LangGraph) | LangSmith Fleet | Mochi Squad |
 |---|---|---|---|
-| **What it is** | A framework for coding your own agents and apps | A platform for creating agents without code | A ready-made Mac app with several agents in a chat |
+| **What it is** | A framework for coding your own agents and apps | A platform for creating agents without code | A ready-made Mac app with one assistant that starts its own helpers |
 | **Made for** | Developers | Companies working with LangSmith and Slack | Anyone with a Mac, no coding needed |
 | **Coding required** | Yes, Python or JavaScript/TypeScript | No | No |
 | **Models** | Almost any provider, local models too | Managed by LangChain | Claude via Claude Code, OpenAI models via Codex |
@@ -66,7 +66,7 @@ The agents work directly in folders on your Mac. Mochi Squad runs no server of i
 | **Where it runs** | Wherever you run your code | LangSmith account, self-hosting in beta | On your Mac (macOS 14 or later) |
 | **Licence** | MIT | Proprietary | Apache-2.0 |
 
-As of 30 November 2026. LangChain moves fast; the linked pages have the current details.
+LangChain and LangSmith Fleet as of 30 November 2026, Mochi Squad as of version 0.4.1. LangChain moves fast; the linked pages have the current details.
 
 ## When LangChain is the better choice
 
@@ -84,17 +84,17 @@ If that is how you work, a ready-made app will feel limiting, because you need e
 
 Mochi Squad is for you if you want to use agents rather than build them:
 
-- **You don't code.** If you can write an email, you can use Mochi. You create an agent by answering a few short questions and give it tasks in plain language.
-- **You already have a plan.** If you pay for Claude or ChatGPT anyway, your agents run on it. There are no usage-based API costs on top, and Mochi itself never bills you for anything.
-- **You want several agents that work together.** Instead of a single bot you get a squad with a coordinator, where every agent knows its role. Claude Code and Codex agents share the same squad chat.
+- **You don't code.** If you can write an email, you can use Mochi. There are no agents to create first: you tell your Mochi in plain language what you need.
+- **You already have a plan.** If you pay for Claude or ChatGPT anyway, your Mochi and its helpers run on it. There are no usage-based API costs on top, and Mochi itself never bills you for anything.
+- **You want bigger jobs split up without managing a team.** Your Mochi divides a job into parts, starts a helper for each, checks what comes back and reports to you. Helpers can run on Claude models and on ChatGPT models, and parts that don't depend on each other run side by side. Why that tends to work better than a team you manage yourself is the subject of [One AI assistant or a team of agents](/blog/one-ai-assistant-or-many-agents/).
 - **You want to hand off recurring work.** A weekly report every Monday, a summary as soon as new files land in a folder: routines take care of it without you having to remember.
-- **Your work lives on your Mac.** The agents read and write directly in your folders, with permissions you set for each agent.
+- **Your work lives on your Mac.** Your Mochi and its helpers read and write directly in your folder, and full access to the rest of your Mac is something only you can switch on.
 
 For ideas on where to start, see our article [AI agents for small business](/blog/ai-agents-small-business/).
 
 ## Do you have to choose?
 
-Not necessarily. Developers in particular often use both: LangChain for the product they are building and Mochi Squad for their own work around it. A Codex agent checks the tests overnight, a Claude Code agent drafts the release notes and the coordinator sums up in the morning what happened. The code you write with LangChain is simply a folder to Mochi's agents, where they read and, if you allow it, work.
+Not necessarily. Developers in particular can use both: LangChain for the product they are building and Mochi Squad for their own work around it. A permanent agent on a ChatGPT model goes through the day's changes every night with a routine, another on a Claude model drafts the release notes, and in the morning you ask your Mochi what the routines found. The code you write with LangChain is simply a folder to your Mochi and its helpers, where they read and, if you allow it, work.
 
 ## FAQ
 
@@ -104,11 +104,11 @@ For some people, yes. If you want to use AI agents day to day without programmin
 
 ### Is Mochi Squad built on LangChain?
 
-No. Mochi Squad starts the official programs Claude Code and Codex and shows them to you as agents in a chat. It doesn't use LangChain.
+No. Mochi Squad starts the official programs Claude Code and Codex and shows them to you as one assistant in a chat, with helpers it starts itself. It doesn't use LangChain.
 
 ### Can I use AI agents without coding?
 
-Yes. With Mochi Squad you write to your agents as in a messenger. LangSmith Fleet is also aimed at people who don't code, but it works through a LangSmith account and its own plans.
+Yes. With Mochi Squad you write to your Mochi as in a messenger. LangSmith Fleet is also aimed at people who don't code, but it works through a LangSmith account and its own plans.
 
 ### Do I need an API key?
 
@@ -126,11 +126,11 @@ Not yet. Mochi Squad is currently available for macOS 14 or later only. LangChai
 
 The docs compare Mochi Squad with other agent apps, factually and with sources: [Compare](/docs/compare/). For the ways to use Claude Code without a terminal, see [Claude Code without the terminal](/blog/claude-code-without-terminal/).
 
-If you'd like to see what a squad of your own feels like, Mochi Squad is free on mochi-squad.com.
+If you'd like to see what a Mochi of your own feels like, Mochi Squad is free on mochi-squad.com.
 
 ## Sources
 
-All accessed on 30 November 2026.
+All accessed on 30 November 2026; the Mochi Squad docs on 3 December 2026, for version 0.4.1.
 
 - LangChain on GitHub (description, MIT licence, pointer to LangChain.js): https://github.com/langchain-ai/langchain
 - LangChain docs, Python overview (`create_agent`, built on LangGraph, providers): https://docs.langchain.com/oss/python/langchain/overview

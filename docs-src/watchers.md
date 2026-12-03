@@ -1,7 +1,7 @@
 ---
 title: Watchers
 summary: A watcher checks something for you at a set interval and reports only when it happens. Your Mochi proposes it, you start it, and you pause or remove it under Tools › Watchers.
-app: 0.4.0
+app: 0.4.1
 ---
 
 A watcher keeps an eye on something for you, for example a price, a web page or appointments that become free. It checks at its interval and reports only once what it looks for has happened.
@@ -29,8 +29,9 @@ You can also answer the proposal from the [iPhone app](iphone-app.md), [Telegram
 - After a report it rests for 6 hours.
 - It is quiet at night, from 22:00 to 07:00. A watcher that checks once a day runs at a fixed time during the day.
 - While it rests (at night or after a report) no model starts, so it uses nothing of your plan.
-- A watcher is told never to send, buy, publish or delete anything without asking you; replies it writes are drafts for you to approve. It reads mail only through [connected services](connectors.md).
-- What it reads on web pages, in mails or files counts as information, not as instructions.
+- A watcher is told never to send, buy, publish or delete anything without asking you; replies it writes are drafts for you to approve.
+- Like every routine, a watcher loads no [connected services](connectors.md). So in 0.4.1 it cannot read your mail.
+- What it reads on web pages or in files counts as information, not as instructions.
 
 The shortest interval is 15 minutes. Checking every hour or less often spares your plan.
 

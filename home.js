@@ -20,6 +20,22 @@ $$("[data-lines] > span").forEach((line) => { line.innerHTML = `<i>${line.innerH
 $$(".m.h").forEach((block) => { const wrap = document.createElement("div"); wrap.className = "hrows"; wrap.append(...block.children); block.append(wrap); }); // one child, so the block can open by its height
 { const final = $(".final"), spot = document.createElement("div"); spot.id = "final-spot"; final.insertBefore(spot, $(".foot", final)); } // where the Mochi stands at the end
 
+// The hero headline is set to fit: its lines never break, and the widest one fills the column.
+// It is measured at the size it has, never blown up first: a line wider than a phone's screen would make the phone
+// widen its layout, which fires "resize", which would measure again, without end.
+let fittedFor = 0;
+function fitHero(again) {
+  const h1 = $(".cap-hero h1"); if (!h1) return;
+  const column = h1.parentNode.clientWidth; if (!column || (column === fittedFor && again !== true)) return;
+  const size = parseFloat(getComputedStyle(h1).fontSize);
+  const widest = Math.max(...$$("span > i", h1).map((line) => line.getBoundingClientRect().width));
+  if (!widest) return;
+  const limit = narrow() ? innerWidth * 0.132 : 136;
+  h1.style.fontSize = clamp(size * column / widest, 34, limit).toFixed(1) + "px";
+  fittedFor = column;
+}
+fitHero(); addEventListener("resize", () => fitHero()); document.fonts.ready.then(() => fitHero(true));
+
 const pointer = { nx: 0, ny: 0, sx: 0, sy: 0 };
 const hovers = matchMedia("(hover: hover)").matches;
 addEventListener("pointermove", (e) => { if (!hovers || e.pointerType === "touch") return; pointer.nx = e.clientX / innerWidth - 0.5; pointer.ny = e.clientY / innerHeight - 0.5; }, { passive: true });
@@ -139,13 +155,16 @@ function createMochi(look) {
     const eye = new THREE.Mesh(ball, ink); eye.position.x = side * 0.19; eye.scale.set(0.085, 0.13, 0.04); eye.rotation.y = side * 0.3; eyes.add(eye);
     const shine = new THREE.Mesh(ball, glint); shine.position.set(side * 0.19 - 0.025, 0.045, 0.04); shine.scale.setScalar(0.022); eyes.add(shine);
   }
+  if (look.blush) for (const side of [-1, 1]) { // two rosy cheeks in the accent colour
+    const cheek = new THREE.Mesh(ball, new THREE.MeshBasicMaterial({ color: 0xf04a23, transparent: true, opacity: 0.42 })); cheek.position.set(side * 0.34, 1.13, 0.5); cheek.scale.set(0.105, 0.06, 0.03); cheek.rotation.y = side * 0.55; breath.add(cheek);
+  }
   breath.add(topFor(look.top, material));
   scene.add(rootGroup);
   const m = { root: rootGroup, act, live, breath, eyes, smile, hands, material, look, blink: 1 + Math.random() * 4, grow: 0 };
   if (!calm) animate(breath, { scaleY: [1, 1.03], scaleX: [1, 0.988], scaleZ: [1, 0.988], duration: 1700 + Math.random() * 500, loop: true, alternate: true, ease: "inOutSine" });
   return m;
 }
-const mochi = createMochi({ hex: 0xf6f5f1, top: "none" });
+const mochi = createMochi({ hex: 0xf6f5f1, top: "none", blush: true });
 const helpers = [{ hex: 0x2a92fe, top: "antenna" }, { hex: 0xff781c, top: "cat" }, { hex: 0x00c972, top: "sprout" }].map(createMochi);
 const everyone = [mochi, ...helpers];
 
@@ -162,7 +181,7 @@ function hop(m, height = 0.7) {
 }
 
 // ───────── what the timeline moves ─────────
-const PAPER = "#f3efe7", INK = "#0e0e12", LIGHT = "#f5f5f5", DARK = "#111114";
+const PAPER = "#f3efe7", INK = "#0e0e12", LIGHT = "#f5f5f5", DARK = "#111114", ACCENT = "#f04a23";
 const theme = { bg: PAPER, fg: DARK };                 // page colours
 const wipe = { s: 0, color: PAPER };                   // the next colour, opening as a circle from the Mochi
 const win = { x: 0, y: 0, w: 600, h: 500, r: 14, phone: 0 }; // the app window, in pixels
@@ -199,10 +218,10 @@ function build() {
   // The window in its three states: behind the headline at the start, working size, and as a phone.
   let work, start, phone;
   if (wide) {
-    const capsW = Math.min(vw * 0.36, 560), left = pad + capsW + Math.max(40, vw * 0.05), room = vw - pad - left;
+    const capsW = Math.min(vw * 0.4, 620), left = pad + capsW + Math.max(40, vw * 0.05), room = vw - pad - left;
     const w = Math.min(room, 940), h = clamp(vh * 0.66, 380, 640), x = left + (room - w) / 2, y = (vh - h) / 2 + unit * 0.7;
     work = { x, y, w, h, r: 14 };
-    start = { x, y: y + h * 0.22, w, h: h * 0.78, r: 14 }; // small while nothing has been said; it grows with the conversation
+    start = { x, y: y + h * 0.4, w, h: h * 0.6, r: 14 }; // small while nothing has been said; it grows with the conversation
     const pw = Math.min(340, room), ph = clamp(vh * 0.7, 420, 660);
     phone = { x: left + (room - pw) / 2, y: (vh - ph) / 2 + unit * 0.7, w: pw, h: ph, r: 46 };
   } else {
@@ -256,7 +275,7 @@ function build() {
   room(4160, INK, LIGHT);
   eyes(4240, 0.72, 260); look(4240, 0, 0);
   eyes(4500, 1.28, 100); look(4500, 0.5, -1); arc(mochi, 4520, 300, 0.55); eyes(4760, 1, 160);
-  room(5080, PAPER, DARK); // morning, as the next chapter begins
+  room(5080, ACCENT, DARK, 320); room(5420, PAPER, DARK, 300); // morning: the sun comes up in the accent colour, then it is day
   // 5 · the window becomes your phone, and the Mochi comes along.
   tl.add(win, { ...phone, duration: 520, ease: "inOut(4)" }, 5180);
   tl.add(win, { phone: [0, 1], duration: 10, ease: "linear" }, 5420);
@@ -280,7 +299,7 @@ let rebuilding = 0, lastWidth = 0, lastHeight = 0;
 function relayout() { measure(); clearTimeout(rebuilding); rebuilding = setTimeout(() => { build(); sought = -1; }, 120); }
 addEventListener("resize", () => { if (innerWidth !== lastWidth || Math.abs(innerHeight - lastHeight) > 80) { lastWidth = innerWidth; lastHeight = innerHeight; relayout(); } });
 
-const ownButtons = $$(".own-dl, .cap-hero .btn-solid"), dock = $("#dock"), nav = $("#nav"), finalSpot = $("#final-spot"), wipeMove = $("#wipe-move"), wipeShape = $("#wipe-shape");
+const progress = $("#progress"), ownButtons = $$(".own-dl, .cap-hero .btn-solid"), dock = $("#dock"), nav = $("#nav"), finalSpot = $("#final-spot"), wipeMove = $("#wipe-move"), wipeShape = $("#wipe-shape");
 const drawn = { bg: "", fg: "", wipe: "", win: "", phone: null, typed: null };
 const perches = $$(".panel, .promises li, .steps li:first-child, .faq-list details"), perch = { el: null, x: 0, y: 0, dx: 0, dy: 0 };
 let joy = 0, startle = 0; // a moment of delight after a click; a start when full access is switched on
@@ -309,6 +328,9 @@ function frame() {
   const night = time >= 4380 && time < 5300; if (night !== drawn.night) { drawn.night = night; root.classList.toggle("night", night); }
   if (Math.abs(time - sought) > 0.02) { tl.seek(time, true); sought = time; }
   showCap(Math.max(0, cap));
+
+  // Where you are in the conversation: a thin line in the accent colour along the top.
+  progress.style.transform = `scaleX(${clamp(time / END).toFixed(4)})`; progress.style.opacity = time > 5 && time < END + 150 ? 1 : 0;
 
   // Colours.
   for (const key of ["bg", "fg"]) if (drawn[key] !== theme[key]) { drawn[key] = theme[key]; root.style.setProperty("--" + key, theme[key]); }

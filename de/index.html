@@ -34,8 +34,7 @@
 <body>
 
 <div class="loader" id="loader" aria-hidden="true"><i></i></div>
-<svg id="blob" aria-hidden="true"><g id="wipe-move"><circle id="wipe-shape" r="100"/></g><g id="blob-move"><g id="blob-turn"><path id="blob-shape" d=""/></g></g></svg>
-<div id="stars" aria-hidden="true"></div>
+<svg id="wipe" aria-hidden="true"><g id="wipe-move"><circle id="wipe-shape" r="100"/></g></svg>
 <canvas id="stage" aria-hidden="true"></canvas>
 <div id="tags" aria-hidden="true"></div>
 
@@ -45,8 +44,10 @@
 </nav>
 
 <main>
-<section class="ch hero" id="top" data-k="hero">
-  <div class="copy">
+<section class="film" id="top">
+  <div class="pin">
+    <div class="caps" id="caps">
+    <div class="cap cap-hero" data-cap="0">
     <p class="kicker rise">Kostenlose Mac-App für Claude und ChatGPT</p>
     <h1 class="mega" data-lines aria-label="Ein KI-Assistent. Für alles."><span>Ein KI&#8209;Assistent.</span><span class="soft">Für alles.</span></h1>
     <div class="hero-foot">
@@ -60,83 +61,76 @@
       <p class="notmac" hidden>Mochi Squad gibt es bisher nur für den Mac. Windows ist geplant: <a href="https://github.com/fabianheimann5128/mochi-squad">Folge dem Projekt auf GitHub</a>.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="ch left" data-k="jobs">
-  <div class="copy">
+    </div>
+    <div class="cap" data-cap="1">
     <p class="kicker rise">Dein Mochi</p>
     <h2 class="big" data-lines><span>Einer für dich,</span><span>für jede Aufgabe.</span></h2>
     <p class="body rise">Marketing, Vertrieb, Büro oder Entwicklung: Du schreibst mit einem Mochi. Er arbeitet in deinen echten Ordnern, führt sein eigenes Gedächtnis über dich und deine Projekte und lernt mit einem Klick neue Skills.</p>
-  </div>
-</section>
-
-<section class="ch right" data-k="helpers">
-  <div class="copy">
+    </div>
+    <div class="cap" data-cap="2">
     <p class="kicker rise">Helfer</p>
     <h2 class="big" data-lines><span>Er holt sich</span><span>selbst Hilfe.</span></h2>
     <p class="body rise">Für Größeres startet dein Mochi Helfer, jeden mit dem passenden Modell, prüft ihre Arbeit und sagt dir das Ergebnis. Du kannst ihnen zusehen. Verwalten musst du sie nie.</p>
-  </div>
-</section>
-
-<section class="ch left" data-k="night">
-  <div class="copy">
+    </div>
+    <div class="cap" data-cap="3">
     <p class="kicker rise">Nach Zeitplan</p>
     <h2 class="big" data-lines><span>Er arbeitet,</span><span>während du schläfst.</span></h2>
     <p class="body rise">Gib ihm feste Zeiten, und er legt los, auch wenn die App zu ist, solange dein Mac eingeschaltet und wach ist: montags der Blick auf die Konkurrenz, freitags der Wochenbericht.</p>
     <a class="doc-link rise" href="../docs/de/keep-awake/">Den Mac wach halten<i aria-hidden="true">→</i></a>
-  </div>
-</section>
-
-<section class="ch left phone-ch" id="phone-ch" data-k="phone">
-  <div class="copy">
+    </div>
+    <div class="cap" data-cap="4">
     <p class="kicker rise">Vom Handy</p>
     <h2 class="big" data-lines><span>Dein Mochi</span><span>in der</span><span>Hosentasche.</span></h2>
     <p class="body rise">Schreib deinem Mochi über Telegram oder WhatsApp oder in der eigenen iPhone-App, die du vorerst selbst in Xcode baust. Er erledigt die Arbeit auf deinem Mac und meldet sich, wenn etwas fertig ist.</p>
-  </div>
-  <div class="phone" id="phone" aria-hidden="true">
-    <div class="phone-screen">
-      <div class="island"></div>
-      <div class="status"><b>9:41</b><span class="sys">
-        <svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
-        <svg viewBox="0 0 16 12"><path d="M8 11.6 5.6 9.2a3.4 3.4 0 0 1 4.8 0zM3.5 7.1a6.4 6.4 0 0 1 9 0l1.4-1.4a8.4 8.4 0 0 0-11.8 0zM.7 4.3a10.4 10.4 0 0 1 14.6 0L16 3.6A11.6 11.6 0 0 0 0 3.6z"/></svg>
-        <i class="batt"><u></u></i></span></div>
-      <div class="phone-top"><span class="back">‹</span><i data-m="FFFFFF,none,oval,none"></i><div><b>Mochi</b><span id="phone-sub">dein Mochi · online</span></div></div>
-      <div class="phone-chat">
-        <div class="msg day on"><span>Heute</span></div>
-        <div class="msg me" data-at=".26"><p>wie weit ist das Angebot für Müller?<small>9:41 ✓✓</small></p></div>
-        <div class="msg" data-at=".34"><p>Die Zahlen sind fertig. Ein Helfer hat noch einen Tippfehler gefunden.<small>9:41</small></p></div>
-        <div class="msg" data-at=".42"><p>Soll ich es dir als PDF schicken?<small>9:41</small></p></div>
-        <div class="msg me" data-at=".5"><p>ja bitte<small>9:42 ✓✓</small></p></div>
-        <div class="msg" data-at=".58"><p>Mach ich. Zwei Minuten.<small>9:42</small></p></div>
-        <div class="msg typing" id="typing"><p><i></i><i></i><i></i></p></div>
+    </div>
+    </div>
+    <div class="win" id="win" aria-hidden="true">
+      <div class="win-bar"><span class="lights"><i></i><i></i><i></i></span><b>Mochi Squad</b></div>
+      <div class="win-body">
+        <div class="rail"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 1 0 17 8.5 8.5 0 0 1 0-17zM12 7.5V12l3 2"/></svg></i><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></i></div>
+        <div class="chat">
+          <div class="pstatus"><b>9:41</b><i></i><span><u></u><u></u><u></u></span></div>
+          <div class="chat-head"><i data-m="FFFFFF,none,oval,none"></i><b>Mochi</b><span>online</span><em>Beispielgespräch</em></div>
+          <div class="chat-log" id="log">
+        <div class="m a on"><p>Guten Morgen. Was brauchst du?</p></div>
+        <div class="m u" data-at="1550" data-type="800,1500"><p>Müller braucht das Angebot bis Freitag. Prüf vorher unsere Preise gegen die Konkurrenz.</p></div>
+        <div class="m a" data-at="1760"><p>Mach ich. Dafür hole ich mir drei Helfer.</p></div>
+        <div class="m h" data-at="1980"><div class="hrow" data-from="2000" data-to="2650"><i style="--c:#2a92fe"></i><b>Recherche</b><span>vergleicht fünf Agenturen</span><em>Claude</em><u><s></s></u></div><div class="hrow" data-from="2130" data-to="2780"><i style="--c:#ff781c"></i><b>Zahlen</b><span>aktualisiert die Preisliste</span><em>GPT</em><u><s></s></u></div><div class="hrow" data-from="2260" data-to="2910"><i style="--c:#00c972"></i><b>Lektorat</b><span>liest das Angebot</span><em>Claude</em><u><s></s></u></div></div>
+        <div class="m a" data-at="3380"><p>Fertig. Das Angebot liegt in deinem Müller-Ordner. Ein Helfer hat einen Tippfehler gefunden.</p><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg>angebot-mueller.pdf</span></div>
+        <div class="m u" data-at="3940" data-type="3640,3900"><p>Mach den Wettbewerbs-Check jeden Montag um 7.</p></div>
+        <div class="m a" data-at="4070"><p>Eingerichtet. Jeden Montag um 07:00, auch bei geschlossener App, solange dein Mac an und wach ist.</p><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 1 0 17 8.5 8.5 0 0 1 0-17zM12 7.5V12l3 2"/></svg>Mo 07:00 · Wettbewerbs-Check</span></div>
+        <div class="m day" data-at="4500"><span>Montag 07:00</span></div>
+        <div class="m a" data-at="4650"><p>Der Montags-Check ist fertig. Zwei Agenturen haben ihre Preise erhöht.</p></div>
+        <div class="m u" data-at="6150" data-type="5800,6100"><p>Nimm das ins Müller-Angebot auf.</p></div>
+        <div class="m a" data-at="6320"><p>Mach ich. Zwei Minuten.</p></div>
+          </div>
+          <div class="suggest"><span>Was kannst du für mich tun?</span><span>Fass diese Woche in drei Punkten zusammen.</span></div>
+          <div class="chat-in"><span id="typed"></span><i class="caret"></i><em>Nachricht an Mochi</em><b class="send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></b></div>
+        </div>
       </div>
-      <div class="phone-input"><span>Nachricht</span><i></i></div>
-      <div class="banner" id="banner"><i data-m="FFFFFF,none,oval,none"></i><div><b>Mochi</b><span>Das Angebot liegt in deinem Ordner. Ein Helfer hat gegengelesen.</span></div><time>jetzt</time></div>
     </div>
   </div>
 </section>
 
-<section class="ch right" data-k="safe">
+<section class="block safe" data-k="safe">
   <div class="copy">
     <p class="kicker rise">Für Chefs und IT</p>
     <h2 class="big" data-lines><span>Sicher,</span><span>auch in der Firma.</span></h2>
-    <ul class="gains rise"><li><b>Erst die Sandbox.</b> Dein Mochi und seine Helfer ändern Dateien nur in deinem Projektordner, solange du nichts anderes entscheidest.</li><li><b>Kein Server von uns.</b> Deine Dateien liegen auf deinem Mac. Woran dein Mochi arbeitet, geht an Anthropic oder OpenAI, über Telegram oder WhatsApp nur, wenn du sie verbindest.</li><li><b>Keine Lizenzgebühr.</b> Kostenlos für alle Mitarbeitenden.</li><li><b>Du bestimmst die Rechte.</b> Vollzugriff nur, wenn du ihn einschaltest, und Helfer bekommen nie mehr als dein Mochi.</li></ul>
+    <div class="panel" id="panel"><div class="panel-bar"><span class="lights"><i></i><i></i><i></i></span><b>Mochi Squad</b></div><ul class="gains"><li class="rise"><div><b>Erst die Sandbox.</b><p>Dein Mochi und seine Helfer ändern Dateien nur in deinem Projektordner, solange du nichts anderes entscheidest.</p></div><span class="state">nur im Projektordner</span></li><li class="rise"><div><b>Kein Server von uns.</b><p>Deine Dateien liegen auf deinem Mac. Woran dein Mochi arbeitet, geht an Anthropic oder OpenAI, über Telegram oder WhatsApp nur, wenn du sie verbindest.</p></div><span class="state">auf deinem Mac</span></li><li class="rise"><div><b>Keine Lizenzgebühr.</b><p>Kostenlos für alle Mitarbeitenden.</p></div><span class="state">kostenlos</span></li><li class="rise"><div><b>Du bestimmst die Rechte.</b><p>Vollzugriff nur, wenn du ihn einschaltest, und Helfer bekommen nie mehr als dein Mochi.</p></div><button class="toggle" type="button" aria-pressed="false" data-off="aus" data-on="an"><i></i><span>aus</span></button></li></ul></div>
     <a class="doc-link rise" href="../docs/de/security/">Sicherheit<i aria-hidden="true">→</i></a>
     <a class="doc-link rise" href="../docs/de/work-and-license/">Mochi in der Firma<i aria-hidden="true">→</i></a>
     <a class="doc-link rise" href="../docs/de/data/">Wo deine Daten liegen<i aria-hidden="true">→</i></a>
   </div>
 </section>
 
-<section class="ch left values" id="values" data-k="values">
+<section class="block values" id="values" data-k="values">
   <div class="copy">
-    <p class="kicker">Fünf Versprechen <span class="count"><b id="promise-now">1</b> / 5</span></p>
-    <div class="promises" id="promises"><div class="promise"><h2 class="big" data-lines><span>Kostenlos.</span><span class="soft">Für immer.</span></h2><p class="body">Für Privatleute und Firmen, ohne Gebühren pro Kopf. Dein Mochi läuft über dein eigenes Abo bei Claude oder ChatGPT.</p></div><div class="promise"><h2 class="big" data-lines><span>Offen.</span></h2><p class="body">Open Source unter Apache-2.0. Jede Zeile Code ist öffentlich, und an der Lizenz ändert sich nichts.</p></div><div class="promise"><h2 class="big" data-lines><span>Einfach.</span></h2><p class="body">Kein Terminal, kein Vorwissen. Wenn du eine Mail schreiben kannst, kannst du Mochi Squad bedienen.</p></div><div class="promise"><h2 class="big" data-lines><span>Deins bleibt deins.</span></h2><p class="body">Dein Abo, deine Dateien, dein Mac. Wir haben keinen eigenen Server und sehen nichts davon.</p></div><div class="promise"><h2 class="big" data-lines><span>Mit der Community.</span></h2><p class="body">Was als Nächstes gebaut wird, entscheiden die Menschen, die Mochi nutzen.</p></div></div>
-    <div class="ticks" id="ticks"><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="kicker rise">Fünf Versprechen</p>
+    <ol class="promises rise"><li><h3>Kostenlos. Für immer.</h3><p>Für Privatleute und Firmen, ohne Gebühren pro Kopf. Dein Mochi läuft über dein eigenes Abo bei Claude oder ChatGPT.</p></li><li><h3>Offen.</h3><p>Open Source unter Apache-2.0. Jede Zeile Code ist öffentlich, und an der Lizenz ändert sich nichts.</p></li><li><h3>Einfach.</h3><p>Kein Terminal, kein Vorwissen. Wenn du eine Mail schreiben kannst, kannst du Mochi Squad bedienen.</p></li><li><h3>Deins bleibt deins.</h3><p>Dein Abo, deine Dateien, dein Mac. Wir haben keinen eigenen Server und sehen nichts davon.</p></li><li><h3>Mit der Community.</h3><p>Was als Nächstes gebaut wird, entscheiden die Menschen, die Mochi nutzen.</p></li></ol>
   </div>
 </section>
 
-<section class="ch left how" id="how" data-k="how">
+<section class="block how" id="how" data-k="how">
   <div class="copy">
     <p class="kicker rise">So funktioniert's</p>
     <h2 class="big" data-lines><span>Vom Download</span><span>zur ersten Aufgabe.</span></h2>
@@ -150,7 +144,7 @@
   </div>
 </section>
 
-<section class="ch left faq" id="faq" data-k="faq">
+<section class="block faq" id="faq" data-k="faq">
   <div class="copy">
     <p class="kicker rise">Fragen</p>
     <h2 class="big" data-lines><span>Noch</span><span>Fragen?</span></h2>
@@ -160,7 +154,7 @@
   </div>
 </section>
 
-<section class="ch final" data-k="final">
+<section class="final" data-k="final">
   <h2 class="mega" data-lines><span>Lern deinen</span><span>Mochi kennen.</span></h2>
   <div class="cta rise">
     <a class="btn btn-solid own-dl" href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" data-magnetic><svg class="dl-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v10m0 0-4-4m4 4 4-4M3.5 15.5h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download für Mac</a>
@@ -174,7 +168,6 @@
 </section>
 </main>
 
-<!-- always one tap away: a dock that rises once the hero is gone and steps aside where the page has its own buttons -->
 <div class="dock" id="dock">
   <img src="../logo.svg?v=c803e074a7" alt="">
   <div class="dock-txt"><b>Mochi Squad</b><span>Kostenlos · Open Source · macOS 14+</span></div>

@@ -1,7 +1,7 @@
 ---
 title: Signing in
 summary: Connect Claude Code or Codex to your own Claude or ChatGPT plan. Mochi Squad never sees your password or tokens.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## How it works
@@ -21,7 +21,7 @@ If a program is missing, its row says *not installed yet · one click*: **Instal
 
 ## Installed versions {#installed-versions}
 
-In [Settings](settings.md#agent-programs) under **Agent programs**, each row also shows the installed version of the program, for example *signed in · 2.1.332*. If it is too old for one of your agents' models, **Update now** appears right there. See [Claude Code or Codex is out of date](troubleshooting.md#client-out-of-date).
+In [Settings](settings.md#agent-programs) under **Agent programs**, each row also shows the installed version of the program, for example *signed in · 2.1.332*. If it is too old for one of the models in use, **Update now** appears right there. See [Claude Code or Codex is out of date](troubleshooting.md#client-out-of-date).
 
 ## Signing in later
 
@@ -33,6 +33,6 @@ You can skip a program during setup and sign in later. If an agent starts with a
 - **Codex:** ChatGPT Plus or Pro, or a Business, Enterprise or Edu seat. Free and Go include Codex with tight limits.
 - Which plan includes what, with sources: [What it costs](pricing.md#your-plan-what-you-may-already-pay).
 
-One is enough. Every agent, the coordinator included, can run on either. With Codex you can also use [several ChatGPT plans](chatgpt-plans.md).
+One is enough. Your Mochi and its helpers can run on either. With Codex you can also use [several ChatGPT plans](chatgpt-plans.md).
 
 Is this allowed? See [Your subscription](subscriptions.md).

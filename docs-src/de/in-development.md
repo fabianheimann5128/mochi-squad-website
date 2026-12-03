@@ -1,10 +1,26 @@
 ---
 title: Neu in Mochi Squad
-summary: Die neuen Funktionen von Mochi Squad 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
-app: 0.3.4
+summary: Was in Mochi Squad 0.4.0 neu ist, und die neuen Funktionen von 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
+app: 0.4.0
 ---
 
-Version 0.3.4 ist der aktuelle signierte [Download](install.md) und der Quellcode auf `main`. Ihre neuen Funktionen stehen zuerst.
+Version 0.4.0 ist der aktuelle signierte [Download](install.md). Was sie bringt, steht zuerst.
+
+## Neu in 0.4.0 {#new-in-040}
+
+Im signierten Download seit dem 3. Dezember 2026.
+
+- **Ein Mochi**: Du besprichst alles mit einem Assistenten. Kleines erledigt er selbst, für Größeres startet er Helfer: [Dein Mochi](meet-the-coordinator.md), [Helfer](helpers.md).
+- **Ein Chat**: Die Chatliste ist weg, die Symbolleiste ist die ganze Navigation: [Die Symbolleiste](first-launch.md#the-icon-bar). Helfer, frühere Chats und deine Ordner liegen unter **Werkzeuge › Helfer und Chats**: [Helfer und Chats](helpers.md#helpers-and-chats).
+- **Skills statt Squads**: Im Marketplace bringst du deinem Mochi mit einem Klick einen Skill bei: [Marketplace](marketplace.md).
+- **Kennenlernen**: Nach der Tour fragt dein Mochi, woran du arbeitest, und merkt sich im Mochi Memory, was du bestätigt hast: [Die Tour](first-launch.md#the-tour).
+- **Helfer im Blick**: Zeilen unter dem Chat, solange sie arbeiten, und eingeklappte Berichte: [Chat](chat.md#helpers).
+- **Weniger Fragen**: Helfer haben die Rechte deines Mochi, und die Frage eines Helfers erscheint im Chat deines Mochi: [Zugriffsstufen](access-levels.md).
+- **Ein Chat, der nie voll wird**: Der Chat deines Mochi fasst sich selbst zusammen: [Aufräumen](tidy-up.md#mochi).
+- **Deine Agenten bleiben** als [feste Agenten](agents.md).
+- **Kein Schalter für die Programmausgabe**: Der Chat reicht: [Chat](chat.md#the-console).
+
+Die vollständige Liste steht im [Changelog](changelog.md#040).
 
 ## Neu in 0.3.4 {#new-in-034}
 

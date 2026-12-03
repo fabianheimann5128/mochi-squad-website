@@ -1,7 +1,7 @@
 ---
 title: Was es kostet
-summary: Mochi Squad kostet nichts, und zwar für alle. Bezahlen musst du nur das Claude- oder ChatGPT-Abo, mit dem deine Agenten arbeiten, und das hast du vielleicht schon.
-app: 0.3.4
+summary: Mochi Squad kostet nichts, und zwar für alle. Bezahlen musst du nur das Claude- oder ChatGPT-Abo, mit dem dein Mochi und seine Helfer arbeiten, und das hast du vielleicht schon.
+app: 0.4.0
 ---
 
 ## Mochi Squad: 0 € {#mochi-squad-0}
@@ -10,7 +10,7 @@ Die App ist kostenlos, egal ob du sie privat oder für die Arbeit nutzt und ob a
 
 ## Dein Abo: was du vielleicht schon bezahlst {#your-plan-what-you-may-already-pay}
 
-Deine Agenten sind Claude Code oder Codex und laufen mit deinem eigenen Abo. Du brauchst nur eins von beiden. Stand 29. November 2026 sind sie in diesen Abos enthalten:
+Dein Mochi und seine Helfer sind Claude Code oder Codex und laufen mit deinem eigenen Abo. Du brauchst nur eins von beiden. Stand 29. November 2026 sind sie in diesen Abos enthalten:
 
 | Anbieter | Abos, in denen es steckt | Gut zu wissen |
 |---|---|---|

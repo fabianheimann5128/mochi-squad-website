@@ -2,19 +2,21 @@
 install
 first-launch
 sign-in
-first-project
-first-agent
 meet-the-coordinator
+first-agent
+first-project
 updates
 
 # Guides
-agents
-access-levels
 chat
-team-chat
-coordinator
-routines
+helpers
+marketplace
 skills
+coordinator
+access-levels
+agents
+team-chat
+routines
 memory
 whiteboard
 show-me

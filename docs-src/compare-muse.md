@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and Muse
 summary: A factual comparison with Muse, Meta's personal AI agent. As of 29 November 2026.
-app: 0.3.4
+app: 0.4.0
 ---
 
 Muse is Meta's personal AI agent for everyday tasks, such as emails and purchases. It works on its own virtual computer in the cloud, so it keeps going after you close the app. Statements about Muse come from [Meta's announcement](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) and its launches in [Australia](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/) and the [UK](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/), as of **29 November 2026**.
@@ -10,8 +10,8 @@ Muse is Meta's personal AI agent for everyday tasks, such as emails and purchase
 
 | | Mochi Squad | Muse |
 |---|---|---|
-| Made for | A squad of agents for your projects: code, research, texts, routines | One personal assistant for everyday tasks |
-| Where agents work | On your Mac, in your folders | In a dedicated virtual machine in the cloud ("Muse Secure VM") |
+| Made for | One assistant for your projects that starts helpers for bigger work: code, research, texts, routines | One personal assistant for everyday tasks |
+| Where the work is done | On your Mac, in your folders | In a dedicated virtual machine in the cloud ("Muse Secure VM") |
 | Models | Claude Code or Codex, chosen per agent | Meta's own model, Muse Spark |
 | Cost | Free; you bring your Claude or ChatGPT plan | Free tier; paid plans for more |
 | Asking before acting | Sandbox by default; full access only if you switch it on | Asks before sensitive actions such as sending an email or buying something; a separate check approves what goes to the internet |
@@ -27,7 +27,7 @@ Muse is Meta's personal AI agent for everyday tasks, such as emails and purchase
 
 ## Where Mochi Squad is different
 
-- **A squad, not one assistant.** Several named agents with their own jobs, a coordinator and a squad chat. See [Meet the coordinator](meet-the-coordinator.md).
+- **One assistant with helpers.** Your Mochi starts helpers for bigger work, each on a model that fits, checks their work and tells you the result. See [Meet your Mochi](meet-the-coordinator.md).
 - **Your files stay on your Mac,** and no part of the work runs on Meta's servers.
 - **You choose the models** and use the plan you already have.
 - **Open source,** so you can read what the app does.

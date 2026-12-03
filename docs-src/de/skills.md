@@ -1,16 +1,20 @@
 ---
 title: Skills
-summary: Bring deinen Agenten bei, wie du eine bestimmte Art von Arbeit erledigt haben willst. Skills, die du schon hast, werden automatisch verknüpft.
-app: 0.3.4
+summary: Bring deinem Mochi bei, wie du eine bestimmte Art von Arbeit erledigt haben willst. Skills kommen aus dem Marketplace, aus Claude Code oder Codex oder von dir.
+app: 0.4.0
 ---
 
 ## Was ein Skill ist {#what-a-skill-is}
 
-Ein Skill ist ein Ordner mit einer Datei `SKILL.md`: Darin stehen Anweisungen, manchmal auch Skripte, für eine bestimmte Art von Arbeit. Deine Agenten nutzen einen Skill von selbst, wenn eine Aufgabe dazu passt. Ein Skill funktioniert für Claude- und Codex-Agenten gleichermaßen.
+Ein Skill ist ein Ordner mit einer Datei `SKILL.md`: Darin stehen Anweisungen, manchmal auch Skripte, für eine bestimmte Art von Arbeit. Dein Mochi und seine Helfer nutzen einen Skill von selbst, wenn eine Aufgabe dazu passt. Ein Skill funktioniert mit Claude und ChatGPT gleichermaßen.
 
-Die Liste öffnest du in der Symbolleiste mit **Werkzeuge › Skills**.
+Die Liste öffnest du in der Symbolleiste mit **Werkzeuge › Gelernte Skills**.
 
-Ein Skill, den ein Agent geschrieben hat, nachdem du ihm eine Aufgabe vorgemacht hast, liegt auch hier, nur für diesen Agenten. Mehr dazu unter [Einmal vormachen](show-me.md).
+Ein Skill, der entstanden ist, nachdem du eine Aufgabe einmal vorgemacht hast, liegt auch hier. Mehr dazu unter [Einmal vormachen](show-me.md).
+
+## Skills aus dem Marketplace {#marketplace}
+
+Am schnellsten kommst du über den [Marketplace](marketplace.md) zu einem neuen Skill: **Skills** in der Symbolleiste, dann **Mochi beibringen**. Der Skill erscheint in dieser Liste, für deinen Mochi und alle seine Helfer. Lernst du ihn noch einmal, bekommst du die neueste Version. Einen eigenen Skill mit demselben Namen überschreibt er nie.
 
 ## Skills aus Claude Code und Codex {#skills-from-claude-code-and-codex}
 
@@ -29,9 +33,9 @@ Zieh einen Skill-Ordner oder eine `.zip` auf das Skills-Fenster oder klick auf *
 - Ein Skill darf bis zu 50 MB groß sein und bis zu 2.000 Dateien enthalten.
 - Fügst du einen Skill mit demselben Namen hinzu, ersetzt er den alten, und es bleibt erhalten, wer ihn nutzen darf. So aktualisierst du einen Skill.
 
-## Festlegen, welche Agenten ihn bekommen {#choose-which-agents-get-it}
+## Festlegen, wer ihn bekommt {#choose-which-agents-get-it}
 
-Jeder Skill hat ein Menü, das **Alle Agenten**, den Namen eines Agenten oder die Zahl der Agenten anzeigt, die ihn haben. Neue Skills bekommen alle Agenten. Hak die Agenten an, die ihn haben sollen; nimmst du überall den Haken weg, steht dort **Kein Agent**.
+Neue Skills sind für alle: deinen Mochi, seine Helfer und deine festen Agenten. Jeder Skill hat ein Menü, das **Alle Agenten**, einen Namen oder die Zahl derer anzeigt, die ihn haben. Hak an, wer ihn haben soll; nimmst du überall den Haken weg, steht dort **Kein Agent**.
 
 ## Einen Skill ausblenden oder entfernen {#hide-or-remove-a-skill}
 
@@ -46,9 +50,9 @@ Tipp etwas in **Skills suchen** ein. Kommen deine Skills aus mehreren Quellen, k
 
 ## Gut zu wissen {#good-to-know}
 
-- Im Briefing eines Agenten stehen bis zu 150 Skills.
-- Die Skills, die du hinzugefügt hast, können Agenten nicht ändern, denn sie lesen eine Kopie. Ein Agent mit Vollzugriff könnte diese Kopie ändern, bis die App sie neu aufbaut.
+- In einem Briefing stehen bis zu 150 Skills. Dort stehen nur Name und eine kurze Beschreibung; die Datei des Skills wird gelesen, wenn eine Aufgabe dazu passt.
+- Die Skills, die du hinzugefügt hast, können dein Mochi und seine Helfer nicht ändern, denn sie lesen eine Kopie. Mit Vollzugriff könnten sie diese Kopie ändern, bis die App sie neu aufbaut.
 - Links in einem Skill, die aus seinem Ordner hinauszeigen, werden weggelassen.
 
 > [!WARNING]
-> Was auch immer in einem Skill steht: Ein Agent, der ihn hat, wird versuchen, es im Rahmen seiner Rechte zu tun. Nutze nur Skills aus Quellen, denen du vertraust.
+> Was auch immer in einem Skill steht: Dein Mochi und seine Helfer werden versuchen, es im Rahmen ihrer Rechte zu tun. Nutze nur Skills aus Quellen, denen du vertraust.

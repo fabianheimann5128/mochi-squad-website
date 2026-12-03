@@ -1,7 +1,7 @@
 ---
 title: Keeping the Mac awake
 summary: Your Mac stays awake while agents work. For a Mac that runs your squad around the clock, keep it awake all the time.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## While agents work

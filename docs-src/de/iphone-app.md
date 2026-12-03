@@ -1,7 +1,7 @@
 ---
 title: iPhone-App
-summary: Schreib oder sprich vom iPhone aus mit deinem Koordinator, beantworte die Fragen deiner Agenten und sieh deinen Squad auf einen Blick. Die App gibt es nicht im App Store; du baust sie selbst mit Xcode.
-app: 0.3.4
+summary: Schreib oder sprich vom iPhone aus mit deinem Mochi, beantworte Fragen, die dein OK brauchen, und sieh deinen Mochi und seine Helfer auf einen Blick. Die App gibt es nicht im App Store; du baust sie selbst mit Xcode.
+app: 0.4.0
 ---
 
 > [!NOTE]
@@ -9,9 +9,13 @@ app: 0.3.4
 
 ## Was sie kann {#what-it-does}
 
-Du koppelst die iPhone-App über einen QR-Code mit deinem Mac. Danach kannst du deinem Koordinator schreiben oder mit ihm sprechen, die Fragen deiner Agenten beantworten, eine Aufgabe als Routine speichern, zu Mochis [Vorschlägen](coordinator.md#mochi-looks-after-your-squads) Ja sagen und deinen Squad in einem Widget und einer Live-Aktivität sehen.
+Du koppelst die iPhone-App über einen QR-Code mit deinem Mac. Danach kannst du deinem Mochi schreiben oder mit ihm sprechen, Fragen beantworten, die dein OK brauchen, eine Aufgabe als Routine speichern, zu Mochis [Vorschlägen](coordinator.md#mochi-looks-after-your-squads) Ja sagen und in einem Widget und einer Live-Aktivität sehen, wer gerade arbeitet.
 
-**Zum Sprechen gedrückt halten**, wie bei einer Sprachnachricht: Loslassen schickt sie ab, nach links wischen bricht ab, nach oben wischen lässt dich freihändig weitersprechen. Die Spracheingabe wird auf dem iPhone selbst erkannt, kennt die Namen der Agenten deines Squads, und ihre Sprache richtet sich nach deinem iPhone.
+- **Im Chat:** Solange Helfer arbeiten, stehen sie unter der Antwort deines Mochi, jeder mit Name, Rolle und seinem letzten Schritt.
+- **Die Liste** (die Gesichter oben im Chat) zeigt deinen Mochi, die [Helfer](helpers.md), die er gestartet hat, und, wenn du welche hast, deine eigenen Agenten, darunter die Routinen. Tipp einen an, um deinem Mochi etwas für ihn mitzugeben.
+- **Das Ergebnis kommt aufs Handy**, auch wenn ein Helfer die Arbeit gemacht hat.
+
+**Zum Sprechen gedrückt halten**, wie bei einer Sprachnachricht: Loslassen schickt sie ab, nach links wischen bricht ab, nach oben wischen lässt dich freihändig weitersprechen. Die Spracheingabe wird auf dem iPhone selbst erkannt, kennt die Namen deiner Helfer und Agenten, und ihre Sprache richtet sich nach deinem iPhone.
 
 ## Selbst bauen {#build-it}
 
@@ -58,7 +62,7 @@ Code und Link enthalten beide deinen Kopplungsschlüssel. Behalte sie für dich.
 Unter deinen Nachrichten zeigt das iPhone, was wirklich passiert ist:
 
 - **Zugestellt** heißt: Der Mac hat die Nachricht auf seiner Festplatte gespeichert. Erst dann bestätigt er sie, und er hebt sie auf, bis sie erledigt ist. Kommt keine Bestätigung, schickt das Handy die Nachricht bis zu 30 Minuten lang von selbst erneut; danach zeigt es sie als nicht zugestellt an, und du kannst sie noch einmal senden.
-- **Gelesen** heißt: Der Verlauf des Programms deines Koordinators enthält genau diese Nachricht (bei einem Stichwort wie `#report`: Die Routine ist gestartet). Ohne diesen Beleg bleibt die Nachricht *Zugestellt*.
+- **Gelesen** heißt: Der Verlauf des Programms deines Mochi enthält genau diese Nachricht (bei einem Stichwort wie `#report`: Die Routine ist gestartet). Ohne diesen Beleg bleibt die Nachricht *Zugestellt*.
 - **Nicht weitergegeben · nochmal** heißt: Der Mac hat die Nachricht, konnte sie aber nicht übergeben, zum Beispiel weil keine Sitzung sie angenommen hat, die Routine nicht gestartet ist oder sie nach einem Neustart des Mac zu alt war. *Nochmal* schickt sie als neue Nachricht. Eine Nachricht, die einmal an ein Programm übergeben wurde, wird nie von selbst ein zweites Mal übergeben, auch nicht nach einem Neustart.
 
 ## Fragen und Aufgaben auf dem Handy {#questions-and-tasks-on-the-phone}
@@ -68,4 +72,4 @@ Unter deinen Nachrichten zeigt das iPhone, was wirklich passiert ist:
 - **Nicht auf dem Sperrbildschirm.** Eine Frage zu einem Ordner zeigt in der Mitteilung den vollständigen Pfad, und du entscheidest sie in der App. Eine Frage, deren Anfang auf dem Bildschirm des Mac nicht zu sehen ist, beantwortest du nur am Mac.
 - **Abowechsel** werden nur am Mac gefragt. Mehr dazu unter [Wenn ein Abo aufgebraucht ist](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 
-Wer dein entsperrtes Handy hat, kann deinem Koordinator Aufgaben geben, also wähl seine [Zugriffsstufe](access-levels.md) mit Bedacht.
+Wer dein entsperrtes Handy hat, kann deinem Mochi Aufgaben geben, also wähl seine [Zugriffsstufe](access-levels.md) mit Bedacht.

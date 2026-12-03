@@ -1,7 +1,7 @@
 ---
 title: iPhone app
-summary: Write or talk to your coordinator from your iPhone, answer your agents' questions and see your squad at a glance. The app is not in the App Store; you build it yourself with Xcode.
-app: 0.3.4
+summary: Write or talk to your Mochi from your iPhone, answer questions that need your OK and see your Mochi and its helpers at a glance. The app is not in the App Store; you build it yourself with Xcode.
+app: 0.4.0
 ---
 
 > [!NOTE]
@@ -9,9 +9,13 @@ app: 0.3.4
 
 ## What it does
 
-Pair the iPhone app with your Mac through a QR code. Then write or talk to your coordinator, answer your agents' questions, save a task as a routine, say yes to Mochi's [suggestions](coordinator.md#mochi-looks-after-your-squads) and see your squad in a widget and a Live Activity.
+Pair the iPhone app with your Mac through a QR code. Then write or talk to your Mochi, answer questions that need your OK, save a task as a routine, say yes to Mochi's [suggestions](coordinator.md#mochi-looks-after-your-squads) and see who is working in a widget and a Live Activity.
 
-**Hold to talk** like a voice message: let go to send, slide left to cancel, slide up to keep talking hands-free. Dictation is recognised on the iPhone itself and knows the names of your squad's agents; its language follows your iPhone.
+- **In the chat:** while helpers work, they show under your Mochi's answer, each with its name, its role and its latest step.
+- **The list** (the faces at the top of the chat) shows your Mochi, the [helpers](helpers.md) it started and, if you have some, your own agents, with the routines below. Tap one to tell your Mochi something for it.
+- **The result comes to your phone**, also when a helper did the work.
+
+**Hold to talk** like a voice message: let go to send, slide left to cancel, slide up to keep talking hands-free. Dictation is recognised on the iPhone itself and knows the names of your helpers and agents; its language follows your iPhone.
 
 ## Build it
 
@@ -58,7 +62,7 @@ The code and the link both contain your pairing key. Keep them private. Settings
 Under your messages the iPhone shows what really happened:
 
 - **Delivered** means the Mac has saved the message on its disk. It confirms only after that and keeps the message until it is handled. Without that confirmation the phone sends the message again by itself for up to 30 minutes; after that it shows it as not delivered, and you can send it again.
-- **Read** means the history of your coordinator's program holds exactly this message (for a keyword such as `#report`: the routine has started). Without that proof the message stays *Delivered*.
+- **Read** means the history of your Mochi's program holds exactly this message (for a keyword such as `#report`: the routine has started). Without that proof the message stays *Delivered*.
 - **Not passed on · again** means the Mac has the message but could not hand it on, for example because no session took it, the routine did not start, or it was too old after a restart of the Mac. *Again* sends it as a new message. A message once handed to a program is never handed on a second time by itself, also not after a restart.
 
 ## Questions and tasks on the phone
@@ -68,4 +72,4 @@ Under your messages the iPhone shows what really happened:
 - **Not on the lock screen.** A question about a folder shows the full path in the notification, and you decide it in the app. A question whose start is not visible on the Mac's screen is answered on the Mac only.
 - **Plan switches** are asked on the Mac only. See [When a plan is used up](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 
-Whoever has your unlocked phone can give your coordinator tasks, so choose its [access level](access-levels.md) with that in mind.
+Whoever has your unlocked phone can give your Mochi tasks, so choose its [access level](access-levels.md) with that in mind.

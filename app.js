@@ -15,10 +15,10 @@ const narrow = () => innerWidth < 900;
 // The German page (/de/) sets <html lang="de">; the words the scene writes itself come from here.
 const DE = document.documentElement.lang === "de";
 const T = DE ? {
-  jobs: ["Koordinator", "Recherche", "Vertrieb", "Lektorat", "Texte", "Marketing", "Büro", "Daten", "Entwicklung"],
-  talk: ["@Mira @Otto das Angebot für Müller braucht neue Preise", "gefunden: das war noch die alte Liste", "aktualisiert. @Theo liest du gegen?", "ein Tippfehler, dann raus damit", "super, ich sag's dem Chef"],
+  jobs: ["Dein Mochi", "Recherche", "Vertrieb", "Lektorat", "Texte", "Marketing", "Büro", "Daten", "Entwicklung"],
+  talk: ["Mira, Otto: das Angebot für Müller braucht neue Preise", "gefunden: das war noch die alte Liste", "aktualisiert. Theo, liest du gegen?", "ein Tippfehler, dann raus damit", "super, ich sag's dem Chef"],
   price: "0 €",
-  typing: "schreibt …", online: "Koordinator · online",
+  typing: "schreibt …", online: "dein Mochi · online",
 } : null;
 
 // ───────── page chrome ─────────
@@ -76,7 +76,7 @@ function stage3D() {
 
 // ───────── the cast ─────────
 const CAST = [
-  { hex: 0xf2f2f2, top: "none", name: "Mochi", job: "Coordinator" },
+  { hex: 0xf2f2f2, top: "none", name: "Mochi", job: "Your Mochi" },
   { hex: 0x2a92fe, top: "antenna", name: "Mira", job: "Research" },
   { hex: 0xff781c, top: "cat", name: "Otto", job: "Sales" },
   { hex: 0x00c972, top: "sprout", name: "Theo", job: "Review" },
@@ -229,7 +229,7 @@ const get = (o, key, fallback = 0) => o[key] ?? fallback;
 const tagLayer = $("#tags");
 const tag = (cls, html) => { const el = document.createElement("div"); el.className = "tag " + cls; el.innerHTML = html; tagLayer.append(el); return el; };
 const names = cast.map((m) => tag("", `${m.look.name}<small>${m.look.job}</small>`));
-const TALK = [[0, 0.12, "@Mira @Otto the Miller quote needs new prices"], [1, 0.3, "found it: last year's list"], [2, 0.46, "updated. @Theo proofread?"], [3, 0.62, "one typo, then send it"], [0, 0.78, "nice. I'll tell the boss"]];
+const TALK = [[0, 0.12, "Mira, Otto: the Miller quote needs new prices"], [1, 0.3, "found it: last year's list"], [2, 0.46, "updated. Theo, proofread?"], [3, 0.62, "one typo, then send it"], [0, 0.78, "nice. I'll tell the boss"]];
 const says = TALK.map(([who, , text], i) => tag("say", T ? T.talk[i] : text));
 const zzz = [1, 5, 7].map(() => tag("zzz", "z z z"));
 const price = tag("price", T ? T.price : "$0");
@@ -409,7 +409,7 @@ function frame() {
       if (!mine && !on && inPhone >= when - 0.06) typing = true;
     });
     typingRow.classList.toggle("on", typing);
-    if (phoneSub.classList.contains("typing-now") !== typing) { phoneSub.textContent = typing ? (T ? T.typing : "typing…") : (T ? T.online : "coordinator · online"); phoneSub.classList.toggle("typing-now", typing); }
+    if (phoneSub.classList.contains("typing-now") !== typing) { phoneSub.textContent = typing ? (T ? T.typing : "typing…") : (T ? T.online : "your Mochi · online"); phoneSub.classList.toggle("typing-now", typing); }
     banner.classList.toggle("on", inPhone >= 0.66);
   }
 

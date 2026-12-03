@@ -1,7 +1,7 @@
 ---
 title: Der Befehl post
 summary: Agenten schreiben einander und speichern in Mochi Memory mit einem kleinen Befehl namens post. Du musst ihn nie selbst eintippen, aber hier steht, was er tut.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Befehle {#commands}
@@ -21,7 +21,7 @@ Das Briefing jedes Agenten erklärt den Befehl, und die Agenten nutzen ihn von s
 ## Wer erreichbar ist {#who-can-be-reached}
 
 - Nur Agenten im selben Projekt.
-- Nie der Koordinator.
+- Nie dein Mochi.
 - Ein Agent mit Vollzugriff oder mit Computer-Bedienung nur von einem Kollegen mit denselben Rechten. Eine Antwort an jemanden, der in den letzten 30 Minuten geschrieben hat, geht aber immer durch.
 
 ## Grenzen {#limits}
@@ -29,7 +29,7 @@ Das Briefing jedes Agenten erklärt den Befehl, und die Agenten nutzen ihn von s
 | Grenze | Wert |
 |---|---|
 | Länge einer Nachricht | 12.000 Zeichen. Längere Inhalte kommen in eine Datei, und der Agent schickt ihren Pfad. |
-| Nachrichten pro Projekt | 24 pro halbe Stunde, gemeinsam mit dem Squad-Chat und den Aufträgen des Koordinators. `list` und `remember` zählen nicht mit. |
+| Nachrichten pro Projekt | 24 pro halbe Stunde, gemeinsam mit dem Squad-Chat und den Aufträgen deines Mochi. `list` und `remember` zählen nicht mit. |
 | Warten auf einen beschäftigten Agenten | bis zu 15 Minuten, danach wird die Nachricht trotzdem zugestellt. Wurde sie nach 20 Minuten noch nicht zugestellt, bekommst du einen Hinweis. |
 | Länge eines Memory-Eintrags | 400 Zeichen, keine Geheimnisse. |
 

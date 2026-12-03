@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
-summary: Deine Agenten halten fest, was sie lernen, in einem Notizordner aus verlinkten Markdown-Notizen. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.
-app: 0.3.4
+summary: Dein Mochi hält fest, was er über dich und deine Projekte lernt, in einem Notizordner aus verlinkten Markdown-Notizen, und seine Helfer lesen mit. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.
+app: 0.4.0
 ---
 
 ## So funktioniert es {#how-it-works}
@@ -14,7 +14,7 @@ Der Notizordner (Vault) ist ein Ordner mit einfachen Markdown-Notizen, in `~/Moc
 
 ## Das Gedächtnis öffnen {#open-the-memory}
 
-Klick in der Leiste links auf **Werkzeuge** und wähl **Mochi Memory**. Das Gedächtnis öffnet sich als eigene Seite, anstelle von Chatliste und Chat. Das **×** oben rechts (**Gedächtnis schließen**), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.
+Klick in der Leiste links auf **Werkzeuge** und wähl **Mochi Memory**. Das Gedächtnis öffnet sich als eigene Seite, anstelle des Chats. Das **×** oben rechts (**Gedächtnis schließen**), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.
 
 Oben auf der Seite:
 
@@ -95,7 +95,7 @@ Ist in macOS die Tastaturnavigation an, kann das Netz den Fokus bekommen: Die Pf
 |---|---|
 | <kbd>⌘O</kbd> | Öffnet jede Notiz nach Namen (**Notiz öffnen …**). Namen, die mit dem Getippten beginnen, kommen zuerst; ohne Namen siehst du die zuletzt geänderten Notizen. Pfeiltasten und Return wählen, Esc schließt. |
 | <kbd>⌘F</kbd> | Setzt den Cursor in **Notizen durchsuchen**. |
-| <kbd>⇧⌘N</kbd> | Eine neue Notiz im Ordner der offenen Notiz. <kbd>⌘N</kbd> bleibt *neuer Agent*. |
+| <kbd>⇧⌘N</kbd> | Eine neue Notiz im Ordner der offenen Notiz. |
 
 **Notizen durchsuchen** sucht nach allen Wörtern, die du tippst, zuerst in den Namen der Notizen, dann in ihrem Text, und zeigt höchstens 50 Notizen mit der passenden Zeile. Die Treffer erneuern sich etwa 150 ms, nachdem du aufhörst zu tippen.
 
@@ -137,7 +137,7 @@ Liegt das Gedächtnis in einem [Obsidian-Notizordner](#connect-to-obsidian), än
 
 Neben dem Notizordner selbst kommen die Zeilen, die Agenten und du als Einträge gespeichert habt (Aufzählungspunkte mit Namen und Datum, siehe unten), in das Briefing eines Agenten, wenn seine Sitzung startet, jeweils mit dem, der sie gespeichert hat.
 
-- Ein Agent, der mehr darf als andere (Vollzugriff, Bildschirm bedienen oder der Koordinator), bekommt nur, was du geschrieben oder bestätigt hast und was Agenten mit derselben Reichweite gespeichert haben. So kann ein eingeschränkter Agent, der eine feindselige Webseite gelesen hat, über diese Zeilen keinen privilegierten Agenten steuern.
+- Ein Agent, der mehr darf als andere (Vollzugriff, Bildschirm bedienen oder dein Mochi), bekommt nur, was du geschrieben oder bestätigt hast und was Agenten mit derselben Reichweite gespeichert haben. So kann ein eingeschränkter Agent, der eine feindselige Webseite gelesen hat, über diese Zeilen keinen privilegierten Agenten steuern.
 - Von jeder Notiz kommen die neuesten 60 Zeilen (bis zu 6.000 Zeichen) ins Briefing. Notizen in `09 Archiv` bleiben draußen.
 
 ## Geheimnisse {#secrets}
@@ -151,13 +151,13 @@ Das Gedächtnis teilen sich alle Agenten aller Squads, und es behält nie Passw�
 Das beruht auf Mustererkennung und wirkt nur, solange die App läuft. Es fängt nicht alles ab, also trag dort selbst keine Geheimnisse ein.
 
 > [!WARNING]
-> Jeder Mensch und jedes Programm, das in den Gedächtnis-Ordner schreiben kann, kann ändern, was deine Agenten glauben. Leg ihn an einen Ort, den nur du nutzt.
+> Jeder Mensch und jedes Programm, das in den Gedächtnis-Ordner schreiben kann, kann ändern, was dein Mochi und seine Helfer glauben. Leg ihn an einen Ort, den nur du nutzt.
 
 Einen Schalter, mit dem du Mochi Memory ausschaltest, gibt es nicht.
 
 ## Ordner, Obsidian und die Liste der Einträge {#notes-on-your-mac-and-obsidian}
 
-**…** › **Ordner & Obsidian …** auf der Gedächtnis-Seite öffnet ein Fenster mit den Einträgen, die deine Agenten gespeichert haben, den Unterlagen, dem Ordner und der Verbindung zu Obsidian. **Fertig** schließt es.
+**…** › **Ordner & Obsidian …** auf der Gedächtnis-Seite öffnet ein Fenster mit den Einträgen, die dein Mochi und seine Helfer gespeichert haben, den Unterlagen, dem Ordner und der Verbindung zu Obsidian. **Fertig** schließt es.
 
 ### Einträge {#facts}
 

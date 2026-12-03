@@ -1,10 +1,10 @@
 ---
 title: Einstellungen
 summary: Alle Einstellungen in der Reihenfolge, in der die Einstellungsseite sie zeigt: Allgemein, Abos & Programme, Handy & Messenger, Dieser Mac und Daten.
-app: 0.3.4
+app: 0.4.0
 ---
 
-Die Einstellungen öffnest du mit dem Zahnrad unten in der Leiste links (**Einstellungen: Sprache, Abos, Messenger**). Sie öffnen sich als eigene Seite, anstelle von Chatliste und Chat. Links wählst du einen von fünf Teilen, rechts steht die Einstellung selbst. Schalter und Auswahlen wirken sofort; was du tippst, wird übernommen, wenn du zu einem anderen Teil wechselst oder die Seite verlässt. Das **×** oben rechts (**Einstellungen schließen**), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.
+Die Einstellungen öffnest du mit dem Zahnrad unten in der Leiste links (**Einstellungen: Sprache, Abos, Messenger**). Sie öffnen sich als eigene Seite, anstelle des Chats. Links wählst du einen von fünf Teilen, rechts steht die Einstellung selbst. Schalter und Auswahlen wirken sofort; was du tippst, wird übernommen, wenn du zu einem anderen Teil wechselst oder die Seite verlässt. Das **×** oben rechts (**Einstellungen schließen**), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.
 
 Hat eine Zeile eine kurze Erklärung mit mehr dahinter, findest du die Einzelheiten im Info-Hinweis daneben.
 
@@ -13,11 +13,11 @@ Hat eine Zeile eine kurze Erklärung mit mehr dahinter, findest du die Einzelhei
 | Einstellung | Was sie bewirkt |
 |---|---|
 | **Du › Dein Name** | Dein Vorname. Die Agenten verwenden ihn, wenn sie über dich sprechen. |
-| **Du › Koordinator** | Der Name deiner Koordinatoren, in allen Squads. Voreingestellt ist Mochi. Lässt sich der Name nicht in jedem Squad verwenden, sagt eine Zeile darunter, warum, und bis dahin bleibt der alte Name. |
+| **Du › Dein Mochi** | Der Name deines Mochi, in allen Ordnern. Voreingestellt ist Mochi. Lässt sich der Name nicht in jedem Squad verwenden, sagt eine Zeile darunter, warum, und bis dahin bleibt der alte Name. |
 | **Sprache › App** | **English** oder **Deutsch** für die Oberfläche. Solange du nichts wählst, richtet sich die App nach deinem Mac: Deutsch bei jedem Deutsch, sonst Englisch. Die Agenten antworten in der Sprache, in der du ihnen schreibst. |
 | **Sprache › Diktat** | Die Sprache, in der du ins Mikrofon sprichst: **Wie die App**, **Deutsch** oder **English**. Siehe [Diktieren](dictation-and-attachments.md#recognition). |
-| **Sprache › Apples Server erlauben** | Anfangs aus. Nur wenn dieser Mac die Sprache nicht selbst erkennt: Dann gehen die Aufnahme und die Namen deiner Agenten und Squads an Apples Spracherkennung. Aus bleibt das Diktat auf dem Mac oder sagt dir, warum es nicht starten kann. |
-| **Hilfe › Tour** | **Noch einmal zeigen** schließt die Einstellungen und startet die Tour im Chat deines Koordinators. |
+| **Sprache › Apples Server erlauben** | Anfangs aus. Nur wenn dieser Mac die Sprache nicht selbst erkennt: Dann gehen die Aufnahme und die Namen deines Mochi, seiner Helfer und deiner Squads an Apples Spracherkennung. Aus bleibt das Diktat auf dem Mac oder sagt dir, warum es nicht starten kann. |
+| **Hilfe › Tour** | **Noch einmal zeigen** schließt die Einstellungen und startet die Tour im Chat deines Mochi. |
 
 ## Abos & Programme {#plans-and-programs}
 
@@ -31,11 +31,11 @@ Hat eine Zeile eine kurze Erklärung mit mehr dahinter, findest du die Einzelhei
 
 Jedes Programm hat eine Zeile mit seinem Zustand und, sobald es installiert ist, seiner Version, zum Beispiel *mit deinem Claude-Abo angemeldet · 2.1.332*. Ein Programm, das mit einem API-Schlüssel angemeldet ist, sagt das: *mit API-Schlüssel angemeldet (Abrechnung nach Verbrauch, nicht über dein Abo)*. Fehlt ein Programm, steht dort *noch nicht installiert · ein Klick* mit **Installieren**; das startet den offiziellen Installer ohne Admin-Passwort, und die Anmeldung folgt gleich danach.
 
-Ist die installierte Version zu alt für das Modell eines deiner Agenten, erscheint unter der Zeile eine Karte: *Claude Code ist veraltet (…). Für dieses Modell braucht es mindestens …* mit **Jetzt aktualisieren**. Das Update läuft erst nach deinem Klick, und nach einem erfolgreichen Update startet die App die Sitzungen der Agenten neu. Mehr dazu und was hilft, wenn es nicht klappt: [Claude Code / Codex ist veraltet](troubleshooting.md#client-out-of-date).
+Ist die installierte Version zu alt für eines der genutzten Modelle, erscheint unter der Zeile eine Karte: *Claude Code ist veraltet (…). Für dieses Modell braucht es mindestens …* mit **Jetzt aktualisieren**. Das Update läuft erst nach deinem Klick, und nach einem erfolgreichen Update startet die App die Sitzungen der Agenten neu. Mehr dazu und was hilft, wenn es nicht klappt: [Claude Code / Codex ist veraltet](troubleshooting.md#client-out-of-date).
 
 ## Handy & Messenger {#phone-and-messengers}
 
-Schreib deinem Koordinator vom Handy aus; die Antworten kommen dort an.
+Schreib deinem Mochi vom Handy aus; die Antworten kommen dort an.
 
 | Einstellung | Was sie bewirkt |
 |---|---|
@@ -49,7 +49,7 @@ Schreib deinem Koordinator vom Handy aus; die Antworten kommen dort an.
 |---|---|
 | **Diesen Mac wach halten, solange Mochi Squad offen ist** | Für einen Mac, der rund um die Uhr für dich arbeitet. Mehr dazu unter [Den Mac wach halten](keep-awake.md). |
 | **Diesen Mac für Routinen aufwecken** | Wacht kurz vor jeder Routine auf und schläft danach weiter. Beim ersten Mal fragt macOS nach deinem Admin-Passwort. Mehr dazu unter [Für Routinen aufwecken](keep-awake.md#wake-for-routines). |
-| **Mochi schaut von selbst nach dem Squad** | Prüft alle 15 Minuten und schlägt nur vor; ohne dich passiert nichts. Mehr dazu unter [Der Koordinator](coordinator.md#mochi-looks-after-your-squads). |
+| **Mochi schaut von selbst nach dem Squad** | Prüft alle 15 Minuten und schlägt nur vor; ohne dich passiert nichts. Mehr dazu unter [Dein Mochi](coordinator.md#mochi-looks-after-your-squads). |
 
 ## Daten {#data}
 
@@ -62,12 +62,12 @@ Schreib deinem Koordinator vom Handy aus; die Antworten kommen dort an.
 
 Manches stellst du dort ein, wo du es benutzt, und nicht auf dieser Seite:
 
-- **Squads**: im Squad-Menü oben in der Chatliste. Mehr dazu unter [Squads](first-project.md).
-- **Agenten**: in **Agent bearbeiten**, und Modell, Rechte und Bildschirm im Tab **Aktivität** der rechten Spalte. Mehr dazu unter [Agenten](agents.md).
+- **Ordner (Squads)**: im Menü oben in **Werkzeuge › Helfer und Chats**. Mehr dazu unter [Ordner](first-project.md).
+- **Dein Mochi und feste Agenten**: mit einem Klick auf den Namen oben im Chat, und Modell, Rechte und Bildschirm im Tab **Aktivität** der rechten Spalte. Mehr dazu unter [Feste Agenten](agents.md). Helfer haben keine Einstellungen.
 - **Ordner für Mochi Memory und Obsidian**: **…** › **Ordner & Obsidian …** auf der Gedächtnis-Seite. Mehr dazu unter [Mochi Memory](memory.md#notes-on-your-mac-and-obsidian).
 - **Skills**: **Werkzeuge › Skills**. Mehr dazu unter [Skills](skills.md).
 - **Verbundene Dienste**: **Werkzeuge › Verbundene Dienste**. Mehr dazu unter [Verbundene Dienste](connectors.md).
 - **Beobachter**: **Werkzeuge › Beobachter**. Mehr dazu unter [Beobachter](watchers.md).
 - **Updates**: **Nach Updates suchen …** im App-Menü. Mehr dazu unter [Updates](updates.md).
 
-Dein Koordinator kann dir auch vorschlagen, manche Einstellungen zu ändern; du siehst, was sich ändert, und entscheidest mit **Übernehmen** oder **Nein**. Mehr dazu unter [Der Koordinator](coordinator.md#suggested-settings).
+Dein Mochi kann dir auch vorschlagen, manche Einstellungen zu ändern; du siehst, was sich ändert, und entscheidest mit **Übernehmen** oder **Nein**. Mehr dazu unter [Dein Mochi](coordinator.md#suggested-settings).

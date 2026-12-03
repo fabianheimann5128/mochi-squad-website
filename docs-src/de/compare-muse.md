@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad und Muse
 summary: Ein sachlicher Vergleich mit Muse, dem persönlichen KI-Agenten von Meta. Stand 29. November 2026.
-app: 0.3.4
+app: 0.4.0
 ---
 
 Muse ist Metas persönlicher KI-Agent für Aufgaben im Alltag, etwa E-Mails und Einkäufe. Er arbeitet auf einem eigenen virtuellen Computer in der Cloud und macht deshalb weiter, auch wenn du die App schließt. Die Angaben zu Muse stammen aus [Metas Ankündigung](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) und den Starts in [Australien](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/) und [Großbritannien](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/), Stand **29. November 2026**.
@@ -10,8 +10,8 @@ Muse ist Metas persönlicher KI-Agent für Aufgaben im Alltag, etwa E-Mails und 
 
 | | Mochi Squad | Muse |
 |---|---|---|
-| Gedacht für | einen Squad aus Agenten für deine Projekte: Code, Recherche, Texte, Routinen | einen persönlichen Assistenten für Aufgaben im Alltag |
-| Wo die Agenten arbeiten | auf deinem Mac, in deinen Ordnern | in einer eigenen virtuellen Maschine in der Cloud („Muse Secure VM“) |
+| Gedacht für | einen Assistenten für deine Projekte, der für Größeres Helfer startet: Code, Recherche, Texte, Routinen | einen persönlichen Assistenten für Aufgaben im Alltag |
+| Wo gearbeitet wird | auf deinem Mac, in deinen Ordnern | in einer eigenen virtuellen Maschine in der Cloud („Muse Secure VM“) |
 | Modelle | Claude Code oder Codex, für jeden Agenten wählbar | Metas eigenes Modell Muse Spark |
 | Kosten | kostenlos; du nutzt dein eigenes Claude- oder ChatGPT-Abo | kostenlose Stufe, für mehr gibt es bezahlte Abos |
 | Rückfragen vor dem Handeln | von Haus aus Sandbox; Vollzugriff nur, wenn du ihn einschaltest | fragt vor heiklen Aktionen nach, etwa bevor eine E-Mail rausgeht oder etwas gekauft wird; eine eigene Prüfung gibt frei, was ins Internet geht |
@@ -27,7 +27,7 @@ Muse ist Metas persönlicher KI-Agent für Aufgaben im Alltag, etwa E-Mails und 
 
 ## Was bei Mochi Squad anders ist {#where-mochi-squad-is-different}
 
-- **Ein ganzer Squad statt eines einzelnen Assistenten.** Mehrere Agenten mit eigenen Namen und Aufgaben, ein Koordinator und ein Squad-Chat. Mehr dazu unter [Dein Koordinator](meet-the-coordinator.md).
+- **Ein Assistent mit Helfern.** Für größere Arbeit startet dein Mochi Helfer, jeden mit einem passenden Modell, prüft ihre Arbeit und sagt dir das Ergebnis. Mehr dazu unter [Dein Mochi](meet-the-coordinator.md).
 - **Deine Dateien bleiben auf deinem Mac,** und kein Teil der Arbeit läuft auf Metas Servern.
 - **Du wählst die Modelle** und nutzt das Abo, das du schon hast.
 - **Open Source,** du kannst also nachlesen, was die App tut.

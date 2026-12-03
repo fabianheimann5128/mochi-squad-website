@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
-summary: Your agents keep what they learn in a vault of linked Markdown notes. You read and change every note on the memory page, and every change can be taken back.
-app: 0.3.4
+summary: Your Mochi keeps what it learns about you and your projects in a vault of linked Markdown notes, and its helpers read along. You read and change every note on the memory page, and every change can be taken back.
+app: 0.4.0
 ---
 
 ## How it works
@@ -14,7 +14,7 @@ The vault is a folder of plain Markdown notes, in `~/Mochi Memory` unless you ch
 
 ## Open the memory
 
-Click **Tools** in the bar on the left and choose **Mochi Memory**. The memory opens as a page of its own, in place of the chat list and the chat. The **×** at the top right (**Close the memory**), <kbd>esc</kbd> or the Mochi in the bar on the left takes you back to your chats.
+Click **Tools** in the bar on the left and choose **Mochi Memory**. The memory opens as a page of its own, in place of the chat. The **×** at the top right (**Close the memory**), <kbd>esc</kbd> or the Mochi in the bar on the left takes you back to your chats.
 
 At the top of the page:
 
@@ -95,7 +95,7 @@ With keyboard navigation switched on in macOS, the net can take the focus: the a
 |---|---|
 | <kbd>⌘O</kbd> | Opens any note by name (**Open a note …**). Names that begin with what you type come first; without a name you see the notes changed last. Arrow keys and Return choose, Esc closes. |
 | <kbd>⌘F</kbd> | Puts the cursor into **Search notes**. |
-| <kbd>⇧⌘N</kbd> | A new note in the folder of the open note. <kbd>⌘N</kbd> stays *new agent*. |
+| <kbd>⇧⌘N</kbd> | A new note in the folder of the open note.  |
 
 **Search notes** looks for all the words you type, first in note names, then in their text, and shows at most 50 notes with the line that matched. The results update about 150 ms after you stop typing.
 
@@ -137,7 +137,7 @@ Changes to rights or to the switch apply from each agent's next start.
 
 Besides the vault itself, the lines that agents and you saved as facts (bullets with a byline, see below) go into an agent's briefing when its session starts, with who saved each line.
 
-- An agent that can do more than others (full access, computer use, or the coordinator) gets only what you wrote or confirmed and what agents with the same reach saved. That way a restricted agent that read a hostile web page cannot steer a privileged one through these lines.
+- An agent that can do more than others (full access, computer use, or your Mochi) gets only what you wrote or confirmed and what agents with the same reach saved. That way a restricted agent that read a hostile web page cannot steer a privileged one through these lines.
 - Per note, the newest 60 lines (up to 6,000 characters) go into the briefing. Notes in `09 Archiv` are left out.
 
 ## Secrets {#secrets}
@@ -151,13 +151,13 @@ The memory is shared by every agent of every squad and never keeps passwords, ke
 This is pattern matching and only works while the app runs. It does not catch everything, so do not put secrets there yourself.
 
 > [!WARNING]
-> Anyone and any program that can write to the memory folder can change what your agents believe. Keep it in a place only you use.
+> Anyone and any program that can write to the memory folder can change what your Mochi and its helpers believe. Keep it in a place only you use.
 
 There is no switch to turn Mochi Memory off.
 
 ## Folder, Obsidian and the list of facts {#notes-on-your-mac-and-obsidian}
 
-**…** › **Folder & Obsidian …** on the memory page opens a window with the facts your agents saved, the documents, the folder and the Obsidian connection. **Done** closes it.
+**…** › **Folder & Obsidian …** on the memory page opens a window with the facts your Mochi and its helpers saved, the documents, the folder and the Obsidian connection. **Done** closes it.
 
 ### Facts {#facts}
 

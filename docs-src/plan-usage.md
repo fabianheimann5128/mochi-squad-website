@@ -1,7 +1,7 @@
 ---
 title: Plan usage
-summary: See how much of your Claude and ChatGPT plans your agents used, and get a warning before a limit surprises you.
-app: 0.3.4
+summary: See how much of your Claude and ChatGPT plans your Mochi and its helpers used, and get a warning before a limit surprises you.
+app: 0.4.0
 ---
 
 ## The gauge
@@ -21,7 +21,7 @@ At 80 % and again at 95 % of a limit you get a notice in the app, for example *C
 
 Mochi Squad reads what Claude Code and Codex report with their answers. It asks no server.
 
-- Numbers appear after your agents' first answers.
+- Numbers appear after your Mochi's first answers.
 - They are only as fresh as the last answer on that plan. *Has started over since; new numbers follow with the next answer* means the period ended after the last report.
 
 ## Using less

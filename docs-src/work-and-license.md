@@ -1,7 +1,7 @@
 ---
 title: Using Mochi Squad at work
 summary: Mochi Squad is free for everyone, companies and paid work included, under the Apache License 2.0. What that means and why the license stays.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Yes, at work too
@@ -12,7 +12,7 @@ Mochi Squad is under the [Apache License 2.0](https://github.com/fabianheimann51
 - for client projects and anything you earn money with,
 - on as many Macs and for as many people as you like.
 
-There is no paid plan, no per-seat fee and no license key for Mochi Squad. Your agents also need a Claude or ChatGPT account, and that is a separate contract (below).
+There is no paid plan, no per-seat fee and no license key for Mochi Squad. Your Mochi and its helpers also need a Claude or ChatGPT account, and that is a separate contract (below).
 
 ## Three things, three sets of rules
 

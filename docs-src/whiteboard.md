@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 summary: A board beside the chat on which the agent draws along while you talk, a conversation mode that sends each spoken sentence by itself, and files an agent made shown next to the chat.
-app: 0.3.4
+app: 0.4.0
 ---
 
 The whiteboard sits beside the chat, half and half. It shows either a **board** on which the agent draws (whiteboard mode) or a **file** an agent made.
@@ -11,7 +11,7 @@ The whiteboard sits beside the chat, half and half. It shows either a **board** 
 - Click the button with the little screen at the top right of a chat (**Whiteboard: the agent draws along while you talk**).
 - Or ask for it in the chat, for example *let's do whiteboard mode*, *make me a whiteboard about …* or *open a whiteboard*. The board opens before the message goes out. A sentence that says no (*don't open a whiteboard*) opens nothing.
 
-The board opens beside the chat and takes half of the window. Drag the border between them to share the room differently; the share is kept. The chat list folds away meanwhile, and your coordinator sits in the icon bar on the left, one click back to the chats. In a window too narrow for both side by side, the chat sits above the board.
+The board opens beside the chat and takes half of the window. Drag the border between them to share the room differently; the share is kept. In a window too narrow for both side by side, the chat sits above the board.
 
 The same button (or **×**, **Close the whiteboard**, in the board's header) closes it again.
 

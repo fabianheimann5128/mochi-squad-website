@@ -1,7 +1,7 @@
 ---
 title: Mehrere Abos
 summary: Füg ein zweites oder drittes Claude- oder ChatGPT-Abo hinzu, wähl pro Agent, mit welchem er arbeitet, und leg fest, was passiert, wenn ein Abo aufgebraucht ist.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Ein Abo hinzufügen {#add-a-plan}
@@ -14,7 +14,7 @@ Bei jedem Abo steht dann *angemeldet* oder *noch nicht angemeldet*.
 
 ## Ein Abo pro Agent wählen {#choose-a-plan-per-agent}
 
-Das Abo wählst du in **Agent bearbeiten** (oder im Assistenten): **Claude-Abo** bei einem Claude-Code-Agenten, **ChatGPT-Abo** bei einem Codex-Agenten. **Haupt-Abo** ist das Abo, mit dem du dich unter **Agent-Programme** angemeldet hast. Die Auswahl erscheint erst, wenn du für dieses Programm ein Abo hinzugefügt hast.
+Das Abo wählst du in den Einstellungen deines Mochi oder eines festen Agenten (ein Klick auf den Namen oben im Chat) oder im Assistenten: **Claude-Abo** bei einem Claude-Code-Agenten, **ChatGPT-Abo** bei einem Codex-Agenten. **Haupt-Abo** ist das Abo, mit dem du dich unter **Agent-Programme** angemeldet hast. Die Auswahl erscheint erst, wenn du für dieses Programm ein Abo hinzugefügt hast.
 
 Die Anzeige für den [Abo-Verbrauch](plan-usage.md) zeigt jedes Abo einzeln.
 

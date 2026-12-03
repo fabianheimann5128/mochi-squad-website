@@ -1,12 +1,12 @@
 ---
 title: Den Computer bedienen
 summary: Lass einen Agenten Bildschirm, Maus und Tastatur übernehmen oder deinen Browser steuern. Das ist anfangs aus, und du schaltest es für jeden Agenten einzeln ein.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## So schaltest du es ein {#switch-it-on}
 
-Schalte in **Agent bearbeiten** den Schalter **Darf den Computer bedienen (Bildschirm, Programme und Browser)** ein. Denselben Schalter findest du auch als **Bildschirm bedienen** im [Tab „Aktivität“](context-and-computer.md#activity) der rechten Spalte.
+Schalte in den Einstellungen deines Mochi oder eines festen Agenten (ein Klick auf den Namen oben im Chat) den Schalter **Darf den Computer bedienen (Bildschirm, Programme und Browser)** ein. Denselben Schalter findest du auch als **Bildschirm bedienen** im [Tab „Aktivität“](context-and-computer.md#activity) der rechten Spalte.
 
 ## Was der Agent damit bekommt {#what-the-agent-gets}
 

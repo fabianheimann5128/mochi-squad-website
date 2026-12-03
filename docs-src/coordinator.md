@@ -1,59 +1,63 @@
 ---
-title: The coordinator and its tools
-summary: What the coordinator can see and do through its built-in tools, how it suggests settings and explains the app, and where its limits are.
-app: 0.3.4
+title: Your Mochi and its tools
+summary: What your Mochi can see and do through its built-in tools, how it starts helpers, suggests settings and explains the app, and where its limits are.
+app: 0.4.0
 ---
 
 ## Its tools
 
-The coordinator talks to Mochi Squad through a small tool server on your Mac. It has thirteen tools:
+Your Mochi (in the code and in earlier versions: the coordinator) talks to Mochi Squad through a small tool server on your Mac. It has fourteen tools:
 
 | Tool | What it does |
 |---|---|
-| `list_projects` | Lists the project folders in Mochi Squad. |
-| `overview` | Shows every project: agents, what they work on, open sessions, routines and the last routine runs. Read only. |
-| `list_agents` | Lists the agents of one project. |
-| `start_named_agent` | Gives a named agent a task. It continues the agent's open session or starts a new one. |
-| `list_models` | Lists the models a new agent can run on, per program. |
-| `create_agent` | Creates a new agent with name, role, tasks, model and access level, when you ask for one. |
-| `list_jobs` | Lists running sessions of all projects and their state. |
-| `list_chats` | Lists the saved chats of a project. |
+| `list_projects` | Lists the folders in Mochi Squad. |
+| `overview` | Shows every folder: helpers and agents, what they work on, open sessions, routines and the last routine runs. Read only. |
+| `start_helper` | Starts a helper for one piece of work, or sends a helper of that role back to work. See [Helpers](helpers.md). |
+| `list_agents` | Lists the helpers and permanent agents of one folder. |
+| `start_named_agent` | Gives a permanent agent a task. It continues the agent's open session or starts a new one. |
+| `list_models` | Lists the models a helper or agent can run on, per program. |
+| `create_agent` | Creates a permanent agent with name, role, tasks, model and access level, only when you explicitly ask for one. |
+| `list_jobs` | Lists running sessions of all folders and their state. |
+| `list_chats` | Lists the saved chats of a folder. |
 | `read_chat` | Reads the recent messages of a saved chat. |
 | `show_in_app` | Opens a place in the app while it explains it: Settings, Skills, Mochi Memory, Watchers, Connected services, Marketplace, Running tasks, the documentation or the tour. It changes nothing by itself. |
 | `open_whiteboard` | Opens a new whiteboard beside the chat and draws on it while you talk. See [Whiteboard](whiteboard.md). |
 | `propose_setting` | Suggests a change of a setting as a card. See [Suggested settings](#suggested-settings). |
 | `propose_watcher` | Suggests a watcher as a card. See [Watchers](watchers.md). |
 
-A coordinator loads no other tool servers than this one.
+Your Mochi loads no other tool servers than this one. Services you connected, such as a calendar or e-mail, are therefore used by a helper, not by your Mochi itself.
 
 ## What you can ask it
 
-- *What is everyone working on?*
-- *Ask Otto to update the README, then tell me when it is done.*
+- *What is running right now?*
+- *Build the landing page for the spring offer and tell me when it is done.*
 - *What did the morning routine find?*
-- *Read yesterday's chat with Mira and summarise it.*
+- *Read yesterday's chat and summarise it.*
 - *Where do I switch off dictation over Apple's servers?*
 
 ## Limits
 
-- Hand-overs between agents (its tasks, agent post and the squad chat) pause after 40 within half an hour without a word from you. Every message of yours starts the count over. The squad chat then says *Short break: your agents passed 40 messages among themselves without hearing from you.*; write anything, or click **Let them go on**, and they continue.
-- It cannot give a task to an agent with full access or computer use unless it may do the same itself. It asks you to write to that agent directly.
-- What it may do in files follows its own [access level](access-levels.md). By default it only looks.
+- Tasks and reports that are passed on without a word from you pause after 40 within half an hour. Every message of yours starts the count over. You are told *Short break: …*; write anything, or click **Let them go on**, and the work continues.
+- At most four helpers of a folder work at the same time, and at most 8 sessions run at all.
+- It cannot give a task to a permanent agent with full access or computer use unless it may do the same itself. It asks you to write to that agent directly.
+- What it may do in files follows its own [access level](access-levels.md). A new Mochi works in its folder; one you already had keeps its rights.
 
-## Creating agents {#creating-agents}
+## Permanent agents on request {#creating-agents}
 
-Ask your coordinator for a new agent, for example *Create a copywriter called Lena who works with Sonnet.* It asks back for anything unclear (name, role, model), creates the agent, and the newcomer introduces itself in the squad chat: *👋 Lena joined the squad.*
+Your Mochi starts helpers on its own. It creates a permanent agent only when you explicitly ask for one, for example *Create a permanent copywriter called Lena who works with Sonnet.* It asks back for anything unclear (name, role, model) and creates the agent.
 
-- The new agent gets **Look only** or **Work in its folder**. If you ask for full access, the coordinator requests it, and the agent works with **Work in its folder** until you click **Give full access** in the app. See [Full access without questions](access-levels.md#full-access-without-questions).
-- Operating the computer stays with you: switch it on yourself in **Edit agent**.
+- The new agent gets **Look only** or **Work in its folder**. If you ask for full access, your Mochi requests it, and the agent works with **Work in its folder** until you click **Give full access** in the app. See [Full access without questions](access-levels.md#full-access-without-questions).
+- Operating the computer stays with you: switch it on yourself in the agent's settings.
+
+See [Permanent agents](agents.md).
 
 ## Suggested settings {#suggested-settings}
 
-Ask your coordinator to change a setting, or it suggests one when it would clearly help. A card *Suggested change* shows what changes, worded by the app (for example *Model of Nora: Opus 5.5 → Sonnet 5.5*), the coordinator's reason, and **Apply** and **No**. Nothing changes before **Apply**, and only if the setting still has the value the card showed; the squad chat notes what was changed or not.
+Ask your Mochi to change a setting, or it suggests one when it would clearly help. A card *Suggested change* shows what changes, worded by the app (for example *Model of Nora: Opus 5.5 → Sonnet 5.5*), your Mochi's reason, and **Apply** and **No**. Nothing changes before **Apply**, and only if the setting still has the value the card showed.
 
-| For the app | For one agent |
+| For the app | For your Mochi or a permanent agent |
 |---|---|
-| App language, dictation language, dictation over Apple's servers, keeping the Mac awake while the app is open, what happens when a plan is used up, showing the program output | Provider, model, reasoning depth, rights (**Look only** or **Work in its folder**), job, tasks and character |
+| App language, dictation language, dictation over Apple's servers, keeping the Mac awake while the app is open, what happens when a plan is used up | Provider, model, reasoning depth, rights (**Look only** or **Work in its folder**), job, tasks and character |
 
 - Full access and operating the computer are never suggested; they stay your own decision.
 - A new text for an agent's tasks shows in full, with **Previous text** to unfold.
@@ -61,18 +65,18 @@ Ask your coordinator to change a setting, or it suggests one when it would clear
 
 ## Questions about Mochi Squad {#questions-about-mochi-squad}
 
-Every agent can read a guide to the app. Ask where a setting is, how something works or what to try when something does not work, and it answers in plain words with the labels as the app shows them. It suggests; it does not claim to have changed a setting. The coordinator can open the right place for you while it explains (`show_in_app`).
+Your Mochi can read a guide to the app. Ask where a setting is, how something works or what to try when something does not work, and it answers in plain words with the labels as the app shows them. It suggests; it does not claim to have changed a setting. It can open the right place for you while it explains (`show_in_app`).
 
-## Mochi looks after your squads {#mochi-looks-after-your-squads}
+## Mochi looks after things on its own {#mochi-looks-after-your-squads}
 
-In Settings under **This Mac**, turn on **Mochi looks after the squad on its own**. Every 15 minutes Mochi checks, without AI, whether something happened: a routine failed, an agent seems stuck, a question has been waiting for an hour, the squad's folder changed. Only then does the coordinator take a look, and it only suggests: a card *… has an idea* offers **Do it**, **Later** and **No**, in the app and on the [iPhone](iphone-app.md). Nothing happens until you say yes.
+In Settings under **This Mac**, turn on **Mochi looks after the squad on its own**. Every 15 minutes Mochi checks, without AI, whether something happened: a routine failed, a helper seems stuck, a question has been waiting for an hour, the folder changed. Only then does your Mochi take a look, and it only suggests: a card *… has an idea* offers **Do it**, **Later** and **No**, in the app and on the [iPhone](iphone-app.md). Nothing happens until you say yes.
 
 It stays quiet from 10 pm to 7 am, makes at most 3 suggestions a day and pauses from 80 % usage of your plan. As long as nothing changes, the check uses none of your plan.
 
 ## From your phone
 
-A message from the [iPhone app](iphone-app.md), [Telegram or WhatsApp](messengers.md) reaches the coordinator of one project and nobody else, with the rights you gave it. Whoever has your unlocked phone can give it tasks, so choose its access level with that in mind.
+A message from the [iPhone app](iphone-app.md), [Telegram or WhatsApp](messengers.md) reaches your Mochi and nobody else, with the rights you gave it. The result comes back to your phone, also when a helper did the work. Whoever has your unlocked phone can give your Mochi tasks, so choose its access level with that in mind.
 
 ## Security
 
-Each coordinator session gets its own key for the tool server, made at its start and withdrawn at its end. The server only listens on your Mac and refuses requests from a browser. Details in [Security](security.md).
+Each session of your Mochi gets its own key for the tool server, made at its start and withdrawn at its end. The server only listens on your Mac and refuses requests from a browser. Only a running session of your Mochi can start helpers. Details in [Security](security.md).

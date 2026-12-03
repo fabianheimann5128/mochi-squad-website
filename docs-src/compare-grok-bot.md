@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and Grok Bot
 summary: A factual comparison with Grok Bot, the agent service of xAI that runs on a cloud computer. As of 29 November 2026.
-app: 0.3.4
+app: 0.4.0
 ---
 
 Grok Bot gives you always-on agents ("Bots") that work on a cloud computer assigned to you. You install the Grok Bot app and sign in with a Cursor account. With an X subscription, its usage comes from a weekly pool shared with Grok and Cursor and then from prepaid credit; on older Cursor plans, usage beyond the weekly limit is billed by Cursor. Statements about Grok Bot come from its [getting started guide](https://docs.x.ai/grok-bot/get-started), its [FAQ](https://docs.x.ai/grok-bot/faq.md), its page on [approvals, security and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy.md) and the [X Subscription announcement](https://x.ai/news/x-subscription), as of **29 November 2026**.
@@ -10,7 +10,7 @@ Grok Bot gives you always-on agents ("Bots") that work on a cloud computer assig
 
 | | Mochi Squad | Grok Bot |
 |---|---|---|
-| Where agents work | On your Mac, in your folders | On a cloud computer of the maker |
+| Where the work is done | On your Mac, in your folders | On a cloud computer of the maker |
 | Models | You choose per agent: Claude Code or Codex, and the model | Grok Bot picks the model for each task |
 | Cost | Free; you bring your Claude or ChatGPT plan | Included in X Premium ($30 a month), Super and Ultra, not in Free or Plus, and in paid Cursor plans. Weekly limits, paid usage beyond them |
 | What an agent may do by default | Sandbox (look only, or work in its folder). Full access only if you switch it on | "Most actions run on their own" after an automatic review; commands on your own computer ask every time |
@@ -26,9 +26,9 @@ Grok Bot gives you always-on agents ("Bots") that work on a cloud computer assig
 
 ## Where Mochi Squad is different
 
-- **Your files stay on your Mac.** Agents work in your real project folders, not on a copy in someone else's cloud.
+- **Your files stay on your Mac.** Your Mochi and its helpers work in your real project folders, not on a copy in someone else's cloud.
 - **You choose the model,** per agent, and use the plan you already pay for.
-- **You decide what an agent may do.** New agents start in a sandbox. See [Access levels](access-levels.md).
+- **You decide what it may do.** A new Mochi works in a sandbox, and its helpers never get more rights than it has. See [Access levels](access-levels.md).
 - **Free and open,** at work too. See [Using Mochi Squad at work](work-and-license.md).
 
 > [!NOTE]

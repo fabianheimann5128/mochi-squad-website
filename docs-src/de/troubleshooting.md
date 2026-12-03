@@ -1,7 +1,7 @@
 ---
 title: Hilfe bei Problemen
 summary: Was du tun kannst, wenn etwas nicht klappt. Am schnellsten findest du dein Problem über die Meldung, die du siehst.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Anmelden {#signing-in}
@@ -60,7 +60,7 @@ Vor jedem Start prüft Mochi Squad, ob Codex die Sandbox durchsetzt. Dafür ist 
 
 Führ im Terminal `codex mcp list` aus. Dann siehst du, was mit deiner Codex-Konfiguration nicht stimmt. Behebe den Fehler und starte die Sitzung neu.
 
-### „Die Werkzeuge des Koordinators starten noch“ {#the-coordinators-tools-are-still-starting}
+### „Mochi macht sich gerade noch bereit“ {#the-coordinators-tools-are-still-starting}
 
 Warte ein paar Sekunden und schick die Nachricht noch einmal.
 
@@ -158,7 +158,7 @@ Die Computersteuerung von Codex kommt mit der ChatGPT-App für den Mac. Mochi Sq
 - *Erlaube Mochi Squad … das Mikrofon und die Spracherkennung*: Schalte beides in den Systemeinstellungen unter Datenschutz & Sicherheit ein.
 - *Das Sprachmodell für … wird einmalig geladen …*: Ab macOS 26 wird das Sprachmodell beim ersten Mal heruntergeladen. Warte, bis die Zeile verschwindet, und diktiere dann.
 - Das Diktat erkennt die falsche Sprache: Stell in den [Einstellungen](settings.md) **Diktat** auf die Sprache, die du sprichst.
-- *Dieser Mac kann diese Sprache gerade nicht selbst erkennen, darum startet das Diktat nicht.*: Der Mac hat für diese Sprache kein eigenes Sprachmodell. Schalte in den [Einstellungen](settings.md) **Apples Server erlauben** ein, wenn die Aufnahme und die Namen deiner Agenten und Squads an Apple gehen dürfen. Mehr dazu unter [Diktieren](dictation-and-attachments.md#recognition).
+- *Dieser Mac kann diese Sprache gerade nicht selbst erkennen, darum startet das Diktat nicht.*: Der Mac hat für diese Sprache kein eigenes Sprachmodell. Schalte in den [Einstellungen](settings.md) **Apples Server erlauben** ein, wenn die Aufnahme und die Namen deines Mochi, seiner Helfer und deiner Squads an Apple gehen dürfen. Mehr dazu unter [Diktieren](dictation-and-attachments.md#recognition).
 - *… schreibgeschützt, deshalb lassen sich keine Dateien anhängen*: Die Stufe des Agenten erlaubt kein Schreiben im Projekt. Deinen Text kannst du trotzdem senden.
 - *… ist größer als 100 MB und wurde nicht angehängt*: Schick eine kleinere Datei oder leg sie selbst ins Projekt.
 
@@ -173,6 +173,6 @@ Hast du **Nicht jetzt** gewählt, beende die App, zieh **Mochi Squad** vom Disk-
 ## Sonstiges {#something-else}
 
 - *Mochi Squad konnte deine … nicht speichern*: Prüf den freien Speicherplatz und die Rechte des App-Datenordners. Mochi Squad versucht es weiter, und die Änderung bleibt erhalten, bis du die App beendest.
-- *Die Liste deiner Agenten war beschädigt und wurde gesichert*: Deine Routinen sind unverändert, und Agenten, zu denen Routinen gehören, wurden wiederhergestellt. Die übrigen legst du neu an.
+- *Die Liste deines Mochi war beschädigt und wurde gesichert*: Deine Routinen sind unverändert, und Agenten, zu denen Routinen gehören, wurden wiederhergestellt. Die übrigen legst du neu an.
 
 Kommst du trotzdem nicht weiter? [Melde einen Fehler](feedback.md).

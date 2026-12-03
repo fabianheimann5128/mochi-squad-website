@@ -1,12 +1,14 @@
 ---
-title: Chat and program output
-summary: Talk to an agent, see the files it names, answer its questions with a click, and look at the real program behind the chat when you want to.
-app: 0.3.4
+title: Chat
+summary: Talk to your Mochi, see the files it names, watch its helpers work and answer questions with a click.
+app: 0.4.0
 ---
 
-## Write to an agent
+## Write to your Mochi {#write-to-an-agent}
 
-Click an agent in the chat list, type in **Message …** (with the agent's name) and press <kbd>⌘↩</kbd> or the send button. If no session is open, your message starts one; the agent continues its last chat.
+The window shows one chat: your Mochi's. Type in **Message …** and press <kbd>⌘↩</kbd> or the send button. If no session is open, your message starts one; your Mochi continues its last chat. The Mochi at the top of the icon bar (<kbd>⌘1</kbd>) brings you back here from anywhere.
+
+The same applies in the chat of a helper or a permanent agent, which you open from **Tools › Helpers and chats**.
 
 Your message appears in the chat at once. Below it you see how far it got:
 
@@ -17,7 +19,7 @@ Your message appears in the chat at once. Below it you see how far it got:
 
 Once the agent has read it, *Read at …* stands small under your message; *Queued at …* means the program only queued it while it was busy. What you typed but did not send, and attached files, stay when you open another chat.
 
-On a new task the agent first confirms in one sentence what it will do, and on longer work it gives short updates. Routines stay quiet.
+On a new task your Mochi first confirms in one sentence what it will do, and on longer work it gives short updates. Routines stay quiet.
 
 The agent's answers stand on the background like a page; only your own messages have a bubble. Markdown tables appear as real tables and scroll sideways when they are wide.
 
@@ -35,7 +37,13 @@ While an agent works, a block *… is working …* stands in the chat instead of
 
 When the answer is there, a folded *N steps* summary stays below it; click it to see what the agent did. New answers appear about a tenth of a second after the program writes them.
 
-The chat list shows *typing …* under the agent's name and a dot on its Mochi while it works.
+## Helpers in the chat {#helpers}
+
+For bigger work your Mochi starts [helpers](helpers.md).
+
+- While a helper works, it shows as a line under the chat: its Mochi, name and role, and what it is doing right now. Click the line to open the helper's chat.
+- What your Mochi handed to a helper, and what the helper reported, are one folded line each (*Task from …*, *… reported*) with the first words. Click it to read all of it.
+- Your Mochi checks each report and tells you the result in its own words.
 
 ## Answering questions {#answering-questions}
 
@@ -47,19 +55,19 @@ Everyday steps (reading, a command in the protected work area, a look on the web
 - ***… has a question***: choose one of the answers.
 - ***…'s program shows a notice***: click **Continue**.
 
-With the [program output](#the-console) switched on, **Program output** shows the question in the real program. Before an answer is sent, Mochi Squad checks that the program still shows the same question; if it changed, nothing is sent.
+Before an answer is sent, Mochi Squad checks that the program still shows the same question; if it changed, nothing is sent.
 
-In the chat list, an agent that waits for you shows *✋ needs your answer*.
+A helper's question appears in your Mochi's chat, so you answer it there. While another chat or a page is open, a banner at the top of the window says who is waiting for your OK.
 
-## Program output {#the-console}
+## The program behind the chat {#the-console}
 
-Every session runs in the real Claude Code or Codex program. You do not need to see it to work: sign-in, questions and errors all show up in the chat. If you want to look anyway, choose **View › Show program output** in the menu bar. Then the chat header gets a switch between **Chat** and **Program output**, and question cards get a **Program output** link. You can type in the program output too. The setting is off until you turn it on.
+Every session runs in the real Claude Code or Codex program. You do not see it and do not need to: sign-in, questions and errors all show up in the chat. The switch between **Chat** and **Program output** of earlier versions is gone.
 
-When a program waits for you to sign in, Mochi Squad opens it in a window of its own; see [Sign in](sign-in.md).
+When a program waits for you to sign in, Mochi Squad opens a window of its own for it; **Show program output** there shows what the program itself writes. See [Sign in](sign-in.md).
 
 ## Running tasks {#running-tasks}
 
-**Running tasks** in the bar on the left (the pulse line, with the number of open sessions) opens a page with every open session of all squads: who works on what (*Getting started …*, the latest step, *Waits for your answer to a question*, *Finished*), how long it has been running, **Open chat** or **Answer**, and a stop button (**Stop …**). The chat history is kept when you stop a session; the agent wakes up again with your next message. A stopped session is taken off the list with **×** (**Remove from the list**). The page has no chat list beside it; the coordinator's Mochi in the bar on the left, or the **×** at the top (**Back to the chat**), takes you back to the chats.
+**Running tasks** in the bar on the left (the pulse line, with the number of open sessions) opens a page with every open session of all squads: who works on what (*Getting started …*, the latest step, *Waits for your answer to a question*, *Finished*), how long it has been running, **Open chat** or **Answer**, and a stop button (**Stop …**). The chat history is kept when you stop a session; it starts again with the next message. A stopped session is taken off the list with **×** (**Remove from the list**). The Mochi at the top of the icon bar, or the **×** at the top (**Back to the chat**), takes you back to your chat.
 
 At most 8 sessions run at the same time.
 
@@ -68,8 +76,7 @@ If you change an agent while its session runs, the chat says *You changed Mira. 
 ## Earlier chats
 
 - **Load earlier messages** at the top of a chat shows older messages.
-- **More chats** at the bottom of the chat list holds older conversations: chats you [tidied up](tidy-up.md), older chats of an agent (each agent keeps its last 8 in its own chat), chats of removed agents, and chats you held in Claude Code or Codex outside Mochi Squad. Those can only be read here.
-- The magnifying glass at the top of the chat list searches agents and chats.
+- **More chats** in **Tools › Helpers and chats** holds older conversations: chats you [tidied up](tidy-up.md), older chats of an agent (each agent keeps its last 8 in its own chat), chats of removed agents, and chats you held in Claude Code or Codex outside Mochi Squad. Those can only be read here.
 
 ## Quitting with open sessions
 

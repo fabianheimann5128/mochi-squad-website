@@ -1,12 +1,12 @@
 ---
 title: Where your data is
 summary: Mochi Squad keeps everything on your Mac and runs no server of its own. Here is what is stored where, what leaves your Mac, and how to reset.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## What leaves your Mac
 
-- **Your tasks and the files your agents read** go to Anthropic or OpenAI, through Claude Code or Codex, exactly as when you use those programs directly.
+- **Your tasks and the files your Mochi and its helpers read** go to Anthropic or OpenAI, through Claude Code or Codex, exactly as when you use those programs directly.
 - **Dictation** on macOS 26 and newer is recognised on the Mac itself (Apple's SpeechAnalyzer); the audio stays on the Mac. On macOS 14 and 15, and for languages SpeechAnalyzer does not offer, the older recogniser also runs on the Mac. The audio goes to Apple's servers only if you switch on **Allow Apple's servers** in [Settings](settings.md). The recogniser gets the names of your squad's agents and squads and a few fixed terms, nothing else. See [Dictation](dictation-and-attachments.md#recognition).
 - **Messengers**, if you connect them: what you write and what your squad answers there travels through Telegram or WhatsApp. Voice messages you send there are turned into text on your Mac.
 - **Show me once**, if you use it: the pictures and steps you keep go to the agent's AI (Anthropic or OpenAI) after you have seen each one. See [Show me once](show-me.md).

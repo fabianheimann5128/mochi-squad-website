@@ -1,10 +1,26 @@
 ---
 title: What's new
-summary: The new features of Mochi Squad 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
-app: 0.3.4
+summary: What is new in Mochi Squad 0.4.0, and the new features of 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
+app: 0.4.0
 ---
 
-Version 0.3.4 is the current signed [download](install.md) and the source code on `main`. Its new features are listed first.
+Version 0.4.0 is the current signed [download](install.md). What it brings is listed first.
+
+## New in 0.4.0 {#new-in-040}
+
+In the signed download since 3 December 2026.
+
+- **One Mochi**: you talk to one assistant about everything. It does small things itself and starts helpers for the bigger ones: [Meet your Mochi](meet-the-coordinator.md), [Helpers](helpers.md).
+- **One chat**: the chat list is gone, the icon bar is all the navigation: [The icon bar](first-launch.md#the-icon-bar). Helpers, earlier chats and your folders are under **Tools › Helpers and chats**: [Helpers and chats](helpers.md#helpers-and-chats).
+- **Skills instead of squads**: the marketplace teaches your Mochi a skill with one click: [Marketplace](marketplace.md).
+- **Getting to know you**: after the tour your Mochi asks what you work on and keeps what you confirmed in Mochi Memory: [The tour](first-launch.md#the-tour).
+- **Helpers in view**: lines under the chat while they work, folded reports: [Chat](chat.md#helpers).
+- **Fewer questions**: helpers have the rights of your Mochi, and a helper's question appears in your Mochi's chat: [Access levels](access-levels.md).
+- **A chat that never fills up**: your Mochi's chat sums itself up: [Tidying up](tidy-up.md#mochi).
+- **Your agents stay** as [permanent agents](agents.md).
+- **No program output switch**: the chat is all you need: [Chat](chat.md#the-console).
+
+The full list is in the [changelog](changelog.md#040).
 
 ## New in 0.3.4 {#new-in-034}
 

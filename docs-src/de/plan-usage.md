@@ -1,7 +1,7 @@
 ---
 title: Abo-Verbrauch
-summary: Sieh nach, wie viel deine Agenten von deinen Claude- und ChatGPT-Abos verbraucht haben, und lass dich warnen, bevor dich ein Limit überrascht.
-app: 0.3.4
+summary: Sieh nach, wie viel dein Mochi und seine Helfer von deinen Claude- und ChatGPT-Abos verbraucht haben, und lass dich warnen, bevor dich ein Limit überrascht.
+app: 0.4.0
 ---
 
 ## Die Anzeige {#the-gauge}
@@ -21,7 +21,7 @@ Bei 80 % und noch einmal bei 95 % eines Limits bekommst du in der App einen Hinw
 
 Mochi Squad liest, was Claude Code und Codex mit ihren Antworten mitliefern. Einen Server fragt es dafür nicht.
 
-- Die Zahlen erscheinen, sobald deine Agenten zum ersten Mal geantwortet haben.
+- Die Zahlen erscheinen, sobald dein Mochi zum ersten Mal geantwortet hat.
 - Sie sind immer nur so aktuell wie die letzte Antwort mit diesem Abo. Steht dort *Inzwischen neu gestartet; neue Zahlen kommen mit der nächsten Antwort*, ist der Zeitraum nach der letzten Meldung abgelaufen.
 
 ## Weniger verbrauchen {#using-less}

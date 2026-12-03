@@ -463,6 +463,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/first-project/"/>
   </url>
   <url>
+    <loc>https://mochi-squad.com/docs/helpers/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/helpers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/helpers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/helpers/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/de/helpers/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/helpers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/helpers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/helpers/"/>
+  </url>
+  <url>
     <loc>https://mochi-squad.com/docs/in-development/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/in-development/"/>
@@ -545,6 +559,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/keyboard-shortcuts/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/keyboard-shortcuts/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/keyboard-shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/marketplace/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/marketplace/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/marketplace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/marketplace/"/>
+  </url>
+  <url>
+    <loc>https://mochi-squad.com/docs/de/marketplace/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mochi-squad.com/docs/marketplace/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mochi-squad.com/docs/de/marketplace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mochi-squad.com/docs/marketplace/"/>
   </url>
   <url>
     <loc>https://mochi-squad.com/docs/meet-the-coordinator/</loc>

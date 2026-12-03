@@ -1,12 +1,14 @@
 ---
-title: Chat und Programmausgabe
-summary: Sprich mit einem Agenten, sieh dir die Dateien an, die er nennt, beantworte seine Fragen mit einem Klick und schau dir das echte Programm hinter dem Chat an, wann immer du willst.
-app: 0.3.4
+title: Chat
+summary: Sprich mit deinem Mochi, sieh dir die Dateien an, die er nennt, schau seinen Helfern bei der Arbeit zu und beantworte Fragen mit einem Klick.
+app: 0.4.0
 ---
 
-## Einem Agenten schreiben {#write-to-an-agent}
+## Deinem Mochi schreiben {#write-to-an-agent}
 
-Klick in der Chatliste auf einen Agenten, schreib in **Nachricht an …** und drück <kbd>⌘↩</kbd> oder den Senden-Knopf. Ist gerade keine Sitzung offen, startet deine Nachricht eine, und der Agent macht in seinem letzten Chat weiter.
+Das Fenster zeigt einen Chat: den deines Mochi. Schreib in **Nachricht an …** und drück <kbd>⌘↩</kbd> oder den Senden-Knopf. Ist gerade keine Sitzung offen, startet deine Nachricht eine, und dein Mochi macht in seinem letzten Chat weiter. Der Mochi oben in der Symbolleiste (<kbd>⌘1</kbd>) bringt dich von überall hierher zurück.
+
+Dasselbe gilt im Chat eines Helfers oder eines festen Agenten, den du über **Werkzeuge › Helfer und Chats** öffnest.
 
 Deine Nachricht steht sofort im Chat. Darunter siehst du, wie weit sie ist:
 
@@ -17,7 +19,7 @@ Deine Nachricht steht sofort im Chat. Darunter siehst du, wie weit sie ist:
 
 Hat der Agent sie gelesen, steht klein *Gelesen um …* unter deiner Nachricht; *Eingereiht um …* heißt, dass das Programm sie nur in die Warteschlange gestellt hat, weil es beschäftigt war. Was du geschrieben, aber nicht abgeschickt hast, und angehängte Dateien bleiben stehen, wenn du einen anderen Chat öffnest.
 
-Bei einem neuen Auftrag bestätigt der Agent zuerst in einem Satz, was er tut, und bei längerer Arbeit gibt er kurze Zwischenstände. Routinen bleiben still.
+Bei einem neuen Auftrag bestätigt dein Mochi zuerst in einem Satz, was er tut, und bei längerer Arbeit gibt er kurze Zwischenstände. Routinen bleiben still.
 
 Die Antworten des Agenten stehen wie eine Seite auf dem Hintergrund; nur deine eigenen Nachrichten haben eine Sprechblase. Markdown-Tabellen erscheinen als echte Tabellen und lassen sich seitlich scrollen, wenn sie breit sind.
 
@@ -35,7 +37,13 @@ Während ein Agent arbeitet, steht statt der drei Punkte ein Block *… arbeitet
 
 Ist die Antwort da, bleibt darunter eine zugeklappte Zusammenfassung *N Schritte*; ein Klick zeigt, was der Agent getan hat. Neue Antworten erscheinen etwa eine Zehntelsekunde, nachdem das Programm sie geschrieben hat.
 
-In der Chatliste steht *schreibt …* unter dem Namen des Agenten, und an seinem Mochi erscheint ein Punkt, solange er arbeitet.
+## Helfer im Chat {#helpers}
+
+Für größere Arbeit startet dein Mochi [Helfer](helpers.md).
+
+- Solange ein Helfer arbeitet, steht er als Zeile unter dem Chat: sein Mochi, Name und Rolle und was er gerade tut. Ein Klick auf die Zeile öffnet den Chat des Helfers.
+- Was dein Mochi einem Helfer aufgetragen hat und was der Helfer berichtet hat, ist je eine eingeklappte Zeile (*Auftrag von …*, *… hat berichtet*) mit den ersten Worten. Mit einem Klick liest du alles.
+- Dein Mochi prüft jeden Bericht und sagt dir das Ergebnis in eigenen Worten.
 
 ## Fragen beantworten {#answering-questions}
 
@@ -47,19 +55,19 @@ Alltägliche Schritte (lesen, ein Befehl im geschützten Arbeitsbereich, ein Bli
 - ***… hat eine Rückfrage***: Wähl eine der Antworten.
 - ***Das Programm von … zeigt einen Hinweis***: Klick auf **Weiter**.
 
-Ist die [Programmausgabe](#the-console) eingeschaltet, siehst du die Frage mit **Programmausgabe** im echten Programm. Bevor eine Antwort rausgeht, prüft Mochi Squad, ob das Programm noch dieselbe Frage zeigt. Hat sie sich geändert, wird nichts gesendet.
+Bevor eine Antwort rausgeht, prüft Mochi Squad, ob das Programm noch dieselbe Frage zeigt. Hat sie sich geändert, wird nichts gesendet.
 
-Wartet ein Agent auf dich, steht in der Chatliste *✋ braucht deine Antwort*.
+Die Frage eines Helfers erscheint im Chat deines Mochi, du beantwortest sie also dort. Ist gerade ein anderer Chat oder eine Seite offen, sagt ein Hinweis oben im Fenster, wer auf dein OK wartet.
 
-## Programmausgabe {#the-console}
+## Das Programm hinter dem Chat {#the-console}
 
-Jede Sitzung läuft im echten Programm, also in Claude Code oder Codex. Sehen musst du es zum Arbeiten nicht: Anmeldung, Rückfragen und Fehler erscheinen alle im Chat. Willst du trotzdem hineinschauen, wähl in der Menüleiste **Darstellung › Programmausgabe zeigen**. Dann bekommt der Chat oben einen Schalter zwischen **Chat** und **Programmausgabe**, und Rückfrage-Karten bekommen einen Link **Programmausgabe**. Auch in der Programmausgabe kannst du tippen. Die Einstellung ist aus, bis du sie einschaltest.
+Jede Sitzung läuft im echten Programm, also in Claude Code oder Codex. Du siehst es nicht und brauchst es auch nicht: Anmeldung, Rückfragen und Fehler erscheinen alle im Chat. Den Schalter zwischen **Chat** und **Programmausgabe** aus früheren Versionen gibt es nicht mehr.
 
-Wartet ein Programm auf deine Anmeldung, öffnet Mochi Squad es in einem eigenen Fenster; siehe [Anmelden](sign-in.md).
+Wartet ein Programm auf deine Anmeldung, öffnet Mochi Squad dafür ein eigenes Fenster; **Programmausgabe zeigen** zeigt dort, was das Programm selbst schreibt. Mehr dazu unter [Anmelden](sign-in.md).
 
 ## Laufende Aufgaben {#running-tasks}
 
-**Laufende Aufgaben** in der Leiste links (die Pulslinie, mit der Zahl der offenen Sitzungen) öffnet eine Seite mit jeder offenen Sitzung aller Squads: wer woran arbeitet (*Legt los …*, der letzte Schritt, *Wartet auf deine Antwort auf eine Frage*, *Fertig*), wie lange sie schon läuft, **Chat öffnen** oder **Antworten** und einen Stopp-Knopf (**… anhalten**). Hältst du eine Sitzung an, bleibt der Chatverlauf erhalten; mit deiner nächsten Nachricht wacht der Agent wieder auf. Eine beendete Sitzung nimmst du mit **×** (**Aus der Liste nehmen**) von der Liste. Die Seite hat keine Chatliste daneben; der Mochi deines Koordinators in der Leiste links oder das **×** oben (**Zurück zum Chat**) bringt dich zurück zu den Chats.
+**Laufende Aufgaben** in der Leiste links (die Pulslinie, mit der Zahl der offenen Sitzungen) öffnet eine Seite mit jeder offenen Sitzung aller Squads: wer woran arbeitet (*Legt los …*, der letzte Schritt, *Wartet auf deine Antwort auf eine Frage*, *Fertig*), wie lange sie schon läuft, **Chat öffnen** oder **Antworten** und einen Stopp-Knopf (**… anhalten**). Hältst du eine Sitzung an, bleibt der Chatverlauf erhalten; mit der nächsten Nachricht geht es weiter. Eine beendete Sitzung nimmst du mit **×** (**Aus der Liste nehmen**) von der Liste. Der Mochi oben in der Symbolleiste oder das **×** oben (**Zurück zum Chat**) bringt dich zurück in deinen Chat.
 
 Gleichzeitig laufen höchstens 8 Sitzungen.
 
@@ -68,8 +76,7 @@ Gleichzeitig laufen höchstens 8 Sitzungen.
 ## Frühere Chats {#earlier-chats}
 
 - Mit **Frühere Nachrichten laden** oben in einem Chat siehst du ältere Nachrichten.
-- Unter **Weitere Chats** ganz unten in der Chatliste liegen ältere Gespräche: Chats, die du [aufgeräumt](tidy-up.md) hast, ältere Chats eines Agenten (jeder Agent behält seine letzten 8 in seinem eigenen Chat), Chats von entfernten Agenten und Chats, die du außerhalb von Mochi Squad in Claude Code oder Codex geführt hast. Diese kannst du hier nur lesen.
-- Mit der Lupe oben in der Chatliste suchst du nach Agenten und Chats.
+- Unter **Weitere Chats** in **Werkzeuge › Helfer und Chats** liegen ältere Gespräche: Chats, die du [aufgeräumt](tidy-up.md) hast, ältere Chats eines Agenten (jeder Agent behält seine letzten 8 in seinem eigenen Chat), Chats von entfernten Agenten und Chats, die du außerhalb von Mochi Squad in Claude Code oder Codex geführt hast. Diese kannst du hier nur lesen.
 
 ## Beenden mit offenen Sitzungen {#quitting-with-open-sessions}
 

@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 summary: Eine Tafel neben dem Chat, auf der der Agent mitzeichnet, während ihr redet, ein Gesprächsmodus, der jeden gesprochenen Satz von selbst schickt, und Dateien eines Agenten direkt neben dem Chat.
-app: 0.3.4
+app: 0.4.0
 ---
 
 Das Whiteboard steht neben dem Chat, halb und halb. Es zeigt entweder eine **Tafel**, auf der der Agent zeichnet (Whiteboard-Modus), oder eine **Datei**, die ein Agent gemacht hat.
@@ -11,7 +11,7 @@ Das Whiteboard steht neben dem Chat, halb und halb. Es zeigt entweder eine **Taf
 - Klick oben rechts in einem Chat auf den Knopf mit dem kleinen Bildschirm (**Whiteboard: der Agent zeichnet mit, während ihr redet**).
 - Oder bitte im Chat darum, zum Beispiel *lass uns den Whiteboard-Modus machen*, *mach mir ein Whiteboard zu …* oder *öffne ein Whiteboard*. Die Tafel öffnet sich, bevor die Nachricht rausgeht. Ein Satz, der Nein sagt (*bitte keinen Whiteboard-Modus*), öffnet nichts.
 
-Die Tafel öffnet sich neben dem Chat und nimmt die Hälfte des Fensters ein. Zieh an der Grenze dazwischen, um den Platz anders aufzuteilen; die Aufteilung bleibt. Die Chatliste klappt so lange weg, und dein Koordinator sitzt links in der Symbolleiste, einen Klick von den Chats entfernt. Ist das Fenster für beides nebeneinander zu schmal, steht der Chat über der Tafel.
+Die Tafel öffnet sich neben dem Chat und nimmt die Hälfte des Fensters ein. Zieh an der Grenze dazwischen, um den Platz anders aufzuteilen; die Aufteilung bleibt. Ist das Fenster für beides nebeneinander zu schmal, steht der Chat über der Tafel.
 
 Derselbe Knopf (oder **×**, **Whiteboard schließen**, im Kopf der Tafel) schließt sie wieder.
 

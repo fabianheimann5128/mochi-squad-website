@@ -1,7 +1,7 @@
 ---
 title: Files the app writes
 summary: Every file and folder Mochi Squad creates on your Mac, for when you want to look, back up or clean up.
-app: 0.3.4
+app: 0.4.0
 ---
 
 Folders are created readable only by you; settings files are written in one step, so a crash never leaves half a file.
@@ -12,8 +12,8 @@ In `~/Library/Application Support/Mochi Squad/`:
 
 | File or folder | What it holds |
 |---|---|
-| `settings.json` | Your name, the coordinator's name, projects, language, extra plans, messengers, keep awake, memory folder |
-| `agents.json` | Your agents. A damaged file is kept as `agents.damaged-<time>.json`. |
+| `settings.json` | Your name, your Mochi's name, projects, language, extra plans, messengers, keep awake, memory folder |
+| `agents.json` | Your Mochi, its helpers and your permanent agents. A damaged file is kept as `agents.damaged-<time>.json`. |
 | `routines.json` | Your routines |
 | `routine-runs.jsonl` | The run log of all routines |
 | `routine-<id>.log` | What the scheduler reported for one routine |

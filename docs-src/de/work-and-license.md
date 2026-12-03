@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad bei der Arbeit
 summary: Mochi Squad ist für alle kostenlos, auch für Unternehmen und bezahlte Arbeit, denn es steht unter der Apache License 2.0. Hier erfährst du, was das bedeutet und warum die Lizenz so bleibt.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Ja, auch für die Arbeit {#yes-at-work-too}
@@ -12,7 +12,7 @@ Mochi Squad steht unter der [Apache License 2.0](https://github.com/fabianheiman
 - für Kundenprojekte und für alles andere, womit du Geld verdienst,
 - auf so vielen Macs und für so viele Menschen, wie du möchtest.
 
-Für Mochi Squad gibt es kein kostenpflichtiges Abo, keine Gebühr pro Person und keinen Lizenzschlüssel. Deine Agenten brauchen außerdem ein Konto bei Claude oder ChatGPT, und das ist ein eigener Vertrag (unten).
+Für Mochi Squad gibt es kein kostenpflichtiges Abo, keine Gebühr pro Person und keinen Lizenzschlüssel. Dein Mochi und seine Helfer brauchen außerdem ein Konto bei Claude oder ChatGPT, und das ist ein eigener Vertrag (unten).
 
 ## Drei Dinge, drei Regelwerke {#three-things-three-sets-of-rules}
 

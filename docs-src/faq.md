@@ -1,12 +1,12 @@
 ---
 title: FAQ
 summary: Short answers to the questions people ask most.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Does Mochi Squad cost anything?
 
-No. The app is free and open source under the Apache License 2.0, at work and in companies too, with no per-seat fee. You need a Claude or ChatGPT plan for the agents to run on.
+No. The app is free and open source under the Apache License 2.0, at work and in companies too, with no per-seat fee. You need a Claude or ChatGPT plan for your Mochi to run on.
 
 ## Can I use it at work?
 
@@ -18,7 +18,7 @@ No. Mochi Squad uses Claude Code and Codex with the subscription you sign in wit
 
 ## Do I need both Claude and ChatGPT?
 
-No. One is enough. Every agent, the coordinator included, can run on either.
+No. One is enough. Your Mochi and its helpers can run on either.
 
 ## Is this allowed with my subscription?
 
@@ -26,15 +26,19 @@ See [Your subscription](subscriptions.md).
 
 ## Does Mochi Squad see my data?
 
-No. It runs no server of its own, and your files are stored on your Mac. What your agents read and write goes to Anthropic or OpenAI through their own programs, as when you use them directly. Messengers and dictation add their own ways if you use them. See [Where your data is](data.md).
+No. It runs no server of its own, and your files are stored on your Mac. What your Mochi and its helpers read and write goes to Anthropic or OpenAI through their own programs, as when you use them directly. Messengers and dictation add their own ways if you use them. See [Where your data is](data.md).
 
-## Can agents break things on my Mac?
+## Can it break things on my Mac? {#can-agents-break-things-on-my-mac}
 
-With **Look only** and **Work in its folder** they work in a protected work area, the sandbox of Claude Code or Codex: they cannot write outside the project or read your credentials. With **Full access** they can do anything your user account can. See [Access levels](access-levels.md).
+With **Look only** and **Work in its folder** your Mochi and its helpers work in a protected work area, the sandbox of Claude Code or Codex: they cannot write outside the project or read your credentials. With **Full access** they can do anything your user account can, and helpers have the rights of your Mochi. See [Access levels](access-levels.md).
 
-## How many agents can I have?
+## Do I have to create agents? {#how-many-agents-can-i-have}
 
-As many as you like. At most 8 sessions run at the same time.
+No. You talk to one Mochi, and it starts [helpers](helpers.md) on its own when work needs them, at most four at the same time. If you want an agent with a fixed name and job, you can still set up [permanent agents](agents.md). At most 8 sessions run at the same time.
+
+## What happened to my agents?
+
+Nothing. Agents you created in an earlier version are still there as permanent agents, under **Tools › Helpers and chats**. Your Mochi gives them the work their role fits.
 
 ## Do routines run when the app is closed?
 
@@ -44,7 +48,7 @@ Routines at a time, every few hours or on a folder change do. Keyword routines n
 
 | Version | Where you get it |
 |---|---|
-| 0.3.4 | The signed [download](install.md), and the source code on `main` |
+| 0.4.0 | The signed [download](install.md), and the source code on `main` |
 
 The iPhone app is not part of the download. See the next question.
 
@@ -64,9 +68,9 @@ The interface comes in English and German; until you choose one, it follows your
 
 No. The agents' models run at Anthropic or OpenAI.
 
-## Can I see what an agent does?
+## Can I see what is being done? {#can-i-see-what-an-agent-does}
 
-Yes. While it works, the chat shows its steps live in plain words, and each answer keeps an *N steps* summary ([Watch the agent work](chat.md#live-steps)). The **Activity** tab of the [right column](context-and-computer.md) and the **Running tasks** page show what it is doing right now. To see the real program, turn on **View › Show program output** ([Chat](chat.md)).
+Yes. While your Mochi works, the chat shows its steps live in plain words, and each answer keeps an *N steps* summary ([Watch the work](chat.md#live-steps)). Helpers at work show as lines under the chat, and their reports are folded lines you can open ([Helpers](helpers.md)). The **Activity** tab of the [right column](context-and-computer.md) and the **Running tasks** page show what is running right now.
 
 ## How do I update?
 

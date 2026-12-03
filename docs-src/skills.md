@@ -1,16 +1,20 @@
 ---
 title: Skills
-summary: Teach your agents how you want a kind of work done. Skills you already have are linked automatically.
-app: 0.3.4
+summary: Teach your Mochi how you want a kind of work done. Skills come from the marketplace, from Claude Code or Codex, or from you.
+app: 0.4.0
 ---
 
 ## What a skill is
 
-A skill is a folder with a `SKILL.md` file: instructions, and sometimes scripts, for one kind of work. Your agents use a skill on their own when a task fits it. A skill works for Claude and Codex agents alike.
+A skill is a folder with a `SKILL.md` file: instructions, and sometimes scripts, for one kind of work. Your Mochi and its helpers use a skill on their own when a task fits it. A skill works with Claude and ChatGPT alike.
 
-Open the list with **Tools › Skills** in the icon bar.
+Open the list with **Tools › Learned skills** in the icon bar.
 
-A skill an agent wrote after you showed it a task is kept here too, for that agent only. See [Show me once](show-me.md).
+A skill written after you showed a task once is kept here too. See [Show me once](show-me.md).
+
+## Skills from the marketplace {#marketplace}
+
+The quickest way to a new skill is the [marketplace](marketplace.md): **Skills** in the icon bar, then **Teach Mochi**. The skill appears in this list, for your Mochi and all its helpers. Learning it again brings the newest version. A skill of your own with the same name is never overwritten.
 
 ## Skills from Claude Code and Codex
 
@@ -29,9 +33,9 @@ Drag a skill folder or a `.zip` onto the Skills window, or click **Add skill …
 - A skill may be up to 50 MB and 2,000 files.
 - Adding a skill with the same name replaces the old one and keeps who may use it. That is how you update one.
 
-## Choose which agents get it
+## Choose who gets it {#choose-which-agents-get-it}
 
-Each skill has a menu that says **All agents**, an agent's name, or how many agents have it. New skills go to all agents. Tick the agents that should have it; untick everyone for **No agent**.
+New skills are for everyone: your Mochi, its helpers and your permanent agents. Each skill has a menu that says **All agents**, a name, or how many have it. Tick who should have it; untick everyone for **No agent**.
 
 ## Hide or remove a skill
 
@@ -46,9 +50,9 @@ Type in **Search skills**. With skills from more than one place, filter by **All
 
 ## Good to know
 
-- An agent's briefing lists up to 150 skills.
-- Agents cannot change the skills you added: they read a copy. An agent with full access could change that copy until the app rebuilds it.
+- A briefing lists up to 150 skills. Only the name and a short description are in the briefing; the skill's file is read when a task fits.
+- Your Mochi and its helpers cannot change the skills you added: they read a copy. With full access they could change that copy until the app rebuilds it.
 - Links inside a skill that point outside its folder are left out.
 
 > [!WARNING]
-> Whatever a skill says, an agent that has it will try to do, within its rights. Use only skills from sources you trust.
+> Whatever a skill says, your Mochi and its helpers will try to do, within their rights. Use only skills from sources you trust.

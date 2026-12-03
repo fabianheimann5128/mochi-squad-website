@@ -1,31 +1,45 @@
 ---
-title: Meet your coordinator
-summary: Every project comes with a coordinator. It knows what all your agents are doing and hands out work for you.
-app: 0.3.4
+title: Meet your Mochi
+summary: Your Mochi is the one assistant you talk to about everything. It does small things itself, gets helpers for the bigger ones and remembers what matters.
+app: 0.4.0
 ---
 
 ## What it is for
 
-The coordinator is the first agent in every project. It is created for you and cannot be removed. Ask it things like:
+Your Mochi is there from the first start. It is created for you and cannot be removed. Earlier versions called it the coordinator.
 
-- *What is the status of my projects?*
-- *Which agents should I create for this project?*
-- *What should I have done next?*
+Tell it what you need:
 
-Through built-in tools it sees the state of all your projects, agents, sessions and routines. It can give a named agent a task and read saved chats. If no fitting agent exists for a task yet, it suggests that you create one.
+- *What is on today?*
+- *Write a reply to this e-mail.*
+- *Build me a page for the new offer and tell me when it is done.*
+- *Where do I change the language?*
+
+Small things it does itself: answer a question, look something up, read a file, write a short text, change a file in your folder. For larger work, and for work a [skill](skills.md) describes, it starts [helpers](helpers.md), checks what they deliver and tells you the result. You never have to pick an agent.
+
+## It remembers
+
+Your Mochi keeps [Mochi Memory](memory.md): what it knows about you, your projects, your preferences and your decisions. It writes down what will still matter later, keeps the notes tidy and looks things up there before it answers a question about earlier work. You can read and change every note.
+
+Its chat never has to be tidied up by you. When the chat gets long, your Mochi sums it up on its own in a quiet moment and goes on fresh; the earlier chat stays readable under **More chats** in [Helpers and chats](helpers.md#helpers-and-chats).
 
 ## How you reach it
 
-- In its own chat, at the top of the agent list.
-- In the [squad chat](team-chat.md): a message without a mention goes to the coordinator.
-- From your phone, through [Telegram or WhatsApp](messengers.md).
+- In its chat: the Mochi at the top of the icon bar, or <kbd>⌘1</kbd>.
+- From your phone, in the [iPhone app](iphone-app.md) or through [Telegram or WhatsApp](messengers.md).
 
-Other agents cannot send the coordinator anything. Only you can.
+Helpers and agents cannot write to your Mochi on their own. A helper's report reaches it as information; only you give it tasks.
+
+## Connected services {#connected-services}
+
+Services you connected, such as a calendar or e-mail, are not among your Mochi's own tools. A helper has them. So when work needs your calendar, your Mochi starts a helper for exactly that. See [Connectors](connectors.md).
 
 ## Change it
 
-Open the coordinator's chat and click **Edit agent**. You can change its name, tasks, character, provider, model and rights like for any agent. Its job is always "Coordinator". The name of all coordinators is also set in [Settings](settings.md).
+Open your Mochi's chat and click its name at the top (**Edit**). You can change its name, what it should pay special attention to, its character, provider, model and rights. Its name is also set in [Settings](settings.md) under **You › Your Mochi**.
 
-A new coordinator runs with Claude Code if that is installed, otherwise with Codex.
+- A new Mochi runs with Claude Code if you are signed in there, otherwise with Codex.
+- A new Mochi starts with the rights **Work in its folder**. A Mochi you already had keeps the rights it has.
+- If you give your Mochi **Full access**, its helpers have it too. See [Access levels](access-levels.md).
 
-More in [The coordinator and its tools](coordinator.md).
+More in [Your Mochi and its tools](coordinator.md).

@@ -1,7 +1,7 @@
 ---
 title: Security model
 summary: What Mochi Squad protects, what it does not, and how to report a vulnerability. The full text is in SECURITY.md.
-app: 0.3.4
+app: 0.4.0
 ---
 
 This page is a summary. The complete, binding description is [SECURITY.md](https://github.com/fabianheimann5128/mochi-squad/blob/main/SECURITY.md) in the repository.
@@ -13,16 +13,18 @@ Please do not open a public issue. Use **Report a vulnerability** under the *Sec
 ## In short
 
 - **Sandbox by default.** Agents with **Look only** or **Work in its folder** run in a protected work area, the sandbox of Claude Code or Codex. They cannot read your credentials, write outside the project, change program settings or Git hooks in the project, or reach local network ports. If the sandbox cannot start, the program quits.
-- **Full access and computer use are opt-in.** They turn the protections off for that agent. Routines never get them.
+- **Full access and computer use are opt-in.** They turn the protections off. Routines never get them.
+- **Helpers have the rights of your Mochi, and never more.** Full access for your Mochi is handed on to the helpers it starts, including the steps a marketplace skill describes; operating the computer never is. Only a running session of your Mochi can start helpers.
 - **Questions come to you.** When a program asks before acting, you decide with a card in the chat. Before an answer is sent, the app checks that the question is still the same.
 - **No credentials.** Mochi Squad stores no passwords or tokens of your subscriptions. The Telegram token sits in your keychain.
-- **Agents cannot reach the coordinator.** Only you can. Agents with more rights take work only from you or from equals.
-- **The coordinator's tools** listen only on your Mac, with a key per session, and refuse requests from a browser.
+- **Agents cannot give your Mochi tasks.** Only you can. A helper's report reaches it marked as information, not as instructions. Agents with more rights take work only from you or from equals.
+- **Your Mochi's tools** listen only on your Mac, with a key per session, and refuse requests from a browser.
 - **Routines trust less.** They load no hooks or tool servers that a project brings along, and the web only if you allow it.
 - **Memory is marked as information.** In the briefing, memory lines carry who saved them, and privileged agents get only lines from you or from equally privileged agents. The memory vault itself is read by every agent; agents with **Work in its folder** or full access also write its notes directly (inside an Obsidian vault only through the app). Every note keeps its earlier versions, and new lines that look like a password, key or token are taken out. See [Mochi Memory](memory.md#secrets).
 - **Show me records only while you watch it.** A capsule at the top of the screen shows the whole time; key strokes, password fields, password apps, the keychain and Mochi Squad itself are never recorded. You see every picture before anything goes to the agent's AI. See [Show me once](show-me.md).
 - **Watchers are proposals.** Nothing runs until you press **Start**. A watcher is a routine with the routine rules, never sends, buys, publishes or deletes on its own, and is quiet from 22:00 to 07:00. See [Watchers](watchers.md).
-- **Messengers reach the coordinator only**, from the one account or chat you paired.
+- **Messengers reach your Mochi only**, from the one account or chat you paired.
+- **Marketplace skills are text.** Learning one writes a `SKILL.md` into your skill library. It creates no agents, changes no rights and runs nothing by itself. The catalog comes only from the project's repository.
 - **Signed updates.** The download is signed and notarized. Updates install only with the project's signature and after asking you.
 
 ## Known limits

@@ -1,12 +1,12 @@
 ---
 title: Operating the computer
 summary: Let an agent take over screen, mouse and keyboard, or your browser. Off by default, on for one agent at a time.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Switch it on
 
-In **Edit agent**, turn on **May operate the computer (screen, apps and browser)**. You find the same switch as **Use the screen** in the [Activity tab](context-and-computer.md#activity) of the right column.
+In the settings of your Mochi or of a permanent agent (a click on the name at the top of the chat), turn on **May operate the computer (screen, apps and browser)**. You find the same switch as **Use the screen** in the [Activity tab](context-and-computer.md#activity) of the right column.
 
 ## What the agent gets
 

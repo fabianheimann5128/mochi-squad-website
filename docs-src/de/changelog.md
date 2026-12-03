@@ -1,12 +1,26 @@
 ---
 title: Was ist neu
 summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
-app: 0.3.4
+app: 0.4.0
 ---
+
+## 0.4.0 {#040}
+
+Der aktuelle Download. Überblick mit Links: [Neu in 0.4.0](in-development.md#new-in-040).
+
+- **Ein Mochi.** Du besprichst alles mit einem Assistenten. Kleines erledigt er selbst, für Größeres startet er Helfer mit dem passenden Modell. Du bekommst das Ergebnis und musst nie einen Agenten auswählen.
+- **Ein Chat.** Die Chatliste ist weg. Die Leiste links ist die ganze Navigation. Helfer, frühere Chats und deine Ordner findest du unter Werkzeuge ▸ Helfer und Chats.
+- **Skills statt Squads.** Im Marketplace bringst du deinem Mochi mit einem Klick einen Skill bei: kein Ordner, keine Agenten einzurichten. Danach sagt Mochi dir, was er jetzt kann, und fragt, was er braucht.
+- **Kennenlernen.** Nach der Tour fragt Mochi, woran du arbeitest, sieht sich mit deinem OK um und merkt sich im Mochi Memory, was du bestätigt hast.
+- **Helfer im Blick.** Solange Helfer arbeiten, steht jeder als Zeile unter dem Chat. Ihre Berichte sind eingeklappte Zeilen zum Aufklappen.
+- **Weniger Fragen.** Helfer haben die Rechte deines Mochi. Hat dein Mochi Vollzugriff, fragen auch seine Helfer nicht. Eine Frage eines Helfers erscheint in Mochis Chat.
+- **Ein Chat, der nie voll wird.** Der Chat deines Mochi fasst sich selbst zusammen, wenn er lang wird.
+- **Behoben:** Auf einem Mac, auf dem Claude Code noch nie lief, konnte der erste Chat endlos an der Farbfrage von Claude Code hängen.
+- **Deine Agenten bleiben.** Agenten, die du schon angelegt hast, sind als feste Helfer weiter da.
 
 ## 0.3.4 {#034}
 
-Der aktuelle Download und der Quellcode auf `main`. Überblick mit Links: [Neu in 0.3.4](in-development.md#new-in-034).
+Überblick mit Links: [Neu in 0.3.4](in-development.md#new-in-034).
 
 - **Noch einmal geprüft.** Eine unabhängige Prüfung hat weitere Probleme in dieser Version gefunden. Sie sind behoben.
   - **Gedächtnis:** Dein Tippen überschreibt nie eine Änderung aus Obsidian oder von einem Agenten. Ein Konflikt bleibt als eigene Notiz erhalten.

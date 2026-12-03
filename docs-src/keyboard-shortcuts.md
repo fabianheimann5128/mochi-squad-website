@@ -1,15 +1,15 @@
 ---
 title: Keyboard shortcuts
 summary: The few shortcuts Mochi Squad has.
-app: 0.3.4
+app: 0.4.0
 ---
 
 | Shortcut | What it does |
 |---|---|
-| <kbd>⌘N</kbd> | New agent |
-| <kbd>⌘↩</kbd> | Send the message (agent chat and squad chat) |
-| <kbd>↩</kbd> | Continue in setup and in the new-agent wizard; save in a dialog |
-| <kbd>esc</kbd> | Cancel or close a dialog |
+| <kbd>⌘1</kbd> | Back to your Mochi's chat |
+| <kbd>⌘↩</kbd> | Send the message |
+| <kbd>↩</kbd> | Continue in setup and in the wizard for a permanent agent; save in a dialog |
+| <kbd>esc</kbd> | Cancel or close a dialog; close the **Helpers and chats** drawer |
 | <kbd>↩</kbd> in **Folder & Obsidian …** of Mochi Memory | Remember the line you typed, or save a correction |
 | <kbd>⌘Q</kbd> | Quit. With open sessions, you choose to keep them running in the background. |
 

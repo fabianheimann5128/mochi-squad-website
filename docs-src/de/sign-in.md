@@ -1,7 +1,7 @@
 ---
 title: Anmelden
 summary: Verbinde Claude Code oder Codex mit deinem eigenen Claude- oder ChatGPT-Abo. Dein Passwort und deine Tokens bekommt Mochi Squad dabei nie zu sehen.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## So funktioniert es {#how-it-works}
@@ -21,7 +21,7 @@ Fehlt ein Programm, steht in seiner Zeile *noch nicht installiert · ein Klick*:
 
 ## Installierte Versionen {#installed-versions}
 
-In den [Einstellungen](settings.md#agent-programs) unter **Agent-Programme** zeigt jede Zeile auch die installierte Version des Programms, zum Beispiel *angemeldet · 2.1.332*. Ist sie zu alt für das Modell eines deiner Agenten, erscheint dort direkt **Jetzt aktualisieren**. Mehr dazu unter [Claude Code / Codex ist veraltet](troubleshooting.md#client-out-of-date).
+In den [Einstellungen](settings.md#agent-programs) unter **Agent-Programme** zeigt jede Zeile auch die installierte Version des Programms, zum Beispiel *angemeldet · 2.1.332*. Ist sie zu alt für eines der genutzten Modelle, erscheint dort direkt **Jetzt aktualisieren**. Mehr dazu unter [Claude Code / Codex ist veraltet](troubleshooting.md#client-out-of-date).
 
 ## Später anmelden {#signing-in-later}
 
@@ -33,6 +33,6 @@ Bei der Einrichtung kannst du ein Programm auch überspringen und dich später a
 - **Für Codex:** ChatGPT Plus oder Pro oder ein Platz in Business, Enterprise oder Edu. Free und Go enthalten Codex mit engen Limits.
 - Was in welchem Abo steckt, mit Quellen: [Was es kostet](pricing.md#your-plan-what-you-may-already-pay).
 
-Eins davon reicht. Jeder Agent, auch der Koordinator, kann mit beiden Programmen arbeiten. Bei Codex kannst du sogar [mehrere ChatGPT-Abos](chatgpt-plans.md) verwenden.
+Eins davon reicht. Dein Mochi und seine Helfer können mit beiden Programmen arbeiten. Bei Codex kannst du sogar [mehrere ChatGPT-Abos](chatgpt-plans.md) verwenden.
 
 Ob das alles so erlaubt ist, erfährst du unter [Dein Abo](subscriptions.md).

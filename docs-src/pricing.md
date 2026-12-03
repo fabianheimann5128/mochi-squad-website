@@ -1,7 +1,7 @@
 ---
 title: What it costs
-summary: Mochi Squad costs nothing, for anyone. The only cost is the Claude or ChatGPT plan your agents run on, which you may already have.
-app: 0.3.4
+summary: Mochi Squad costs nothing, for anyone. The only cost is the Claude or ChatGPT plan your Mochi and its helpers run on, which you may already have.
+app: 0.4.0
 ---
 
 ## Mochi Squad: €0
@@ -10,7 +10,7 @@ The app is free, for private use and at work, for one person or a whole company.
 
 ## Your plan: what you may already pay
 
-Your agents are Claude Code or Codex, and they run on your own plan. One of the two is enough. As of 29 November 2026 these plans include them:
+Your Mochi and its helpers are Claude Code or Codex, and they run on your own plan. One of the two is enough. As of 29 November 2026 these plans include them:
 
 | Provider | Plans that include it | Good to know |
 |---|---|---|

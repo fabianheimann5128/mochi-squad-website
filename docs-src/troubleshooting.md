@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting
 summary: What to do when something does not work. Find your problem by the message you see.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Signing in
@@ -60,7 +60,7 @@ Mochi Squad checks before every launch that Codex enforces the sandbox. This Cod
 
 Run `codex mcp list` in Terminal to see what is wrong with your Codex configuration, fix it, and start the session again.
 
-### "The coordinator's tools are still starting"
+### "Mochi is still getting ready" {#the-coordinators-tools-are-still-starting}
 
 Wait a few seconds and send the message again.
 
@@ -158,7 +158,7 @@ Codex's computer control comes with the ChatGPT app for Mac. Mochi Squad keeps i
 - *Allow Mochi Squad to use the microphone and speech recognition*: switch both on in System Settings › Privacy & Security.
 - *Loading the speech model for … once …*: on macOS 26 and newer the speech model is downloaded the first time. Wait until the line disappears, then dictate.
 - Dictation recognises the wrong language: set **Dictation** in [Settings](settings.md) to the language you speak.
-- *This Mac cannot recognise this language by itself right now, so dictation did not start.*: the Mac has no speech model of its own for this language. Switch on **Allow Apple's servers** in [Settings](settings.md) if you are fine with the recording and the names of your agents and squads going to Apple. See [Dictation](dictation-and-attachments.md#recognition).
+- *This Mac cannot recognise this language by itself right now, so dictation did not start.*: the Mac has no speech model of its own for this language. Switch on **Allow Apple's servers** in [Settings](settings.md) if you are fine with the recording and the names of your Mochi and its helpers and squads going to Apple. See [Dictation](dictation-and-attachments.md#recognition).
 - *This project is read-only, so files cannot be attached*: the agent's level allows no writing in the project. Your text can still be sent.
 - *… is larger than 100 MB and was not attached*: send a smaller file, or put it into the project yourself.
 
@@ -173,6 +173,6 @@ If you clicked **Not now**, quit the app, drag **Mochi Squad** from the disk ima
 ## Something else
 
 - *Mochi Squad could not save your …*: check free disk space and the permissions of the app data folder. Mochi Squad keeps trying; the change is kept until you quit.
-- *The list of your agents was damaged and has been backed up*: your routines are untouched, and agents that own routines were restored. Create the others again.
+- *The list of your Mochi and its helpers was damaged and has been backed up*: your routines are untouched, and agents that own routines were restored. Create the others again.
 
 Still stuck? [Report a bug](feedback.md).

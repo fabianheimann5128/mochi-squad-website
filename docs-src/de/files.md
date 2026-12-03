@@ -1,7 +1,7 @@
 ---
 title: Dateien, die die App anlegt
 summary: Jede Datei und jeder Ordner, den Mochi Squad auf deinem Mac anlegt, falls du nachsehen, sichern oder aufräumen möchtest.
-app: 0.3.4
+app: 0.4.0
 ---
 
 Ordner legt die App so an, dass nur du sie lesen kannst. Einstellungsdateien schreibt sie in einem Schritt, damit nach einem Absturz nie eine halbe Datei übrig bleibt.
@@ -12,8 +12,8 @@ In `~/Library/Application Support/Mochi Squad/`:
 
 | Datei oder Ordner | Was darin steht |
 |---|---|
-| `settings.json` | Dein Name, der Name des Koordinators, Projekte, Sprache, weitere Abos, Messenger, Wachhalten, Gedächtnis-Ordner |
-| `agents.json` | Deine Agenten. Eine beschädigte Datei wird als `agents.damaged-<time>.json` aufbewahrt. |
+| `settings.json` | Dein Name, der Name deines Mochi, Projekte, Sprache, weitere Abos, Messenger, Wachhalten, Gedächtnis-Ordner |
+| `agents.json` | Dein Mochi, seine Helfer und deine festen Agenten. Eine beschädigte Datei wird als `agents.damaged-<time>.json` aufbewahrt. |
 | `routines.json` | Deine Routinen |
 | `routine-runs.jsonl` | Das Protokoll aller Routinen-Läufe |
 | `routine-<id>.log` | Was der Zeitplaner zu einer Routine gemeldet hat |

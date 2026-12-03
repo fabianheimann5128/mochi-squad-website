@@ -1,7 +1,7 @@
 ---
 title: Routinen
 summary: Lass einen Agenten eine Aufgabe selbstständig erledigen: zu einer Uhrzeit, alle paar Stunden, wenn sich ein Ordner ändert, auf ein Stichwort vom Handy oder über einen Start-Link.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Eine Routine anlegen {#create-a-routine}
@@ -35,7 +35,7 @@ macOS startet die Routine, sobald sich etwas im Ordner ändert, höchstens alle 
 
 ### Wenn ich ein Stichwort schicke {#keyword}
 
-Schreib das Stichwort deinem Koordinator aus der gekoppelten [iPhone-App](iphone-app.md) oder per [Telegram oder WhatsApp](messengers.md), zum Beispiel `#report what changed in the docs?`. Die Routine startet, und der Rest deiner Nachricht geht als Teil des Auftrags mit. Du bekommst *▶︎ Gestartet: …* zurück und später das Ergebnis.
+Schreib das Stichwort deinem Mochi aus der gekoppelten [iPhone-App](iphone-app.md) oder per [Telegram oder WhatsApp](messengers.md), zum Beispiel `#report what changed in the docs?`. Die Routine startet, und der Rest deiner Nachricht geht als Teil des Auftrags mit. Du bekommst *▶︎ Gestartet: …* zurück und später das Ergebnis.
 
 - Ein Stichwort ist ein einzelnes Wort mit bis zu 32 Zeichen. Das `#` wird für dich ergänzt.
 - Jedes Stichwort gehört zu genau einer Routine. Zwei Routinen können sich keins teilen.
@@ -77,9 +77,9 @@ Ergebnisse von Läufen, die fertig wurden, während die App geschlossen war, bek
 - **Stichwörter und Start-Links brauchen die laufende App.** Ein Start-Link öffnet die App, wenn sie geschlossen ist; ein Stichwort funktioniert nur, solange sie geöffnet ist.
 - **Ein schlafender Mac führt nichts aus.** Ein zugeklapptes MacBook im Akkubetrieb schläft. Mehr dazu unter [Den Mac wach halten](keep-awake.md).
 - Entfernst du einen Agenten, verschwinden auch seine Routinen.
-- Eine Routine des Koordinators läuft als normaler Agent, ohne die Werkzeuge des Koordinators.
+- Eine Routine deines Mochi läuft als normaler Agent, ohne die Werkzeuge deines Mochi.
 
 ## Andere Wege zu einer Routine {#other-ways}
 
-- **Beobachter:** Dein Koordinator kann eine Prüfung in festen Abständen vorschlagen, die sich nur meldet, wenn etwas eintritt. Ein gestarteter Beobachter ist eine Routine des Koordinators. Mehr dazu unter [Beobachter](watchers.md).
+- **Beobachter:** Dein Mochi kann eine Prüfung in festen Abständen vorschlagen, die sich nur meldet, wenn etwas eintritt. Ein gestarteter Beobachter ist eine Routine deines Mochi. Mehr dazu unter [Beobachter](watchers.md).
 - **Einmal vormachen:** Hat der Probelauf einer Aufgabe geklappt, die du einem Agenten vorgemacht hast, öffnet **Ab jetzt regelmäßig** das Routinen-Formular mit dem Auftrag schon eingetragen. Mehr dazu unter [Einmal vormachen](show-me.md).

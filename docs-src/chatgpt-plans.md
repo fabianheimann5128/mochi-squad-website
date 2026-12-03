@@ -1,7 +1,7 @@
 ---
 title: Several plans
 summary: Add a second or third Claude or ChatGPT plan, choose per agent which one it works with, and decide what happens when a plan is used up.
-app: 0.3.4
+app: 0.4.0
 ---
 
 ## Add a plan
@@ -14,7 +14,7 @@ Each plan shows *signed in* or *not signed in yet*.
 
 ## Choose a plan per agent
 
-Choose the plan in **Edit agent** (or in the wizard): **Claude plan** for a Claude Code agent, **ChatGPT plan** for a Codex agent. **Main plan** is the one you signed in to under **Agent programs**. The choice appears only once you added a plan for that program.
+Choose the plan in the settings of your Mochi or of a permanent agent (a click on the name at the top of the chat), or in the wizard: **Claude plan** for a Claude Code agent, **ChatGPT plan** for a Codex agent. **Main plan** is the one you signed in to under **Agent programs**. The choice appears only once you added a plan for that program.
 
 The [plan usage](plan-usage.md) gauge shows each plan on its own.
 

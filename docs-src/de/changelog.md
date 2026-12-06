@@ -1,12 +1,23 @@
 ---
 title: Was ist neu
 summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
-app: 0.4.1
+app: 0.5.0
 ---
+
+## 0.5.0 {#050}
+
+Der aktuelle Download. Überblick mit Links: [Neu in 0.5.0](in-development.md#new-in-050).
+
+- **Mochi Store, neu.** Apps für deinen Mochi: Jede gibt Mochi eine eigene Seite im Fenster. Ein Klick auf Laden, und die App sitzt in deiner Seitenleiste. Jede App ist von Mochi Squad geprüft und veröffentlicht, deine Daten bleiben auf deinem Mac.
+- **Erste App: Bewerbungen.** Jede Bewerbung an einem Ort, mit Übersicht, Pipeline, Liste, Versandplan, Antworten aus dem Postfach und Import.
+- **Deine Seitenleiste, deine Apps.** Rechtsklick auf eine App nimmt sie aus der Seitenleiste, unter Alle Apps holst du sie zurück.
+- **Neues App-Icon:** der Mochi, ganz nah.
+- **Der Chat liest sich wie ein Dokument.** Ruhigere Schrift, Links und Dateipfade zum Anklicken, kleine Knöpfe neben Bildern und Dateien und ein viel längerer Verlauf, auch auf dem Handy.
+- **Skills** bleiben in der Skill-Bibliothek, der Store zeigt nur Apps.
 
 ## 0.4.1 {#041}
 
-Der aktuelle Download. Überblick mit Links: [Neu in 0.4.1](in-development.md#new-in-041).
+Überblick mit Links: [Neu in 0.4.1](in-development.md#new-in-041).
 
 - **Website-Studio, neu.** Der Skill baut Webseiten jetzt wie ein Top-Studio: Fakten und Texte, dann zwei oder drei Richtungen, jede mit einem Hauptdarsteller in 3D und einer kurzen Szene. Du wählst, erst dann wird gebaut, die Szene zuerst. Am Ende legt Mochi die Seite neben ausgezeichnete Seiten und urteilt ehrlich. Ein Handbuch zu Farbe, Schrift, Raum, Bewegung und 3D sowie Analysen von rund 40 Award-Seiten kommen mit dem Skill.
 - **Webseiten-Vorschau.** Mochi und seine Helfer sehen eine Webseite, die sie bauen, wie du sie sehen würdest: Bildschirmfotos bei Handy, Tablet und Desktop, Bildfolgen beim langsamen Scrollen und ein Prüfbericht. Die Adresse kannst du in deinem Browser öffnen.

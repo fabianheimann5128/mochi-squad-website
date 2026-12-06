@@ -1,45 +1,35 @@
 ---
-title: Marketplace
-summary: Bring deinem Mochi mit einem Klick eine Art von Arbeit bei. Ein Skill aus dem Marketplace braucht keinen Ordner und legt keine Agenten an.
-app: 0.4.1
+title: Mochi Store
+summary: Apps für deinen Mochi. Jede gibt Mochi eine eigene Seite im Fenster; ein Klick auf Laden, und sie sitzt in deiner Seitenleiste.
+app: 0.5.0
 ---
 
 ## Was du dort findest {#what-you-find-there}
 
-Klick in der Symbolleiste auf **Skills**. Der Marketplace ist eine eigene Seite mit Skills, die das Mochi-Squad-Projekt geschrieben und geprüft hat. Jeder Skill beschreibt, wie eine Art von Arbeit gemacht wird, als Schritte eines kleinen Teams.
+Klick in der Symbolleiste auf das Store-Symbol. Der **Mochi Store** ist eine eigene Seite mit Apps, die das Mochi-Squad-Projekt geprüft und veröffentlicht hat, erkennbar am Verifiziert-Häkchen. Eine App gibt deinem Mochi eine Seite für einen Teil deiner Arbeit: ein Dashboard, eine Pinnwand, eine Liste. Apps bringen keinen eigenen Code mit, deine Daten bleiben auf deinem Mac, und Mochi arbeitet mit deinem eigenen Claude- oder ChatGPT-Abo.
 
-Vorerst gibt es einen, das **Website-Studio**. Weitere folgen, sobald sie sein Niveau erreichen.
+Im Moment gibt es eine App, **Bewerbungen**. Weitere folgen, sobald sie ihr Niveau erreichen.
 
-| Skill | Wofür er da ist |
-|---|---|
-| **Website-Studio** | Eine Webseite, gebaut wie von einem Top-Studio: erst Fakten und Texte, dann zwei oder drei Richtungen, jede mit einem Hauptdarsteller in 3D und einer kurzen Szene. Du wählst, erst dann wird gebaut, die Szene zuerst. Am Ende legt dein Mochi die Seite neben ausgezeichnete Seiten und urteilt ehrlich. |
+## Bewerbungen {#job-applications}
 
-Ein Handbuch zu Farbe, Schrift, Raum, Bewegung und 3D sowie Analysen von rund 40 Award-Seiten kommen mit dem Skill.
+Jede Bewerbung an einem Ort: Firma, Stellenanzeige, Ansprechpartner, Kanal, welcher Lebenslauf rausging und jede Antwort, mit Datum und Uhrzeit.
 
-### Webseiten-Vorschau {#website-preview}
+- **Übersicht:** diese Woche gesendet, Antwortquote, Gespräche, was nachgefasst werden muss, der Wochenrhythmus und die neuesten Antworten.
+- **Pipeline und Liste:** eine Bewerbung von Gesendet über Im Gespräch bis Angebot ziehen; ein Klick zeigt Links, Fakten und den Verlauf.
+- **Versandplan:** wie oft, von wann bis wann, an welchen Tagen und wie viele am Tag. Gesendet wird erst, wenn du den Plan einschaltest. Du kannst es deinem Mochi auch im Chat sagen („nur noch alle 30 Minuten, von 6 bis 20 Uhr“).
+- **Antworten aus dem Postfach:** Jede Stunde von 7 bis 22 Uhr schaut dein Mochi in dein verbundenes Postfach nach Antworten, Eingangsbestätigungen und Rückläufern und trägt sie ein. Beantwortet oder gelöscht wird nichts. Im Versandplan lässt sich das ausschalten.
+- **Import:** übernimmt eine bisherige Bewerbungstabelle ohne Doppelte und gleicht eine Liste, die ein anderer Agent führt, laufend ab.
 
-Dein Mochi und seine Helfer sehen eine Webseite, die sie bauen, wie du sie sehen würdest: Bildschirmfotos bei Handy, Tablet und Desktop, Bildfolgen beim langsamen Scrollen und ein Prüfbericht. Die Adresse kannst du in deinem Browser öffnen.
+## Eine App laden {#get-an-app}
 
-Jeder Skill ist kostenlos. Mit dem Feld oben suchst du, mit den Kategorien filterst du.
+1. Klick auf eine App, um ihre Seite zu öffnen. Sie zeigt Screenshots, was die App kann, wie sie mit deinen Daten umgeht und die Details.
+2. Klick auf **Laden**.
 
-## Deinem Mochi einen Skill beibringen {#teach-your-mochi-a-skill}
-
-1. Klick auf einen Skill, um seine Seite zu öffnen. Sie zeigt, was du bekommst, die Schritte, was du brauchst und was die Helfer dürfen.
-2. Klick auf **Mochi beibringen** (im Knopf steht der Name deines Mochi).
-
-Das ist alles. Kein Ordner zu wählen, keine Agenten einzurichten. Ein kurzer Hinweis sagt *… hat … gelernt*, und dein Mochi schreibt im Chat, was er jetzt kann und was er von dir braucht, um loszulegen. Er schaut zuerst nach, was er schon weiß, und fragt höchstens drei Dinge.
-
-Bei einem Skill, den du schon hast, steht **Gelernt**. Gibt es im Katalog eine neuere Version, heißt der Knopf **Aktualisieren**.
-
-## Wie ein Skill genutzt wird {#how-a-skill-is-used}
-
-Ein gelernter Skill ist eine Textdatei (`SKILL.md`) in deiner Skill-Bibliothek. Dein Mochi liest sie, wenn eine Aufgabe dazu passt, und startet für jeden Schritt einen [Helfer](helpers.md). Unter **Werkzeuge › Gelernte Skills** kannst du ihn lesen, ändern oder entfernen. Mehr dazu unter [Skills](skills.md).
-
-Einen Skill zu lernen ändert keine Rechte und führt von selbst nichts aus.
+Die App erscheint in der Symbolleiste, und dein Mochi lernt, wie man sie benutzt. Ein Rechtsklick auf eine App in der Leiste nimmt sie aus der Seitenleiste; **Alle Apps** (das Stapel-Symbol) zeigt alle deine Apps, ein Rechtsklick holt eine zurück.
 
 ## Gut zu wissen {#good-to-know}
 
-- Der Katalog kommt nur aus dem Mochi-Squad-Repository auf GitHub. Niemand sonst kann dort veröffentlichen.
-- Ohne dein Ja im Chat wird nichts veröffentlicht, hochgeladen oder gekauft. Das steht in jedem Skill.
-- Helfer, die einem Skill folgen, arbeiten in deinem Ordner, im geschützten Arbeitsbereich. Hat dein Mochi Vollzugriff, haben sie ihn auch und folgen dem Skill ohne geschützten Arbeitsbereich. Mehr dazu unter [Helfer](helpers.md#rights).
-- Einen eigenen Skill mit demselben Namen überschreibt ein Skill aus dem Marketplace nie.
+- Apps kommen nur von Mochi Squad. Andere können dort noch nichts veröffentlichen.
+- Die Daten einer App liegen in den App-Daten auf deinem Mac, nie in einem Repository oder auf einem Server von uns.
+- Ohne dein Ja wird nichts gesendet, veröffentlicht oder gekauft. Ein Versandplan bleibt aus, bis du ihn einschaltest.
+- Skills sind nicht im Store. Du fügst sie in deiner Skill-Bibliothek hinzu, siehe [Skills](skills.md).

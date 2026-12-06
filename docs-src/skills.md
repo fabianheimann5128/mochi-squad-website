@@ -1,7 +1,7 @@
 ---
 title: Skills
-summary: Teach your Mochi how you want a kind of work done. Skills come from the marketplace, from Claude Code or Codex, or from you.
-app: 0.4.1
+summary: Teach your Mochi how you want a kind of work done. Skills come from Claude Code or Codex, from apps you get, or from you.
+app: 0.5.0
 ---
 
 ## What a skill is
@@ -12,9 +12,9 @@ Open the list with **Tools › Learned skills** in the icon bar.
 
 A skill written after you showed a task once is kept here too. See [Show me once](show-me.md).
 
-## Skills from the marketplace {#marketplace}
+## Skills that come with apps {#marketplace}
 
-The quickest way to a new skill is the [marketplace](marketplace.md): **Skills** in the icon bar, then **Teach Mochi**. The skill appears in this list, for your Mochi and all its helpers. Learning it again brings the newest version. A skill of your own with the same name is never overwritten.
+An app from the [Mochi Store](marketplace.md) brings the skill your Mochi needs to use it. It appears in this list, for your Mochi and all its helpers. A skill of your own with the same name is never overwritten. Skills you learned from the earlier marketplace stay in the list.
 
 ## Skills from Claude Code and Codex
 

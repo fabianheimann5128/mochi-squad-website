@@ -1,7 +1,7 @@
 ---
 title: Settings
 summary: Every setting, in the order the Settings page shows them: General, Plans & programs, Phone & messengers, This Mac and Data.
-app: 0.4.1
+app: 0.5.0
 ---
 
 Open Settings with the gear at the bottom of the bar on the left (**Settings: language, subscriptions, messengers**). Settings open as a page of their own, in place of the chat. On the left you choose one of five parts; the setting itself is on the right. Switches and choices apply at once; what you type is kept when you change to another part or leave the page. The **×** at the top right (**Close the settings**), <kbd>esc</kbd> or the Mochi in the bar on the left takes you back to your chats.

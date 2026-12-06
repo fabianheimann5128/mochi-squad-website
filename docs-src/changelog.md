@@ -1,12 +1,23 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.4.1
+app: 0.5.0
 ---
+
+## 0.5.0 {#050}
+
+The current download. Overview with links: [What's new in 0.5.0](in-development.md#new-in-050).
+
+- **Mochi Store, new.** Apps for your Mochi: each one gives Mochi a page of its own in the window. One click on Get, and the app sits in your sidebar. Every app is checked and published by Mochi Squad; your data stays on your Mac.
+- **First app: Job applications.** Every application in one place, with an overview, a pipeline, a list, a sending plan, replies from your mailbox and an import.
+- **Your sidebar, your apps.** Right-click an app to take it out of the sidebar; All apps brings it back.
+- **New app icon:** the Mochi, close up.
+- **Chat reads like a document.** Calmer type, links and file paths you can click, small buttons beside pictures and files, and a much longer history, also on the phone.
+- **Skills** stay in the skill library; the store shows apps only.
 
 ## 0.4.1
 
-The current download. Overview with links: [What's new in 0.4.1](in-development.md#new-in-041).
+Overview with links: [What's new in 0.4.1](in-development.md#new-in-041).
 
 - **Website Studio, new.** The skill now builds websites the way a top studio does: facts and copy, then two or three directions, each with a lead figure in 3D and a short scene. You choose; only then is the page built, the scene first. At the end Mochi puts the site next to award-winning sites and judges it honestly. A handbook of colour, type, space, motion and 3D, and analyses of about 40 award sites, come with the skill.
 - **Website preview.** Mochi and its helpers see a website they build the way you would: screenshots at phone, tablet and desktop width, frames of a slow scroll and a check report. You can open the address in your browser.

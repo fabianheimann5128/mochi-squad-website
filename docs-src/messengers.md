@@ -1,7 +1,7 @@
 ---
 title: Telegram and WhatsApp
 summary: Write to your Mochi from your phone. It does the work on your Mac, gets helpers when needed and answers in the messenger.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## How it works

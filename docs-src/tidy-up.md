@@ -1,7 +1,7 @@
 ---
 title: Tidying up long chats
 summary: Long chats get slower and use more of your plan. Your Mochi's chat sums itself up; for other chats one click, or one word in the chat, does it.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Your Mochi's chat sums itself up {#mochi}

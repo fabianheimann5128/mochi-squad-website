@@ -1,7 +1,7 @@
 ---
 title: Den Mac wach halten
 summary: Dein Mac bleibt wach, solange Agenten arbeiten. Arbeiten dein Mochi und seine Helfer rund um die Uhr auf einem Mac, hältst du ihn am besten wach, solange Mochi Squad offen ist.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Während Agenten arbeiten {#while-agents-work}

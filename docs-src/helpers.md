@@ -1,7 +1,7 @@
 ---
 title: Helpers
 summary: Your Mochi starts helpers on its own for bigger work. You can watch them and look in, but you never have to manage them.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## What a helper is

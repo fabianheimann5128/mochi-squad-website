@@ -1,7 +1,7 @@
 ---
 title: FAQ
 summary: Short answers to the questions people ask most.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Does Mochi Squad cost anything?

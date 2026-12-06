@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting
 summary: What to do when something does not work. Find your problem by the message you see.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Signing in

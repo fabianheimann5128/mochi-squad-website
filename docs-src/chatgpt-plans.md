@@ -1,7 +1,7 @@
 ---
 title: Several plans
 summary: Add a second or third Claude or ChatGPT plan, choose per agent which one it works with, and decide what happens when a plan is used up.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Add a plan

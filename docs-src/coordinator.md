@@ -1,7 +1,7 @@
 ---
 title: Your Mochi and its tools
 summary: What your Mochi can see and do through its built-in tools, how it starts helpers, suggests settings and explains the app, and where its limits are.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Its tools

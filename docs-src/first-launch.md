@@ -1,7 +1,7 @@
 ---
 title: First launch
 summary: The first time you open Mochi Squad, it sets itself up in two short steps. Here is what each one asks, and what you see afterwards.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Started from the disk image?
@@ -60,12 +60,12 @@ The narrow bar on the far left holds round buttons. Hover over one to see what i
 At the top:
 
 - **Your Mochi** (<kbd>⌘1</kbd>): one click takes you back to your chat, from any page and from a helper's chat.
-- **Skills**: the [marketplace](marketplace.md), where you teach your Mochi something new with one click.
+- **Mochi Store**: the [store](marketplace.md) with apps for your Mochi; an app you get appears as its own symbol in the bar.
 - **Running tasks**: a page with every open session, those waiting for you first, each with what it is doing, **Open chat** or **Answer**, and a button to stop it. A small number on the button counts the running sessions.
 - **Requests**: appears only while your Mochi waits for your word on full access for a permanent agent.
 - **Tools**: a small menu with **Mochi Memory** ([Mochi Memory](memory.md)), **Connected services** ([Connected services](connectors.md)), **Learned skills** ([Skills](skills.md)), **Watchers** ([Watchers](watchers.md)) and **Helpers and chats** ([Helpers](helpers.md#helpers-and-chats)).
 
-Settings, Mochi Memory, the marketplace and running tasks open as pages that fill the window. The Mochi at the top of the bar always leads back to your chat.
+Settings, Mochi Memory, the Mochi Store, your apps and running tasks open as pages that fill the window. The Mochi at the top of the bar always leads back to your chat.
 
 At the bottom:
 
@@ -83,7 +83,7 @@ After the tour your Mochi writes first. It asks what you do and what you are wor
 - It offers to look around so that you do not have to explain everything: your folder, Documents and Desktop, a website you name, or a connected service such as your calendar. It asks before each source and looks only at what you agreed to.
 - It then shows a short summary of what it understood. You confirm or correct it.
 - Only what you confirmed goes into [Mochi Memory](memory.md).
-- Last, it suggests one thing it could do for you right now, and a skill from the [marketplace](marketplace.md) if one fits your work. In 0.4.1 the marketplace has one skill, the Website Studio.
+- Last, it suggests one thing it could do for you right now, and an app from the [Mochi Store](marketplace.md) if one fits your work.
 
 A connected service is read by a [helper](helpers.md), not by your Mochi itself. See [Meet your Mochi](meet-the-coordinator.md#connected-services).
 

@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad and OpenClaw
 summary: A factual comparison with OpenClaw (formerly Clawdbot and Moltbot), the open-source personal agent you reach through messengers. As of 29 November 2026.
-app: 0.4.1
+app: 0.5.0
 ---
 
 OpenClaw, earlier called **Clawdbot** and then **Moltbot**, is a free, open-source personal agent that runs on your own hardware and that you reach through messengers. Statements about OpenClaw come from its [README](https://github.com/openclaw/openclaw) and its documentation on [several agents](https://docs.openclaw.ai/concepts/multi-agent) and the [Mac app](https://docs.openclaw.ai/platforms/mac/bun) as of **29 November 2026**.

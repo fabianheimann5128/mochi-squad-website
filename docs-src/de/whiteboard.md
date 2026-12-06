@@ -1,7 +1,7 @@
 ---
 title: Whiteboard
 summary: Eine Tafel neben dem Chat, auf der der Agent mitzeichnet, während ihr redet, ein Gesprächsmodus, der jeden gesprochenen Satz von selbst schickt, und Dateien eines Agenten direkt neben dem Chat.
-app: 0.4.1
+app: 0.5.0
 ---
 
 Das Whiteboard steht neben dem Chat, halb und halb. Es zeigt entweder eine **Tafel**, auf der der Agent zeichnet (Whiteboard-Modus), oder eine **Datei**, die ein Agent gemacht hat.

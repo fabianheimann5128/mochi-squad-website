@@ -1,7 +1,7 @@
 ---
 title: Chat
 summary: Sprich mit deinem Mochi, sieh dir die Dateien an, die er nennt, schau seinen Helfern bei der Arbeit zu und beantworte Fragen mit einem Klick.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Deinem Mochi schreiben {#write-to-an-agent}

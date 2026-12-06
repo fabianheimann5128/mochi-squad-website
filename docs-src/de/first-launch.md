@@ -1,7 +1,7 @@
 ---
 title: Der erste Start
 summary: Wenn du Mochi Squad zum ersten Mal öffnest, richtet sich die App in zwei kurzen Schritten ein. Hier erfährst du, was dich dabei erwartet und was du danach siehst.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Vom Disk-Image gestartet? {#started-from-the-disk-image}
@@ -60,12 +60,12 @@ Die schmale Leiste ganz links enthält runde Knöpfe. Fährst du mit der Maus da
 Oben:
 
 - **Dein Mochi** (<kbd>⌘1</kbd>): Ein Klick bringt dich zurück in deinen Chat, von jeder Seite und aus dem Chat eines Helfers.
-- **Skills**: der [Marketplace](marketplace.md), in dem du deinem Mochi mit einem Klick etwas Neues beibringst.
+- **Mochi Store**: der [Store](marketplace.md) mit Apps für deinen Mochi; eine geladene App erscheint als eigenes Symbol in der Leiste.
 - **Laufende Aufgaben**: eine Seite mit allen offenen Sitzungen, wer auf dich wartet zuerst, jeweils mit dem, was gerade passiert, **Chat öffnen** oder **Antworten** und einem Knopf zum Anhalten. Eine kleine Zahl am Knopf zählt die laufenden Sitzungen.
 - **Anfragen**: erscheint nur, solange dein Mochi auf dein Wort zum Vollzugriff für einen festen Agenten wartet.
 - **Werkzeuge**: ein kleines Menü mit **Mochi Memory** ([Mochi Memory](memory.md)), **Verbundene Dienste** ([Verbundene Dienste](connectors.md)), **Gelernte Skills** ([Skills](skills.md)), **Beobachter** ([Beobachter](watchers.md)) und **Helfer und Chats** ([Helfer](helpers.md#helpers-and-chats)).
 
-Einstellungen, Mochi Memory, Marketplace und laufende Aufgaben öffnen sich als Seiten, die das ganze Fenster füllen. Der Mochi oben in der Leiste führt immer zurück in deinen Chat.
+Einstellungen, Mochi Memory, der Mochi Store, deine Apps und laufende Aufgaben öffnen sich als Seiten, die das ganze Fenster füllen. Der Mochi oben in der Leiste führt immer zurück in deinen Chat.
 
 Unten:
 
@@ -83,7 +83,7 @@ Nach der Tour schreibt dein Mochi zuerst. Er fragt, was du machst und woran du g
 - Er bietet an, sich umzusehen, damit du nicht alles erklären musst: in deinem Ordner, in Dokumente und auf dem Schreibtisch, auf einer Webseite, die du nennst, oder in einem verbundenen Dienst wie deinem Kalender. Er fragt vor jeder Quelle und sieht sich nur an, wozu du Ja gesagt hast.
 - Danach zeigt er dir kurz, was er verstanden hat. Du bestätigst oder korrigierst es.
 - Nur was du bestätigt hast, kommt ins [Mochi Memory](memory.md).
-- Zum Schluss schlägt er eine Sache vor, die er gleich für dich tun könnte, und einen Skill aus dem [Marketplace](marketplace.md), wenn einer zu deiner Arbeit passt. In 0.4.1 gibt es im Marketplace einen Skill, das Website-Studio.
+- Zum Schluss schlägt er eine Sache vor, die er gleich für dich tun könnte, und eine App aus dem [Mochi Store](marketplace.md), wenn eine zu deiner Arbeit passt.
 
 Einen verbundenen Dienst liest ein [Helfer](helpers.md), nicht dein Mochi selbst. Mehr dazu unter [Dein Mochi](meet-the-coordinator.md#connected-services).
 

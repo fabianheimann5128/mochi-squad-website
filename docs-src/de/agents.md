@@ -1,7 +1,7 @@
 ---
 title: Feste Agenten
 summary: Ein Agent, den du selbst anlegst, mit festem Namen, Job und Charakter. Die meisten brauchen nie einen; die Arbeit machen dein Mochi und seine Helfer.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Wann du einen willst {#when-you-want-one}

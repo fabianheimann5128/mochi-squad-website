@@ -1,7 +1,7 @@
 ---
 title: Show me once
 summary: Do a task once while an agent watches. It writes the task down as a skill, you check every step, and after a trial run it can do the task alone, also as a routine.
-app: 0.4.1
+app: 0.5.0
 ---
 
 With **Show me** you do a task once, the way you always do it, while an agent watches. The agent then writes the task down as a [skill](skills.md) and can do it alone afterwards.

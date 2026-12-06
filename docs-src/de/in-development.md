@@ -1,10 +1,19 @@
 ---
 title: Neu in Mochi Squad
-summary: Was in Mochi Squad 0.4.1 und 0.4.0 neu ist, und die neuen Funktionen von 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
-app: 0.4.1
+summary: Was in Mochi Squad 0.5.0, 0.4.1 und 0.4.0 neu ist, und die neuen Funktionen von 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
+app: 0.5.0
 ---
 
-Version 0.4.1 ist der aktuelle signierte [Download](install.md). Was sie bringt, steht zuerst.
+Version 0.5.0 ist der aktuelle signierte [Download](install.md). Was sie bringt, steht zuerst.
+
+## Neu in 0.5.0 {#new-in-050}
+
+Im signierten Download seit dem 6. Dezember 2026.
+
+- **Mochi Store, neu**: Apps mit eigener Seite, ein Klick auf Laden und sie sitzen in deiner Seitenleiste: [Mochi Store](marketplace.md).
+- **Bewerbungen**: die erste App, mit Übersicht, Pipeline, Liste, Versandplan, Antworten aus dem Postfach und Import: [Bewerbungen](marketplace.md#job-applications).
+- **Deine Seitenleiste, deine Apps**: Rechtsklick nimmt eine App aus der Seitenleiste, Alle Apps holt sie zurück: [Eine App laden](marketplace.md#get-an-app).
+- **Neues App-Icon** und ein **Chat, der sich wie ein Dokument liest**, mit klickbaren Links und Pfaden und längerem Verlauf: [Was ist neu](changelog.md).
 
 ## Neu in 0.4.1 {#new-in-041}
 

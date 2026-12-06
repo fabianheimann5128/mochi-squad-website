@@ -1,7 +1,7 @@
 ---
 title: Dein Mochi und seine Werkzeuge
 summary: Was dein Mochi mit seinen eingebauten Werkzeugen sehen und tun kann, wie er Helfer startet, Einstellungen vorschlägt und die App erklärt, und wo seine Grenzen liegen.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Seine Werkzeuge {#its-tools}

@@ -1,45 +1,35 @@
 ---
-title: Marketplace
-summary: Teach your Mochi a kind of work with one click. A skill from the marketplace needs no folder and creates no agents.
-app: 0.4.1
+title: Mochi Store
+summary: Apps for your Mochi. Each one gives Mochi a page of its own in the window; one click on Get, and it sits in your sidebar.
+app: 0.5.0
 ---
 
 ## What you find there {#what-you-find-there}
 
-Click **Skills** in the icon bar. The marketplace is a page of its own with skills written and checked by the Mochi Squad project. Each skill describes how one kind of work is done, as the steps of a small team.
+Click the store symbol in the icon bar. The **Mochi Store** is a page of its own with apps checked and published by the Mochi Squad project, marked with a verified badge. An app gives your Mochi a page for one part of your work: a dashboard, a board, a list. Apps bring no code of their own; your data stays on your Mac, and Mochi works with your own Claude or ChatGPT plan.
 
-For now there is one, the **Website Studio**. More follow once they reach its level.
+For now there is one app, **Job applications**. More follow once they reach its level.
 
-| Skill | What it is for |
-|---|---|
-| **Website Studio** | A website built the way a top studio builds one: facts and copy first, then two or three directions, each with a lead figure in 3D and a short scene. You choose; only then is the page built, the scene first. At the end your Mochi puts the site next to award-winning sites and judges it honestly. |
+## Job applications {#job-applications}
 
-A handbook of colour, type, space, motion and 3D, and analyses of about 40 award sites, come with the skill.
+Every application in one place: company, job posting, contact, channel, the CV that went out and every reply, with date and time.
 
-### Website preview {#website-preview}
+- **Overview:** sent this week, reply rate, talks, what needs a follow-up, the weekly rhythm and the latest replies.
+- **Pipeline and list:** drag an application from sent to talking to offer; a click shows links, facts and the timeline.
+- **Sending plan:** how often, from when to when, on which days and how many a day. Nothing is sent before you switch the plan on. You can also tell your Mochi in the chat ("only every 30 minutes, from 6 to 20").
+- **Replies from your mailbox:** every hour from 7 to 22 your Mochi looks in your connected mailbox for replies, receipts and bounces and adds them. Nothing is answered or deleted. You can switch this off in the sending plan.
+- **Import:** brings in a spreadsheet of applications you kept so far, without doubles, and keeps following one another agent keeps.
 
-Your Mochi and its helpers see a website they build the way you would: screenshots at phone, tablet and desktop width, frames of a slow scroll and a check report. You can open the address in your browser.
+## Get an app {#get-an-app}
 
-Every skill is free. Search with the field at the top, or filter by category.
+1. Click an app to open its page. It shows screenshots, what the app does, how it treats your data and the details.
+2. Click **Get**.
 
-## Teach your Mochi a skill
+The app appears in the icon bar and your Mochi learns how to use it. Right-click an app in the bar to take it out of the sidebar; **All apps** (the stack symbol) shows every app you have, and a right click puts one back.
 
-1. Click a skill to open its page. It shows what you get, the steps, what you need and what the helpers may do.
-2. Click **Teach Mochi** (the button carries the name of your Mochi).
+## Good to know {#good-to-know}
 
-That is all. No folder to choose, no agents to set up. A short note says *… learned …*, and your Mochi writes in the chat what it can do now and what it needs from you to start. It first looks at what it already knows and asks at most three things.
-
-A skill you have shows **Learned**. When a newer version is in the catalog, the button says **Update**.
-
-## How a skill is used
-
-A learned skill is a text file (`SKILL.md`) in your skill library. Your Mochi reads it when a task fits, and starts one [helper](helpers.md) per step. You can read, change or remove it under **Tools › Learned skills**. See [Skills](skills.md).
-
-Learning a skill changes no rights and runs nothing by itself.
-
-## Good to know
-
-- The catalog comes only from the Mochi Squad repository on GitHub. Nobody else can publish there.
-- Nothing is published, uploaded or bought without your yes in the chat. That is part of every skill.
-- Helpers that follow a skill work in your folder, in the protected work area. If your Mochi has full access, they have it too and follow the skill without a protected work area. See [Helpers](helpers.md#rights).
-- A skill of your own with the same name is never overwritten by a skill from the marketplace.
+- Apps come only from Mochi Squad. Nobody else can publish there yet.
+- An app's data lies in the app data on your Mac, never in a repository or on a server of ours.
+- Nothing is sent, published or bought without your yes. A sending plan stays off until you switch it on.
+- Skills are not in the store. You add them in your skill library; see [Skills](skills.md).

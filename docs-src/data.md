@@ -1,7 +1,7 @@
 ---
 title: Where your data is
 summary: Mochi Squad keeps everything on your Mac and runs no server of its own. Here is what is stored where, what leaves your Mac, and how to reset.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## What leaves your Mac

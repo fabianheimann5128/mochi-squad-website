@@ -1,7 +1,7 @@
 ---
 title: Activity and Library
 summary: The column on the right of a chat shows what an agent is doing right now, how it is set up, its routines, and every file it made.
-app: 0.4.1
+app: 0.5.0
 ---
 
 ## Open the right column

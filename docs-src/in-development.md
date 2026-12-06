@@ -1,10 +1,10 @@
 ---
 title: What's new
 summary: What is new in Mochi Squad 0.5.0, 0.4.1 and 0.4.0, and the new features of 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
-app: 0.5.1
+app: 0.6.0
 ---
 
-Version 0.5.1 is the current signed [download](install.md); its changes are in the [changelog](changelog.md#051). The newest version is listed first.
+Version 0.6.0 is the current signed [download](install.md), with two new apps, [Shopping](marketplace.md#shopping) and [Finance](marketplace.md#finance); see the [changelog](changelog.md#060). The newest version is listed first.
 
 ## New in 0.5.0 {#new-in-050}
 

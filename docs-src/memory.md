@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Your Mochi keeps what it learns about you and your projects in a vault of linked Markdown notes, and its helpers read along. You read and change every note on the memory page, and every change can be taken back.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## How it works

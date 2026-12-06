@@ -1,7 +1,7 @@
 ---
 title: Ist das mit meinem Abo erlaubt?
 summary: Was Anthropic und OpenAI dazu sagen, wenn du dein eigenes Abo mit Mochi Squad nutzt, und wo die Grenzen liegen.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Was Mochi Squad macht {#what-mochi-squad-does}

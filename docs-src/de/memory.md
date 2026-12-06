@@ -1,7 +1,7 @@
 ---
 title: Mochi Memory
 summary: Dein Mochi hält fest, was er über dich und deine Projekte lernt, in einem Notizordner aus verlinkten Markdown-Notizen, und seine Helfer lesen mit. Auf der Gedächtnis-Seite liest und änderst du jede Notiz, und jede Änderung lässt sich zurücknehmen.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## So funktioniert es {#how-it-works}

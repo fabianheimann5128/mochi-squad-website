@@ -1,7 +1,7 @@
 ---
 title: iPhone app
 summary: Write or talk to your Mochi from your iPhone, answer questions that need your OK and see your Mochi and its helpers at a glance. The app is not in the App Store; you build it yourself with Xcode.
-app: 0.5.1
+app: 0.6.0
 ---
 
 > [!NOTE]

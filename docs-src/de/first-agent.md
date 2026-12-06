@@ -1,7 +1,7 @@
 ---
 title: Dein erster Auftrag
 summary: Du legst keine Agenten an. Du sagst deinem Mochi, was du brauchst, und er erledigt es oder holt sich Helfer dafür.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Den Auftrag schreiben {#create-the-agent}

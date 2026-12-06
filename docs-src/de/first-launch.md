@@ -1,7 +1,7 @@
 ---
 title: Der erste Start
 summary: Wenn du Mochi Squad zum ersten Mal öffnest, richtet sich die App in zwei kurzen Schritten ein. Hier erfährst du, was dich dabei erwartet und was du danach siehst.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Vom Disk-Image gestartet? {#started-from-the-disk-image}

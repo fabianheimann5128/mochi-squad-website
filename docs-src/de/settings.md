@@ -1,7 +1,7 @@
 ---
 title: Einstellungen
 summary: Alle Einstellungen in der Reihenfolge, in der die Einstellungsseite sie zeigt: Allgemein, Abos & Programme, Handy & Messenger, Dieser Mac und Daten.
-app: 0.5.1
+app: 0.6.0
 ---
 
 Die Einstellungen öffnest du mit dem Zahnrad unten in der Leiste links (**Einstellungen: Sprache, Abos, Messenger**). Sie öffnen sich als eigene Seite, anstelle des Chats. Links wählst du einen von fünf Teilen, rechts steht die Einstellung selbst. Schalter und Auswahlen wirken sofort; was du tippst, wird übernommen, wenn du zu einem anderen Teil wechselst oder die Seite verlässt. Das **×** oben rechts (**Einstellungen schließen**), <kbd>esc</kbd> oder der Mochi in der Leiste links bringt dich zurück zu deinen Chats.

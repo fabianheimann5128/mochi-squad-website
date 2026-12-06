@@ -1,7 +1,7 @@
 ---
 title: Watchers
 summary: A watcher checks something for you at a set interval and reports only when it happens. Your Mochi proposes it, you start it, and you pause or remove it under Tools › Watchers.
-app: 0.5.1
+app: 0.6.0
 ---
 
 A watcher keeps an eye on something for you, for example a price, a web page or appointments that become free. It checks at its interval and reports only once what it looks for has happened.

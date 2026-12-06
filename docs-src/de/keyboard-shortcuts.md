@@ -1,7 +1,7 @@
 ---
 title: Tastenkürzel
 summary: Die wenigen Tastenkürzel, die Mochi Squad hat.
-app: 0.5.1
+app: 0.6.0
 ---
 
 | Tastenkürzel | Was es tut |

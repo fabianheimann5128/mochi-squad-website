@@ -1,7 +1,7 @@
 ---
 title: Squad chat and @mentions
 summary: For permanent agents: write to all of them in one place. A mention decides who answers. With only your Mochi and its helpers you do not need it.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Open the squad chat {#open-the-team-chat}

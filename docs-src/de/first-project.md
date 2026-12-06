@@ -1,7 +1,7 @@
 ---
 title: Ordner
 summary: Dein Mochi arbeitet in einem Ordner, den die App Squad nennt. Du kannst weitere hinzufügen, zwischen ihnen wechseln oder einen entfernen.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Was ein Squad ist {#what-a-project-is}

@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad und OpenClaw
 summary: Ein sachlicher Vergleich mit OpenClaw (früher Clawdbot und Moltbot), dem quelloffenen persönlichen Agenten, den du über Messenger erreichst. Stand 29. November 2026.
-app: 0.5.1
+app: 0.6.0
 ---
 
 OpenClaw hieß zuerst **Clawdbot** und danach **Moltbot**. Es ist ein kostenloser, quelloffener persönlicher Agent, der auf deiner eigenen Hardware läuft und dem du über Messenger schreibst. Die Angaben zu OpenClaw stammen aus seiner [README](https://github.com/openclaw/openclaw) und seiner Dokumentation zu [mehreren Agenten](https://docs.openclaw.ai/concepts/multi-agent) und zur [Mac-App](https://docs.openclaw.ai/platforms/mac/bun), Stand **29. November 2026**.

@@ -1,7 +1,7 @@
 ---
 title: Zugriffsstufen und geschützter Arbeitsbereich
 summary: Du legst fest, was dein Mochi anfassen darf. Seine Helfer arbeiten im Ordner und bekommen Vollzugriff nur, wenn dein Mochi ihn hat. Zwei der Stufen laufen in einem geschützten Arbeitsbereich (der Sandbox von Claude Code oder Codex), Vollzugriff schaltest du nur bewusst ein.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Die drei Stufen {#the-three-levels}

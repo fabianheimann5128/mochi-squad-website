@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad bei der Arbeit
 summary: Mochi Squad ist für alle kostenlos, auch für Unternehmen und bezahlte Arbeit, denn es steht unter der Apache License 2.0. Hier erfährst du, was das bedeutet und warum die Lizenz so bleibt.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Ja, auch für die Arbeit {#yes-at-work-too}

@@ -1,7 +1,7 @@
 ---
 title: Chat
 summary: Talk to your Mochi, see the files it names, watch its helpers work and answer questions with a click.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Write to your Mochi {#write-to-an-agent}

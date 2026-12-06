@@ -1,12 +1,17 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.5.1
+app: 0.6.0
 ---
 
-## 0.5.1 {#051}
+## 0.6.0 {#060}
 
 The current download.
+
+- **New app: Shopping.** Tell Mochi what you need: three options, the best first, with the real final price, coupons tried honestly, a watchlist with price history and alerts for your target price or when something is back in stock. No affiliate links, and Mochi never buys: [Shopping](marketplace.md#shopping).
+- **New app: Finance.** Income, spending and subscriptions at a glance, your bank read only (Revolut and most European banks through Enable Banking) or a CSV statement, receipts read and filed, subscriptions with their cancellation deadlines: [Finance](marketplace.md#finance).
+
+## 0.5.1 {#051}
 
 - **Desk taps.** The desk beside your MacBook becomes four buttons: a tap talks to Mochi, shows Mochi your screen, opens the whiteboard, or starts a routine, an app, a website or a shortcut. Set it up under Settings › Desk taps.
 - **Job applications: replies the moment they arrive.** With a Gmail app password, Mochi matches every reply, receipt and bounce to its application within seconds, with a notification on your Mac. Without it, Mochi looks every 30 minutes.

@@ -1,7 +1,7 @@
 ---
 title: Aktivität und Bibliothek
 summary: Die Spalte rechts neben einem Chat zeigt, was ein Agent gerade tut, wie er eingestellt ist, seine Routinen und jede Datei, die er gemacht hat.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Die rechte Spalte öffnen {#open-the-right-column}

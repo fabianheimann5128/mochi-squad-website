@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad Doku
 summary: Hier findest du alles, was du mit Mochi Squad machen kannst, jede Aufgabe auf einer eigenen Seite. Wenn du neu bist, fängst du am besten mit dem ersten Teil an; suchst du etwas Bestimmtes, drück die Taste /.
-app: 0.5.1
+app: 0.6.0
 ---
 
 Mit Mochi Squad hast du einen KI-Assistenten auf deinem Mac: deinen Mochi. Du besprichst alles mit ihm in einem Chat. Kleines erledigt er selbst, für Größeres startet er Helfer, über das Claude- oder ChatGPT-Abo, das du ohnehin schon hast. Er arbeitet in deinen Ordnern, führt sein eigenes Gedächtnis über dich und deine Projekte und lernt mit einem Klick neue Skills.

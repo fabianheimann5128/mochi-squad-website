@@ -1,14 +1,34 @@
 ---
 title: Mochi Store
 summary: Apps für deinen Mochi. Jede gibt Mochi eine eigene Seite im Fenster; ein Klick auf Laden, und sie sitzt in deiner Seitenleiste.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## Was du dort findest {#what-you-find-there}
 
 Klick in der Symbolleiste auf das Store-Symbol. Der **Mochi Store** ist eine eigene Seite mit Apps, die das Mochi-Squad-Projekt geprüft und veröffentlicht hat, erkennbar am Verifiziert-Häkchen. Eine App gibt deinem Mochi eine Seite für einen Teil deiner Arbeit: ein Dashboard, eine Pinnwand, eine Liste. Apps bringen keinen eigenen Code mit, deine Daten bleiben auf deinem Mac, und Mochi arbeitet mit deinem eigenen Claude- oder ChatGPT-Abo.
 
-Im Moment gibt es eine App, **Bewerbungen**. Weitere folgen, sobald sie ihr Niveau erreichen.
+Es gibt drei Apps: **Shopping**, **Finanzen** und **Bewerbungen**. Weitere folgen, sobald sie ihr Niveau erreichen.
+
+## Shopping {#shopping}
+
+Sag deinem Mochi, was du brauchst. Er fragt höchstens zweimal nach, sucht bei Preisvergleichern und direkt bei den Händlern, öffnet die Händlerseite und prüft den echten Endpreis mit Versand.
+
+- **Drei Optionen, die beste zuerst:** jeweils mit Preis, Lieferzeit und einem Satz, warum.
+- **Gutscheine, ehrlich:** Gefundene Codes probiert er aus, wo es geht, und du siehst, welche wirklich funktioniert haben.
+- **Merkliste:** jedes Produkt mit Preisverlauf und Tiefstpreis.
+- **Preisalarme:** Leg einen Wunschpreis fest oder lass dir sagen, wenn etwas wieder lieferbar ist. Dein Mochi prüft alle paar Stunden auf der Händlerseite und meldet sich nur, wenn es zählt.
+- **Du kaufst:** keine Affiliate-Links, keine bezahlten Plätze. Dein Mochi bestellt nie und gibt keine Zahlungsdaten ein.
+
+## Finanzen {#finance}
+
+Einnahmen, Ausgaben und Abos auf einen Blick.
+
+- **Bank, nur lesend:** Verbinde Revolut und die meisten europäischen Banken über Enable Banking mit deinem eigenen kostenlosen Schlüssel, oder importiere einen Kontoauszug als CSV. Nichts wird doppelt gezählt, und die Verbindung kann nie zahlen.
+- **Belege:** Zieh ein PDF oder Foto auf die Seite. Dein Mochi liest, von wem, wann und wie viel, sortiert ihn in seine Kategorie und benennt die Datei, damit du sie wiederfindest.
+- **Abos:** jedes mit nächster Zahlung und Kündigungsfrist.
+- **Im Chat:** „Was hab ich im November fürs Essengehen ausgegeben?“
+- **Deine Daten:** Buchungen und Belege bleiben auf deinem Mac, dein Bankschlüssel im macOS-Schlüsselbund.
 
 ## Bewerbungen {#job-applications}
 

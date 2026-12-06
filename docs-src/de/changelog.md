@@ -1,12 +1,17 @@
 ---
 title: Was ist neu
 summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
-app: 0.5.1
+app: 0.6.0
 ---
 
-## 0.5.1 {#051}
+## 0.6.0 {#060}
 
 Der aktuelle Download.
+
+- **Neue App: Shopping.** Sag Mochi, was du brauchst: drei Optionen, die beste zuerst, mit echtem Endpreis, ehrlich ausprobierten Gutscheinen, Merkliste mit Preisverlauf und Alarm bei Wunschpreis oder wenn etwas wieder lieferbar ist. Keine Affiliate-Links, und Mochi kauft nie: [Shopping](marketplace.md#shopping).
+- **Neue App: Finanzen.** Einnahmen, Ausgaben und Abos auf einen Blick, deine Bank nur lesend (Revolut und die meisten europäischen Banken über Enable Banking) oder ein CSV-Auszug, Belege gelesen und abgelegt, Abos mit Kündigungsfrist: [Finanzen](marketplace.md#finance).
+
+## 0.5.1 {#051}
 
 - **Tippen auf den Tisch.** Der Tisch neben deinem MacBook wird zu vier Knöpfen: Ein Tipp spricht mit Mochi, zeigt Mochi den Bildschirm, öffnet das Whiteboard oder startet eine Routine, App, Webseite oder einen Kurzbefehl. Einrichten unter Einstellungen › Tippen auf den Tisch.
 - **Bewerbungen: Antworten, sobald sie ankommen.** Mit einem Gmail-App-Passwort ordnet Mochi jede Antwort, Eingangsbestätigung und jeden Rückläufer in Sekunden der richtigen Bewerbung zu, mit Mitteilung auf deinem Mac. Ohne schaut Mochi alle 30 Minuten.

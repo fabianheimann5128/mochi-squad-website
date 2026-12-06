@@ -1,7 +1,7 @@
 ---
 title: Keeping the Mac awake
 summary: Your Mac stays awake while agents work. For a Mac that runs your Mochi and its helpers around the clock, keep it awake for as long as Mochi Squad is open.
-app: 0.5.1
+app: 0.6.0
 ---
 
 ## While agents work

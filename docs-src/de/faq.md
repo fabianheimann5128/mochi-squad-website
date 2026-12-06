@@ -1,7 +1,7 @@
 ---
 title: Häufige Fragen
 summary: Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Kostet Mochi Squad etwas? {#does-mochi-squad-cost-anything}

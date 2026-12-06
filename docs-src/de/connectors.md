@@ -1,7 +1,7 @@
 ---
 title: Verbundene Dienste
 summary: Verbundene Dienste (Konnektoren, MCP-Server) sind Dienste, die dein Mochi und seine Helfer nutzen dürfen. Du siehst und ergänzt sie in Mochi Squad, eingerichtet sind sie aber in Claude Code oder Codex.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Die Liste öffnen {#open-the-list}

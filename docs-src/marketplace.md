@@ -1,7 +1,7 @@
 ---
 title: Mochi Store
 summary: Apps for your Mochi. Each one gives Mochi a page of its own in the window; one click on Get, and it sits in your sidebar.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## What you find there {#what-you-find-there}
@@ -16,8 +16,8 @@ Every application in one place: company, job posting, contact, channel, the CV t
 
 - **Overview:** sent this week, reply rate, talks, what needs a follow-up, the weekly rhythm and the latest replies.
 - **Pipeline and list:** drag an application from sent to talking to offer; a click shows links, facts and the timeline.
-- **Sending plan:** how often, from when to when, on which days and how many a day. Nothing is sent before you switch the plan on. You can also tell your Mochi in the chat ("only every 30 minutes, from 6 to 20").
-- **Replies from your mailbox:** every hour from 7 to 22 your Mochi looks in your connected mailbox for replies, receipts and bounces and adds them. Nothing is answered or deleted. You can switch this off in the sending plan.
+- **Sending plan:** how often, from when to when and on which days; the plan shows how many applications a day that makes. Nothing is sent before you switch the plan on. You can also tell your Mochi in the chat ("only every 30 minutes, from 6 to 20").
+- **Replies the moment they arrive:** set up instant replies with a Gmail app password, and your Mochi keeps a read-only connection to your inbox. Every reply, receipt and bounce is matched to its application within seconds, with a notification on your Mac and no model run. The password lies only in your keychain. Without it, your Mochi looks in your connected mailbox every 30 minutes. Nothing is answered or deleted.
 - **Import:** brings in a spreadsheet of applications you kept so far, without doubles, and keeps following one another agent keeps.
 
 ## Get an app {#get-an-app}

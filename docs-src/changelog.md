@@ -1,12 +1,22 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.5.0
+app: 0.5.1
 ---
+
+## 0.5.1 {#051}
+
+The current download.
+
+- **Desk taps.** The desk beside your MacBook becomes four buttons: a tap talks to Mochi, shows Mochi your screen, opens the whiteboard, or starts a routine, an app, a website or a shortcut. Set it up under Settings › Desk taps.
+- **Job applications: replies the moment they arrive.** With a Gmail app password, Mochi matches every reply, receipt and bounce to its application within seconds, with a notification on your Mac. Without it, Mochi looks every 30 minutes.
+- **Job applications: a simpler sending plan.** "At most a day" is gone; the plan shows how many applications a day follow from how often and when.
+- **All apps** sits at the bottom of the sidebar, between your subscriptions and the help.
+- **iPhone:** at the largest text sizes the chat is readable for VoiceOver again.
 
 ## 0.5.0 {#050}
 
-The current download. Overview with links: [What's new in 0.5.0](in-development.md#new-in-050).
+Overview with links: [What's new in 0.5.0](in-development.md#new-in-050).
 
 - **Mochi Store, new.** Apps for your Mochi: each one gives Mochi a page of its own in the window. One click on Get, and the app sits in your sidebar. Every app is checked and published by Mochi Squad; your data stays on your Mac.
 - **First app: Job applications.** Every application in one place, with an overview, a pipeline, a list, a sending plan, replies from your mailbox and an import.

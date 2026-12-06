@@ -1,7 +1,7 @@
 ---
 title: Your first task
 summary: You do not create agents. You tell your Mochi what you need, and it does it or gets helpers for it.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Write the task {#create-the-agent}

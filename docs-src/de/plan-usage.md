@@ -1,7 +1,7 @@
 ---
 title: Abo-Verbrauch
 summary: Sieh nach, wie viel dein Mochi und seine Helfer von deinen Claude- und ChatGPT-Abos verbraucht haben, und lass dich warnen, bevor dich ein Limit überrascht.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Die Anzeige {#the-gauge}

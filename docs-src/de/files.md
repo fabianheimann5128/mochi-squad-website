@@ -1,7 +1,7 @@
 ---
 title: Dateien, die die App anlegt
 summary: Jede Datei und jeder Ordner, den Mochi Squad auf deinem Mac anlegt, falls du nachsehen, sichern oder aufräumen möchtest.
-app: 0.5.0
+app: 0.5.1
 ---
 
 Ordner legt die App so an, dass nur du sie lesen kannst. Einstellungsdateien schreibt sie in einem Schritt, damit nach einem Absturz nie eine halbe Datei übrig bleibt.

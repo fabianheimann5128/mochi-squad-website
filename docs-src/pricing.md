@@ -1,7 +1,7 @@
 ---
 title: What it costs
 summary: Mochi Squad costs nothing, for anyone. The only cost is the Claude or ChatGPT plan your Mochi and its helpers run on, which you may already have.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Mochi Squad: €0

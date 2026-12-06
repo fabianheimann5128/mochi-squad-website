@@ -1,7 +1,7 @@
 ---
 title: Helfer
 summary: Für größere Arbeit startet dein Mochi von selbst Helfer. Du kannst ihnen zusehen und reinschauen, verwalten musst du sie nie.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Was ein Helfer ist {#what-a-helper-is}

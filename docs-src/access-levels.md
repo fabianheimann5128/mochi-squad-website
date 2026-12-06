@@ -1,7 +1,7 @@
 ---
 title: Access levels and the protected work area
 summary: Decide what your Mochi may touch. Its helpers work in the folder and get full access only when your Mochi has it. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## The three levels

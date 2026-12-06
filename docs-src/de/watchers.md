@@ -1,7 +1,7 @@
 ---
 title: Beobachter
 summary: Ein Beobachter prüft in festen Abständen etwas für dich und meldet sich nur, wenn es eintritt. Dein Mochi schlägt ihn vor, du startest ihn, und unter Werkzeuge › Beobachter pausierst oder entfernst du ihn.
-app: 0.5.0
+app: 0.5.1
 ---
 
 Ein Beobachter passt für dich auf etwas auf, zum Beispiel auf einen Preis, eine Webseite oder Termine, die frei werden. Er prüft in seinem Abstand und meldet sich erst, wenn eingetreten ist, worauf er achtet.

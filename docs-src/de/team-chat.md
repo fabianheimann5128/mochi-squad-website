@@ -1,7 +1,7 @@
 ---
 title: Squad-Chat und @-Erwähnungen
 summary: Für feste Agenten: Schreib allen an einem Ort. Eine Erwähnung entscheidet, wer antwortet. Mit deinem Mochi und seinen Helfern allein brauchst du ihn nicht.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Den Squad-Chat öffnen {#open-the-team-chat}

@@ -1,7 +1,7 @@
 ---
 title: Herunterladen und installieren
 summary: So kommt Mochi Squad auf deinen Mac. Das dauert eine Minute, und du brauchst dafür kein Terminal.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Was du brauchst {#what-you-need}

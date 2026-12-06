@@ -1,12 +1,22 @@
 ---
 title: Was ist neu
 summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
-app: 0.5.0
+app: 0.5.1
 ---
+
+## 0.5.1 {#051}
+
+Der aktuelle Download.
+
+- **Tippen auf den Tisch.** Der Tisch neben deinem MacBook wird zu vier Knöpfen: Ein Tipp spricht mit Mochi, zeigt Mochi den Bildschirm, öffnet das Whiteboard oder startet eine Routine, App, Webseite oder einen Kurzbefehl. Einrichten unter Einstellungen › Tippen auf den Tisch.
+- **Bewerbungen: Antworten, sobald sie ankommen.** Mit einem Gmail-App-Passwort ordnet Mochi jede Antwort, Eingangsbestätigung und jeden Rückläufer in Sekunden der richtigen Bewerbung zu, mit Mitteilung auf deinem Mac. Ohne schaut Mochi alle 30 Minuten.
+- **Bewerbungen: einfacherer Versandplan.** „Höchstens am Tag“ ist weg; der Plan zeigt, wie viele Bewerbungen am Tag sich aus „Wie oft“ und „Wann“ ergeben.
+- **Alle Apps** sitzt unten in der Seitenleiste, zwischen deinen Abos und der Hilfe.
+- **iPhone:** Bei größter Schrift ist der Chat für VoiceOver wieder lesbar.
 
 ## 0.5.0 {#050}
 
-Der aktuelle Download. Überblick mit Links: [Neu in 0.5.0](in-development.md#new-in-050).
+Überblick mit Links: [Neu in 0.5.0](in-development.md#new-in-050).
 
 - **Mochi Store, neu.** Apps für deinen Mochi: Jede gibt Mochi eine eigene Seite im Fenster. Ein Klick auf Laden, und die App sitzt in deiner Seitenleiste. Jede App ist von Mochi Squad geprüft und veröffentlicht, deine Daten bleiben auf deinem Mac.
 - **Erste App: Bewerbungen.** Jede Bewerbung an einem Ort, mit Übersicht, Pipeline, Liste, Versandplan, Antworten aus dem Postfach und Import.

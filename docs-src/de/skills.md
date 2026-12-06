@@ -1,7 +1,7 @@
 ---
 title: Skills
 summary: Bring deinem Mochi bei, wie du eine bestimmte Art von Arbeit erledigt haben willst. Skills kommen aus Claude Code oder Codex, mit Apps, die du lädst, oder von dir.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Was ein Skill ist {#what-a-skill-is}

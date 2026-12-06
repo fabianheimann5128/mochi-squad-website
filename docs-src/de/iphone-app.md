@@ -1,7 +1,7 @@
 ---
 title: iPhone-App
 summary: Schreib oder sprich vom iPhone aus mit deinem Mochi, beantworte Fragen, die dein OK brauchen, und sieh deinen Mochi und seine Helfer auf einen Blick. Die App gibt es nicht im App Store; du baust sie selbst mit Xcode.
-app: 0.5.0
+app: 0.5.1
 ---
 
 > [!NOTE]

@@ -1,7 +1,7 @@
 ---
 title: Dein Mochi
 summary: Dein Mochi ist der eine Assistent, mit dem du alles besprichst. Kleines erledigt er selbst, für Größeres holt er sich Helfer, und er merkt sich, was wichtig ist.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Wofür er da ist {#what-it-is-for}

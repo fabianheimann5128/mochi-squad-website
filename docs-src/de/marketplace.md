@@ -1,7 +1,7 @@
 ---
 title: Mochi Store
 summary: Apps für deinen Mochi. Jede gibt Mochi eine eigene Seite im Fenster; ein Klick auf Laden, und sie sitzt in deiner Seitenleiste.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Was du dort findest {#what-you-find-there}
@@ -16,8 +16,8 @@ Jede Bewerbung an einem Ort: Firma, Stellenanzeige, Ansprechpartner, Kanal, welc
 
 - **Übersicht:** diese Woche gesendet, Antwortquote, Gespräche, was nachgefasst werden muss, der Wochenrhythmus und die neuesten Antworten.
 - **Pipeline und Liste:** eine Bewerbung von Gesendet über Im Gespräch bis Angebot ziehen; ein Klick zeigt Links, Fakten und den Verlauf.
-- **Versandplan:** wie oft, von wann bis wann, an welchen Tagen und wie viele am Tag. Gesendet wird erst, wenn du den Plan einschaltest. Du kannst es deinem Mochi auch im Chat sagen („nur noch alle 30 Minuten, von 6 bis 20 Uhr“).
-- **Antworten aus dem Postfach:** Jede Stunde von 7 bis 22 Uhr schaut dein Mochi in dein verbundenes Postfach nach Antworten, Eingangsbestätigungen und Rückläufern und trägt sie ein. Beantwortet oder gelöscht wird nichts. Im Versandplan lässt sich das ausschalten.
+- **Versandplan:** wie oft, von wann bis wann und an welchen Tagen; der Plan zeigt, wie viele Bewerbungen am Tag das ergibt. Gesendet wird erst, wenn du den Plan einschaltest. Du kannst es deinem Mochi auch im Chat sagen („nur noch alle 30 Minuten, von 6 bis 20 Uhr“).
+- **Antworten, sobald sie ankommen:** Richte Sofort-Antworten mit einem Gmail-App-Passwort ein, und dein Mochi hält eine Nur-Lesen-Verbindung zu deinem Posteingang. Jede Antwort, Eingangsbestätigung und jeder Rückläufer wird in Sekunden der richtigen Bewerbung zugeordnet, mit Mitteilung auf deinem Mac und ohne Modell-Lauf. Das Passwort liegt nur in deinem Schlüsselbund. Ohne Einrichtung schaut dein Mochi alle 30 Minuten in dein verbundenes Postfach. Beantwortet oder gelöscht wird nichts.
 - **Import:** übernimmt eine bisherige Bewerbungstabelle ohne Doppelte und gleicht eine Liste, die ein anderer Agent führt, laufend ab.
 
 ## Eine App laden {#get-an-app}

@@ -1,7 +1,7 @@
 ---
 title: Skills
 summary: Teach your Mochi how you want a kind of work done. Skills come from Claude Code or Codex, from apps you get, or from you.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## What a skill is

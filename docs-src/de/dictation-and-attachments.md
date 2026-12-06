@@ -1,7 +1,7 @@
 ---
 title: Diktieren und Anhänge
 summary: Sprich eine Nachricht ein, statt sie zu tippen, und schick Bilder oder Dateien mit.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Diktieren {#dictate}

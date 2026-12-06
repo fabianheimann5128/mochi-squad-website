@@ -1,7 +1,7 @@
 ---
 title: Start-Links
 summary: Das genaue Format des Start-Links einer Routine und wie du ihn aus Kurzbefehlen, Raycast oder einem Skript öffnest.
-app: 0.5.0
+app: 0.5.1
 ---
 
 ## Format {#format}

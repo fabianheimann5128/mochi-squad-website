@@ -1,7 +1,7 @@
 ---
 title: Your first task
 summary: You do not create agents. You tell your Mochi what you need, and it does it or gets helpers for it.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Write the task {#create-the-agent}
@@ -26,7 +26,7 @@ You can keep writing while helpers work. Your Mochi stays reachable.
 
 ## Teach it a skill
 
-If you want a part of your work in one place, get an app from the [Mochi Store](marketplace.md). For now that is job applications; more apps follow. One click is enough.
+If you want a part of your work in one place, get an app from the [Mochi Store](marketplace.md). For now these are Job applications, Finance and Shopping; more apps follow. One click is enough.
 
 ## If you want a permanent agent {#permanent-agent}
 

@@ -1,7 +1,7 @@
 ---
 title: Is this allowed with my subscription?
 summary: What Anthropic and OpenAI say about using your own plan with Mochi Squad, and where the limits of that are.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## What Mochi Squad does

@@ -121,7 +121,7 @@ Mochi Squad ist eine kostenlose, quelloffene Mac-App (Apache-2.0, macOS 14 oder 
 
 Mochi Squad nutzt keine API-Schlüssel und stellt dir nie etwas in Rechnung; du meldest dich selbst in den offiziellen Programmen an. Ob das mit deinem Abo erlaubt ist, steht unter [Ist das mit meinem Abo erlaubt?](/docs/de/subscriptions/). Die aktuelle Version gibt es immer als signierten [Download für den Mac](https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg), und unter [Dein erster Auftrag](/docs/de/first-agent/) steht, wie du anfängst.
 
-**Wann Mochi Squad nicht passt:** wenn du Windows oder Linux nutzt (geplant, aber noch nicht verfügbar), wenn Aufgaben laufen sollen, während dein Rechner aus ist, oder wenn du nur eins der beiden nutzt und dir die App des Herstellers reicht. Dann sind die Desktop-Apps von Anthropic und OpenAI die einfachere Wahl.
+**Wann Mochi Squad nicht passt:** wenn du Windows oder Linux nutzt (eine Version dafür gibt es noch nicht), wenn Aufgaben laufen sollen, während dein Rechner aus ist, oder wenn du nur eins der beiden nutzt und dir die App des Herstellers reicht. Dann sind die Desktop-Apps von Anthropic und OpenAI die einfachere Wahl.
 
 ## Häufige Fragen
 

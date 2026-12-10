@@ -1,14 +1,16 @@
 ---
 title: Squad chat and @mentions
 summary: For permanent agents: write to all of them in one place. A mention decides who answers. With only your Mochi and its helpers you do not need it.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Open the squad chat {#open-the-team-chat}
 
 The squad chat is for [permanent agents](agents.md) you set up yourself. To get work done you write to your Mochi; it starts [helpers](helpers.md) on its own.
 
-Open **Tools › Helpers and chats** and click the **Squad** entry at the top of the list. It appears as soon as there is someone besides your Mochi.
+Open **Tools › Helpers and chats** and click the **Squad** entry at the top of the list. It appears only once you have permanent agents.
+
+Messages you write your Mochi from Telegram, WhatsApp or the iPhone app, and its answers, show in your Mochi's chat on the Mac, with a small sign showing where they came from and where the answer went.
 
 ## Who answers
 

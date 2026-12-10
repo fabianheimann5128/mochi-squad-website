@@ -1,7 +1,7 @@
 ---
 title: iPhone app
 summary: Write or talk to your Mochi from your iPhone, answer questions that need your OK and see your Mochi and its helpers at a glance. The app is not in the App Store; you build it yourself with Xcode.
-app: 0.6.0
+app: 0.7.0
 ---
 
 > [!NOTE]
@@ -47,9 +47,9 @@ The code and the link both contain your pairing key. Keep them private. Settings
 
 ## The connection
 
-- **Same Wi-Fi.** A copy you build yourself has no iCloud connection, so the phone reaches the Mac only in the same local network. The Mac says *This build reaches the phone only in the same Wi-Fi.*
+- **Same Wi-Fi.** No published version uses iCloud, so the phone reaches the Mac only in the same local network. The Mac says so in Settings: *The iPhone app is not in the App Store yet. For now it is built with Xcode from the source code, and it reaches this Mac only in the same Wi-Fi. To write to your Mochi on the go, connect Telegram.* On the go, use [Telegram or WhatsApp](messengers.md).
 - **Encrypted.** Messages between phone and Mac are encrypted end to end, and no Mochi Squad server is involved.
-- **Mac on.** Mochi Squad must be open on the Mac and the Mac awake. See [Keeping the Mac awake](keep-awake.md). While the app is closed, nothing is delivered or answered; the phone keeps sending a message by itself for up to 30 minutes (see [What the receipts mean](#receipts)).
+- **Mac on.** Mochi Squad must be open on the Mac and the Mac awake. See [Keeping the Mac awake](keep-awake.md). While the app is closed, your messages are not delivered or answered (results of routines and watchers still reach you: the app opens in the background for them); the phone keeps sending a message by itself for up to 30 minutes (see [What the receipts mean](#receipts)).
 
 ## Photos, scans and files {#photos-scans-files}
 

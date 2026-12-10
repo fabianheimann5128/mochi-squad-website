@@ -1,10 +1,33 @@
 ---
 title: What's new
-summary: What is new in Mochi Squad 0.5.0, 0.4.1 and 0.4.0, and the new features of 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
-app: 0.6.0
+summary: What is new in Mochi Squad 0.7.0, 0.6.0, 0.5.1, 0.5.0, 0.4.1 and 0.4.0, and the new features of 0.3.4, 0.3.2, 0.3.1 and 0.3.0 at a glance, each with the page that explains it. The newest version is listed first.
+app: 0.7.0
 ---
 
-Version 0.6.0 is the current signed [download](install.md), with two new apps, [Shopping](marketplace.md#shopping) and [Finance](marketplace.md#finance); see the [changelog](changelog.md#060). The newest version is listed first.
+Version 0.7.0 is the current signed [download](install.md); see the [changelog](changelog.md#070). The newest version is listed first.
+
+## New in 0.7.0 {#new-in-070}
+
+- **Job applications: sending only after your click**: at most 30 a day (5, 10, 20 or 30), no double applications, and a new plan sends Monday to Friday from 8:00 to 18:00: [Job applications](marketplace.md#job-applications).
+- **Results reach you while the app is closed**: Mochi Squad opens in the background, tells you on the Mac and on your phone, and closes again. A failing routine tells you once, a watcher reports a situation once: [Routines](routines.md#where-results-go), [Watchers](watchers.md#how-a-watcher-works).
+- **Messages from your phone in Mochi's chat**: what you write from Telegram, WhatsApp or the iPhone app shows in Mochi's chat on your Mac: [Telegram and WhatsApp](messengers.md).
+- **Honest store pages**: each app says where its data is stored and who gets any of it: [Mochi Store](marketplace.md), [Where your data is](data.md#store-apps).
+- **One Mochi, one set of words**: the app says "Mochi", no longer "coordinator", and the squad chat appears only once you have permanent agents: [Squad chat](team-chat.md).
+- **Helpers never get more rights than your Mochi**: [Access levels](access-levels.md).
+
+## New in 0.6.0 {#new-in-060}
+
+In the signed download since 6 December 2026.
+
+- **Shopping**: three options with the real final price, a watchlist and price alerts. Mochi is told never to buy; you buy at the merchant yourself: [Shopping](marketplace.md#shopping).
+- **Finance**: income, spending and subscriptions, your bank read only or a CSV statement: [Finance](marketplace.md#finance).
+
+## New in 0.5.1 {#new-in-051}
+
+In the signed download since 6 December 2026.
+
+- **Desk taps**: a tap on the desk beside your MacBook talks to Mochi, shows it your screen, opens the whiteboard or starts something: [Changelog](changelog.md#051).
+- **Job applications: replies the moment they arrive**, with a Gmail app password: [Job applications](marketplace.md#job-applications).
 
 ## New in 0.5.0 {#new-in-050}
 
@@ -19,9 +42,9 @@ In the signed download since 6 December 2026.
 
 In the signed download since 3 December 2026.
 
-- **Website Studio, new**: the skill builds a website the way a top studio does, and lets you choose between two or three directions before the page is built: [Marketplace](marketplace.md#what-you-find-there).
-- **Website preview**: your Mochi and its helpers see a page they build the way you would, at phone, tablet and desktop width: [Marketplace](marketplace.md#website-preview).
-- **One skill for now**: the marketplace holds the Website Studio; more follow once they reach its level: [Marketplace](marketplace.md).
+- **Website Studio, new**: the skill builds a website around one idea, and lets you choose between two or three directions before the page is built: [Website Studio](marketplace.md#website-studio).
+- **Website preview**: your Mochi and its helpers see a page they build the way you would, at phone, tablet and desktop width: [Changelog](changelog.md#041).
+- **One skill for now**: the Mochi Store holds the Website Studio; more follow once they reach its level: [Mochi Store](marketplace.md).
 
 The full list is in the [changelog](changelog.md#041).
 
@@ -31,7 +54,7 @@ In the signed download since 3 December 2026.
 
 - **One Mochi**: you talk to one assistant about everything. It does small things itself and starts helpers for the bigger ones: [Meet your Mochi](meet-the-coordinator.md), [Helpers](helpers.md).
 - **One chat**: the chat list is gone, the icon bar is all the navigation: [The icon bar](first-launch.md#the-icon-bar). Helpers, earlier chats and your folders are under **Tools › Helpers and chats**: [Helpers and chats](helpers.md#helpers-and-chats).
-- **Skills instead of squads**: the marketplace teaches your Mochi a skill with one click: [Marketplace](marketplace.md).
+- **Skills instead of squads**: the Mochi Store teaches your Mochi a skill with one click: [Mochi Store](marketplace.md).
 - **Getting to know you**: after the tour your Mochi asks what you work on and keeps what you confirmed in Mochi Memory: [The tour](first-launch.md#the-tour).
 - **Helpers in view**: lines under the chat while they work, folded reports: [Chat](chat.md#helpers).
 - **Fewer questions**: helpers work in the folder without asking and have full access when your Mochi has it, and a helper's question appears in your Mochi's chat: [Access levels](access-levels.md).

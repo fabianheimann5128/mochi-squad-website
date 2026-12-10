@@ -1,6 +1,6 @@
 # Mochi Squad
 
-> Free, open-source (Apache-2.0) Mac app with one assistant, Mochi, that does the work with the official Claude Code and Codex CLIs. You chat with Mochi, and it brings in helpers for bigger jobs – no terminal, no API keys, runs on your own Claude or ChatGPT plan. No own server; macOS 14+.
+> Free, open-source (Apache-2.0) Mac app with one assistant, Mochi, that does the work with the official Claude Code and Codex CLIs. You chat with Mochi, and it brings in helpers for bigger jobs – no terminal, no API keys, runs on your own Claude or ChatGPT plan. Apps from the Mochi Store: Job applications, Finance and Shopping. No server of ours sees your work; macOS 14+.
 
 Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
 
@@ -10,6 +10,7 @@ Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
 - [Access levels and the sandbox](https://mochi-squad.com/docs/access-levels/)
 - [Routines](https://mochi-squad.com/docs/routines/): scheduled runs
 - [Telegram and WhatsApp](https://mochi-squad.com/docs/messengers/)
+- [Mochi Store](https://mochi-squad.com/docs/marketplace/): apps for job applications, finance and shopping
 - [Where your data is](https://mochi-squad.com/docs/data/)
 - [Security model](https://mochi-squad.com/docs/security/)
 - [Using it at work and the licence](https://mochi-squad.com/docs/work-and-license/)

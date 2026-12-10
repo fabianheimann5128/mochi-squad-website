@@ -1,10 +1,33 @@
 ---
 title: Neu in Mochi Squad
-summary: Was in Mochi Squad 0.5.0, 0.4.1 und 0.4.0 neu ist, und die neuen Funktionen von 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
-app: 0.6.0
+summary: Was in Mochi Squad 0.7.0, 0.6.0, 0.5.1, 0.5.0, 0.4.1 und 0.4.0 neu ist, und die neuen Funktionen von 0.3.4, 0.3.2, 0.3.1 und 0.3.0 im Überblick, jeweils mit der Seite, die sie erklärt. Die neueste Version steht zuerst.
+app: 0.7.0
 ---
 
-Version 0.6.0 ist der aktuelle signierte [Download](install.md), mit zwei neuen Apps, [Shopping](marketplace.md#shopping) und [Finanzen](marketplace.md#finance); siehe [Was ist neu](changelog.md#060). Die neueste Version steht zuerst.
+Version 0.7.0 ist der aktuelle signierte [Download](install.md); siehe [Was ist neu](changelog.md#070). Die neueste Version steht zuerst.
+
+## Neu in 0.7.0 {#new-in-070}
+
+- **Bewerbungen: Versand erst nach deinem Klick**: höchstens 30 am Tag (5, 10, 20 oder 30), keine doppelten Bewerbungen, und ein neuer Plan sendet montags bis freitags von 8 bis 18 Uhr: [Bewerbungen](marketplace.md#job-applications).
+- **Ergebnisse kommen auch bei geschlossener App an**: Mochi Squad öffnet sich im Hintergrund, sagt es dir auf dem Mac und auf dem Handy und schließt sich wieder. Eine scheiternde Routine meldet sich einmal, ein Beobachter meldet eine Lage einmal: [Routinen](routines.md#where-results-go), [Beobachter](watchers.md#how-a-watcher-works).
+- **Nachrichten vom Handy in Mochis Chat**: Was du über Telegram, WhatsApp oder die iPhone-App schreibst, steht in Mochis Chat auf deinem Mac: [Telegram und WhatsApp](messengers.md).
+- **Ehrliche Store-Seiten**: Jede App sagt, wo ihre Daten liegen und wer etwas davon bekommt: [Mochi Store](marketplace.md), [Wo deine Daten liegen](data.md#store-apps).
+- **Ein Mochi, ein Wortschatz**: Die App sagt „Mochi“, nicht mehr „Koordinator“, und der Squad-Chat erscheint erst, wenn du feste Agenten hast: [Squad-Chat](team-chat.md).
+- **Helfer bekommen nie mehr Rechte als dein Mochi**: [Zugriffsstufen](access-levels.md).
+
+## Neu in 0.6.0 {#new-in-060}
+
+Im signierten Download seit dem 6. Dezember 2026.
+
+- **Shopping**: drei Optionen mit echtem Endpreis, eine Merkliste und Preisalarme. Mochi ist angewiesen, nie zu kaufen; du kaufst selbst beim Händler: [Shopping](marketplace.md#shopping).
+- **Finanzen**: Einnahmen, Ausgaben und Abos, deine Bank nur lesend oder ein CSV-Auszug: [Finanzen](marketplace.md#finance).
+
+## Neu in 0.5.1 {#new-in-051}
+
+Im signierten Download seit dem 6. Dezember 2026.
+
+- **Tippen auf den Tisch**: Ein Tipp auf den Tisch neben deinem MacBook spricht mit Mochi, zeigt ihm den Bildschirm, öffnet das Whiteboard oder startet etwas: [Was ist neu](changelog.md#051).
+- **Bewerbungen: Antworten, sobald sie ankommen**, mit einem Gmail-App-Passwort: [Bewerbungen](marketplace.md#job-applications).
 
 ## Neu in 0.5.0 {#new-in-050}
 
@@ -19,9 +42,9 @@ Im signierten Download seit dem 6. Dezember 2026.
 
 Im signierten Download seit dem 3. Dezember 2026.
 
-- **Website-Studio, neu**: Der Skill baut eine Webseite wie ein Top-Studio und lässt dich zwischen zwei oder drei Richtungen wählen, bevor gebaut wird: [Marketplace](marketplace.md#what-you-find-there).
-- **Webseiten-Vorschau**: Dein Mochi und seine Helfer sehen eine Seite, die sie bauen, wie du sie sehen würdest, bei Handy, Tablet und Desktop: [Marketplace](marketplace.md#website-preview).
-- **Vorerst ein Skill**: Im Marketplace liegt das Website-Studio; weitere folgen, sobald sie sein Niveau erreichen: [Marketplace](marketplace.md).
+- **Website-Studio, neu**: Der Skill baut eine Webseite um eine Idee und lässt dich zwischen zwei oder drei Richtungen wählen, bevor gebaut wird: [Website-Studio](marketplace.md#website-studio).
+- **Webseiten-Vorschau**: Dein Mochi und seine Helfer sehen eine Seite, die sie bauen, wie du sie sehen würdest, bei Handy, Tablet und Desktop: [Was ist neu](changelog.md#041).
+- **Vorerst ein Skill**: Im Mochi Store liegt das Website-Studio; weitere folgen, sobald sie sein Niveau erreichen: [Mochi Store](marketplace.md).
 
 Die ganze Liste steht im [Changelog](changelog.md#041).
 

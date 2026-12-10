@@ -1,7 +1,7 @@
 ---
 title: Report a bug or suggest a feature
 summary: Tell us what is broken or what you are missing. The people who use Mochi Squad decide what gets built next.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## From the app

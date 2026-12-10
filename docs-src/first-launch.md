@@ -1,7 +1,7 @@
 ---
 title: First launch
 summary: The first time you open Mochi Squad, it sets itself up in two short steps. Here is what each one asks, and what you see afterwards.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Started from the disk image?

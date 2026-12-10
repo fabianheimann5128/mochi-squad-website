@@ -1,7 +1,7 @@
 ---
 title: Häufige Fragen
 summary: Kurze Antworten auf die Fragen, die uns am häufigsten gestellt werden.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Kostet Mochi Squad etwas? {#does-mochi-squad-cost-anything}
@@ -26,7 +26,7 @@ Das erklären wir unter [Dein Abo](subscriptions.md).
 
 ## Sieht Mochi Squad meine Daten? {#does-mochi-squad-see-my-data}
 
-Nein, denn Mochi Squad betreibt keinen eigenen Server, und deine Dateien liegen auf deinem Mac. Was dein Mochi und seine Helfer lesen und schreiben, geht über die Programme von Anthropic oder OpenAI an diese Anbieter, genauso wie wenn du die Programme direkt nutzt. Messenger und Diktat kommen als eigene Wege dazu, wenn du sie nutzt. Mehr dazu unter [Wo deine Daten liegen](data.md).
+Nein. Kein Server von uns sieht deine Arbeit, und deine Dateien liegen auf deinem Mac. Was dein Mochi und seine Helfer lesen und schreiben, geht über die Programme von Anthropic oder OpenAI an diese Anbieter, genauso wie wenn du die Programme direkt nutzt. Messenger, Diktat und die Apps aus dem Mochi Store kommen als eigene Wege dazu, wenn du sie nutzt; die Bank-Anmeldung der App Finanzen läuft über eine Seite auf unserer Website, die einen Code an deinen Mac weitergibt. Mehr dazu unter [Wo deine Daten liegen](data.md).
 
 ## Kann er auf meinem Mac etwas kaputt machen? {#can-agents-break-things-on-my-mac}
 
@@ -42,13 +42,13 @@ Nichts. Agenten, die du in einer früheren Version angelegt hast, sind als feste
 
 ## Laufen Routinen, wenn die App geschlossen ist? {#do-routines-run-when-the-app-is-closed}
 
-Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änderung im Ordner starten, laufen auch dann. Routinen mit Stichwort brauchen die geöffnete App, aber ein Start-Link öffnet sie für dich. In jedem Fall muss dein Mac wach sein. Mehr dazu unter [Routinen](routines.md).
+Routinen, die zu einer bestimmten Uhrzeit, alle paar Stunden oder bei einer Änderung im Ordner starten, laufen auch dann. Routinen mit Stichwort brauchen die geöffnete App, aber ein Start-Link öffnet sie für dich. In jedem Fall muss dein Mac wach sein. Hat eine Routine oder ein Beobachter dir etwas zu sagen, während die App geschlossen ist, öffnet sich Mochi Squad im Hintergrund, sagt es dir auf dem Mac und auf dem Handy und schließt sich wieder. Mehr dazu unter [Routinen](routines.md).
 
 ## Welche Version ist der Download? {#which-version-is-the-download}
 
 | Version | Wo du sie bekommst |
 |---|---|
-| 0.4.1 | Der signierte [Download](install.md) und der Quellcode auf `main` |
+| 0.7.0 | Der signierte [Download](install.md) und der Quellcode auf `main` |
 
 Die iPhone-App steckt nicht im Download. Siehe die nächste Frage.
 
@@ -58,7 +58,7 @@ Ja, aber nicht im App Store. Du baust sie selbst mit Xcode aus dem Quellcode und
 
 ## Läuft es unter Windows oder Linux? {#does-it-work-on-windows-or-linux}
 
-Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer. Eine Version für Windows oder Linux ist nicht angekündigt.
+Nein. Mochi Squad ist eine Mac-App und braucht macOS 14 oder neuer. Eine Windows-Version gibt es noch nicht, eine für Linux auch nicht.
 
 ## Welche Sprachen spricht es? {#which-languages-does-it-speak}
 

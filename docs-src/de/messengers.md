@@ -1,7 +1,7 @@
 ---
 title: Telegram und WhatsApp
 summary: Schreib deinem Mochi vom Handy aus. Er erledigt die Arbeit auf deinem Mac, holt sich bei Bedarf Helfer und antwortet dir im Messenger.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## So funktioniert es {#how-it-works}

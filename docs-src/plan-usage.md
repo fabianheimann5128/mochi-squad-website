@@ -1,7 +1,7 @@
 ---
 title: Plan usage
 summary: See how much of your Claude and ChatGPT plans your Mochi and its helpers used, and get a warning before a limit surprises you.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## The gauge

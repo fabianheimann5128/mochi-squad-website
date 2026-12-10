@@ -1,7 +1,7 @@
 ---
 title: Using Mochi Squad at work
 summary: Mochi Squad is free for everyone, companies and paid work included, under the Apache License 2.0. What that means and why the license stays.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Yes, at work too
@@ -37,7 +37,7 @@ There is no paid plan, no per-seat fee and no license key for Mochi Squad. Your 
 ## What you should still check
 
 - **Your plan's terms** (above). They apply whether you use the clients directly or through Mochi Squad.
-- **Your company's rules** on which AI services may see your code and data. Mochi Squad itself runs no server and sees none of it (see [Where your data is](data.md)).
+- **Your company's rules** on which AI services may see your code and data. No server of ours sees any of it (see [Where your data is](data.md)).
 
 > [!NOTE]
 > This is not legal advice. The binding text is the [LICENSE](https://github.com/fabianheimann5128/mochi-squad/blob/main/LICENSE) file.

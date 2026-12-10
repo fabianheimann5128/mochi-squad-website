@@ -1,14 +1,16 @@
 ---
 title: Squad-Chat und @-Erwähnungen
 summary: Für feste Agenten: Schreib allen an einem Ort. Eine Erwähnung entscheidet, wer antwortet. Mit deinem Mochi und seinen Helfern allein brauchst du ihn nicht.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Den Squad-Chat öffnen {#open-the-team-chat}
 
 Der Squad-Chat ist für [feste Agenten](agents.md), die du selbst angelegt hast. Damit Arbeit erledigt wird, schreibst du deinem Mochi; er startet [Helfer](helpers.md) von selbst.
 
-Öffne **Werkzeuge › Helfer und Chats** und klick oben in der Liste auf den Eintrag **Squad**. Er erscheint, sobald es außer deinem Mochi noch jemanden gibt.
+Öffne **Werkzeuge › Helfer und Chats** und klick oben in der Liste auf den Eintrag **Squad**. Er erscheint erst, wenn du feste Agenten hast.
+
+Nachrichten, die du deinem Mochi über Telegram, WhatsApp oder die iPhone-App schreibst, und seine Antworten stehen in Mochis Chat auf dem Mac, mit einem kleinen Zeichen, woher sie kamen und wohin die Antwort ging.
 
 ## Wer antwortet {#who-answers}
 

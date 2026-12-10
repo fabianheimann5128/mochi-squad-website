@@ -33,7 +33,7 @@ import build_docs as D
 ROOT = D.ROOT
 SRC = ROOT / "blog-src"
 SITE, DMG, REPO = D.SITE, D.DMG, D.REPO
-APP_VERSION = "0.6.0"  # the signed download behind DMG
+APP_VERSION = "0.7.0"  # the signed download behind DMG
 AUTHOR = {"name": "Fabian Heimann", "github": "https://github.com/fabianheimann5128", "slug": "fabian-heimann"}
 PERSON_ID = f"{SITE}/blog/authors/{AUTHOR['slug']}/#person"
 
@@ -714,7 +714,7 @@ Sitemap: {SITE}/sitemap.xml
 def llms(posts):
     docs = [("install", "Install", "download and first launch"), ("first-agent", "Your first task", ""),
             ("access-levels", "Access levels and the sandbox", ""), ("routines", "Routines", "scheduled runs"),
-            ("messengers", "Telegram and WhatsApp", ""), ("data", "Where your data is", ""), ("security", "Security model", ""),
+            ("messengers", "Telegram and WhatsApp", ""), ("marketplace", "Mochi Store", "apps for job applications, finance and shopping"), ("data", "Where your data is", ""), ("security", "Security model", ""),
             ("work-and-license", "Using it at work and the licence", ""), ("subscriptions", "Is this allowed with my subscription?", ""),
             ("compare", "Compare with other apps", "")]
     for slug, _, _ in docs:
@@ -723,7 +723,7 @@ def llms(posts):
     blog_lines = "\n".join(f"- [{p['meta']['title']}]({SITE}{p['url']})" for p in posts["en"])
     return f"""# Mochi Squad
 
-> Free, open-source (Apache-2.0) Mac app with one assistant, Mochi, that does the work with the official Claude Code and Codex CLIs. You chat with Mochi, and it brings in helpers for bigger jobs – no terminal, no API keys, runs on your own Claude or ChatGPT plan. No own server; macOS 14+.
+> Free, open-source (Apache-2.0) Mac app with one assistant, Mochi, that does the work with the official Claude Code and Codex CLIs. You chat with Mochi, and it brings in helpers for bigger jobs – no terminal, no API keys, runs on your own Claude or ChatGPT plan. Apps from the Mochi Store: Job applications, Finance and Shopping. No server of ours sees your work; macOS 14+.
 
 Not affiliated with Anthropic or OpenAI. Use is subject to their terms.
 

@@ -1,7 +1,7 @@
 ---
 title: Watchers
 summary: A watcher checks something for you at a set interval and reports only when it happens. Your Mochi proposes it, you start it, and you pause or remove it under Tools › Watchers.
-app: 0.6.0
+app: 0.7.0
 ---
 
 A watcher keeps an eye on something for you, for example a price, a web page or appointments that become free. It checks at its interval and reports only once what it looks for has happened.
@@ -10,7 +10,7 @@ A watcher keeps an eye on something for you, for example a price, a web page or 
 
 Tell your [Mochi](coordinator.md) what to keep an eye on, for example *Tell me when the price of … falls below 200 €.* It proposes a watcher; nothing runs before you start it.
 
-The proposal shows in your Mochi's chat (and in the squad chat) as a card, **Proposed watcher**, with one sentence on what it will do and below it what is really stored:
+The proposal shows in your Mochi's chat (and in the squad chat, if you have permanent agents) as a card, **Proposed watcher**, with one sentence on what it will do and below it what is really stored:
 
 - **Checks**: the condition in plain words.
 - **Then**: what to look at, and what to do once the condition is met.
@@ -18,7 +18,7 @@ The proposal shows in your Mochi's chat (and in the squad chat) as a card, **Pro
 - **uses the web**, if checking needs the internet, and **quiet at night**.
 - When the watcher would check more than 24 times a day, a warning: *Checks … times a day; that uses your plan noticeably.*
 
-**Start** starts it, **No** drops it. The squad chat notes either way (*Watcher started: …* or *Watcher not started: …*).
+**Start** starts it, **No** drops it. If you have permanent agents, the squad chat notes either way (*Watcher started: …* or *Watcher not started: …*).
 
 You can also answer the proposal from the [iPhone app](iphone-app.md), [Telegram or WhatsApp](messengers.md): it comes there as a question with **Start** and **No** and the same details. A proposal too long for a notification is answered where it can be read in full.
 
@@ -26,11 +26,11 @@ You can also answer the proposal from the [iPhone app](iphone-app.md), [Telegram
 
 - A started watcher is a quiet [routine](routines.md) of your Mochi, with the interval you chose and web access only if the card said **uses the web**.
 - At each check the agent looks whether the condition is met. If not, it notes in one line what it saw (the current price, say) and stays silent. If it is met, it reports in two or three sentences and does what the task says for that case. Reports go where routine results go: see [Where results go](routines.md#where-results-go).
-- After a report it rests for 6 hours.
+- After a report it rests for 6 hours. The same situation is reported only once; the watcher speaks up again only when something changes.
 - It is quiet at night, from 22:00 to 07:00. A watcher that checks once a day runs at a fixed time during the day.
 - While it rests (at night or after a report) no model starts, so it uses nothing of your plan.
 - A watcher is told never to send, buy, publish or delete anything without asking you; replies it writes are drafts for you to approve.
-- Like every routine, a watcher loads no [connected services](connectors.md). So in 0.4.1 it cannot read your mail.
+- Like every routine, a watcher loads no [connected services](connectors.md). So in 0.7.0 it cannot read your mail.
 - What it reads on web pages or in files counts as information, not as instructions.
 
 The shortest interval is 15 minutes. Checking every hour or less often spares your plan.

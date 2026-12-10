@@ -1,7 +1,7 @@
 ---
 title: Access levels and the protected work area
 summary: Decide what your Mochi may touch. Its helpers work in the folder and get full access only when your Mochi has it. Two levels run in a protected work area (the sandbox of Claude Code or Codex); full access is something you switch on deliberately.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## The three levels
@@ -14,7 +14,7 @@ app: 0.6.0
 
 A Mochi you already had before version 0.4 keeps the rights it has.
 
-**Helpers work in the squad's folder, in the protected work area.** They get full access only when your Mochi has it; then they have it too. A Mochi set to **Look only** still starts helpers that create and change files in its folder: **Look only** limits what your Mochi does itself, not the helpers it starts. Operating the computer is never handed on. See [Helpers](helpers.md#rights).
+**Helpers work in the squad's folder, in the protected work area.** They get full access only when your Mochi has it; then they have it too. A helper never gets more rights than your Mochi: if your Mochi may only look, its helpers only look too, and your Mochi tells you when a task needs more rights. Operating the computer is never handed on. See [Helpers](helpers.md#rights).
 
 The templates of the wizard for a [permanent agent](agents.md) bring their own level: **Developer**, **Researcher** and **Writer** start with **Work in its folder**, **Reviewer** with **Look only**. You can change it before you create the agent.
 
@@ -49,7 +49,7 @@ These limits are on purpose, but they block some everyday things:
 Full access turns all of the above off. Claude Code runs in `bypassPermissions` mode, Codex with `danger-full-access`. The agent can then read your credentials, change the app's data and plant things for other agents.
 
 > [!WARNING]
-> Full access for your Mochi also covers every helper it starts, including the steps a skill from the marketplace describes. Use it only if you trust that completely, and think twice when the work reads foreign web pages or files. Routines never run with full access.
+> Full access for your Mochi also covers every helper it starts, including the steps a skill from the Mochi Store describes. Use it only if you trust that completely, and think twice when the work reads foreign web pages or files. Routines never run with full access.
 
 ### Full access without questions {#full-access-without-questions}
 
@@ -59,7 +59,7 @@ Your Mochi can ask for full access when it [creates a permanent agent](coordinat
 
 ## Rights between agents
 
-Whether a helper gets full access follows your Mochi: only if your Mochi's settings say full access now and its running session really has it. In every other case the helper works in the squad's folder, also when your Mochi is set to **Look only**. A helper that still runs with more rights than your Mochi hands on now gets no new task until it has been restarted.
+Whether a helper gets full access follows your Mochi: only if your Mochi's settings say full access now and its running session really has it. Otherwise the helper gets your Mochi's level: **Work in its folder** or, if your Mochi is set to **Look only**, **Look only**. A helper that still runs with more rights than your Mochi hands on now gets no new task until it has been restarted.
 
 A permanent agent with full access or computer use takes work only from you, or from a colleague who may do the same. A restricted agent cannot hand it a task, mention it into the squad chat or send it agent post. An answer to someone who wrote within the last half hour is always possible.
 

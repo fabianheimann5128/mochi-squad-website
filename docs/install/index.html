@@ -55,7 +55,7 @@
       <h1>Download and install</h1>
       <p class="lead">Get Mochi Squad onto your Mac. It takes a minute and needs no Terminal.</p>
       <h2 id="what-you-need"><a class="hash" href="#what-you-need" aria-hidden="true" tabindex="-1">#</a>What you need</h2>
-<ul><li>A Mac with macOS 14 (Sonoma) or newer. Apple silicon and Intel both work.</li><li>Claude Code with a Claude plan that includes it (Pro, Max, Ultra, or a Team or Enterprise seat), or Codex with a ChatGPT plan (Plus, Pro, Business, Enterprise or Edu; Free and Go with tight limits). One of the two is enough. Details in <a href="/docs/pricing/#your-plan-what-you-may-already-pay">What it costs</a>.</li><li>Apple's command line tools. If they are missing, the app installs them for you on first launch.</li><li>Only for WhatsApp: <a href="https://nodejs.org" rel="noopener">Node.js</a> 20 or newer.</li></ul>
+<ul><li>A Mac with macOS 14 (Sonoma) or newer. Apple silicon and Intel both work.</li><li>Claude Code with Claude Pro or Max, or Codex with ChatGPT Plus or Pro. One of the two is enough. Which other plans include them: <a href="/docs/pricing/#your-plan-what-you-may-already-pay">What it costs</a>.</li><li>Apple's command line tools. If they are missing, the app installs them for you on first launch.</li><li>Only for WhatsApp: <a href="https://nodejs.org" rel="noopener">Node.js</a> 20 or newer.</li></ul>
 <p>Mochi Squad itself is free. It uses no API keys.</p>
 <h2 id="install"><a class="hash" href="#install" aria-hidden="true" tabindex="-1">#</a>Install</h2>
 <ol class="steps"><li><a href="https://github.com/fabianheimann5128/mochi-squad/releases/latest/download/MochiSquad.dmg" rel="noopener">Download Mochi Squad</a>. Older versions are on the <a href="https://github.com/fabianheimann5128/mochi-squad/releases" rel="noopener">releases page</a>.</li><li>Open the disk image.</li><li>Drag <strong>Mochi Squad</strong> to <strong>Applications</strong>.</li><li>Open Mochi Squad from your Applications folder.</li></ol>
@@ -64,7 +64,7 @@
 <ul><li><strong>Move</strong> copies the app into the Applications folder, or into Applications in your home folder when the main one would need admin rights. An older copy there goes to the Trash. The app then opens again from its new place, and the disk image is ejected.</li><li><strong>Not now</strong> leaves everything as it is. The question does not come back for the same place; drag the app into Applications yourself whenever you like.</li></ul>
 <p>Your Mochi, your chats and your settings are not in the app itself, so they stay where they are (<a href="/docs/data/">Where your data is</a>). If the move does not work, the app says <em>Mochi Squad could not be moved</em> and asks you to drag it into the Applications folder in the Finder.</p>
 <p>The disk image is signed with the maintainer's Developer ID and notarized by Apple, so macOS opens it without warnings about an unknown developer.</p>
-<aside class="note note-note"><b>Note</b><p>The download is version <strong>0.4.1</strong>, the version these docs describe. It is the Mac app only. The iPhone app is not in the App Store; you build it yourself with Xcode, see <a href="/docs/iphone-app/">iPhone app</a>.</p></aside>
+<aside class="note note-note"><b>Note</b><p>The download is version <strong>0.7.0</strong>, the version these docs describe. It is the Mac app only. The iPhone app is not in the App Store; you build it yourself with Xcode, see <a href="/docs/iphone-app/">iPhone app</a>.</p></aside>
 <h2 id="check-the-download"><a class="hash" href="#check-the-download" aria-hidden="true" tabindex="-1">#</a>Check the download</h2>
 <p>macOS checks the signature when you open the app. To check it yourself, run this in Terminal after copying the app to Applications:</p>
 <div class="code"><span class="code-lang">bash</span><pre><code>spctl --assess --verbose "/Applications/Mochi Squad.app"</code></pre></div>
@@ -75,7 +75,7 @@
 <div class="code"><span class="code-lang">bash</span><pre><code>git clone https://github.com/fabianheimann5128/mochi-squad.git
 cd mochi-squad
 ./setup.sh</code></pre></div>
-<p>The source code on <code>main</code> is version 0.4.1. <code>setup.sh</code> checks the requirements, builds the Mac app, puts it into <code>~/Applications/Mochi Squad.app</code> and opens it. The first build takes a few minutes. To update, quit the app, pull, and run <code>./setup.sh</code> again.</p>
+<p>The source code on <code>main</code> is version 0.7.0. <code>setup.sh</code> checks the requirements, builds the Mac app, puts it into <code>~/Applications/Mochi Squad.app</code> and opens it. The first build takes a few minutes. To update, quit the app, pull, and run <code>./setup.sh</code> again.</p>
 <aside class="note note-note"><b>Note</b><p>A copy you built yourself does not look for updates. Only the signed download does.</p></aside>
 <h2 id="uninstall"><a class="hash" href="#uninstall" aria-hidden="true" tabindex="-1">#</a>Uninstall</h2>
 <p>Quit the app and move it to the Trash. To also remove its data, follow <a href="/docs/data/#resetting">Resetting</a>.</p>
@@ -83,7 +83,7 @@ cd mochi-squad
     <aside class="from-blog" aria-label="From the blog"><p class="kicker">From the blog</p><a href="/blog/claude-code-without-terminal/"><b>Claude Code without the terminal: every option compared</b><span>How to use Claude Code without the terminal: the Desktop app, Cowork, Codex, open-source GUIs and Mochi Squad compared honestly, as of November 2026.</span></a></aside>
     <nav class="pager" aria-label="Previous and next page"><a class="pager-prev" href="/docs/"><small>Previous</small><b>Mochi Squad docs</b></a><a class="pager-next" href="/docs/first-launch/"><small>Next</small><b>First launch</b></a></nav>
     <footer class="foot dfoot">
-      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.6.0</span>
+      <span><img src="/logo.svg?v=c803e074a7" alt=""> mochi squad · Docs for version 0.7.0</span>
       <span><a href="/">Home</a><a href="/demo/">Demo</a><a href="/blog/">Blog</a><a href="/docs/">Docs</a><a href="https://github.com/fabianheimann5128/mochi-squad">GitHub</a><a href="/impressum.html">Legal notice</a><a href="/datenschutz.html">Privacy</a></span>
     </footer>
   </main>

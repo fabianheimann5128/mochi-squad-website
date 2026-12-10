@@ -1,7 +1,7 @@
 ---
 title: Signing in
 summary: Connect Claude Code or Codex to your own Claude or ChatGPT plan. Mochi Squad never sees your password or tokens.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## How it works
@@ -29,9 +29,9 @@ You can skip a program during setup and sign in later. If an agent starts with a
 
 ## Which plan do I need?
 
-- **Claude Code:** Claude Pro, Max or Ultra, or a Team or Enterprise seat that includes Claude Code.
-- **Codex:** ChatGPT Plus or Pro, or a Business, Enterprise or Edu seat. Free and Go include Codex with tight limits.
-- Which plan includes what, with sources: [What it costs](pricing.md#your-plan-what-you-may-already-pay).
+- **Claude Code:** Claude Pro or Max.
+- **Codex:** ChatGPT Plus or Pro.
+- Which other plans include them, with sources: [What it costs](pricing.md#your-plan-what-you-may-already-pay).
 
 One is enough. Your Mochi and its helpers can run on either. With Codex you can also use [several ChatGPT plans](chatgpt-plans.md).
 

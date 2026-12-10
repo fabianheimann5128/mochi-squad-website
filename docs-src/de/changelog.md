@@ -1,14 +1,36 @@
 ---
 title: Was ist neu
 summary: Was sich in jeder Version von Mochi Squad geändert hat. Die Liste entspricht der unter Was ist neu? in der App.
-app: 0.6.0
+app: 0.7.0
 ---
+
+## 0.7.0 {#070}
+
+Der aktuelle Download. Überblick mit Links: [Neu in 0.7.0](in-development.md#new-in-070).
+
+- **Bewerbungen: Versand erst nach deinem Klick.** Mochi kann den Versandplan nicht mehr selbst einschalten oder mehr senden lassen: Er zeigt dir eine Karte, und du bestätigst sie mit einem Klick auf deinem Mac, im Chat oder auf der Seite „Versandplan“. Vom Handy oder aus einem Messenger lässt er sich nicht einschalten. Pausieren geht sofort.
+  - **Wieder ein Tageslimit:** höchstens 30 Bewerbungen am Tag (5, 10, 20 oder 30); dort hört der Versand auf.
+  - **Keine doppelten Bewerbungen:** Mochi prüft vor dem Senden jede Firma, Stelle und Anzeige, bei der du dich beworben hast, Absagen eingeschlossen.
+  - **Bürozeiten:** Ein neuer Versandplan sendet von 8 bis 18 Uhr, Montag bis Freitag. Ein Plan, den du schon hast, behält seine Zeiten.
+  - **Antworten prüfen ohne Web,** und die Suche ruht, solange keine Bewerbung auf Antwort wartet. Eine Tabelle ohne ID-Spalte verdoppelt beim nächsten Import nicht mehr alles.
+- **Ergebnisse kommen auch bei geschlossener App an.** Hat eine Routine oder ein Beobachter etwas zu sagen und Mochi Squad ist nicht offen, startet die App im Hintergrund, ohne den Bildschirm zu übernehmen, sagt es dir auf dem Mac und auf dem Handy und schließt sich wieder. Was gewartet hat, trägt seine Uhrzeit; nachts warten die Ergebnisse bis 7 Uhr.
+- **Ruhig bei Fehlern.** Eine Routine, die scheitert, sagt es dir einmal, mit dem, was zu tun ist, erinnert höchstens einmal am Tag und sagt „Klappt wieder“, sobald es klappt. Ein Beobachter meldet dieselbe Lage nur einmal.
+- **Routinen im Chat sind ruhig:** Ein Lauf steht als eine kleine Zeile im Chat; „nichts Neues“ bleibt draußen. **Laufende Aufgaben** zeigt laufende Routinen, jede mit einem Stopp-Knopf. Ordner-Auslöser sehen Unterordner.
+- **Nachrichten vom Handy in Mochis Chat.** Was du Mochi über Telegram, WhatsApp oder die iPhone-App schreibst, und seine Antworten stehen jetzt auch in Mochis Chat auf dem Mac, mit einem kleinen Zeichen, woher sie kamen.
+- **Ehrliche Store-Seiten.** Das Datenschutz-Label jeder App sagt, wo deine Daten liegen und wer etwas davon bekommt: dein Claude- oder ChatGPT-Abo, deine Bank, Firmen, bei denen du dich bewirbst. Shopping: Mochi ist angewiesen, nie zu kaufen; du kaufst selbst beim Händler, und ein Preis zeigt den Tag, an dem Mochi ihn gesehen hat. Website-Studio: Der Store sagt, was der Skill tut, ohne Versprechen über Awards.
+- **Apps lassen sich entfernen,** mit „App entfernen“ auf ihrer Store-Seite; deine Daten bleiben, außer du willst sie löschen.
+- **Finanzen: richtige Zahlen.** Kurze Daten deutscher Banken, gleiche Buchungen, Buchungen aus Auszug und Bankverbindung, andere Währungen und weitere Formate werden richtig gezählt. Ein Überblick, keine Finanzberatung. Die Bank verbindest du Schritt für Schritt.
+- **Rechte.** Helfer bekommen nie mehr Rechte als dein Mochi. Agenten können den Verlauf deiner Shell und anderer Konsolen nicht mehr lesen, auch nicht ein paar weitere Orte, an denen Schlüssel liegen.
+- **iPhone-App: klar gesagt.** Der Mac sagt, dass die iPhone-App noch nicht im App Store ist, vorerst mit Xcode gebaut wird und deinen Mac nur im selben WLAN erreicht. Unterwegs nimmst du Telegram.
+- **Ein Mochi, ein Wortschatz.** Die App sagt überall „Mochi“, nicht mehr „Koordinator“, und nutzt für jede Sache ein Wort (Mochi Store, Skills, Whiteboard, Archiv). Der Squad-Chat mit @Namen erscheint erst, wenn du feste Agenten hast.
+- **Erste Einrichtung.** Codex installiert sich ohne Homebrew oder Node.js, direkt von OpenAI und vor dem ersten Start geprüft. „Los geht's“ wartet, bis Claude Code oder Codex installiert und angemeldet ist. Die Einrichtung nennt die Abos, die du brauchst (Claude Pro oder Max oder ChatGPT Plus oder Pro), und ändert dein Dock nicht mehr.
+- **Kleineres.** Eine abgelaufene Anmeldung sagt, was zu tun ist; der Passwort-Filter von Mochi Memory ist sanfter, und ein Umzug von Mochi Memory nimmt jede Notiz mit; eine nummerierte Nachricht blockiert den Chat nicht mehr; ⌘, öffnet die Einstellungen; jeder Schalter hat einen Namen für VoiceOver; die Lizenz von Sparkle liegt der App bei.
 
 ## 0.6.0 {#060}
 
-Der aktuelle Download.
+Im signierten Download seit dem 6. Dezember 2026.
 
-- **Neue App: Shopping.** Sag Mochi, was du brauchst: drei Optionen, die beste zuerst, mit echtem Endpreis, ehrlich ausprobierten Gutscheinen, Merkliste mit Preisverlauf und Alarm bei Wunschpreis oder wenn etwas wieder lieferbar ist. Keine Affiliate-Links, und Mochi kauft nie: [Shopping](marketplace.md#shopping).
+- **Neue App: Shopping.** Sag Mochi, was du brauchst: drei Optionen, die beste zuerst, mit echtem Endpreis, ehrlich ausprobierten Gutscheinen, Merkliste mit Preisverlauf und Alarm bei Wunschpreis oder wenn etwas wieder lieferbar ist. Keine Affiliate-Links; Mochi ist angewiesen, nie zu kaufen, und du kaufst selbst beim Händler: [Shopping](marketplace.md#shopping).
 - **Neue App: Finanzen.** Einnahmen, Ausgaben und Abos auf einen Blick, deine Bank nur lesend (Revolut und die meisten europäischen Banken über Enable Banking) oder ein CSV-Auszug, Belege gelesen und abgelegt, Abos mit Kündigungsfrist: [Finanzen](marketplace.md#finance).
 
 ## 0.5.1 {#051}
@@ -23,7 +45,7 @@ Der aktuelle Download.
 
 Überblick mit Links: [Neu in 0.5.0](in-development.md#new-in-050).
 
-- **Mochi Store, neu.** Apps für deinen Mochi: Jede gibt Mochi eine eigene Seite im Fenster. Ein Klick auf Laden, und die App sitzt in deiner Seitenleiste. Jede App ist von Mochi Squad geprüft und veröffentlicht, deine Daten bleiben auf deinem Mac.
+- **Mochi Store, neu.** Apps für deinen Mochi: Jede gibt Mochi eine eigene Seite im Fenster. Ein Klick auf Laden, und die App sitzt in deiner Seitenleiste. Jede App kommt von Mochi Squad, deine Daten bleiben auf deinem Mac.
 - **Erste App: Bewerbungen.** Jede Bewerbung an einem Ort, mit Übersicht, Pipeline, Liste, Versandplan, Antworten aus dem Postfach und Import.
 - **Deine Seitenleiste, deine Apps.** Rechtsklick auf eine App nimmt sie aus der Seitenleiste, unter Alle Apps holst du sie zurück.
 - **Neues App-Icon:** der Mochi, ganz nah.
@@ -34,9 +56,9 @@ Der aktuelle Download.
 
 Überblick mit Links: [Neu in 0.4.1](in-development.md#new-in-041).
 
-- **Website-Studio, neu.** Der Skill baut Webseiten jetzt wie ein Top-Studio: Fakten und Texte, dann zwei oder drei Richtungen, jede mit einem Hauptdarsteller in 3D und einer kurzen Szene. Du wählst, erst dann wird gebaut, die Szene zuerst. Am Ende legt Mochi die Seite neben ausgezeichnete Seiten und urteilt ehrlich. Ein Handbuch zu Farbe, Schrift, Raum, Bewegung und 3D sowie Analysen von rund 40 Award-Seiten kommen mit dem Skill.
+- **Website-Studio, neu.** Der Skill baut eine Webseite um eine Idee: Fakten und Texte, dann zwei oder drei Richtungen, jede mit einem Hauptdarsteller in 3D und einer kurzen Szene. Du wählst, erst dann wird gebaut, die Szene zuerst. Am Ende prüft Mochi die Seite auf Handy und Desktop. Ein Handbuch zu Farbe, Schrift, Raum, Bewegung und 3D kommt mit dem Skill.
 - **Webseiten-Vorschau.** Mochi und seine Helfer sehen eine Webseite, die sie bauen, wie du sie sehen würdest: Bildschirmfotos bei Handy, Tablet und Desktop, Bildfolgen beim langsamen Scrollen und ein Prüfbericht. Die Adresse kannst du in deinem Browser öffnen.
-- **Vorerst ein Skill im Marketplace:** das Website-Studio. Weitere folgen, sobald sie sein Niveau erreichen.
+- **Vorerst ein Skill im Store:** das Website-Studio. Weitere folgen, sobald sie sein Niveau erreichen.
 
 ## 0.4.0 {#040}
 

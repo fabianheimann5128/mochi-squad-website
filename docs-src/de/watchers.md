@@ -1,7 +1,7 @@
 ---
 title: Beobachter
 summary: Ein Beobachter prüft in festen Abständen etwas für dich und meldet sich nur, wenn es eintritt. Dein Mochi schlägt ihn vor, du startest ihn, und unter Werkzeuge › Beobachter pausierst oder entfernst du ihn.
-app: 0.6.0
+app: 0.7.0
 ---
 
 Ein Beobachter passt für dich auf etwas auf, zum Beispiel auf einen Preis, eine Webseite oder Termine, die frei werden. Er prüft in seinem Abstand und meldet sich erst, wenn eingetreten ist, worauf er achtet.
@@ -10,7 +10,7 @@ Ein Beobachter passt für dich auf etwas auf, zum Beispiel auf einen Preis, eine
 
 Sag deinem [Mochi](coordinator.md), worauf er achten soll, zum Beispiel *Sag mir, wenn der Preis von … unter 200 € fällt.* Er schlägt einen Beobachter vor; bevor du ihn startest, läuft nichts.
 
-Der Vorschlag erscheint im Chat deines Mochi (und im Squad-Chat) als Karte, **Vorschlag: Beobachter**, mit einem Satz dazu, was er tun wird, und darunter, was wirklich gespeichert wird:
+Der Vorschlag erscheint im Chat deines Mochi (und im Squad-Chat, wenn du feste Agenten hast) als Karte, **Vorschlag: Beobachter**, mit einem Satz dazu, was er tun wird, und darunter, was wirklich gespeichert wird:
 
 - **Prüft**: die Bedingung in klaren Worten.
 - **Dann**: worauf er schaut und was er tut, sobald die Bedingung erfüllt ist.
@@ -18,7 +18,7 @@ Der Vorschlag erscheint im Chat deines Mochi (und im Squad-Chat) als Karte, **Vo
 - **nutzt das Internet**, wenn das Prüfen das Internet braucht, und **nachts still**.
 - Würde der Beobachter mehr als 24-mal am Tag prüfen, eine Warnung: *Prüft …-mal am Tag; das verbraucht spürbar von deinem Abo.*
 
-**Starten** startet ihn, **Nein** verwirft ihn. Der Squad-Chat vermerkt beides (*Beobachter gestartet: …* oder *Beobachter nicht gestartet: …*).
+**Starten** startet ihn, **Nein** verwirft ihn. Hast du feste Agenten, vermerkt der Squad-Chat beides (*Beobachter gestartet: …* oder *Beobachter nicht gestartet: …*).
 
 Du kannst den Vorschlag auch in der [iPhone-App](iphone-app.md), in [Telegram oder WhatsApp](messengers.md) beantworten: Er kommt dort als Frage mit **Starten** und **Nein** und denselben Angaben. Ein Vorschlag, der für eine Mitteilung zu lang ist, wird dort beantwortet, wo man ihn ganz lesen kann.
 
@@ -26,11 +26,11 @@ Du kannst den Vorschlag auch in der [iPhone-App](iphone-app.md), in [Telegram od
 
 - Ein gestarteter Beobachter ist eine stille [Routine](routines.md) deines Mochi im Squad, mit dem Abstand, den du gewählt hast, und mit Internetzugang nur, wenn auf der Karte **nutzt das Internet** stand.
 - Bei jeder Prüfung schaut der Agent, ob die Bedingung erfüllt ist. Wenn nicht, notiert er in einer Zeile, was er gesehen hat (etwa den aktuellen Preis), und bleibt still. Wenn ja, meldet er es in zwei, drei Sätzen und tut, was der Auftrag für diesen Fall sagt. Meldungen gehen dorthin, wohin auch Ergebnisse von Routinen gehen: siehe [Wohin die Ergebnisse gehen](routines.md#where-results-go).
-- Nach einer Meldung ruht er 6 Stunden.
+- Nach einer Meldung ruht er 6 Stunden. Dieselbe Lage meldet er nur einmal; wieder meldet er sich erst, wenn sich etwas ändert.
 - Nachts, von 22:00 bis 07:00 Uhr, ist er still. Ein Beobachter, der einmal am Tag prüft, läuft zu einer festen Uhrzeit am Tag.
 - Solange er ruht (nachts oder nach einer Meldung), startet kein Modell, er verbraucht also nichts von deinem Abo.
 - Ein Beobachter hat die Anweisung, nie etwas zu schicken, zu kaufen, zu veröffentlichen oder zu löschen, ohne dich zu fragen; Antworten, die er schreibt, sind Entwürfe, die du freigibst.
-- Wie jede Routine lädt ein Beobachter keine [verbundenen Dienste](connectors.md). In 0.4.1 kann er deine E-Mails deshalb nicht lesen.
+- Wie jede Routine lädt ein Beobachter keine [verbundenen Dienste](connectors.md). In 0.7.0 kann er deine E-Mails deshalb nicht lesen.
 - Was er auf Webseiten oder in Dateien liest, gilt als Information, nicht als Anweisung.
 
 Der kürzeste Abstand ist 15 Minuten. Wer jede Stunde oder seltener prüfen lässt, schont sein Abo.

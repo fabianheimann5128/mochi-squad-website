@@ -1,7 +1,7 @@
 ---
 title: Files the app writes
 summary: Every file and folder Mochi Squad creates on your Mac, for when you want to look, back up or clean up.
-app: 0.6.0
+app: 0.7.0
 ---
 
 Folders are created readable only by you; settings files are written in one step, so a crash never leaves half a file.

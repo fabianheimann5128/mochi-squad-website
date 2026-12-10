@@ -80,7 +80,7 @@ What makes it different is the structure. Instead of separate sessions, you talk
 - **You want a free interface and don't mind a command-line install:** opcode or CloudCLI.
 - **You have both plans, or you want one assistant that splits bigger jobs among helpers on its own:** Mochi Squad. Its helpers can run on Claude and ChatGPT models.
 
-**When Mochi is not the right choice:** if you are on Windows or Linux (planned, not available yet), if tasks need to run while your Mac is asleep or off, or if you want the tight Git and pull-request workflow that Claude Code Desktop offers.
+**When Mochi is not the right choice:** if you are on Windows or Linux (a version for them is not available yet), if tasks need to run while your Mac is asleep or off, or if you want the tight Git and pull-request workflow that Claude Code Desktop offers.
 
 ## Step by step: your first task in Mochi Squad
 
@@ -130,7 +130,7 @@ That depends on the level you choose. A new Mochi in Mochi Squad starts with "Wo
 
 ### Is Mochi Squad available for Windows or Linux?
 
-Not yet. Windows and Linux are planned but not available. On Windows, Claude Code Desktop, Cowork and the ChatGPT desktop app with Codex are the official ways to work without the terminal.
+Not yet. A Windows version is not available yet, and neither is one for Linux. On Windows, Claude Code Desktop, Cowork and the ChatGPT desktop app with Codex are the official ways to work without the terminal.
 
 ### How is Mochi different from other agent apps?
 

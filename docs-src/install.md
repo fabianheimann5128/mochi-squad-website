@@ -1,13 +1,13 @@
 ---
 title: Download and install
 summary: Get Mochi Squad onto your Mac. It takes a minute and needs no Terminal.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## What you need
 
 - A Mac with macOS 14 (Sonoma) or newer. Apple silicon and Intel both work.
-- Claude Code with a Claude plan that includes it (Pro, Max, Ultra, or a Team or Enterprise seat), or Codex with a ChatGPT plan (Plus, Pro, Business, Enterprise or Edu; Free and Go with tight limits). One of the two is enough. Details in [What it costs](pricing.md#your-plan-what-you-may-already-pay).
+- Claude Code with Claude Pro or Max, or Codex with ChatGPT Plus or Pro. One of the two is enough. Which other plans include them: [What it costs](pricing.md#your-plan-what-you-may-already-pay).
 - Apple's command line tools. If they are missing, the app installs them for you on first launch.
 - Only for WhatsApp: [Node.js](https://nodejs.org) 20 or newer.
 
@@ -32,7 +32,7 @@ Your Mochi, your chats and your settings are not in the app itself, so they stay
 The disk image is signed with the maintainer's Developer ID and notarized by Apple, so macOS opens it without warnings about an unknown developer.
 
 > [!NOTE]
-> The download is version **0.4.1**, the version these docs describe. It is the Mac app only. The iPhone app is not in the App Store; you build it yourself with Xcode, see [iPhone app](iphone-app.md).
+> The download is version **0.7.0**, the version these docs describe. It is the Mac app only. The iPhone app is not in the App Store; you build it yourself with Xcode, see [iPhone app](iphone-app.md).
 
 ## Check the download
 
@@ -56,7 +56,7 @@ cd mochi-squad
 ./setup.sh
 ```
 
-The source code on `main` is version 0.4.1. `setup.sh` checks the requirements, builds the Mac app, puts it into `~/Applications/Mochi Squad.app` and opens it. The first build takes a few minutes. To update, quit the app, pull, and run `./setup.sh` again.
+The source code on `main` is version 0.7.0. `setup.sh` checks the requirements, builds the Mac app, puts it into `~/Applications/Mochi Squad.app` and opens it. The first build takes a few minutes. To update, quit the app, pull, and run `./setup.sh` again.
 
 > [!NOTE]
 > A copy you built yourself does not look for updates. Only the signed download does.

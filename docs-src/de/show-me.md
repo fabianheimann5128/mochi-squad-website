@@ -1,7 +1,7 @@
 ---
 title: Einmal vormachen
 summary: Mach eine Aufgabe einmal vor, während ein Agent zuschaut. Er schreibt sie als Skill auf, du prüfst jeden Schritt, und nach einem Probelauf kann er die Aufgabe allein erledigen, auch als Routine.
-app: 0.6.0
+app: 0.7.0
 ---
 
 Mit **Zeig's mir** machst du eine Aufgabe einmal so vor, wie du sie immer machst, während ein Agent zuschaut. Der Agent schreibt die Aufgabe danach als [Skill](skills.md) auf und kann sie dann allein erledigen.

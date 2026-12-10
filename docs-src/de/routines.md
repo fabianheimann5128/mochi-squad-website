@@ -1,7 +1,7 @@
 ---
 title: Routinen
 summary: Lass einen Agenten eine Aufgabe selbstständig erledigen: zu einer Uhrzeit, alle paar Stunden, wenn sich ein Ordner ändert, auf ein Stichwort vom Handy oder über einen Start-Link.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Eine Routine anlegen {#create-a-routine}
@@ -57,12 +57,14 @@ Die Routine bekommt einen Link wie `mochisquad://run?routine=…&key=…`. Klick
 
 - Eine **Mitteilung auf dem Mac** mit dem Namen des Agenten und den letzten Zeilen seiner Antwort.
 - Eine **Nachricht aufs Handy**, wenn die iPhone-App, Telegram oder WhatsApp verbunden ist und die Routine zu dem Squad gehört, mit dem dein Handy spricht.
-- Der **Chat des Agenten**: Jeder Lauf, der nicht still geblieben ist, erscheint dort.
+- Der **Chat des Agenten**: Jeder Lauf, der nicht still geblieben ist, erscheint dort als eine kleine Zeile, zum Beispiel *Routine „Antworten auf Bewerbungen“ hat um 09:52 nachgesehen*. „Nichts Neues“ bleibt draußen.
 - Das **Ablaufprotokoll** unter dem Formular zeigt die letzten 10 Läufe: *fertig*, *nichts Neues*, *übersprungen* oder *Fehler*.
 
 Der Agent erfährt, dass du gerade nicht da bist. Deshalb stellt er keine Rückfragen und legt seine Ergebnisse als Dateien im Ordner des Squads ab.
 
-Die Ergebnisse stellt die App zu, dafür muss sie also offen sein. Ergebnisse von Läufen, die fertig wurden, während die App geschlossen war, bekommst du beim nächsten Start: bis zu 5 aus dem letzten Tag.
+Die Ergebnisse erreichen dich auch, wenn die App geschlossen ist. Hat eine Routine oder ein [Beobachter](watchers.md) etwas zu sagen und Mochi Squad ist nicht offen, startet die App im Hintergrund, ohne den Bildschirm zu übernehmen, sagt es dir auf dem Mac und auf dem Handy und schließt sich wieder. Ältere Ergebnisse fallen nicht weg: Was gewartet hat, trägt seine Uhrzeit, und mehrere kommen als eine Nachricht. Nachts warten sie bis 7 Uhr morgens.
+
+Eine Routine, die scheitert, sagt es dir einmal, mit dem, was zu tun ist, und bleibt dann still, solange derselbe Fehler anhält. Sie erinnert höchstens einmal am Tag und sagt *Klappt wieder*, sobald es klappt.
 
 ## Was eine Routine darf {#what-a-routine-may-do}
 

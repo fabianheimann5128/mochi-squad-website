@@ -97,7 +97,7 @@ Mochi Squad runs no server. The Mac asks Telegram for new messages itself, so no
 - **You don't want a terminal at all, or you want to hand over a bigger job that gets split among several helpers:** Mochi Squad with Telegram.
 - **You need the files on your computer, not a repository:** any of the local routes. Cloud sessions and Codex Cloud can't reach them.
 
-**When Mochi Squad is not the right pick:** if you use Windows or Linux (planned, not available yet), if tasks must run while your Mac is asleep or switched off, or if you want a polished phone app from the App Store today. In those cases the official apps from Anthropic and OpenAI are the better choice.
+**When Mochi Squad is not the right pick:** if you use Windows or Linux (a version for them is not available yet), if tasks must run while your Mac is asleep or switched off, or if you want a polished phone app from the App Store today. In those cases the official apps from Anthropic and OpenAI are the better choice.
 
 ## Step by step: Telegram with Mochi Squad
 

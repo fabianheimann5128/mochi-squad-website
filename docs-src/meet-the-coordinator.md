@@ -1,7 +1,7 @@
 ---
 title: Meet your Mochi
 summary: Your Mochi is the one assistant you talk to about everything. It does small things itself, gets helpers for the bigger ones and remembers what matters.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## What it is for

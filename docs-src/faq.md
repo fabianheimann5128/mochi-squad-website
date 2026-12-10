@@ -1,7 +1,7 @@
 ---
 title: FAQ
 summary: Short answers to the questions people ask most.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Does Mochi Squad cost anything?
@@ -26,7 +26,7 @@ See [Your subscription](subscriptions.md).
 
 ## Does Mochi Squad see my data?
 
-No. It runs no server of its own, and your files are stored on your Mac. What your Mochi and its helpers read and write goes to Anthropic or OpenAI through their own programs, as when you use them directly. Messengers and dictation add their own ways if you use them. See [Where your data is](data.md).
+No. No server of ours sees your work, and your files are stored on your Mac. What your Mochi and its helpers read and write goes to Anthropic or OpenAI through their own programs, as when you use them directly. Messengers, dictation and the apps from the Mochi Store add their own ways if you use them; the bank sign-in of the Finance app passes through a page on our site that forwards a code to your Mac. See [Where your data is](data.md).
 
 ## Can it break things on my Mac? {#can-agents-break-things-on-my-mac}
 
@@ -42,13 +42,13 @@ Nothing. Agents you created in an earlier version are still there as permanent a
 
 ## Do routines run when the app is closed?
 
-Routines at a time, every few hours or on a folder change do. Keyword routines need the app open; a start link opens it. The Mac must be awake. See [Routines](routines.md).
+Routines at a time, every few hours or on a folder change do. Keyword routines need the app open; a start link opens it. The Mac must be awake. When a routine or watcher has something to tell you and the app is closed, Mochi Squad opens in the background, tells you on the Mac and on your phone, and closes again. See [Routines](routines.md).
 
 ## Which version is the download?
 
 | Version | Where you get it |
 |---|---|
-| 0.4.1 | The signed [download](install.md), and the source code on `main` |
+| 0.7.0 | The signed [download](install.md), and the source code on `main` |
 
 The iPhone app is not part of the download. See the next question.
 
@@ -58,7 +58,7 @@ Yes, but not in the App Store. You build it yourself with Xcode from the source 
 
 ## Does it work on Windows or Linux?
 
-No. Mochi Squad is a Mac app for macOS 14 or newer. A version for Windows or Linux has not been announced.
+No. Mochi Squad is a Mac app for macOS 14 or newer. A Windows version is not available yet, and neither is one for Linux.
 
 ## Which languages does it speak?
 

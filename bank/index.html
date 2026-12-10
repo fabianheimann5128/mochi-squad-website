@@ -27,7 +27,8 @@
   <p class="hint" id="paste" style="margin-top:22px">Nothing happens? Copy this page's address from the address bar and paste it into Mochi ▸ Finances ▸ Bank.</p>
 </main>
 <script>
-  // The bank's code goes only to the Mochi app on this Mac (mochisquad://); this page sends it nowhere else.
+  // The bank's code goes only to the Mochi app on this Mac (mochisquad://): this script sends it to no server and stores
+  // nothing. Loading this page is still a request like any other, so the host's server log records its address, code included.
   (function () {
     var de = (navigator.language || "").toLowerCase().indexOf("de") === 0;
     if (de) {

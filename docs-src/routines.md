@@ -1,7 +1,7 @@
 ---
 title: Routines
 summary: Let an agent do a task on its own: at a time, every few hours, when a folder changes, on a keyword from your phone or from a start link.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Create a routine
@@ -57,12 +57,14 @@ The routine gets a link like `mochisquad://run?routine=…&key=…`. Click **Cop
 
 - A **Mac notification** with the agent's name and the last lines of its answer.
 - A **message on your phone**, if the iPhone app, Telegram or WhatsApp is connected and the routine belongs to the squad your phone talks to.
-- The **agent's chat**: every run that was not silent appears there.
+- The **agent's chat**: every run that was not silent appears there as one small line, for example *Routine 'Replies to applications' checked at 09:52*. "Nothing new" stays out.
 - The **Run log** below the form shows the last 10 runs: *done*, *nothing new*, *skipped* or *error*.
 
 The agent is told that you are away. It does not ask questions and saves results as files in the squad's folder.
 
-The app delivers the results, so it has to be open for that. Results of runs that finished while the app was closed are delivered at the next launch: up to 5 from the past day.
+Results reach you even when the app is closed. When a routine or [watcher](watchers.md) has something to say and Mochi Squad is not open, the app starts in the background without taking the screen, tells you on the Mac and on your phone, and closes again. Nothing older is dropped: results that waited carry their time, and several come as one message. At night they wait until 7 in the morning.
+
+A routine that fails tells you once, with what to do, then stays quiet while the same problem lasts. It reminds you at most once a day and says *Works again* when it does.
 
 ## What a routine may do
 

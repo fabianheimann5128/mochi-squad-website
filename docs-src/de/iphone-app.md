@@ -1,7 +1,7 @@
 ---
 title: iPhone-App
 summary: Schreib oder sprich vom iPhone aus mit deinem Mochi, beantworte Fragen, die dein OK brauchen, und sieh deinen Mochi und seine Helfer auf einen Blick. Die App gibt es nicht im App Store; du baust sie selbst mit Xcode.
-app: 0.6.0
+app: 0.7.0
 ---
 
 > [!NOTE]
@@ -47,9 +47,9 @@ Code und Link enthalten beide deinen Kopplungsschlüssel. Behalte sie für dich.
 
 ## Die Verbindung {#the-connection}
 
-- **Im selben WLAN.** Eine selbst gebaute Kopie hat keine iCloud-Verbindung. Das Handy erreicht den Mac deshalb nur im selben lokalen Netzwerk. Der Mac sagt dazu *Diese Version erreicht das Handy nur im selben WLAN.*
+- **Im selben WLAN.** Keine veröffentlichte Version nutzt iCloud. Das Handy erreicht den Mac deshalb nur im selben lokalen Netzwerk. Der Mac sagt das in den Einstellungen: *Die iPhone-App gibt es noch nicht im App Store. Vorerst wird sie mit Xcode aus dem Quellcode gebaut, und sie erreicht diesen Mac nur im selben WLAN. Um deinem Mochi unterwegs zu schreiben, verbinde Telegram.* Unterwegs nimmst du [Telegram oder WhatsApp](messengers.md).
 - **Verschlüsselt.** Nachrichten zwischen Handy und Mac sind Ende-zu-Ende-verschlüsselt, und kein Server von Mochi Squad ist beteiligt.
-- **Mac an.** Mochi Squad muss auf dem Mac offen und der Mac wach sein. Mehr dazu unter [Den Mac wach halten](keep-awake.md). Solange die App geschlossen ist, wird nichts zugestellt oder beantwortet; das Handy schickt eine Nachricht bis zu 30 Minuten lang von selbst erneut (siehe [Was die Belege bedeuten](#receipts)).
+- **Mac an.** Mochi Squad muss auf dem Mac offen und der Mac wach sein. Mehr dazu unter [Den Mac wach halten](keep-awake.md). Solange die App geschlossen ist, werden deine Nachrichten nicht zugestellt oder beantwortet (Ergebnisse von Routinen und Beobachtern erreichen dich trotzdem: Die App öffnet sich dafür im Hintergrund); das Handy schickt eine Nachricht bis zu 30 Minuten lang von selbst erneut (siehe [Was die Belege bedeuten](#receipts)).
 
 ## Fotos, Scans und Dateien {#photos-scans-files}
 

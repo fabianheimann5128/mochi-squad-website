@@ -1,14 +1,36 @@
 ---
 title: Changelog
 summary: What changed in each version of Mochi Squad. It matches the app's list under What's new?.
-app: 0.6.0
+app: 0.7.0
 ---
+
+## 0.7.0 {#070}
+
+The current download. Overview with links: [What's new in 0.7.0](in-development.md#new-in-070).
+
+- **Job applications: sending only after your click.** Mochi can no longer switch the sending plan on, or send more, by itself: it shows you a card, and you confirm it with a click on your Mac, in the chat or on the page "Sending plan". From the phone or a messenger it cannot be switched on. Pausing works at once.
+  - **A daily limit again:** at most 30 applications a day (5, 10, 20 or 30); sending stops there.
+  - **No double applications:** Mochi checks every company, role and posting you applied to, rejections included, before it sends.
+  - **Office hours:** a new sending plan sends from 8:00 to 18:00, Monday to Friday. A plan you already have keeps its hours.
+  - **Reply checks without the web,** and they rest while no application waits for a reply. Importing a spreadsheet without an ID column again no longer doubles everything.
+- **Results reach you while the app is closed.** When a routine or watcher has something to say and Mochi Squad is not open, it starts in the background without taking the screen, tells you on the Mac and on your phone, and closes again. Results that waited carry their time; at night they wait until 7 in the morning.
+- **Calm about failures.** A routine that fails tells you once, with what to do, reminds you at most once a day and says "Works again" when it does. A watcher reports the same situation only once.
+- **Routines in your chat read calmly:** a run shows as one small line; "nothing new" stays out. **Running tasks** shows running routines, each with a Stop button. Folder triggers see subfolders.
+- **Messages from your phone in Mochi's chat.** What you write Mochi from Telegram, WhatsApp or the iPhone app, and its answers, also appear in Mochi's chat on your Mac, with a small sign showing where they came from.
+- **Honest store pages.** Each app's privacy label says where your data is stored and who gets any of it: your Claude or ChatGPT plan, your bank, employers you apply to. Shopping: Mochi is told never to buy; you buy at the merchant yourself, and a price shows the day Mochi saw it. Website Studio: the store says what the skill does, without promises about awards.
+- **Apps can be removed** with "Remove app" on their store page; your data stays unless you choose to delete it.
+- **Finance: correct numbers.** Short dates from German banks, identical bookings, bookings from a statement and your bank connection, other currencies and more formats are counted right. An overview, not financial advice. Connecting your bank goes step by step.
+- **Rights.** Helpers never get more rights than your Mochi. Agents can no longer read the histories of your shell and other consoles, nor a few more places where keys are kept.
+- **iPhone app: said plainly.** The Mac says the iPhone app is not in the App Store yet, is built with Xcode for now and reaches your Mac only in the same Wi-Fi. On the go, use Telegram.
+- **One Mochi, one set of words.** The app says "Mochi" everywhere, no longer "coordinator", and uses one word for each thing (Mochi Store, skills, whiteboard, archive). The squad chat with @names appears only once you have permanent agents.
+- **First setup.** Codex installs without Homebrew or Node.js, straight from OpenAI, checked before its first start. "Let's go" waits until Claude Code or Codex is installed and signed in. Setup names the plans you need (Claude Pro or Max, or ChatGPT Plus or Pro) and no longer changes your Dock.
+- **Smaller things.** An expired sign-in says what to do; Mochi Memory's password filter is gentler and moving Mochi Memory takes every note along; a numbered message no longer blocks the chat; ⌘, opens the settings; every switch has a name for VoiceOver; Sparkle's license comes with the app.
 
 ## 0.6.0 {#060}
 
-The current download.
+In the signed download since 6 December 2026.
 
-- **New app: Shopping.** Tell Mochi what you need: three options, the best first, with the real final price, coupons tried honestly, a watchlist with price history and alerts for your target price or when something is back in stock. No affiliate links, and Mochi never buys: [Shopping](marketplace.md#shopping).
+- **New app: Shopping.** Tell Mochi what you need: three options, the best first, with the real final price, coupons tried honestly, a watchlist with price history and alerts for your target price or when something is back in stock. No affiliate links; Mochi is told never to buy, and you buy at the merchant yourself: [Shopping](marketplace.md#shopping).
 - **New app: Finance.** Income, spending and subscriptions at a glance, your bank read only (Revolut and most European banks through Enable Banking) or a CSV statement, receipts read and filed, subscriptions with their cancellation deadlines: [Finance](marketplace.md#finance).
 
 ## 0.5.1 {#051}
@@ -23,7 +45,7 @@ The current download.
 
 Overview with links: [What's new in 0.5.0](in-development.md#new-in-050).
 
-- **Mochi Store, new.** Apps for your Mochi: each one gives Mochi a page of its own in the window. One click on Get, and the app sits in your sidebar. Every app is checked and published by Mochi Squad; your data stays on your Mac.
+- **Mochi Store, new.** Apps for your Mochi: each one gives Mochi a page of its own in the window. One click on Get, and the app sits in your sidebar. Every app comes from Mochi Squad; your data stays on your Mac.
 - **First app: Job applications.** Every application in one place, with an overview, a pipeline, a list, a sending plan, replies from your mailbox and an import.
 - **Your sidebar, your apps.** Right-click an app to take it out of the sidebar; All apps brings it back.
 - **New app icon:** the Mochi, close up.
@@ -34,9 +56,9 @@ Overview with links: [What's new in 0.5.0](in-development.md#new-in-050).
 
 Overview with links: [What's new in 0.4.1](in-development.md#new-in-041).
 
-- **Website Studio, new.** The skill now builds websites the way a top studio does: facts and copy, then two or three directions, each with a lead figure in 3D and a short scene. You choose; only then is the page built, the scene first. At the end Mochi puts the site next to award-winning sites and judges it honestly. A handbook of colour, type, space, motion and 3D, and analyses of about 40 award sites, come with the skill.
+- **Website Studio, new.** The skill builds a website around one idea: facts and copy, then two or three directions, each with a lead figure in 3D and a short scene. You choose; only then is the page built, the scene first. At the end Mochi checks the site on phone and desktop. A handbook of colour, type, space, motion and 3D comes with the skill.
 - **Website preview.** Mochi and its helpers see a website they build the way you would: screenshots at phone, tablet and desktop width, frames of a slow scroll and a check report. You can open the address in your browser.
-- **For now one skill in the marketplace:** the Website Studio. More follow once they reach its level.
+- **For now one skill in the store:** the Website Studio. More follow once they reach its level.
 
 ## 0.4.0
 

@@ -1,7 +1,7 @@
 ---
 title: Helfer
 summary: Für größere Arbeit startet dein Mochi von selbst Helfer. Du kannst ihnen zusehen und reinschauen, verwalten musst du sie nie.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Was ein Helfer ist {#what-a-helper-is}
@@ -32,11 +32,11 @@ Ein Helfer arbeitet in deinem Ordner, im geschützten Arbeitsbereich. Vollzugrif
 
 - Helfer legen Dateien in deinem Ordner an und ändern sie, wie ein Agent mit **Im Squad-Ordner arbeiten**.
 - Hast du deinem Mochi **Vollzugriff** gegeben, haben ihn auch seine Helfer und arbeiten ohne Rückfragen.
-- Steht dein Mochi auf **Nur anschauen**, können seine Helfer trotzdem Dateien in deinem Ordner anlegen und ändern. **Nur anschauen** begrenzt, was dein Mochi selbst tut, nicht die Helfer, die er startet.
+- Steht dein Mochi auf **Nur anschauen**, schauen auch seine Helfer nur an: Sie lesen und schlagen nach, legen aber keine Dateien an und ändern keine. Dein Mochi sagt dir, wenn eine Aufgabe mehr Rechte braucht.
 - Den Computer bedienen Helfer nie. Dieser Schalter wird nicht weitergegeben.
 
 > [!WARNING]
-> Vollzugriff für deinen Mochi gilt für alles, was seine Helfer tun, auch für die Schritte, die ein Skill aus dem Marketplace beschreibt. Gib ihn nur, wenn ihn jeder Helfer haben soll. Mehr dazu unter [Zugriffsstufen](access-levels.md).
+> Vollzugriff für deinen Mochi gilt für alles, was seine Helfer tun, auch für die Schritte, die ein Skill aus dem Mochi Store beschreibt. Gib ihn nur, wenn ihn jeder Helfer haben soll. Mehr dazu unter [Zugriffsstufen](access-levels.md).
 
 Bei einem Helfer gibt es nichts einzustellen: keine Einstellungen, keine Routinen, kein **Bearbeiten**. In seinem Chat kannst du mitlesen und schreiben, Aufträge gibt ihm aber dein Mochi.
 
@@ -52,7 +52,7 @@ Bei einem Helfer gibt es nichts einzustellen: keine Einstellungen, keine Routine
 
 - oben das Ordner-Menü (Ordner wechseln, hinzufügen oder entfernen; mehr dazu unter [Ordner](first-project.md)),
 - dein Mochi, seine Helfer und deine [festen Agenten](agents.md),
-- der Squad-Chat, sobald es außer deinem Mochi noch jemanden gibt (mehr dazu unter [Squad-Chat](team-chat.md)),
+- der Squad-Chat, sobald du feste Agenten hast (mehr dazu unter [Squad-Chat](team-chat.md)),
 - **Abgelegte Agenten**: Helfer und Agenten im Archiv,
 - **Weitere Chats**: frühere Unterhaltungen.
 

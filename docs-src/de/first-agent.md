@@ -1,7 +1,7 @@
 ---
 title: Dein erster Auftrag
 summary: Du legst keine Agenten an. Du sagst deinem Mochi, was du brauchst, und er erledigt es oder holt sich Helfer dafür.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Den Auftrag schreiben {#create-the-agent}
@@ -26,7 +26,7 @@ Du kannst weiterschreiben, während Helfer arbeiten. Dein Mochi bleibt erreichba
 
 ## Bring ihm einen Skill bei {#teach-it-a-skill}
 
-Wenn ein Teil deiner Arbeit an einem Ort sein soll, lade eine App aus dem [Mochi Store](marketplace.md). Vorerst sind das Bewerbungen, weitere Apps folgen. Ein Klick genügt.
+Wenn ein Teil deiner Arbeit an einem Ort sein soll, lade eine App aus dem [Mochi Store](marketplace.md). Vorerst sind das Bewerbungen, Finanzen und Shopping; weitere Apps folgen. Ein Klick genügt.
 
 ## Wenn du einen festen Agenten willst {#permanent-agent}
 

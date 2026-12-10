@@ -1,7 +1,7 @@
 ---
 title: Helpers
 summary: Your Mochi starts helpers on its own for bigger work. You can watch them and look in, but you never have to manage them.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## What a helper is
@@ -32,11 +32,11 @@ A helper works in your folder, in the protected work area. It gets full access o
 
 - Helpers create and change files in your folder, like an agent with **Work in its folder**.
 - If you gave your Mochi **Full access**, its helpers have full access too and work without asking.
-- If you set your Mochi to **Look only**, its helpers can still create and change files in your folder. **Look only** limits what your Mochi does itself, not the helpers it starts.
+- If you set your Mochi to **Look only**, its helpers only look too: they read and look things up, but create and change no files. Your Mochi tells you when a task needs more rights.
 - Helpers never operate the computer. That switch is not handed on.
 
 > [!WARNING]
-> Full access for your Mochi covers everything its helpers do, including the steps a skill from the marketplace describes. Give it only if every helper should have it too. See [Access levels](access-levels.md).
+> Full access for your Mochi covers everything its helpers do, including the steps a skill from the Mochi Store describes. Give it only if every helper should have it too. See [Access levels](access-levels.md).
 
 A helper has nothing to set up: no settings, no routines, no **Edit**. In its chat you can read along and write, but your Mochi is the one that gives it tasks.
 
@@ -52,7 +52,7 @@ A helper has nothing to set up: no settings, no routines, no **Edit**. In its ch
 
 - the folder menu at the top (switch, add or remove a folder; see [Folders](first-project.md)),
 - your Mochi, its helpers and your [permanent agents](agents.md),
-- the squad chat, once there is someone besides your Mochi (see [Squad chat](team-chat.md)),
+- the squad chat, once you have permanent agents (see [Squad chat](team-chat.md)),
 - **Put away**: helpers and agents in the archive,
 - **More chats**: earlier conversations.
 

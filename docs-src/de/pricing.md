@@ -1,7 +1,7 @@
 ---
 title: Was es kostet
 summary: Mochi Squad kostet nichts, und zwar für alle. Bezahlen musst du nur das Claude- oder ChatGPT-Abo, mit dem dein Mochi und seine Helfer arbeiten, und das hast du vielleicht schon.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Mochi Squad: 0 € {#mochi-squad-0}

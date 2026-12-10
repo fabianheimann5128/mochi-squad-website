@@ -1,7 +1,7 @@
 ---
 title: Mochi Squad und OpenBot
 summary: Ein sachlicher Vergleich mit OpenBot von Synthetify Labs, einer weiteren App, in der mehrere CLI-Agenten für dich arbeiten. Hier steht, worin sich die beiden unterscheiden und wo OpenBot vorne liegt. Stand 29. November 2026.
-app: 0.6.0
+app: 0.7.0
 ---
 
 Auch OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/openbot)) lässt Codex und Claude Code als Gruppe dauerhafter Agenten laufen, und zwar mit den Abos, die du schon hast. Wenn du dich zwischen den beiden entscheiden willst, helfen dir die folgenden Unterschiede. Alle Angaben zu OpenBot stammen aus der README, der [Lizenzdatei](https://github.com/nightly-labs/openbot/blob/main/LICENSE) und der [Preisseite](https://openbot.run/pricing) des Projekts, Stand **29. November 2026**. Dort ändert sich oft etwas, schau also am besten selbst noch einmal nach.
@@ -17,14 +17,14 @@ Auch OpenBot ([github.com/nightly-labs/openbot](https://github.com/nightly-labs/
 | Computer | Mac (macOS 14 oder neuer) | macOS, Windows, Linux, Server und Docker |
 | Handy | iPhone-App, die du selbst mit Xcode baust (nicht im App Store); Telegram und WhatsApp | Apps für iPhone und Android, dazu der Browser |
 | Agent-Programme | Claude Code und Codex | Codex, Claude Code, Grok, Gemini und etwa zehn weitere |
-| Konto beim Anbieter | keins, denn Mochi Squad betreibt keinen Server | optional, für den Fernzugriff und gehostete Server |
+| Konto beim Anbieter | keins, und kein Server von uns sieht deine Arbeit | optional, für den Fernzugriff und gehostete Server |
 | Neue Versionen | sobald eine Version fertig und geprüft ist | fast täglich |
 
 ## Wo OpenBot vorne liegt {#where-openbot-is-ahead}
 
 Der Fairness halber:
 
-- **Mehr Plattformen.** Für Windows, Linux, Android und den Browser gibt es Mochi Squad nicht, und angekündigt ist dafür nichts.
+- **Mehr Plattformen.** Eine Version von Mochi Squad für Windows, Linux, Android oder den Browser gibt es noch nicht.
 - **Mehr Agent-Programme.** Mochi Squad unterstützt nur Claude Code und Codex.
 - **Server, die ständig laufen.** OpenBot läuft auch auf einem Heimserver oder in Docker. Bei Mochi Squad muss dein Mac wach sein (siehe [Wach halten](keep-awake.md)).
 

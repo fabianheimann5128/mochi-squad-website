@@ -1,7 +1,7 @@
 ---
 title: Zugriffsstufen und geschützter Arbeitsbereich
 summary: Du legst fest, was dein Mochi anfassen darf. Seine Helfer arbeiten im Ordner und bekommen Vollzugriff nur, wenn dein Mochi ihn hat. Zwei der Stufen laufen in einem geschützten Arbeitsbereich (der Sandbox von Claude Code oder Codex), Vollzugriff schaltest du nur bewusst ein.
-app: 0.6.0
+app: 0.7.0
 ---
 
 ## Die drei Stufen {#the-three-levels}
@@ -14,7 +14,7 @@ app: 0.6.0
 
 Ein Mochi, den du schon vor Version 0.4 hattest, behält seine Rechte.
 
-**Helfer arbeiten im Ordner des Squads, im geschützten Arbeitsbereich.** Vollzugriff bekommen sie nur, wenn dein Mochi ihn hat; dann haben sie ihn auch. Ein Mochi, der auf **Nur anschauen** steht, startet trotzdem Helfer, die in seinem Ordner Dateien anlegen und ändern: **Nur anschauen** begrenzt, was dein Mochi selbst tut, nicht die Helfer, die er startet. Den Computer zu bedienen wird nie weitergegeben. Mehr dazu unter [Helfer](helpers.md#rights).
+**Helfer arbeiten im Ordner des Squads, im geschützten Arbeitsbereich.** Vollzugriff bekommen sie nur, wenn dein Mochi ihn hat; dann haben sie ihn auch. Ein Helfer bekommt nie mehr Rechte als dein Mochi: Darf dein Mochi nur anschauen, schauen seine Helfer auch nur an, und dein Mochi sagt dir, wenn eine Aufgabe mehr Rechte braucht. Den Computer zu bedienen wird nie weitergegeben. Mehr dazu unter [Helfer](helpers.md#rights).
 
 Die Vorlagen im Assistenten für einen [festen Agenten](agents.md) bringen ihre eigene Stufe mit: **Entwickler**, **Researcher** und **Autor** starten mit **Im Squad-Ordner arbeiten**, **Reviewer** mit **Nur anschauen**. Das kannst du ändern, bevor du den Agenten anlegst.
 
@@ -50,7 +50,7 @@ Diese Grenzen sind gewollt, aber bei manchen alltäglichen Dingen stören sie:
 Mit Vollzugriff fallen all diese Grenzen weg. Claude Code läuft dann im Modus `bypassPermissions`, Codex mit `danger-full-access`. Der Agent kann deine Zugangsdaten lesen, die Daten der App ändern und anderen Agenten Dinge unterschieben.
 
 > [!WARNING]
-> Vollzugriff für deinen Mochi gilt auch für jeden Helfer, den er startet, und damit für die Schritte, die ein Skill aus dem Marketplace beschreibt. Gib ihn nur, wenn du dem voll vertraust, und überleg es dir zweimal, wenn die Arbeit fremde Webseiten oder Dateien liest. Routinen laufen nie mit Vollzugriff.
+> Vollzugriff für deinen Mochi gilt auch für jeden Helfer, den er startet, und damit für die Schritte, die ein Skill aus dem Mochi Store beschreibt. Gib ihn nur, wenn du dem voll vertraust, und überleg es dir zweimal, wenn die Arbeit fremde Webseiten oder Dateien liest. Routinen laufen nie mit Vollzugriff.
 
 ### Vollzugriff ohne Rückfragen {#full-access-without-questions}
 
@@ -60,7 +60,7 @@ Dein Mochi kann Vollzugriff beantragen, wenn er [einen festen Agenten für dich 
 
 ## Rechte zwischen Agenten {#rights-between-agents}
 
-Ob ein Helfer Vollzugriff bekommt, richtet sich nach deinem Mochi: nur, wenn die Einstellungen deines Mochi jetzt Vollzugriff sagen und seine laufende Sitzung ihn wirklich hat. In jedem anderen Fall arbeitet der Helfer im Ordner des Squads, auch wenn dein Mochi auf **Nur anschauen** steht. Ein Helfer, der noch mit mehr Rechten läuft, als dein Mochi jetzt weitergibt, bekommt keinen neuen Auftrag, bis er neu gestartet ist.
+Ob ein Helfer Vollzugriff bekommt, richtet sich nach deinem Mochi: nur, wenn die Einstellungen deines Mochi jetzt Vollzugriff sagen und seine laufende Sitzung ihn wirklich hat. Sonst bekommt der Helfer die Stufe deines Mochi: **Im Squad-Ordner arbeiten** oder, wenn dein Mochi auf **Nur anschauen** steht, **Nur anschauen**. Ein Helfer, der noch mit mehr Rechten läuft, als dein Mochi jetzt weitergibt, bekommt keinen neuen Auftrag, bis er neu gestartet ist.
 
 Ein fester Agent mit Vollzugriff oder mit der Erlaubnis, den Computer zu bedienen, nimmt Aufträge nur von dir an oder von einem Kollegen, der dieselben Rechte hat. Ein eingeschränkter Agent kann ihm also keine Aufgabe geben, ihn nicht per Erwähnung in den Squad-Chat holen und ihm keine Agenten-Post schicken. Eine Antwort ist aber immer möglich, wenn der andere in der letzten halben Stunde geschrieben hat.
 

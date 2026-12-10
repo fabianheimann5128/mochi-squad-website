@@ -29,8 +29,8 @@ Bei der Einrichtung kannst du ein Programm auch überspringen und dich später a
 
 ## Welches Abo brauche ich? {#which-plan-do-i-need}
 
-- **Für Claude Code:** Claude Pro oder Max.
-- **Für Codex:** ChatGPT Plus oder Pro.
+- **Für Claude Code:** Claude Pro, Max oder Ultra oder ein Platz in Claude Team oder Enterprise.
+- **Für Codex:** ChatGPT Plus oder Pro oder ein Platz in ChatGPT Business, Enterprise oder Edu.
 - Welche anderen Abos sie enthalten, mit Quellen: [Was es kostet](pricing.md#your-plan-what-you-may-already-pay).
 
 Eins davon reicht. Dein Mochi und seine Helfer können mit beiden Programmen arbeiten. Bei Codex kannst du sogar [mehrere ChatGPT-Abos](chatgpt-plans.md) verwenden.

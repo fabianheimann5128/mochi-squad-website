@@ -23,7 +23,7 @@ The current download. Overview with links: [What's new in 0.7.0](in-development.
 - **Rights.** Helpers never get more rights than your Mochi. Agents can no longer read the histories of your shell and other consoles, nor a few more places where keys are kept.
 - **iPhone app: said plainly.** The Mac says the iPhone app is not in the App Store yet, is built with Xcode for now and reaches your Mac only in the same Wi-Fi. On the go, use Telegram.
 - **One Mochi, one set of words.** The app says "Mochi" everywhere, no longer "coordinator", and uses one word for each thing (Mochi Store, skills, whiteboard, archive). The squad chat with @names appears only once you have permanent agents.
-- **First setup.** Codex installs without Homebrew or Node.js, straight from OpenAI, checked before its first start. "Let's go" waits until Claude Code or Codex is installed and signed in. Setup names the plans you need (Claude Pro or Max, or ChatGPT Plus or Pro) and no longer changes your Dock.
+- **First setup.** Codex installs without Homebrew or Node.js, straight from OpenAI, checked before its first start. "Let's go" waits until Claude Code or Codex is installed and signed in. Setup names the plans you need (Claude Pro, Max or Ultra, or ChatGPT Plus or Pro; a Team, Enterprise or Business seat works too) and no longer changes your Dock.
 - **Smaller things.** An expired sign-in says what to do; Mochi Memory's password filter is gentler and moving Mochi Memory takes every note along; a numbered message no longer blocks the chat; ⌘, opens the settings; every switch has a name for VoiceOver; Sparkle's license comes with the app.
 
 ## 0.6.0 {#060}

@@ -20,7 +20,7 @@ Your Mochi (in the code and in earlier versions: the coordinator) talks to Mochi
 | `list_jobs` | Lists running sessions of all folders and their state. |
 | `list_chats` | Lists the saved chats of a folder. |
 | `read_chat` | Reads the recent messages of a saved chat. |
-| `show_in_app` | Opens a place in the app while it explains it: Settings, Skills, Mochi Memory, Watchers, Connected services, Marketplace, Running tasks, the documentation or the tour. It changes nothing by itself. |
+| `show_in_app` | Opens a place in the app while it explains it: Settings, Skills, Mochi Memory, Watchers, Connected services, Mochi Store, Running tasks, the documentation or the tour. It changes nothing by itself. |
 | `open_whiteboard` | Opens a new whiteboard beside the chat and draws on it while you talk. See [Whiteboard](whiteboard.md). |
 | `propose_setting` | Suggests a change of a setting as a card. See [Suggested settings](#suggested-settings). |
 | `propose_watcher` | Suggests a watcher as a card. See [Watchers](watchers.md). |

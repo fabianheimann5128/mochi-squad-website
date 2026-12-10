@@ -66,14 +66,14 @@ Die vollständige Liste steht im [Changelog](changelog.md#040).
 
 ## Neu in 0.3.4 {#new-in-034}
 
-- **Seiten in einem Stil**: Einstellungen, Gedächtnis, Marketplace, laufende Aufgaben und die Dokumentation sind eigene Seiten; der Mochi in der Leiste links bringt dich zurück zu deinen Chats: [Die Symbolleiste](first-launch.md#the-icon-bar), [Einstellungen](settings.md).
+- **Seiten in einem Stil**: Einstellungen, Gedächtnis, Mochi Store, laufende Aufgaben und die Dokumentation sind eigene Seiten; der Mochi in der Leiste links bringt dich zurück zu deinen Chats: [Die Symbolleiste](first-launch.md#the-icon-bar), [Einstellungen](settings.md).
 - **Dokumentation in der App**: **Hilfe › Dokumentation** öffnet eine Seite, die jeden Teil der App erklärt: [Die Symbolleiste](first-launch.md#the-icon-bar).
 - **Gedächtnis als Notizordner**: Ordner, `[[Links]]`, Eigenschaften, das Netz, Tagesnotizen, <kbd>⌘O</kbd>, Agenten, die die Notizen selbst schreiben, frühere Versionen und ein Schutz vor Geheimnissen: [Mochi Memory](memory.md).
 - **Aktivität und Bibliothek** in der rechten Spalte, mit jeder Datei, die ein Agent gemacht hat: [Aktivität und Bibliothek](context-and-computer.md).
 - **Whiteboard-Modus** und **Gesprächsmodus**: [Whiteboard](whiteboard.md).
 - **Einmal vormachen**: Mach eine Aufgabe einmal vor, während dein Mochi zuschaut, und er behält sie als Skill: [Einmal vormachen](show-me.md).
-- **Beobachter**: Bitte deinen Koordinator, auf etwas zu achten: [Beobachter](watchers.md).
-- **Vorgeschlagene Einstellungen** und **Fragen zu Mochi Squad**: [Der Koordinator](coordinator.md#suggested-settings).
+- **Beobachter**: Bitte deinen Mochi, auf etwas zu achten: [Beobachter](watchers.md).
+- **Vorgeschlagene Einstellungen** und **Fragen zu Mochi Squad**: [Dein Mochi und seine Werkzeuge](coordinator.md#suggested-settings).
 - **Dateien direkt im Chat**: [Dateien im Chat](chat.md#files-in-the-chat).
 - **Einstellungen als Seite**, mit **Apples Server erlauben** fürs Diktat und Installation von Claude Code und Codex mit einem Klick: [Einstellungen](settings.md), [Installierte Versionen](sign-in.md#installed-versions).
 - **Sprachnachrichten, Fotos und Dateien** aus Telegram, WhatsApp und der iPhone-App: [Telegram und WhatsApp](messengers.md#voice-photos-files), [iPhone-App](iphone-app.md#photos-scans-files).
@@ -108,7 +108,7 @@ Die vollständige Liste steht im [Änderungsprotokoll](changelog.md#034).
 - **Vollzugriff ohne Rückfragen**: [Zugriffsstufen](access-levels.md#full-access-without-questions).
 - **Mehrere Claude-Abos** und **Weiterarbeiten, wenn ein Abo aufgebraucht ist**: [Mehrere Abos](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 - **Agenten aus dem Chat**: [Agenten anlegen](coordinator.md#creating-agents).
-- **Mochi schaut nach deinen Squads**: [Der Koordinator](coordinator.md#mochi-looks-after-your-squads).
+- **Mochi schaut nach deinen Squads**: [Dein Mochi und seine Werkzeuge](coordinator.md#mochi-looks-after-your-squads).
 - **Für Routinen aufwecken**: [Den Mac wach halten](keep-awake.md#wake-for-routines).
 - **Squads**: Eine Gruppe von Agenten mit ihrem Ordner heißt überall Squad, ihr gemeinsamer Chat [Squad-Chat](team-chat.md), und die Zugriffsstufe, die früher „Im Projekt ändern“ hieß, heißt jetzt **Im Ordner ändern**.
 - **Deine Sprache**: Solange du keine wählst, richtet sich die App nach deinem Mac ([Einstellungen](settings.md)).

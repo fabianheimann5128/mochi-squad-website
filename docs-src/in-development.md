@@ -66,14 +66,14 @@ The full list is in the [changelog](changelog.md#040).
 
 ## New in 0.3.4 {#new-in-034}
 
-- **Pages in one look**: settings, memory, marketplace, running tasks and the documentation are pages of their own; the Mochi in the bar on the left takes you back to your chats: [The icon bar](first-launch.md#the-icon-bar), [Settings](settings.md).
+- **Pages in one look**: settings, memory, Mochi Store, running tasks and the documentation are pages of their own; the Mochi in the bar on the left takes you back to your chats: [The icon bar](first-launch.md#the-icon-bar), [Settings](settings.md).
 - **Documentation in the app**: **Help › Documentation** opens one page that explains every part of the app: [The icon bar](first-launch.md#the-icon-bar).
 - **Memory as a vault**: folders, `[[links]]`, properties, the net, daily notes, <kbd>⌘O</kbd>, agents that write the notes themselves, earlier versions and a secrets guard: [Mochi Memory](memory.md).
 - **Activity and Library** in the right column, with every file an agent made: [Activity and Library](context-and-computer.md).
 - **Whiteboard mode** and **conversation mode**: [Whiteboard](whiteboard.md).
 - **Show me once**: do a task once while your Mochi watches, and it keeps it as a skill: [Show me once](show-me.md).
-- **Watchers**: ask your coordinator to keep an eye on something: [Watchers](watchers.md).
-- **Suggested settings** and **questions about Mochi Squad**: [The coordinator](coordinator.md#suggested-settings).
+- **Watchers**: ask your Mochi to keep an eye on something: [Watchers](watchers.md).
+- **Suggested settings** and **questions about Mochi Squad**: [Your Mochi and its tools](coordinator.md#suggested-settings).
 - **Files right in the chat**: [Files in the chat](chat.md#files-in-the-chat).
 - **Settings as a page**, with **Allow Apple's servers** for dictation and one-click installs of Claude Code and Codex: [Settings](settings.md), [Installed versions](sign-in.md#installed-versions).
 - **Voice messages, photos and files** from Telegram, WhatsApp and the iPhone app: [Telegram and WhatsApp](messengers.md#voice-photos-files), [iPhone app](iphone-app.md#photos-scans-files).
@@ -108,7 +108,7 @@ The full list is in the [changelog](changelog.md#034).
 - **Full access without questions**: [Access levels](access-levels.md#full-access-without-questions).
 - **Several Claude plans**, and **going on when a plan is used up**: [Several plans](chatgpt-plans.md#go-on-when-a-plan-is-used-up).
 - **Agents from the chat**: [Creating agents](coordinator.md#creating-agents).
-- **Mochi looks after your squads**: [The coordinator](coordinator.md#mochi-looks-after-your-squads).
+- **Mochi looks after your squads**: [Your Mochi and its tools](coordinator.md#mochi-looks-after-your-squads).
 - **Wake for routines**: [Keeping the Mac awake](keep-awake.md#wake-for-routines).
 - **Squads**: a group of agents with its folder is called a squad everywhere, its shared chat the [squad chat](team-chat.md), and the access level formerly called "Edit in project" is now **Edit in the folder**.
 - **Your language**: until you pick one, the app follows your Mac ([Settings](settings.md)).

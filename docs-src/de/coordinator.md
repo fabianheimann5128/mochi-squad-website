@@ -20,7 +20,7 @@ Dein Mochi (im Code und in früheren Versionen: der Koordinator) spricht über e
 | `list_jobs` | Listet die laufenden Sitzungen aller Ordner und ihren Zustand auf. |
 | `list_chats` | Listet die gespeicherten Chats eines Ordners auf. |
 | `read_chat` | Liest die letzten Nachrichten eines gespeicherten Chats. |
-| `show_in_app` | Öffnet eine Stelle in der App, während er sie erklärt: Einstellungen, Skills, Mochi Memory, Beobachter, Verbundene Dienste, Marketplace, Laufende Aufgaben, die Dokumentation oder die Tour. Es ändert selbst nichts. |
+| `show_in_app` | Öffnet eine Stelle in der App, während er sie erklärt: Einstellungen, Skills, Mochi Memory, Beobachter, Verbundene Dienste, Mochi Store, Laufende Aufgaben, die Dokumentation oder die Tour. Es ändert selbst nichts. |
 | `open_whiteboard` | Öffnet neben dem Chat ein neues Whiteboard und zeichnet darauf, während ihr redet. Mehr dazu unter [Whiteboard](whiteboard.md). |
 | `propose_setting` | Schlägt eine Änderung an einer Einstellung als Karte vor. Mehr dazu unter [Vorgeschlagene Einstellungen](#suggested-settings). |
 | `propose_watcher` | Schlägt einen Beobachter als Karte vor. Mehr dazu unter [Beobachter](watchers.md). |
